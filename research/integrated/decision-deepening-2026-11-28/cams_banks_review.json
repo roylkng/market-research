@@ -1,0 +1,173 @@
+{
+  "reviewed_at_utc": "2026-11-28T18:53:00.092866+00:00",
+  "reviewer": "bank research agent / forecast_audit",
+  "scope": "Focused final CAMS source-and-claims review, plus bank model saved-output consistency and preservation of prior root economic review.",
+  "finding": "NO_MATERIAL_CORRECTION_REQUIRED",
+  "case_values_changed": false,
+  "saved_calculation_consistency": {
+    "cams_saved_calculations_equal_current_model_output": true,
+    "banks_saved_json_equal_current_model_output": true,
+    "method": "Existing model functions were executed once in this focused review. No new general test suite."
+  },
+  "case_file_fingerprints": [
+    {
+      "path": "market-research/research/integrated/decision-deepening-2026-11-28/cams.md",
+      "bytes": 21066,
+      "sha256": "c62615ded599095b9af472253d3780333a60f39c11ee500552ff93f20812ce9b"
+    },
+    {
+      "path": "market-research/research/integrated/decision-deepening-2026-11-28/cams.json",
+      "bytes": 81442,
+      "sha256": "b17fc97234c7563d1fd7c9c7064004f2b8f112436bcbcb813b454d7f80abdb87"
+    },
+    {
+      "path": "market-research/research/integrated/decision-deepening-2026-11-28/cams_model.py",
+      "bytes": 10736,
+      "sha256": "5c2fa3faf56ae52ff525c3a29308ade489fe906f13a91afeb48f219c76943d8b"
+    },
+    {
+      "path": "market-research/research/integrated/decision-deepening-2026-11-28/banks.md",
+      "bytes": 29581,
+      "sha256": "0a974cc0448b24c7abcf6a7136b9f0f0734211471b10fe7a32beef921fee0ee8"
+    },
+    {
+      "path": "market-research/research/integrated/decision-deepening-2026-11-28/banks.json",
+      "bytes": 193499,
+      "sha256": "6e8a046720e09abd7d0d471a64a65c1b6b1022a891ca16dbbd2ba523de04d0e8"
+    },
+    {
+      "path": "market-research/research/integrated/decision-deepening-2026-11-28/banks_model.py",
+      "bytes": 25334,
+      "sha256": "b7fec5acb1901b84d0a71ec34db1b2d12fd63e94646b7e0bc4344d089673a78f"
+    }
+  ],
+  "source_file_fingerprints": [
+    {
+      "path": "research_evidence/cams/cams_annual_fy26.pdf",
+      "bytes": 10969318,
+      "sha256": "ec62d960fb8a26c2c3e331aa9a4719ae18855902ba79cd27d0ad72e1a3b84134"
+    },
+    {
+      "path": "research_evidence/cams/cams_h1fy27_signed.pdf",
+      "bytes": 1635875,
+      "sha256": "4fd9b1de4750f54ec7033d08b24bbe18f9cda39d781d9142ced8474ea65b84a7"
+    },
+    {
+      "path": "research_evidence/cams/kfin_q2fy27_presentation.pdf",
+      "bytes": 3010202,
+      "sha256": "782fd0ecd31d1663c893fb16b0a27f429f426ddd020896c530a2b53e39fe97fa"
+    },
+    {
+      "path": "research_evidence/cams/cdsl_h1fy27_nse.pdf",
+      "bytes": 11148994,
+      "sha256": "1a412beafadfceb6478ace53e80d79b0a12a70679196ece8c8af9fdc85b74d00"
+    },
+    {
+      "path": "research_evidence/cms/nse_27nov2026.zip",
+      "bytes": 209250,
+      "sha256": "bcccf336c474fc1ba098a210dc13eba11a2d20f2b5cbc99ec1720ca4dddf7124"
+    }
+  ],
+  "reconciliations": {
+    "cams_ttm": {
+      "revenue_cr": 1594.8544,
+      "owner_pat_cr": 511.48019999999997,
+      "cfo_cr": 513.5328,
+      "cash_before_wc_before_tax_cr": 752.9658999999999,
+      "cash_tax_cr": 166.2049,
+      "all_ppe_software_capex_cr": 161.33820000000003,
+      "lease_principal_cr": 34.4974,
+      "lease_interest_cr": 6.0418,
+      "borrowing_interest_cr": 0.0327,
+      "cash_dividends_cr": 317.4593,
+      "selected_cash_cr": 311.6226999999999,
+      "pre_wc_after_tax_cash_cr": 586.761,
+      "pre_wc_after_tax_cash_margin": 0.3679088197643622,
+      "pre_wc_after_tax_after_capex_and_leases_cr": 384.8508999999999
+    },
+    "cams_shares": {
+      "march_issued_units": 247984498,
+      "h1_allotted_units": 433880,
+      "september_issued_crore": 24.8418378,
+      "weighted_diluted_proxy_crore": 24.951081593927896,
+      "model_starting_claims_crore": 25.0,
+      "future_annual_dilution": 0.005
+    },
+    "cams_treasury": {
+      "cash_crore": 4.468500000000001,
+      "current_investments_crore": 471.38269999999994,
+      "other_bank_balances_crore": 399.24589999999995,
+      "gross_pool_crore": 875.0971,
+      "nov_dividend_crore": 80.73597285,
+      "assumed_operating_reserve_crore": 150,
+      "dated_march_margin_deposits_crore": 2.2879,
+      "borrowing_crore": 0.2436,
+      "before_rounding_crore": 641.8296271499999,
+      "model_opening_excess_crore": 640,
+      "old_dividend_restricted_account_outside_pool_crore": 67.1974
+    },
+    "kfin_h1_cash": {
+      "source_units": "INR million",
+      "formula_current": "(2333.74 - 171.92 - 419.14 - 102.37 - 26.59) / 10",
+      "current_crore": 161.372,
+      "formula_prior": "(1808.13 - 222.39 - 212.44 - 69.32 - 18.85) / 10",
+      "prior_crore": 128.513,
+      "other_noncurrent_financial_liabilities_crore": 676.281,
+      "presentation_cash_headline_crore": 550.86
+    },
+    "cdsl": {
+      "ttm_owner_pat_crore": 504.90999999999997,
+      "issued_shares_crore": 20.9,
+      "price": 1453,
+      "ttm_owner_eps": 24.15837320574163,
+      "ttm_owner_pe": 60.144778277316746,
+      "h1_cfo_crore": 478.16,
+      "h1_positive_wc_crore": 211.89,
+      "h1_other_liabilities_inflow_crore": 269.43,
+      "selected_cash_crore": 423.05,
+      "zero_wc_diagnostic_crore": 211.16000000000003
+    },
+    "cams_base5": {
+      "irr": 0.007657953290707398,
+      "entry_values": {
+        "8": 530.2174521151202,
+        "10": 485.65747466762514,
+        "12": 445.6354518042477
+      }
+    },
+    "cams_base10": {
+      "irr": 0.06799929425497664,
+      "entry_values": {
+        "8": 667.6452634373833,
+        "10": 564.5222542809979,
+        "12": 479.5222418701551
+      }
+    },
+    "cams_reverse10": {
+      "required_terminal_cash_multiple": 35.641188884975065,
+      "required_after_tax_pre_wc_margin_by_year5": 0.46231271267259233
+    }
+  },
+  "visually_reviewed_this_focused_pass": [
+    {
+      "file": "kfin_q2fy27_presentation.pdf",
+      "page": 48,
+      "scope": "Consolidated cash flow columns, million units, PPE/software/full lease rows"
+    },
+    {
+      "file": "cdsl_h1fy27_nse.pdf",
+      "page": 14,
+      "scope": "Consolidated cash flow, working-capital inflow, capex and lease rows"
+    }
+  ],
+  "limitations": [
+    "CAMS removes treasury income from pre-WC cash but keeps all reported cash taxes. Tax attributable to treasury is not separately reallocated. The historical margin is a conservative cash proxy, not a pure operating tax-rate normalization.",
+    "March restrictions and assumed operating liquidity do not certify September distributable treasury.",
+    "CAMS weighted diluted claims are a proxy, and complete post-September allotment reconciliation remains unestablished.",
+    "KFin cash comparisons include the changed Ascent consolidation perimeter. Acquisition claims are not fully valued.",
+    "CDSL zero-WC diagnostic is not recurring parent-distributable cash, and strategic investments remain outside it.",
+    "Forward growth, project costs, acquisition and minority allowances, dilution, terminal multiples and bank terminal market returns remain scenario assumptions.",
+    "HDFC RWA definition and ICICI share bridge remain bounded bank limitations. HDFC conduct and succession gate remains open.",
+    "No exhaustive corporate, legal, personal-portfolio or future-performance assurance is supplied."
+  ]
+}

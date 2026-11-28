@@ -1,0 +1,200 @@
+{
+  "schema": "opportunity_cost_v1",
+  "prepared_at_utc": "2026-11-28T19:08:20.348602+00:00",
+  "market_reference_date": "2026-11-27",
+  "research_only": true,
+  "benchmarks": {
+    "five_year": {
+      "security": "6.53% GS 2031",
+      "quote_date": "2026-11-27",
+      "quote_time": null,
+      "tenor_bucket": "4Y–5Y",
+      "maturity_date": "2031-09-07",
+      "approx_remaining_calendar_years": 4.777549623545517,
+      "quoted_ytm_percent": 7.1521,
+      "annual_effective_percent": 7.27998133602501,
+      "annual_effective_is_analyst_conversion": true,
+      "conversion": "100*((1+quoted_ytm_percent/200)**2-1)",
+      "quote_type": "CCIL dated indicative YTM, not an executable bid, offer or last-trade observation",
+      "standard_convention": "Nominal annual YTM with two coupon periods. RBI FAQ specifies frequency 2 and 30/360 basis for government bonds. The table itself labels YTM only.",
+      "quote_source_id": "rate_ccil_tenor",
+      "maturity_source_id": "rate_rbi_2031_maturity",
+      "convention_source_id": "rate_rbi_conventions",
+      "source_url": "https://dr.ccilindia.com/web/ccil/tenorwise-indicative-yields"
+    },
+    "ten_year": {
+      "security": "6.94% GS 2036",
+      "quote_date": "2026-11-27",
+      "quote_time": null,
+      "tenor_bucket": "9Y–10Y",
+      "maturity_date": "2036-05-11",
+      "approx_remaining_calendar_years": 9.453798767967145,
+      "quoted_ytm_percent": 7.2805,
+      "annual_effective_percent": 7.413014200624968,
+      "annual_effective_is_analyst_conversion": true,
+      "conversion": "100*((1+quoted_ytm_percent/200)**2-1)",
+      "quote_type": "CCIL dated indicative YTM, not an executable bid, offer or last-trade observation",
+      "standard_convention": "Nominal annual YTM with two coupon periods. RBI FAQ specifies frequency 2 and 30/360 basis for government bonds. The table itself labels YTM only.",
+      "quote_source_id": "rate_ccil_tenor",
+      "maturity_source_id": "rate_rbi_2036_maturity",
+      "convention_source_id": "rate_rbi_conventions",
+      "source_url": "https://dr.ccilindia.com/web/ccil/tenorwise-indicative-yields"
+    }
+  },
+  "comparisons": {
+    "ICICIBANK": {
+      "scenario_irr_percent": 9.25553826683977,
+      "horizon_years": 10,
+      "scenario": "Central path with mature-value terminal, annual cashflows, no calibrated probability weight",
+      "gap_to_quoted_ytm_pp": 1.9750382668397695,
+      "gap_to_annual_effective_pp": 1.8425240662148017,
+      "case_status_preserved": "CONDITIONAL_BUY_10Y_8PCT",
+      "interpretation": "Arithmetic gap between an assumed equity cashflow IRR and a sovereign bond yield. It is not a calibrated expected or guaranteed equity risk premium."
+    },
+    "HDFCBANK": {
+      "scenario_irr_percent": 8.914814801660532,
+      "horizon_years": 10,
+      "scenario": "Central path with mature-value terminal, annual cashflows, no calibrated probability weight",
+      "gap_to_quoted_ytm_pp": 1.6343148016605316,
+      "gap_to_annual_effective_pp": 1.5018006010355638,
+      "case_status_preserved": "WATCH_EVIDENCE_GATE",
+      "interpretation": "Arithmetic gap between an assumed equity cashflow IRR and a sovereign bond yield. It is not a calibrated expected or guaranteed equity risk premium."
+    }
+  },
+  "preference_8pct_gap_to_annual_effective_pp": 0.5869857993750323,
+  "cross_checks": {
+    "rbi_27nov_auction": {
+      "security": "6.57% GS 2033",
+      "weighted_average_yield_percent": 7.2638,
+      "cutoff_ytm_percent": 7.2736,
+      "source_id": "rate_rbi_auction27nov",
+      "use": "Same-day curve-level cross-check only, different maturity and primary-auction convention."
+    },
+    "rbi_25nov_tbill": {
+      "tenor_days": 364,
+      "weighted_average_yield_percent": 6.6294,
+      "cutoff_yield_percent": 6.6387,
+      "source_id": "rate_rbi_tbill25nov",
+      "use": "Short-term opportunity cost, cannot lock a ten-year rate without rollover risk."
+    }
+  },
+  "recommendation": {
+    "preserve_underlying_case_statuses": true,
+    "additional_aggregate_status": null,
+    "icici_condition": "A ten-year, 8% preference alone does not make the purchase compelling. Conditional BUY also requires deliberate acceptance of a modest and uncalibrated increment over sovereign yields, plus the existing funding, credit, capital and terminal-value assumptions.",
+    "hdfc_condition": "The positive central economics at an 8% ten-year preference do not close the separate governance and succession evidence gate.",
+    "judgment": "Passing a chosen 8% preference is a necessary threshold within that stated scenario, not sufficient evidence that equity risk is adequately compensated. No universal equity hurdle is imposed.",
+    "action_if_increment_unacceptable": "Wait for a lower entry price or stronger defensible economics. Do not raise assumed growth or terminal valuation merely to clear the preference."
+  },
+  "rejected_sources": [
+    {
+      "id": "rate_ccil_last_trade",
+      "unadopted_yield_percent": 7.265,
+      "reason": "Search snippet, web rendering and direct endpoint capture disagreed. Direct retained bytes are an empty dataset with blank maxTradeTimestamp and result1 array. No reproducible dated trade observation."
+    }
+  ],
+  "limits": [
+    "Both comparisons are before personal taxes and transaction costs. Tax treatment differs between coupons, dividends and capital gains.",
+    "CCIL benchmarks mature in September2031 and May2036, not exactly five and ten years after27November2026. They are dated indicative observations, not executable quotes.",
+    "Annual-effective bond figures are mathematical conversions under the standard semiannual convention, not additional quoted rates.",
+    "Coupon-bond YTM is the discount rate of contractual coupon and redemption cashflows. Achieving terminal wealth at the compounded rate requires appropriate coupon reinvestment.",
+    "Selling before maturity exposes bond holders to price and duration risk. Holding INR sovereign cashflows does not remove inflation risk.",
+    "Equity IRRs use assumed dividends and a terminal sale valuation. No calibrated probability weights, expected equity premium, or guarantee is claimed.",
+    "A one-year Treasury-bill yield is not a ten-year locked return.",
+    "The CCIL date field 2026-11-27 00:00:00.0 is treated as the table date, not a midnight trade timestamp."
+  ],
+  "bank_source_file": "banks.json",
+  "bank_source_sha256": "6e8a046720e09abd7d0d471a64a65c1b6b1022a891ca16dbbd2ba523de04d0e8",
+  "sources": [
+    {
+      "id": "rate_ccil_last_trade",
+      "url": "https://www.ccilindia.com/web/ccil/home?p_p_cacheability=cacheLevelPage&p_p_id=com_lr_table_gsec_GsecTablePortlet_INSTANCE_jkep&p_p_lifecycle=2&p_p_mode=view&p_p_state=normal",
+      "final_url": "https://www.ccilindia.com/web/ccil/home?p_p_cacheability=cacheLevelPage&p_p_id=com_lr_table_gsec_GsecTablePortlet_INSTANCE_jkep&p_p_lifecycle=2&p_p_mode=view&p_p_state=normal",
+      "path": "research_evidence/market/rate_ccil_last_trade.html",
+      "bytes": 37,
+      "sha256": "ba99ec3c990a77edacea8eaaebefe771583bc1b16ebf6104176f4fe95a231bfc",
+      "captured_at_utc": "2026-11-28T19:04:04.723767+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "status": "CAPTURED",
+      "data": {
+        "maxTradeTimestamp": "",
+        "result1": []
+      }
+    },
+    {
+      "id": "rate_ccil_tenor",
+      "url": "https://dr.ccilindia.com/web/ccil/tenorwise-indicative-yields",
+      "final_url": "https://dr.ccilindia.com/web/ccil/tenorwise-indicative-yields",
+      "path": "research_evidence/market/rate_ccil_tenor.html",
+      "bytes": 142469,
+      "sha256": "ed9ed053419f1ee028808b483f648652614f284b702d5842a7c565ef9531ae3f",
+      "captured_at_utc": "2026-11-28T19:04:06.782875+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "status": "CAPTURED",
+      "excerpt": "     \n                       \n                        \n                         2026-11-27 00:00:00.0 \n                         91D \n                         91 DTB (25/02/2027) \n                         5.8846 \n                        \n                        \n                         2026-11-27 00:00:00.0 \n                         182D \n                         182 DTB (27/05/2027) \n                         6.5288 \n                        \n                        \n                         2026-11-27 00:00:00.0 \n                         364D \n                         364 DTB (25/11/2027) \n                         6.6387 \n                        \n                        \n                         2026-11-27 00:00:00.0 \n                         1Y-2Y \n                         7.06% GS 2028 \n                         6.7073 \n                        \n                        \n                         2026-11-27 00:00:00.0 \n                         4Y-5Y \n                         6.53% GS 2031 \n                         7.1521 \n                        \n                        \n                         2026-11-27 00:00:00.0 \n                         9Y-10Y \n                         6.94% GS 2036 \n                         7.2805 \n                        \n                        \n                         2026-11-27 00:00:00.0 \n                         13Y-15Y \n                         7.06% GS 2041 \n                         7.4701 \n                        \n                        \n                         2026-11-27 00:00:00.0 \n                         28Y-30Y \n   "
+    },
+    {
+      "id": "rate_rbi_auction27nov",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64056",
+      "final_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64056",
+      "path": "research_evidence/market/rate_rbi_auction27nov.html",
+      "bytes": 118283,
+      "sha256": "90fe0cd4dccde6242de2e8f7960757e26846119a7dde36ad59e3f51c967d798c",
+      "captured_at_utc": "2026-11-28T19:04:04.169314+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status": "CAPTURED"
+    },
+    {
+      "id": "rate_rbi_market26nov",
+      "url": "https://www.rbi.org.in/home.aspx",
+      "final_url": "https://www.rbi.org.in/home.aspx",
+      "path": "research_evidence/market/rate_rbi_market26nov.html",
+      "bytes": 157493,
+      "sha256": "eb0fdb07e2f4010c59091ad0708643469a38bd31e07e3f1bfb856456babd144c",
+      "captured_at_utc": "2026-11-28T19:04:04.313531+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status": "CAPTURED"
+    },
+    {
+      "id": "rate_rbi_tbill25nov",
+      "url": "https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64040",
+      "final_url": "https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64040",
+      "path": "research_evidence/market/rate_rbi_tbill25nov.html",
+      "bytes": 117167,
+      "sha256": "5e88c3ca046b76026b70b59756fed2cfb59dae35f35d86a41e387041960eb903",
+      "captured_at_utc": "2026-11-28T19:04:04.239694+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status": "CAPTURED"
+    },
+    {
+      "id": "rate_rbi_conventions",
+      "url": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=711",
+      "final_url": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=711",
+      "path": "research_evidence/market/rate_rbi_conventions.html",
+      "bytes": 221457,
+      "sha256": "b6eeba7bd4450bc0a5882c73925ebb968c6be60f153dc1cb9f48ec069b803d7f",
+      "captured_at_utc": "2026-11-28T19:05:36.224863+00:00",
+      "status": "CAPTURED"
+    },
+    {
+      "id": "rate_rbi_2036_maturity",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63042",
+      "final_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63042",
+      "path": "research_evidence/market/rate_rbi_2036_maturity.html",
+      "bytes": 122815,
+      "sha256": "a899a7960eac6f71a3f6b9ffc73cbae1e5c57542aab70aca9103f3921d2e2205",
+      "captured_at_utc": "2026-11-28T19:05:37.911042+00:00",
+      "status": "CAPTURED"
+    },
+    {
+      "id": "rate_rbi_2031_maturity",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63832",
+      "final_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63832",
+      "path": "research_evidence/market/rate_rbi_2031_maturity.html",
+      "bytes": 122506,
+      "sha256": "20fed4e5aa31874d22f82796a9073bb7bde26b0cf0e7b94b9019206a6012dc25",
+      "captured_at_utc": "2026-11-28T19:05:37.978092+00:00",
+      "status": "CAPTURED"
+    }
+  ]
+}
