@@ -68,7 +68,19 @@ jobs:
                   [sys.executable, str(copy / "verify_packet.py")],
                   cwd=directory, check=True,
               )
-          print("Forecast scorecard and four-case model checks passed")
+          tci = repo / "research/integrated/capital-cycle-discovery-2026-11-29"
+          expected_tci = json.loads((tci / "tci_results.json").read_text())
+          with tempfile.TemporaryDirectory(prefix="tci-verification-") as directory:
+              copy = Path(directory) / "packet"
+              shutil.copytree(tci, copy)
+              subprocess.run(
+                  [sys.executable, str(copy / "tci_model.py")],
+                  cwd=directory, check=True,
+              )
+              actual_tci = json.loads((copy / "tci_results.json").read_text())
+              if actual_tci != expected_tci:
+                  raise SystemExit("TCI cash paths differ from the published model output")
+          print("Forecast scorecard, four-case models and TCI checks passed")
           PY
       - name: Test
         run: pytest -q

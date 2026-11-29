@@ -1,5 +1,20 @@
 # Investment research: persistent handoff
 
+## 29 November: research merged and TCI capital-cycle case completed
+
+PR620 was reviewed and merged at `39fbe55f3d3c4b02904e67c964a1268fb211e281`, after green CI on `900092fbdaf4e4ceed86ad370fce70f3788e09f9`. The suite passed 3,841 tests and 18 subtests, plus ten targeted research tests, exact calculator checks, H021 and global accounting. Six missing result artifacts and three pending forecast protocols are accounted for without adding independent validation evidence. Published research and legacy accounting retain their original Python runtimes. All concurrent main changes were preserved and the merged tree was checked exactly. Earlier session-specific no-merge records remain historical.
+
+TCI now has a complete funded five/ten-year case at the official 27 November close of ₹750.05, with corrected issued shares 75,280,697 and reported owner P/E 12.31x. Disposition is **WAIT_FUNDED_RENEWAL_AND_PRICE**. Base shareholder scenarios are -4.04% / 1.97%, versus favorable 12.08% / 11.07%. These are unweighted assumptions, not expected returns or a universal user hurdle.
+
+The low base return includes exit valuation compression: the ten-year cash valuation implies 7.85x final-year PAT. Holding the base operations but retaining today's P/E gives 6.23% over ten years, or 7.03% when core earnings and surplus assets are valued separately. The PAT proxy excludes other income and does not separately deduct lease interest, although full lease cash is funded. These approximate pricing diagnostics prevent attributing all weak returns to the business.
+
+The case separates finite newbuild payments, fleet renewal, routine maintenance, working capital, tax assets, JV distributions, debt and dilution. A single newbuild's cost per DWT is a sensitized benchmark, not a fleet quotation. Government vessel records expose age/size heterogeneity and an unreconciled current retirement map. Competing coastal services, cash-tax timing, the completed ₹150 crore buyback and the unissued ₹300 crore NCD authorization are explicit. The highest-value next evidence is a current vessel-by-vessel renewal/funding plan and collected new-ship cash returns. A lower share price does not resolve missing operating evidence.
+
+30 original source files are retained with the companion archive. Independent reconstruction and economic challenge are separate from source custody. The dated prior TCI screen is preserved, with the ESOP denominator superseded. Company-level WAIT does not imply an all-market cash allocation. Earlier cases and frozen forecasts remain active.
+
+[Complete TCI case, model and review](capital-cycle-discovery-2026-11-29/README.md).
+
+
 ## 29 November: reviewed accounting correction and authorized merge
 
 The user now authorizes review and merge of PR 620. The final review corrected six missing result-artifact registrations and explicitly accounted for three pending forecast protocols. Original records, frozen forecasts and existing FDR outcomes remain unchanged. CI now runs the research checks previously outside pytest discovery. Independent code, arithmetic, source-custody and accounting reviews passed. The final exact-head remote CI run remains the merge gate at the time of this entry. Earlier no-merge statements describe their original sessions and are preserved.

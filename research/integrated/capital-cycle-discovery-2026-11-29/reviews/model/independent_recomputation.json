@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "method": "Independent TCI cash-path, discount-polynomial and entry-price review.\n\nReads author inputs and outputs without importing or running the author model.\nUses a bracketed interest-equilibrium root instead of fixed-point iteration.\nUses Decimal discount-factor polynomial roots instead of rate-space IRR roots.\n",
+  "input_sha256": "2b14fe24e08607ddc1d0c040fa9c616fccbd4fa151745928bb042e6794a8d905",
+  "model_sha256": "0383e08654d26b709296a795a4a5f91f41fdf304558a938c1e6e847d2bdff9ca",
+  "output_sha256": "e9c82fdb845c29ef18e6fa0072f22915651157e6ed2c3db3464c2ab0db54972d",
+  "comparisons": 1382,
+  "errors": [],
+  "maximum_absolute_difference": 3.546476364135742e-06,
+  "largest_difference": {
+    "label": "unrestrained/10/year7/ending_shares",
+    "absolute_difference": 3.546476364135742e-06
+  },
+  "scenarios": {
+    "adverse": {
+      "5": {
+        "irr": -0.2437103925512594,
+        "entry_values": {
+          "8%": 132.54454310701314,
+          "10%": 121.3849009072183,
+          "12%": 111.35969661671689
+        }
+      },
+      "10": {
+        "irr": -0.09983606557643568,
+        "entry_values": {
+          "8%": 138.21945002489667,
+          "10%": 117.4198358576566,
+          "12%": 100.22376743290489
+        }
+      }
+    },
+    "base": {
+      "5": {
+        "irr": -0.04044109245954416,
+        "entry_values": {
+          "8%": 420.95101564328877,
+          "10%": 385.0047650583984,
+          "12%": 352.7340998711644
+        }
+      },
+      "10": {
+        "irr": 0.019715606648390574,
+        "entry_values": {
+          "8%": 437.8573211388037,
+          "10%": 369.55213144433947,
+          "12%": 313.2633450756134
+        }
+      }
+    },
+    "favorable": {
+      "5": {
+        "irr": 0.12081994865107938,
+        "entry_values": {
+          "8%": 898.0085758206378,
+          "10%": 821.4421872676322,
+          "12%": 752.7142793434019
+        }
+      },
+      "10": {
+        "irr": 0.11068537785131666,
+        "entry_values": {
+          "8%": 974.885090758847,
+          "10%": 820.7991163914913,
+          "12%": 694.0662903404775
+        }
+      }
+    }
+  }
+}
