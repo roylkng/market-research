@@ -1,0 +1,78 @@
+--- a/research/rta001-trials-v1.json
++++ b/research/rta001-trials-v1.json
+@@ -1314,6 +1314,34 @@
+       "evidence_cutoff_utc": "2026-11-27T19:53:02Z",
+       "original_register_sha256": "be7769872a5260c3878e6bdabc4225bf59beca7aae61647c8dca4c852c6e600a",
+       "original_register_git_blob_sha1": "baaf66ffe9a07933cfc46d51a0918dff535741a8"
++    },
++    {
++      "trial_id": "INTEGRATED-TCI-20261129-CALC",
++      "category": "SOLVER_STABILITY",
++      "registration_mode": "CONTEMPORANEOUS_VALUATION_CALCULATION_ACCOUNTING",
++      "accounted_on": "2026-11-29",
++      "source": "research/integrated/capital-cycle-discovery-2026-11-29/tci.md",
++      "result_path": "research/integrated/capital-cycle-discovery-2026-11-29/tci_results.json",
++      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
++      "reported_primary_supported": null,
++      "primary_endpoint": "VALUATION_CALCULATION_REPRODUCTION_ONLY",
++      "p_value_status": "NO_REALIZED_RETURN_OUTCOME",
++      "nominal_primary_p_value": null,
++      "fdr_accounting_p_value": null,
++      "fdr_family": null,
++      "scientifically_preregistered_before_outcomes": false,
++      "return_outcomes_opened": false,
++      "independent_market_trial_increment": 0,
++      "independent_validation_evidence_increment": 0,
++      "accounting_unit": "CALCULATION_OR_REVIEW_ARTIFACT",
++      "parent_accounting_group": "INTEGRATED-TCI-20261129",
++      "artifact_relation": "AUTHOR_FUNDED_VALUATION_CALCULATION_OUTPUT",
++      "result_git_blob_sha": "a15c1022e44f60d66dc8dcd6f9edb8ed05dccc9d",
++      "result_anchor": {
++        "field": "security",
++        "value": "NSE:TCI / INE688A01022"
++      },
++      "notes": "Contemporaneously registered numerical calculation artifact for retrospective funded capital-cycle valuation research, prepared on 2026-11-29 using the 2026-11-27 closing price and disclosed financial and ownership information. The completed calculations include cash-funding scenarios, replacement and financing sensitivities, reverse valuation and market-pricing diagnostics. Numerical reproduction does not validate the business assumptions or establish a realized investment return. This is not a preregistered alpha test, a probability-weighted expected-return forecast or an additional independent validation trial. No scalar p-value or primary-support claim is created."
+     }
+   ],
+   "source_feasibility_results": [
+--- a/research/rta001-summary-v1.json
++++ b/research/rta001-summary-v1.json
+@@ -8,9 +8,9 @@
+     "PORTFOLIO_CONTEXT": 35,
+     "PORTFOLIO_INTEGRATION": 4,
+     "RISK_MODEL": 5,
+-    "SOLVER_STABILITY": 7
++    "SOLVER_STABILITY": 8
+   },
+-  "explicit_trial_count": 78,
++  "explicit_trial_count": 79,
+   "fdr_families": {
+     "ALPHA_FEATURE_DISCOVERY_V1": {
+       "inclusive": {
+@@ -334,7 +334,7 @@
+     "secondary_endpoints_can_rescue_failed_primary": false
+   },
+   "live_capital_allowed": false,
+-  "manifest_sha256": "741768cf679fdeff2ac3f8c6a9ccdc79d89ed8c989722f7fa2b9fe8a1fa5706d",
++  "manifest_sha256": "fbee149b6a5e67fe0af1d465dce0dcbcc739289c5a7fc086c8f071acb3ae9b71",
+   "nominal_primary_supported_trials": [
+     "AB001-P003",
+     "AE001-T005",
+@@ -359,7 +359,7 @@
+     "BLOCKED_SOURCE_TIMING": 1,
+     "COMPLETE": 54,
+     "COMPLETE_NUMERICALLY_UNSTABLE": 1,
+-    "COMPLETE_NUMERICAL_REPRODUCTION_ONLY": 5,
++    "COMPLETE_NUMERICAL_REPRODUCTION_ONLY": 6,
+     "COMPLETE_SOURCE_GAP": 1,
+     "COMPLETE_SOURCE_PRICE_DIAGNOSTIC_ONLY": 1,
+     "DEVELOPMENT_OPERATIONAL": 1,
+@@ -374,6 +374,6 @@
+   },
+   "schema_version": 1,
+   "source_feasibility_result_artifact_count": 77,
+-  "summary_sha256": "2795d00e47d1b9a1f688066b687b163056f916dbf2590a471469640acb8a3266",
+-  "total_accounted_research_objects": 155
++  "summary_sha256": "b2224689c4b79a2f3029a5ac205bb0775d559799321fc6aebe58ad8a1a5613fa",
++  "total_accounted_research_objects": 156
+ }

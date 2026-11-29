@@ -1,0 +1,1417 @@
+{
+  "schema": "integrated_company_case_v1",
+  "case_date": "2026-11-29",
+  "classification": "Contemporaneous retrospective underwriting, not scientific preregistration",
+  "company": "Transport Corporation of India Limited",
+  "security": {
+    "exchange": "NSE",
+    "symbol": "TCI",
+    "series": "EQ",
+    "isin": "INE688A01022",
+    "not_security": "TCI Express Limited"
+  },
+  "action": "WAIT_FUNDED_RENEWAL_AND_PRICE",
+  "horizons_years": [
+    5,
+    10
+  ],
+  "trade_authorized_or_executed": false,
+  "probabilities_assigned": false,
+  "reference": {
+    "date": "2026-11-27",
+    "price_rupees": 750.05,
+    "issued_shares": 75280697,
+    "market_cap_cr": 5646.428678485,
+    "price_source": "NSE_NOV27",
+    "shares_source": "ESOP_NOV3",
+    "reference_not_executable_fill": true
+  },
+  "supersedes_without_modification": {
+    "artifact": "../discovery-continuation-2026-11-29/discovery.md",
+    "field": "TCI current issued denominator",
+    "old_shares": 75268642,
+    "new_shares": 75280697,
+    "reason": "12,055 ESOP shares allotted on 3 November 2026"
+  },
+  "decision": "Real capacity ramp but renewal returns, current commitments and integrity remediation remain unproven. Funded base weak, favorable investable, and exit-price compression materially affects the base result.",
+  "strongest_counter_thesis": "Lower renewal cost per DWT or longer lives, combined with strong new-vessel utilization, non-shipping margins, cash conversion and retained pricing, could justify the current price. The full favorable case has an 11.1% ten-year shareholder IRR.",
+  "gates": {
+    "identity": "PASSED_REFERENCE_SCOPE",
+    "integrity": "OPEN_SPECIFIC_AUDIT_TRAIL_REMEDIATION",
+    "funding": "CONDITIONAL_UNVERIFIED_CURRENT_COMMITMENTS_AND_FINANCING"
+  },
+  "coverage": [
+    {
+      "lens": "market_sector_opportunity_cost",
+      "status": "MIXED",
+      "claims": [
+        "C01",
+        "C26",
+        "C39"
+      ],
+      "limit": "No broad-market valuation or expected-return refresh."
+    },
+    {
+      "lens": "customer_need_growth_runway",
+      "status": "MIXED",
+      "claims": [
+        "C17",
+        "C25",
+        "C26"
+      ],
+      "limit": "Contract budgets, retention and incremental margins remain unknown."
+    },
+    {
+      "lens": "competition_value_capture",
+      "status": "MIXED",
+      "claims": [
+        "C23",
+        "C27",
+        "C28"
+      ],
+      "limit": "Routes have alternatives. Frequency, service value and backhaul advantage unquantified."
+    },
+    {
+      "lens": "leadership_strategic_judgment",
+      "status": "MIXED",
+      "claims": [
+        "C19",
+        "C20",
+        "C21"
+      ],
+      "limit": "Project outcomes not yet demonstrated after replacement capital."
+    },
+    {
+      "lens": "integrity_incentives_minority_alignment",
+      "status": "MIXED",
+      "claims": [
+        "C29",
+        "C30",
+        "C31"
+      ],
+      "limit": "Audit-trail remediation is an open purchase gate."
+    },
+    {
+      "lens": "team_culture_succession",
+      "status": "UNKNOWN",
+      "claims": [
+        "C32"
+      ],
+      "limit": "No verified operating delegation/retention assessment."
+    },
+    {
+      "lens": "stakeholder_reputation",
+      "status": "MIXED",
+      "claims": [
+        "C25",
+        "C26",
+        "C27"
+      ],
+      "limit": "Counterparty evidence commercially interested. Employee/supplier data limited."
+    },
+    {
+      "lens": "capital_allocation_owner_economics",
+      "status": "MIXED",
+      "claims": [
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C14",
+        "C16",
+        "C21",
+        "C33"
+      ],
+      "limit": "Verified historical cash, assumed future maintenance/growth separation."
+    },
+    {
+      "lens": "expectations_valuation",
+      "status": "MIXED",
+      "claims": [
+        "C03",
+        "C34",
+        "C35",
+        "C36",
+        "C37"
+      ],
+      "limit": "Exit capitalization and replacement benchmark remain assumptions."
+    },
+    {
+      "lens": "catalysts_timing_portfolio_fit",
+      "status": "MIXED",
+      "claims": [
+        "C09",
+        "C20",
+        "C32",
+        "C40"
+      ],
+      "limit": "No portfolio sizing without holdings, limits and tax context."
+    }
+  ],
+  "three_decision_changing_facts": [
+    "Actual vessel-level cost, life and retirement bridge",
+    "Collected incremental new-ship cash after all capital and tax",
+    "Reconciled remaining capex and committed financing schedule"
+  ],
+  "results_file": "tci_results.json",
+  "inputs_file": "tci_inputs.json",
+  "model_file": "tci_model.py",
+  "source_registry": "tci_sources.json",
+  "note_file": "tci.md",
+  "scenario_summary": {
+    "adverse": {
+      "5": {
+        "irr": -0.24371039255126697,
+        "entry_values_rupees": {
+          "8%": 132.54454310700683,
+          "10%": 121.38490090721253,
+          "12%": 111.35969661671159
+        },
+        "peak_bank_debt_cr": 409.63321850936154,
+        "rescue_equity_net_cr": 0.0
+      },
+      "10": {
+        "irr": -0.09983606557643948,
+        "entry_values_rupees": {
+          "8%": 138.219450024891,
+          "10%": 117.41983585765172,
+          "12%": 100.22376743290073
+        },
+        "peak_bank_debt_cr": 409.63321850936154,
+        "rescue_equity_net_cr": 0.0
+      }
+    },
+    "base": {
+      "5": {
+        "irr": -0.040441092459548134,
+        "entry_values_rupees": {
+          "8%": 420.9510156432798,
+          "10%": 385.0047650583902,
+          "12%": 352.7340998711568
+        },
+        "peak_bank_debt_cr": 355.7,
+        "rescue_equity_net_cr": 0.0
+      },
+      "10": {
+        "irr": 0.019715606648388895,
+        "entry_values_rupees": {
+          "8%": 437.8573211387964,
+          "10%": 369.5521314443331,
+          "12%": 313.2633450756079
+        },
+        "peak_bank_debt_cr": 355.7,
+        "rescue_equity_net_cr": 0.0
+      }
+    },
+    "favorable": {
+      "5": {
+        "irr": 0.1208199486510787,
+        "entry_values_rupees": {
+          "8%": 898.0085758206352,
+          "10%": 821.4421872676298,
+          "12%": 752.7142793433997
+        },
+        "peak_bank_debt_cr": 355.7,
+        "rescue_equity_net_cr": 0.0
+      },
+      "10": {
+        "irr": 0.11068537785131649,
+        "entry_values_rupees": {
+          "8%": 974.8850907588444,
+          "10%": 820.799116391489,
+          "12%": 694.0662903404753
+        },
+        "peak_bank_debt_cr": 355.7,
+        "rescue_equity_net_cr": 0.0
+      }
+    }
+  },
+  "limitations": [
+    "No verified fleet replacement quotation",
+    "Current operating-fleet mapping to the government hull register is unresolved",
+    "\u20b989 crore is a budget residual, not a confirmed unpaid invoice",
+    "September financial stock plus the known buyback is not a November balance sheet",
+    "The PAT proxy omits a separate lease-interest deduction, although full lease cash is funded",
+    "Current reported PAT includes noncore other income",
+    "The terminal cash multiple is not a precise perpetual DCF",
+    "No operating-asset liquidation NAV has been independently established",
+    "No independent contract pricing and retention dataset",
+    "No portfolio sizing or all-market cash conclusion"
+  ],
+  "highest_value_next_evidence_task": "Reconcile every current hull to DWT/TEU, age, classification permission, service end, dry-dock schedule, route cash, remaining payment and replacement alternatives, including containers and working capital.",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "claim_type": "fact",
+      "claim": "Official NSE EQ close was \u20b9750.05, not the \u20b9750.00 last trade.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "NSE_NOV27",
+          "publisher": "National Stock Exchange of India",
+          "source_type": "Official market data",
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "source_period": "2026-11-27",
+          "publication_date": "2026-11-27",
+          "observed_at_utc": "2026-11-29T04:47:24.605820+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "bcccf336c474fc1ba098a210dc13eba11a2d20f2b5cbc99ec1720ca4dddf7124",
+          "physical_pages_or_sections": "exact ISIN/EQ CSV row"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "One-day close is not an executable fill or average liquidity.",
+      "decision_effect": "Entry price and valuation"
+    },
+    {
+      "claim_id": "C02",
+      "claim_type": "fact",
+      "claim": "3 November allotment added 12,055 shares, taking issued shares from 75,268,642 to 75,280,697.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "ESOP_NOV3",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/11/Allotment-of-Equity-Shares-under-ESOP-2017-6th-7th-and-8th-Tranche-\u2013-03.11.2026.pdf",
+          "source_period": "2026-11-03",
+          "publication_date": "2026-11-03",
+          "observed_at_utc": "2026-11-29T11:37:57.024430+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "0c250e268069030d7cd6b20536cde895a5f36697ec6307d09042c0302244ae33",
+          "physical_pages_or_sections": [
+            1
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "No exercise proceeds invented. Current disclosure review is not an exhaustive exchange clearance.",
+      "decision_effect": "Per-share denominator"
+    },
+    {
+      "claim_id": "C03",
+      "claim_type": "inference",
+      "claim": "Price times corrected issued shares is \u20b95,646.428678485 crore, or 12.309633 times TTM reported owner PAT.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "INFERENCE",
+      "sources": [
+        {
+          "source_id": "NSE_NOV27",
+          "publisher": "National Stock Exchange of India",
+          "source_type": "Official market data",
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "source_period": "2026-11-27 reference / TTM to2026-09-30",
+          "publication_date": "2026-11-27",
+          "observed_at_utc": "2026-11-29T04:47:24.605820+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "bcccf336c474fc1ba098a210dc13eba11a2d20f2b5cbc99ec1720ca4dddf7124",
+          "physical_pages_or_sections": "exact row"
+        },
+        {
+          "source_id": "ESOP_NOV3",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/11/Allotment-of-Equity-Shares-under-ESOP-2017-6th-7th-and-8th-Tranche-\u2013-03.11.2026.pdf",
+          "source_period": "2026-11-27 reference / TTM to2026-09-30",
+          "publication_date": "2026-11-03",
+          "observed_at_utc": "2026-11-29T11:37:57.024430+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "0c250e268069030d7cd6b20536cde895a5f36697ec6307d09042c0302244ae33",
+          "physical_pages_or_sections": [
+            1
+          ]
+        },
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "2026-11-27 reference / TTM to2026-09-30",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            1
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Reported PAT contains noncore other income, unlike model PAT proxy.",
+      "decision_effect": "Reported valuation context"
+    },
+    {
+      "claim_id": "C04",
+      "claim_type": "fact",
+      "claim": "Completed buyback extinguished 1,562,500 shares at \u20b9960, using \u20b9150 crore before expense allowance.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "BUYBACK",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://nsearchives.nseindia.com/corporate/ak_bansal_tcil_com_02112026182258_TCIL.pdf",
+          "source_period": "October2026 completed action",
+          "publication_date": "2026-11-02",
+          "observed_at_utc": "2026-11-29T11:37:23.783333+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "ee0163325afdecb95249a2dc7ad30c8c014d5e432127d806595c93b744413118",
+          "physical_pages_or_sections": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Historical tender price is not a valuation floor or current exit.",
+      "decision_effect": "Opening liquidity and ownership"
+    },
+    {
+      "claim_id": "C05",
+      "claim_type": "fact",
+      "claim": "H1 owner PAT \u20b9221.5 crore, CFO \u20b9165.9 crore, JV cash dividends \u20b933.3 crore and capex cash \u20b9390.2 crore.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "H1FY2026-27",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            1,
+            4,
+            5
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Rounded latest comparable basis.",
+      "decision_effect": "Profit-to-cash bridge"
+    },
+    {
+      "claim_id": "C06",
+      "claim_type": "inference",
+      "claim": "Defined H1 selected cash is \u2212\u20b9212.7 crore and TTM selected cash is \u2212\u20b9190.1 crore after capex, cash finance, full leases and minority dividends.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "INFERENCE",
+      "sources": [
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "H1FY27 / TTM toSep2026",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            4,
+            5
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Not normalized perpetual free cash flow. Treasury/investment receipts excluded.",
+      "decision_effect": "Historical funding diagnostic"
+    },
+    {
+      "claim_id": "C07",
+      "claim_type": "inference",
+      "claim": "TTM owner PAT \u20b9458.7 crore, core EBIT \u20b9406.1 crore and core EBITDA \u20b9548.9 crore exclude JV profit and all other income from operating EBIT.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "INFERENCE",
+      "sources": [
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "TTM toSep2026",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            1,
+            4
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Core EBITDA is an analyst construction, not a filed non-GAAP metric.",
+      "decision_effect": "Forecast operating base"
+    },
+    {
+      "claim_id": "C08",
+      "claim_type": "fact",
+      "claim": "September cash \u20b9108.1 crore, current investments \u20b9120.2 crore, bank debt \u20b9355.7 crore and leases \u20b9110.1 crore.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "2026-09-30",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            3
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Unknown Oct-Nov cash bridge is sensitized. Other bank balances are excluded.",
+      "decision_effect": "Opening funding stock"
+    },
+    {
+      "claim_id": "C09",
+      "claim_type": "fact",
+      "claim": "Board approved up to \u20b9300 crore NCD issuance, with key commercial/allotment terms not finalized in the inspected filing.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "BOARD_OCT27",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Outcome-of-Board-Meeting-\u2013-27.10.2026.pdf",
+          "source_period": "2026-10-27",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:38:03.778694+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "896a9ffc1724950d287b99dc80670eecc19494f4ce6666470f1c7ee55f54ea2b",
+          "physical_pages_or_sections": [
+            12,
+            13
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Authorization is not verified completed issuance.",
+      "decision_effect": "Do not manufacture financing cash"
+    },
+    {
+      "claim_id": "C10",
+      "claim_type": "fact",
+      "claim": "FY26 final dividend recommendation was \u20b91 after \u20b99 interim, total\u20b910. Signed source governs.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "FY26_DIVIDEND",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/05/Declaration-of-Final-Dividend-for-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-05-26",
+          "observed_at_utc": "2026-11-29T11:43:03.455542+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "2290d532fb27d19733fc4a4e2bd7b1296f91a7c2586854096758d6531715ad01",
+          "physical_pages_or_sections": [
+            2
+          ]
+        }
+      ],
+      "contradictory_sources": [
+        "Q2_DECK p24 footnote"
+      ],
+      "verification_limits": "Q2 deck footnote mislabels interim\u20b91. No new FY27 dividend found in reviewed disclosure set, not exhaustive proof of absence.",
+      "decision_effect": "Avoid duplicate post-balance dividend deduction"
+    },
+    {
+      "claim_id": "C11",
+      "claim_type": "fact",
+      "claim": "Transystem is 49% equity accounted. FY26 attributed profit was \u20b984.679 crore and cash dividend was \u20b976.832 crore.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            242,
+            264
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "No separate JV book value at terminal.",
+      "decision_effect": "Cash JV distribution only"
+    },
+    {
+      "claim_id": "C12",
+      "claim_type": "fact",
+      "claim": "TCI Concor, Cold Chain and Chemlog are consolidated subsidiaries with 51%, 80% and 100% ownership respectively.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            264
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Minority economic claim reserved in forecasts.",
+      "decision_effect": "Avoid subsidiary-dividend double counting"
+    },
+    {
+      "claim_id": "C13",
+      "claim_type": "fact",
+      "claim": "Qualifying shipping income receives tonnage-tax treatment. The ordinary disclosed corporate rate is 25.17%, while the FY26 group book rate was around 8%.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            256
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Model2% shipping profit proxy is an assumption, not statutory tonnage-tax reconstruction.",
+      "decision_effect": "Separate tax regimes"
+    },
+    {
+      "claim_id": "C14",
+      "claim_type": "fact",
+      "claim": "FY26 cash taxes were \u20b980.19 crore. Current tax assets rose from \u20b917.083 crore in FY25 to \u20b961.703 crore in FY26 and \u20b978.3 crore in September.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY25 toH1FY27",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            223,
+            246,
+            256
+          ]
+        },
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "FY25 toH1FY27",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            3
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "No current tax asset included as opening cash. Favorable refund is hypothetical.",
+      "decision_effect": "Recovery timing and liquidity"
+    },
+    {
+      "claim_id": "C15",
+      "claim_type": "issuer_assertion",
+      "claim": "Management disputes a \u20b981.963 crore AY2024\u201325 demand, says the assessment made no income variation, and reports rectification and appeal actions.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY26 disclosure",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            273
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "No independently verified settlement. Not automatically netted against tax assets.",
+      "decision_effect": "Contingent tax funding"
+    },
+    {
+      "claim_id": "C16",
+      "claim_type": "fact",
+      "claim": "Existing ships had \u20b934.681 crore net book value. Dry-dock assets were \u20b924.264 crore and FY26 dry-dock additions were \u20b926.828 crore.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "2026-03-31 / FY26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            239
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Depreciated book value is not fleet replacement cost.",
+      "decision_effect": "Book-return versus renewal economics"
+    },
+    {
+      "claim_id": "C17",
+      "claim_type": "fact",
+      "claim": "The signed capacity notice specifies approximately 7,300 DWT per newbuild, a 500 TEU delivered vessel and \u20b9178.819727361 crore purchase cost.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "CAPACITY_OCT29",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Intimation-for-capacity-addition-29.10.2026.pdf",
+          "source_period": "2026-10-29",
+          "publication_date": "2026-10-29",
+          "observed_at_utc": "2026-11-29T11:38:03.524568+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "0acd61fd6d659d4e8e8ea9a72b79963bc97dba0f1c612bbe8803428d09098986",
+          "physical_pages_or_sections": [
+            1,
+            2
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Approximate DWT. Does not establish uniform cost per DWT across unlike hulls.",
+      "decision_effect": "Newbuild benchmark"
+    },
+    {
+      "claim_id": "C18",
+      "claim_type": "fact",
+      "claim": "The register as of 31 December 2025 lists Surya 1998/4,508 DWT, Lakshmi 1997/4,765, Prabhu 1999/DWT missing, Arjun 2002/10,524, vessel TCI Express 1997/26,207 and Anand 2004/28,473.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "SHIPPING_STATS_2025",
+          "publisher": "Ministry of Ports, Shipping and Waterways / DG Shipping",
+          "source_type": "Government publication",
+          "url": "https://shipmin.gov.in/sites/default/files/Indian%20Shipping%20Statistics%202025.pdf",
+          "source_period": "2025-12-31 fleet register",
+          "publication_date": null,
+          "observed_at_utc": "2026-11-29T12:04:12.462768+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_CAPTURED",
+          "sha256": "88627512ac8ad90f2eef5b2a09c273ea925627620cfcf0cb0cfd9b8530ad9595",
+          "physical_pages_or_sections": [
+            133,
+            134
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Includes additional older Shakti. Current operating fleet not formally reconciled. TCIExpress here is a vessel.",
+      "decision_effect": "Challenge renewal timing and vessel-size assumptions"
+    },
+    {
+      "claim_id": "C19",
+      "claim_type": "issuer_assertion",
+      "claim": "FY25 call framed new ships largely as replacement absent changed age permissions.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "FY25_CALL",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2025/05/TCI-Concall-Transcript-15.05.2025.pdf",
+          "source_period": "2025-05-15",
+          "publication_date": "2025-05-15",
+          "observed_at_utc": "2026-11-29T11:37:57.023804+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "55248391b0c92a4c93dba6c3746343d74f19f1846b3fc31b8ea88db9ace0e87e",
+          "physical_pages_or_sections": [
+            15,
+            18
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Does not establish current hull-by-hull retirement dates.",
+      "decision_effect": "Preserve original project rationale"
+    },
+    {
+      "claim_id": "C20",
+      "claim_type": "issuer_assertion",
+      "claim": "The Q2 call states old ships have operating extensions through FY30 and guides net capacity near 100,000 DWT by FY29/30.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "Q2_CALL",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://nsearchives.nseindia.com/corporate/ak_bansal_tcil_com_05112026174434_TCIL.pdf",
+          "source_period": "2026-10-30",
+          "publication_date": "2026-11-05",
+          "observed_at_utc": "2026-11-29T11:37:23.782166+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "f6f56692c028f8d674572eafd82ce0a3825a66a5b118a627920a434d77e4de92",
+          "physical_pages_or_sections": [
+            11,
+            14
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "No ship-specific permission originals or certified current retirement schedule obtained.",
+      "decision_effect": "Capacity and maintenance assumptions"
+    },
+    {
+      "claim_id": "C21",
+      "claim_type": "fact",
+      "claim": "H1 presentation capex of \u20b9343.2 crore differs from statutory cash capex of \u20b9390.2 crore. March capital commitments net of advances were \u20b9409.076 crore.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "Q2_DECK",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/TCI-Investor-Presentation-6M-FY-2026-27.pdf",
+          "source_period": "H1FY27 / 2026-03-31",
+          "publication_date": "2026-10-30",
+          "observed_at_utc": "2026-11-29T11:37:57.021625+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "19c52b56fcc38da58ad6cb098a0fbbc9a95aabfea2f4c813378094ce992da412",
+          "physical_pages_or_sections": [
+            26
+          ]
+        },
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "H1FY27 / 2026-03-31",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            4
+          ]
+        },
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "H1FY27 / 2026-03-31",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            273
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "\u20b947 crore scope difference unbridged. March commitments not current remaining invoices.",
+      "decision_effect": "Remaining funding obligation"
+    },
+    {
+      "claim_id": "C22",
+      "claim_type": "assumption",
+      "claim": "Base first-year ship cash of \u20b989 crore is the \u20b9237 crore budget less \u20b9148 crore H1 presentation spend, not a confirmed unpaid commitment.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SCENARIO_ASSUMPTION",
+      "sources": [
+        {
+          "source_id": "Q2_DECK",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/TCI-Investor-Presentation-6M-FY-2026-27.pdf",
+          "source_period": "FY27 budget compared with H1 spend",
+          "publication_date": "2026-10-30",
+          "observed_at_utc": "2026-11-29T11:37:57.021625+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "19c52b56fcc38da58ad6cb098a0fbbc9a95aabfea2f4c813378094ce992da412",
+          "physical_pages_or_sections": [
+            26
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Unknown intervening cash and remaining commitments require sensitivity.",
+      "decision_effect": "Forecast capex proxy"
+    },
+    {
+      "claim_id": "C23",
+      "claim_type": "fact",
+      "claim": "Static H1 shipping volume, price-led revenue growth and an approximately 35.8% EBIT margin coexist with lower stated ROCE.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "Q2_DECK",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/TCI-Investor-Presentation-6M-FY-2026-27.pdf",
+          "source_period": "H1FY27",
+          "publication_date": "2026-10-30",
+          "observed_at_utc": "2026-11-29T11:37:57.021625+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "19c52b56fcc38da58ad6cb098a0fbbc9a95aabfea2f4c813378094ce992da412",
+          "physical_pages_or_sections": [
+            20
+          ]
+        },
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "H1FY27",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            2
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "High ROCE on book capital is not demonstrated return on replacement cost.",
+      "decision_effect": "Value-capture quality"
+    },
+    {
+      "claim_id": "C24",
+      "claim_type": "inference",
+      "claim": "Signed FY26 shipping EBIT of \u20b9252.2 crore divided by management net revenue of \u20b9615.1 crore implies 41.0%, unlike the Q2 deck 36.7% label.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "INFERENCE",
+      "sources": [
+        {
+          "source_id": "H1",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:37:23.781337+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+          "physical_pages_or_sections": [
+            2
+          ]
+        },
+        {
+          "source_id": "Q2_DECK",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/TCI-Investor-Presentation-6M-FY-2026-27.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-10-30",
+          "observed_at_utc": "2026-11-29T11:37:57.021625+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "19c52b56fcc38da58ad6cb098a0fbbc9a95aabfea2f4c813378094ce992da412",
+          "physical_pages_or_sections": [
+            20
+          ]
+        }
+      ],
+      "contradictory_sources": [
+        "Q2_DECK FY26 EBIT margin36.7%"
+      ],
+      "verification_limits": "Unresolved presentation label discrepancy. Statutory EBIT governs.",
+      "decision_effect": "Margin normalization"
+    },
+    {
+      "claim_id": "C25",
+      "claim_type": "issuer_assertion",
+      "claim": "Mitsui corroborates Transystem partnership and automotive logistics capability.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "MITSUI",
+          "publisher": "Mitsui & Co.",
+          "source_type": "Commercial counterparty account",
+          "url": "https://www.mitsui.com/jp/ja/360/kokorozashi/find360/1252497_15860.html",
+          "source_period": "Longstanding relationship",
+          "publication_date": null,
+          "observed_at_utc": "2026-11-29T11:44:23.250615+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "6e980febc9f7132c35d6a0a9c1f787532873f7a2ef42e35063be6f7e8843ed59",
+          "physical_pages_or_sections": "Transystem partnership account"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Commercially interested account does not prove superior prices, renewal rates or independent quality.",
+      "decision_effect": "Customer/counterparty reputation"
+    },
+    {
+      "claim_id": "C26",
+      "claim_type": "fact",
+      "claim": "Toyota January\u2013October 2026 sales grew 3%, domestic sales grew 4% and exports fell 8%.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "TOYOTA_OCT26",
+          "publisher": "Toyota Kirloskar Motor",
+          "source_type": "Customer/end-market operating release",
+          "url": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-registers-30360-units-sales-in-october-2026.html",
+          "source_period": "Jan-Oct2026",
+          "publication_date": "2026-11-01",
+          "observed_at_utc": "2026-11-29T11:44:28.205577+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "be16ae860304e5761a8c6070cad372560b2a26d3b62aaf4c518e0cf2ca01049a",
+          "physical_pages_or_sections": "YTD sales table"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Does not determine TCI share or contract economics.",
+      "decision_effect": "Customer demand context"
+    },
+    {
+      "claim_id": "C27",
+      "claim_type": "fact",
+      "claim": "SCI offers west-coast container service and government DSS offers mainland-island container/breakbulk freight.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "SCI_COASTAL",
+          "publisher": "Shipping Corporation of India",
+          "source_type": "Competitor service publication",
+          "url": "https://www.shipindia.com/services/servicepage/coastal-cargo",
+          "source_period": "Current publications observed29Nov2026",
+          "publication_date": null,
+          "observed_at_utc": "2026-11-29T12:00:14.440142+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "7ca27ac19e6f28e02fa87b0eb0eebda17b10910dc1d62324acad5952c2b16bc7",
+          "physical_pages_or_sections": "SMILE service"
+        },
+        {
+          "source_id": "DSS_CHARTER",
+          "publisher": "Andaman and Nicobar Administration, Directorate of Shipping Services",
+          "source_type": "Government service/tariff publication",
+          "url": "https://dss.andamannicobar.gov.in/ShipAndamanWebSite/citizen-charter.html",
+          "source_period": "Current publications observed29Nov2026",
+          "publication_date": null,
+          "observed_at_utc": "2026-11-29T12:00:14.441072+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "6765aad8fd01c6a2cd0ca10aa33d15e8e4db0bcc0cb41a48fd648ed9f9c0aa53",
+          "physical_pages_or_sections": "Freight/Cargo Services"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Does not establish equivalent service frequency, total price or route share.",
+      "decision_effect": "Reject literal exclusive-route claim"
+    },
+    {
+      "claim_id": "C28",
+      "claim_type": "fact",
+      "claim": "DSS published a loaded ordinary 20-foot container fare of \u20b952,810 excluding other charges and taxes.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "DSS_SERVICES",
+          "publisher": "Andaman and Nicobar Administration, Directorate of Shipping Services",
+          "source_type": "Government service/tariff publication",
+          "url": "https://dss.andamannicobar.gov.in/ShipAndamanWebSite/services/freight/freight-services.html",
+          "source_period": "FY2026-27",
+          "publication_date": null,
+          "observed_at_utc": "2026-11-29T12:00:14.441951+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "bd295179ce64343575f00b4570fa976b1cbcaf0b1d1ad6ca9bdb2393d92fad89",
+          "physical_pages_or_sections": "FY2026-27 container tariffs"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Not like-for-like with TCI delivered service or a TCI pricing forecast.",
+      "decision_effect": "Competitive alternative"
+    },
+    {
+      "claim_id": "C29",
+      "claim_type": "fact",
+      "claim": "The FY26 audit describes parent, Chemlog and JV database audit-trail exceptions, plus JV payroll and PO direct-change exceptions.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            217,
+            278
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Unmodified audit and no tampering found where logs existed do not prove unlogged activity. No fraud conclusion.",
+      "decision_effect": "Non-compensating integrity gate"
+    },
+    {
+      "claim_id": "C30",
+      "claim_type": "fact",
+      "claim": "CMD and MD FY26 remuneration totals were \u20b919.869 crore and \u20b919.028 crore.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            132
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Profit-linked pay is not an independently verified incremental-cash-ROIC target.",
+      "decision_effect": "Incentive alignment"
+    },
+    {
+      "claim_id": "C31",
+      "claim_type": "fact",
+      "claim": "Related-party rentals, freight, support and fuel dealings and venture impairments are disclosed.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            242,
+            243,
+            266
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Arm-length descriptions are issuer assertions. Venture assets are not riskless cash.",
+      "decision_effect": "Allocation and minority review"
+    },
+    {
+      "claim_id": "C32",
+      "claim_type": "fact",
+      "claim": "October and November board disclosures identify a Seaways CEO designate and director changes, with the new appointment subject to shareholder approval.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "BOARD_OCT27",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Outcome-of-Board-Meeting-\u2013-27.10.2026.pdf",
+          "source_period": "Oct-Nov2026",
+          "publication_date": "2026-10-27",
+          "observed_at_utc": "2026-11-29T11:38:03.778694+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "896a9ffc1724950d287b99dc80670eecc19494f4ce6666470f1c7ee55f54ea2b",
+          "physical_pages_or_sections": "director/management changes"
+        },
+        {
+          "source_id": "DIRECTOR_NOV3",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/11/Intimation-for-Change-in-Directors-03.11.2026.pdf",
+          "source_period": "Oct-Nov2026",
+          "publication_date": "2026-11-03",
+          "observed_at_utc": "2026-11-29T11:37:57.025215+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "614fbd5167aa2a6442eb9a30143080da17c103ed450fa44cd4f00cb0fe7e9d14",
+          "physical_pages_or_sections": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "source_id": "POSTAL_NOV19",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/11/Postal-Ballot-Notice-\u2013-19.11.2026.pdf",
+          "source_period": "Oct-Nov2026",
+          "publication_date": "2026-11-19",
+          "observed_at_utc": "2026-11-29T11:38:03.731238+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "add5bcb4bede63331ffa2d64719f0a19c5610dacb3f5cf0fe4c64566688c6d2a",
+          "physical_pages_or_sections": "voting schedule"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Named roles do not prove effective delegation. Ordinary term expiry not evidence of forced exit.",
+      "decision_effect": "Succession/catalyst tracking"
+    },
+    {
+      "claim_id": "C33",
+      "claim_type": "fact",
+      "claim": "The FY26 full lease payment of \u20b919.318 crore includes lease interest of \u20b98.003 crore in the lease-liability roll-forward.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "REVISED_AR",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/07/Corrigendum-to-Annual-Report-FY26.pdf",
+          "source_period": "FY2025-26",
+          "publication_date": "2026-07-17",
+          "observed_at_utc": "2026-11-29T11:37:57.027756+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "5e4906b56a2502324b4ffa9cef5874e177db27b87b8fe0aecdeb9817940b5c66",
+          "physical_pages_or_sections": [
+            254,
+            276
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Full lease cash funded. PAT proxy separately omits lease-interest accounting deduction, limiting P/E comparability.",
+      "decision_effect": "Prevent cash double-counting"
+    },
+    {
+      "claim_id": "C34",
+      "claim_type": "assumption",
+      "claim": "Finite hull renewals, routine maintenance, growth fixed capital, working capital, tax deposits, ESOP and financing are explicit scenario paths.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SCENARIO_ASSUMPTION",
+      "sources": [],
+      "contradictory_sources": [],
+      "verification_limits": "All scenario parameters are analyst assumptions unless separately sourced. No probabilities.",
+      "decision_effect": "Fund growth and renewal"
+    },
+    {
+      "claim_id": "C35",
+      "claim_type": "assumption",
+      "claim": "The base terminal value uses 14 times funded cash after normalized hull renewal at a newbuild cost-per-DWT benchmark and assumed 25-year life.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SCENARIO_ASSUMPTION",
+      "sources": [
+        {
+          "source_id": "CAPACITY_OCT29",
+          "publisher": "Transport Corporation of India",
+          "source_type": "Issuer filing",
+          "url": "https://tcil.com/wp-content/uploads/2026/10/Intimation-for-capacity-addition-29.10.2026.pdf",
+          "source_period": "Forward terminal scenario",
+          "publication_date": "2026-10-29",
+          "observed_at_utc": "2026-11-29T11:38:03.524568+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "0acd61fd6d659d4e8e8ea9a72b79963bc97dba0f1c612bbe8803428d09098986",
+          "physical_pages_or_sections": [
+            1,
+            2
+          ]
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Not a fleet quote or perpetualDCF. Cost/life matrix and market-pricing diagnostics are separate.",
+      "decision_effect": "Primary valuation convention"
+    },
+    {
+      "claim_id": "C36",
+      "claim_type": "inference",
+      "claim": "Funded base five-year and ten-year shareholder IRRs are \u22124.0441% and 1.9716%. Favorable results are 12.0820% and 11.0685%.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "INFERENCE",
+      "sources": [
+        {
+          "source_id": "NSE_NOV27",
+          "publisher": "National Stock Exchange of India",
+          "source_type": "Official market data",
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "source_period": "Reference27Nov2026, forward5/10years",
+          "publication_date": "2026-11-27",
+          "observed_at_utc": "2026-11-29T04:47:24.605820+00:00",
+          "original_byte_status": "ORIGINAL_BYTES_RECHECKED",
+          "sha256": "bcccf336c474fc1ba098a210dc13eba11a2d20f2b5cbc99ec1720ca4dddf7124",
+          "physical_pages_or_sections": "entry price"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Driven by assumed operating/funding/exit paths. Not expected returns or independently validated forecasts.",
+      "decision_effect": "Conditional decision"
+    },
+    {
+      "claim_id": "C37",
+      "claim_type": "inference",
+      "claim": "The funded base exit implies 7.26x and 7.85x final-year owner-PAT proxy. Holding the current 12.3096x whole-equity P/E instead gives about 6.2% at both horizons.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "INFERENCE",
+      "sources": [],
+      "contradictory_sources": [],
+      "verification_limits": "The PAT proxy excludes noncore other income and a separate lease-interest deduction. The diagnostic does not establish that PAT is distributable cash.",
+      "decision_effect": "Separate exit compression from business economics"
+    },
+    {
+      "claim_id": "C38",
+      "claim_type": "assumption",
+      "claim": "A \u20b9600 crore annual capex floor in model years one and two raises peak endpoint bank debt to \u20b9650.2 crore and lowers ten-year IRR to 0.8%.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SCENARIO_ASSUMPTION",
+      "sources": [],
+      "contradictory_sources": [],
+      "verification_limits": "Same growth with higher capex is a stress assumption, not repeated fiscal-year guidance.",
+      "decision_effect": "Bound unresolvedcommitment risk"
+    },
+    {
+      "claim_id": "C39",
+      "claim_type": "fact",
+      "claim": "CCIL 27 November indicative 4\u20135-year and 9\u201310-year yields were 7.1521% and 7.2805%.",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "SOURCE_TEXT_CHECKED_THIS_SESSION",
+      "sources": [
+        {
+          "source_id": "CCIL_NOV27",
+          "publisher": "Clearing Corporation of India",
+          "source_type": "Indicative sovereign-yield table",
+          "url": "https://dr.ccilindia.com/web/ccil/tenorwise-indicative-yields",
+          "source_period": "2026-11-27",
+          "publication_date": "2026-11-27",
+          "observed_at_utc": "2026-11-29T04:50:28.482559+00:00",
+          "original_byte_status": "RESTORED_ORIGINAL_BYTES_RECHECKED",
+          "sha256": "aa5dbbab2b15132f328b776cadb0aac34afc111083f8ed1665b5bc38dd25559a",
+          "physical_pages_or_sections": "datedtenorrows"
+        }
+      ],
+      "contradictory_sources": [],
+      "verification_limits": "Indicative rather than executable. Reinvestment, duration and personal-tax treatment differ from equity scenarios.",
+      "decision_effect": "Opportunitycost"
+    },
+    {
+      "claim_id": "C40",
+      "claim_type": "question",
+      "claim": "Which current hulls expire when, at what all-in replacement cost, and what cash return will new capacity earn?",
+      "security": "NSE:TCI / INE688A01022",
+      "accounting_scope": "Consolidated unless claim explicitly identifies an entity or market datum",
+      "source_status": "UNKNOWN",
+      "sources": [],
+      "contradictory_sources": [],
+      "verification_limits": "No complete current vessel-level technical, economic and funding bridge obtained.",
+      "decision_effect": "Highest-value reopen task"
+    }
+  ],
+  "custody": {
+    "companion_archive": "investment-tci-sources-2026-11-29.zip",
+    "evidence_directory": "evidence/",
+    "evidence_path_scope": "Relative to companion archive root",
+    "research_directory": "research/",
+    "originals": 30,
+    "failed_captures": 1
+  },
+  "validation": "Exact calculation reproduction and original-byte hash checks in verification.json. Separate independent arithmetic/source review receipts are not additional market evidence."
+}
