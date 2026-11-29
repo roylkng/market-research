@@ -1,5 +1,10 @@
 # Investment research: persistent handoff
 
+
+## 29 November evening: NESCO project economics and Supriya source upgrade
+
+[Bounded project assessment](priced-project-allocation-2026-11-29.md): NESCO ₹1,059.90 retained official 27 Nov close, WATCH_PROJECT_ALLOCATION_AND_PRICE. A conditional ₹3,500cr five-year spend requires ₹427.36cr annual stabilized after-tax project cash for a 10% illustrative return, against ₹288.44cr in explicit office/hotel sensitivities. Remaining spend, scope and usable treasury are not verified; this is not a company valuation. Original Supriya 26 Nov notice visually confirms 2 Dec consideration, not an approved buyback. No promotion, forecast or frozen record change. PR620 already merged; continue via focused successor branch, no main merge. Targeted disclosure coverage only.
+
 ## 29 November: research merged and TCI capital-cycle case completed
 
 PR620 was reviewed and merged at `39fbe55f3d3c4b02904e67c964a1268fb211e281`, after green CI on `900092fbdaf4e4ceed86ad370fce70f3788e09f9`. The suite passed 3,841 tests and 18 subtests, plus ten targeted research tests, exact calculator checks, H021 and global accounting. Six missing result artifacts and three pending forecast protocols are accounted for without adding independent validation evidence. Published research and legacy accounting retain their original Python runtimes. All concurrent main changes were preserved and the merged tree was checked exactly. Earlier session-specific no-merge records remain historical.
