@@ -335,3 +335,8 @@ The case separates finite newbuild payments, fleet renewal, routine maintenance,
 30 original source files are retained with the companion archive. Independent reconstruction and economic challenge are separate from source custody. The dated prior TCI screen is preserved, with the ESOP denominator superseded. Company-level WAIT does not imply an all-market cash allocation. Earlier cases and frozen forecasts remain active.
 
 [Complete case and source trail](capital-cycle-discovery-2026-11-29/README.md).
+
+
+## 29 November evening: NESCO project economics and Supriya source upgrade
+
+[Bounded project assessment](priced-project-allocation-2026-11-29.md): NESCO ₹1,059.90 retained official 27 Nov close, WATCH_PROJECT_ALLOCATION_AND_PRICE. A conditional ₹3,500cr five-year spend requires ₹427.36cr annual stabilized after-tax project cash for a 10% illustrative return, against ₹288.44cr in explicit office/hotel sensitivities. Remaining spend, scope and usable treasury are not verified; this is not a company valuation. Original Supriya 26 Nov notice visually confirms 2 Dec consideration, not an approved buyback. No promotion, forecast or frozen record change. PR620 already merged; continue via focused successor branch, no main merge. Targeted disclosure coverage only.
