@@ -1,5 +1,16 @@
 # Investment research: persistent handoff
 
+## 30 November: future-thesis discovery across twelve businesses
+
+The next five active investigations are **TD Power, Garware Hi-Tech Films, Neuland Laboratories, Netweb and Elecon**. These are priorities for new learning, not a stock-return ranking or price-qualified buy list. Elecon is the least secure fifth slot, with E2E retained as a serious alternative. Newgen moves to targeted paid-AI and collections follow-up because its strategic case is already developed.
+
+The research begins with the business each company could become and the capability that could get it there. Repeat qualification, molecule development, materials processing, systems delivery and customer workflows are assessed alongside competitors, funding and ownership. Current profits or cash are not universal discovery filters. The existing integrated framework already contained these broader lenses, so this changes implementation emphasis rather than replacing the framework.
+
+Twelve bounded comparisons retain 44 external source records and the pinned prior Newgen case. TD's later transcript narrows the Siemens and long-dated-order inference. Netweb's exceptional order is not annualized. Neuland's closed inspection and frozen forecast remain distinct. Garware's broad liquidity reconciles without assuming it is unrestricted cash. No fresh official prices or new investment approval were established. Prior decisions, models, experiments and schedules remain intact.
+
+[Full discovery packet, decisions and review](future-thesis-discovery-2026-11-30/README.md).
+
+
 ## 29 November: research merged and TCI capital-cycle case completed
 
 PR620 was reviewed and merged at `39fbe55f3d3c4b02904e67c964a1268fb211e281`, after green CI on `900092fbdaf4e4ceed86ad370fce70f3788e09f9`. The suite passed 3,841 tests and 18 subtests, plus ten targeted research tests, exact calculator checks, H021 and global accounting. Six missing result artifacts and three pending forecast protocols are accounted for without adding independent validation evidence. Published research and legacy accounting retain their original Python runtimes. All concurrent main changes were preserved and the merged tree was checked exactly. Earlier session-specific no-merge records remain historical.

@@ -335,3 +335,18 @@ The case separates finite newbuild payments, fleet renewal, routine maintenance,
 30 original source files are retained with the companion archive. Independent reconstruction and economic challenge are separate from source custody. The dated prior TCI screen is preserved, with the ESOP denominator superseded. Company-level WAIT does not imply an all-market cash allocation. Earlier cases and frozen forecasts remain active.
 
 [Complete case and source trail](capital-cycle-discovery-2026-11-29/README.md).
+
+
+## 30 November 2026 | Future-thesis discovery and five active investigations
+
+**What changed:** completed twelve bounded company comparisons across industrial, technology and specialist lanes. Active research queue: TD Power, Garware Hi-Tech Films, Neuland Laboratories, Netweb and Elecon. Elecon is the least secure fifth position, with E2E a credible substitute if repeat-customer and local-service economics remain unsubstantiated. Newgen receives targeted paid-AI and collections follow-up instead of reopening its already-developed full case. This is marginal learning priority, not a stock-return ranking.
+
+**Why it matters:** the user challenged the prior emphasis on current numbers. The existing framework already contains qualitative lenses. This pass operationalizes a future-first sequence: customer need, reusable capability, actual adoption, competitor response, funding, diluted owner value and price expectations. Financial weakness can be an investment phase, and a large future market can still leave poor shareholder economics. Neither is a universal shortcut.
+
+**Material evidence:** TD's 19 November filed call separates long-dated discussions from booked orders and limits the Siemens multi-OEM inference. Netweb's original September 2025 strategic-order warning prevents annualization. Newgen's ten AI bookings were already disclosed in October. E2E's binding term sheet, live GPUs and financing categories remain distinct. Neuland's October inspection closure is retained, while its standalone release is not substituted for the frozen group forecast. Garware's approximately ₹933 crore liquidity is arithmetically reconciled to cash, other bank balances and current investments, with availability and committed uses still open. Named competitors and counterparty evidence challenge exclusive-capture assumptions.
+
+**Disposition:** no fresh price-qualified investment action. Preserve TD's prior valuation/capital-return gate from separate open PR619, Newgen WATCH_PRICE_AND_COLLECTIONS, APAR's prior dated five-year PASS, TCI's existing model/WAIT and Neuland's frozen ₹86.73 crore December owner-PAT forecast. Company-specific WAIT/PASS does not imply an all-market cash allocation. No portfolio weights, orders, schedules or frozen H/PF/HG/AE changes.
+
+**Evidence and limits:** 44 external source records plus one pinned prior case, retained as selected text-based research and source metadata. Targeted independent cross-reviews and visual checks are described, with no original-byte custody claim, full announcement clearance or comprehensive governance/customer audit. No current official prices, reverse valuations or full new investment underwritings were established. Next decisive evidence is company-specific repeat adoption and capital-adjusted value capture, followed by a verified-price expectation bridge.
+
+[Full packet](future-thesis-discovery-2026-11-30/README.md), [structured register](future-thesis-discovery-2026-11-30/decision_register.json), [coverage](future-thesis-discovery-2026-11-30/coverage.md) and [review](future-thesis-discovery-2026-11-30/review.md). Actual publication and merge status are reported by the focused PR and delivery receipt.
