@@ -1,5 +1,48 @@
 # Start here for current investment research
 
+## 29 November: reviewed accounting correction and authorized merge
+
+The user now authorizes review and merge of PR 620. The final review corrected six missing result-artifact registrations and explicitly accounted for three pending forecast protocols. Original records, frozen forecasts and existing FDR outcomes remain unchanged. CI now runs the research checks previously outside pytest discovery. Independent code, arithmetic, source-custody and accounting reviews passed. The final exact-head remote CI run remains the merge gate at the time of this entry. Earlier no-merge statements describe their original sessions and are preserved.
+
+TCI is the next full investment case, focused on cash tax, new-vessel economics and eventual replacement. A dated ESOP correction raises shares to 75,280,697 and market value to ₹5,646.43 crore at the retained ₹750.05 close. Previous screen bytes remain preserved.
+
+[Full review and limits](research/integrated/merge-review-2026-11-29/README.md).
+
+
+## 29 November continuation: four funded cases and wider discovery
+
+Completed Gandhi Special Tubes and Mayur Uniquoters as fresh full cases, and deepened the existing MPS and Roto cases. Eight screened names cover ten distinct companies with the four detailed cases. Central 5y/10y returns at official 27 November closes: Gandhi 6.78%/8.36%, MPS 5.67%/7.17%, Mayur 3.50%/6.76%, Roto −7.24%/1.55%. None reaches 10% centrally at the reference price.
+
+The original MPS annual report corrects provisional FY26 CFO from ₹106.7953 crore to ₹196.7953 crore. This is a dated research-source correction, not an issuer restatement. Prior files remain preserved. Mayur's initial screen lead is now a completed WAIT case. Gandhi's financial assets and cycle, MPS's acquisition durability, and Roto's cash funding and separate assurance gate remain material.
+
+[Full packet](research/integrated/discovery-continuation-2026-11-29/README.md) · [Decision register](research/integrated/discovery-continuation-2026-11-29/decision_register.json) · [Independent review](research/integrated/discovery-continuation-2026-11-29/audit.md).
+
+Earlier decisions, frozen forecasts, protocols and schedules are preserved. No capital action, portfolio weights or main-branch merge.
+
+
+**29 November decision deepening, begun 28 November:** [Five complete cash/capital cases and four bounded peer comparisons](research/integrated/decision-deepening-2026-11-28/README.md), [decision register](research/integrated/decision-deepening-2026-11-28/decision_register.json) and [economic audit](research/integrated/decision-deepening-2026-11-28/audit.md). Official 27 November closes. ICICI qualifies conditionally for ten years and an 8% preference, central 9.26%, while five-year central 5.40% does not qualify. The dated ten-year government indicative yield is 7.2805%, so passing 8% alone does not establish adequate equity compensation. Read the [opportunity-cost qualification](research/integrated/decision-deepening-2026-11-28/opportunity_cost.md). HDFC 8.91% ten-year economics remain behind a governance/transition evidence gate. CMS 210.07 waits because 200 cr initial capex leaves only 2.43 cr headroom at 10%. CAMS 740 and Shilchar 3126.40 are funded current-price passes, ten-year central 6.80% and 6.70%. Three preference sensitivities, funded growth, dilution and terminal risks are explicit. Source originals are retained separately. Earlier dated decisions,28 November Dhanuka/competitor work and all frozen forecasts remain preserved. No portfolio allocation or main merge.
+
+
+**28 November forecast expansion:** [Twelve additional source-reviewed company forecasts](research/integrated/forecast-supplement-2026-11-28/README.md). Fixed 100-name cohort now has 15 company-specific forecasts, with 12 new cases, 35 captured source documents and zero realized target outcomes. Preserve all original forecasts and dated source corrections. Same-information comparisons distinguish updated evidence from model value. No new buy or proven edge.
+
+**27 November 100-company forecast expansion:** [Baseline and nested assisted challenge](research/integrated/forecast-scale-2026-11-27/README.md). Preserve original four-company forecasts and separate future return comparison.
+
+**26 November cash and capital re-evaluation:** [TCS/Infosys, bank stress and Indus Towers](research/integrated/market-reevaluation-2026-11-26.md) and [scenario register](research/integrated/market-reevaluation-2026-11-26.json). Read before older missing-cash flags. Preserve dated prior research.
+
+**25 November re-evaluation:** [Bank and large-cap IT comparison](research/integrated/market-reevaluation-2026-11-25.md) and [scenario register](research/integrated/market-reevaluation-2026-11-25.json). Conditional HDFC/ICICI candidates, TCS cash watch, HCLTech working-price pass. Preserve older decisions and source limits.
+
+**21 November discovery expansion, completed after midnight IST:** [Five completed price cases and fresh industrial/software discovery](research/integrated/discovery-expansion-2026-11-21/README.md), with [dated decisions](research/integrated/discovery-expansion-2026-11-21/decision_register.json). PIX is the strongest new industrial lead, conditional around ₹1,450 or stronger current-price operating economics. POWERGRID now has a funded conditional ₹220 case. NEWGEN has a ₹325–350 price/collections case, NUCLEUS a ₹475–500 cash/recovery case, and MSTC is a current-price pass with a ₹500/economic reopening route. Five-year base scenario returns at official 20 November prices are 7.8%, 6.2%, 8.3%, 7.8% and 5.1%, respectively. Ten fresh names screened at different depths, three new valuations and two existing cases completed further. Older MSTC CAG evidence and an ambiguous retained-cash convention are corrected. The targeted eClerx/CAMS check found no missing retained cash. Existing CMS, R Systems, CAMS and all previous review dates remain active. Read this before older unfinished-work priorities. PR #620 remains open research.
+
+**21 November long-term extension:** [Three new company cases and five structural patterns](research/integrated/long-term-opportunities-2026-11-21/README.md), with the [dated register](research/integrated/long-term-opportunities-2026-11-21/decision_register.json). CAMS is a valuation-sensitive conditional candidate, APAR is a current-price five-year pass with a credible ten-year opportunity, Vijaya is a price/cohort watch, and POWERGRID is a useful lower-priced comparator. The eClerx original notice is now captured and its option-ceiling economics clarified. This adds structural demand and reinvestment to the existing CMS/R Systems cash candidates, without changing the frozen experiments or asserting demonstrated alpha. Read this before older unfinished-work priorities. PR #620 remains open research.
+
+**20 November continuation:** [Completed cash decisions](research/integrated/discovery-continuation-2026-11-20.md) and [dated register](research/integrated/discovery-continuation-2026-11-20/decision_register.json). CMS is now a valuation-complete current-price conditional candidate, R Systems is a new funded priority watch, Medi Assist and Accelya have explicit priced passes with sensitivities, and a missed Cosmo GST disclosure is corrected. Read this before earlier unfinished-work priorities. Four funded models, two newly assessed companies, no forced buy or demonstrated investment edge. PR #620 remains open research.
+
+**19 November continuation:** [New company decisions](research/integrated/discovery-continuation-2026-11-19.md) and [dated register](research/integrated/discovery-continuation-2026-11-19/decision_register.json). Epigral is the strongest new WATCH_PRICE case, with 11.17–12.05% working annual return at ₹944.30 and conditional ₹800–875. N R Agarwal's funding case and FDC's business valuation are now closed at current-price passes/watches, Krsnaa has a new net-collection test, and Petronet's large project cash requirement is explicit. No forced buy or unstated universal return hurdle. Read this before older unfinished-work priorities. PR #620 remains open research, not merged.
+
+**18 November decision upgrade:** [Priced decisions and larger historical audit](research/integrated/discovery-upgrade-2026-11-18.md), [current decision register](research/integrated/discovery-upgrade-2026-11-18/decision_register.json), and [source corrections](research/integrated/discovery-upgrade-2026-11-18/breadth/primary_review_overrides.json). Datamatics is a completed conditional candidate, Cosmo First adds a new price case, GESHIP/Sandesh have current-price passes, and CMS has a specific cash bridge. The frozen 300-identity audit did not show a selected-group mean advantage. Read this dated entry before the older priorities below. PR #620 remains open research, not a main-branch merge.
+
+**17 November broad discovery reset:** [Sourced ranked decision cases](research/integrated/discovery-decisions-2026-11-17.md) and [structured queue](research/integrated/discovery-decision-board-2026-11-17.json) promote GESHIP and DATAMATICS for deep cash/downside underwriting, NRAIL evidence/lateral liquidity review and BALAMINES deprioritization. All remain NO_NEW_BUY. This is a focused sample, not a full NSE/BSE screen. Separate open PR #619 holds TD/WABAG/Xpro refresh and #618 holds Mahanadi IPO.
+
 The durable assisted-research handoff is [research/integrated/README.md](research/integrated/README.md).
 
 The governing research method is [Integrated investment framework v1](docs/integrated-investment-framework-v1.md). It connects market and sector conditions, customer demand, competition, leadership, integrity, team depth, stakeholder reputation, capital allocation, owner economics, valuation, timing and opportunity cost.
@@ -9,3 +52,6 @@ The [dated journal](research/integrated/decision-journal.md) records what change
 Root [AGENTS.md](AGENTS.md) instructs future repository-working research sessions to read this context and persist material evidence and decision changes. This is a working protocol, not a new scheduled background process.
 
 The repository's original README and all frozen experiments remain intact. This assisted layer does not modify H003, authorize live capital, certify investment alpha or silently activate a provider. Supported investment judgments should be delivered promptly while missing evidence is confined to the claims it affects.
+
+Latest market checkpoint: [23 November intraday review, dated share quotes, six entry-price sensitivities and APL transaction economics](research/integrated/market-review-2026-11-23/README.md). Preserve prior dated cases and distinguish primary index data from secondary share quotes.
+

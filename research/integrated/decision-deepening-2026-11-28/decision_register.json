@@ -1,0 +1,366 @@
+{
+  "schema": "decision_deepening_v1",
+  "research_started_date_ist": "2026-11-28",
+  "research_completed_date_ist": "2026-11-29",
+  "compiled_at_utc": "2026-11-28T18:52:21.715383+00:00",
+  "price_date": "2026-11-27",
+  "base_branch_head_at_start": "99fbd1f24448bea90246912f530cdfe357e9ae2a",
+  "full_cases": [
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "close_inr": 1593.4,
+      "action": "CONDITIONAL_BUY_10Y_8PCT",
+      "display_action": "Conditional buy, 10 years / 8% preference, modest premium must be accepted",
+      "rationale": "Funded long-term case qualifies under a modest return preference. The captured ten-year government indicative yield is 7.2805%, so passing 8% alone does not establish adequate compensation for equity risk. The conditional case additionally requires acceptance of the modest, uncalibrated modeled increment. Current price fails central five-year 8/10/12% and ten-year 10/12% preferences. Terminal return assumptions and credit discipline remain decisive.",
+      "central_annual_return": {
+        "5": 0.05400119520650948,
+        "10": 0.09255538266839769
+      },
+      "scenarios": {
+        "adverse": {
+          "5": -0.026830360781763984,
+          "10": 0.03076152584265157
+        },
+        "base": {
+          "5": 0.05400119520650948,
+          "10": 0.09255538266839769
+        },
+        "favorable": {
+          "5": 0.1558591245524693,
+          "10": 0.15258652677826723
+        }
+      },
+      "central_entry_by_return_preference": {
+        "5": {
+          "8": 1414.2064798733586,
+          "10": 1292.853924264288,
+          "12": 1183.9530183343825
+        },
+        "10": {
+          "8": 1779.8536222100488,
+          "10": 1493.3320917016267,
+          "12": 1257.99343818989
+        }
+      },
+      "case_file": "banks.md",
+      "source_of_calculations": "banks.json",
+      "terminal_convention": "Mature dividend stream with6% book and RWA growth,0.5% dilution,10% terminal market return and current payout constraints."
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "close_inr": 857.25,
+      "action": "WATCH_EVIDENCE_GATE",
+      "display_action": "Watch governance and execution",
+      "rationale": "Ten-year economics qualify at8%, but the current leadership handover and continuing DIFC conduct restriction leave an evidence gate. Lower price cannot cure material misconduct if later established.",
+      "central_annual_return": {
+        "5": 0.06208159211437436,
+        "10": 0.08914814801660531
+      },
+      "scenarios": {
+        "adverse": {
+          "5": -0.013363093392748937,
+          "10": 0.03504594222645763
+        },
+        "base": {
+          "5": 0.06208159211437436,
+          "10": 0.08914814801660531
+        },
+        "favorable": {
+          "5": 0.15339818910678182,
+          "10": 0.1422375929418901
+        }
+      },
+      "central_entry_by_return_preference": {
+        "5": {
+          "8": 790.4839744841299,
+          "10": 723.3248668268934,
+          "12": 663.0331994090361
+        },
+        "10": {
+          "8": 927.7047183752557,
+          "10": 781.5090769434591,
+          "12": 661.2317922383321
+        }
+      },
+      "case_file": "banks.md",
+      "source_of_calculations": "banks.json",
+      "terminal_convention": "Mature dividend stream with6% book and RWA growth,0.5% dilution,10% terminal market return and current payout constraints."
+    },
+    {
+      "symbol": "CMSINFO",
+      "company": "CMS Info Systems",
+      "close_inr": 210.07,
+      "action": "WAIT_CASH_ECONOMICS",
+      "display_action": "Wait for cash evidence or lower price",
+      "rationale": "The base clears10% by only about₹2.4cr of initial capex. Replacement funding, collections and contract terms can overturn the apparent margin.",
+      "central_annual_return": {
+        "5": 0.10209203498095942,
+        "10": null
+      },
+      "scenarios": {
+        "adverse": {
+          "5": -0.14592607369865135,
+          "10": null
+        },
+        "base": {
+          "5": 0.10209203498095942,
+          "10": null
+        },
+        "favorable": {
+          "5": 0.18786089516643034,
+          "10": null
+        }
+      },
+      "central_entry_by_return_preference": {
+        "5": {
+          "8": 231.41497255807195,
+          "10": 211.98387412593408,
+          "12": 194.53228563835674
+        }
+      },
+      "robustness_reopening_zone_inr": [
+        175,
+        190
+      ],
+      "robustness_basis": "Initial capex225cr gives10% value192.32,250cr gives172.66. Not an automatic buy zone.",
+      "case_file": "cms.md",
+      "source_of_calculations": "cms.json",
+      "terminal_convention": "12x year-five owner cash, accumulated surplus once. Separate finite-runoff sensitivity is not a funded ten-year operating forecast."
+    },
+    {
+      "symbol": "CAMS",
+      "company": "CAMS",
+      "close_inr": 740.0,
+      "action": "PASS_CURRENT_PRICE",
+      "display_action": "Pass at current price",
+      "rationale": "Revenue growth and platform productivity must fund software, leases, working capital and other claims. The current price needs a stronger operating path or a premium terminal valuation.",
+      "central_annual_return": {
+        "5": 0.007657953290707398,
+        "10": 0.06799929425497664
+      },
+      "scenarios": {
+        "adverse": {
+          "5": -0.16013975126809538,
+          "10": -0.05446340397883093
+        },
+        "base": {
+          "5": 0.007657953290707398,
+          "10": 0.06799929425497664
+        },
+        "favorable": {
+          "5": 0.11443964873697687,
+          "10": 0.1462033143881546
+        }
+      },
+      "central_entry_by_return_preference": {
+        "5": {
+          "8": 530.2174521151202,
+          "10": 485.65747466762514,
+          "12": 445.6354518042477
+        },
+        "10": {
+          "8": 667.6452634373833,
+          "10": 564.5222542809979,
+          "12": 479.5222418701551
+        }
+      },
+      "case_file": "cams.md",
+      "source_of_calculations": "cams.json",
+      "terminal_convention": "25x year-end modeled owner cash.75% payout,retained cash credited once at exit,zero return on retained cash."
+    },
+    {
+      "symbol": "SHILCTECH",
+      "company": "Shilchar Technologies",
+      "close_inr": 3126.4,
+      "action": "PASS_CURRENT_PRICE",
+      "display_action": "Pass at current price",
+      "rationale": "Demand is strong, but new capacity, lower margins and heavier working capital limit value capture. Growth and approval risks require better price or evidence.",
+      "central_annual_return": {
+        "5": 0.06668360861817779,
+        "10": 0.06701504568086103
+      },
+      "scenarios": {
+        "adverse": {
+          "5": -0.13396510240688048,
+          "10": -0.03082621922544898
+        },
+        "base": {
+          "5": 0.06668360861817779,
+          "10": 0.06701504568086103
+        },
+        "favorable": {
+          "5": 0.19222696599534073,
+          "10": 0.1482856744861215
+        }
+      },
+      "central_entry_by_return_preference": {
+        "5": {
+          "8": 2939.841541672474,
+          "10": 2684.227477439083,
+          "12": 2454.9598359303473
+        },
+        "10": {
+          "8": 2777.156562655186,
+          "10": 2321.229766497109,
+          "12": 1947.3479336870491
+        }
+      },
+      "case_file": "industrial.md",
+      "source_of_calculations": "industrial.json",
+      "terminal_convention": "18x after-tax operating earnings plus excess cash, excluding required5% of sales operating cash, less debt."
+    }
+  ],
+  "bounded_peers": [
+    "KFINTECH",
+    "CDSL",
+    "VOLTAMP",
+    "TARIL"
+  ],
+  "price_only_identities_count": 15,
+  "market_context": [
+    {
+      "index": "Nifty 50",
+      "oct23": {
+        "date": "23-10-2026",
+        "close": 22600.0,
+        "reported_pe": 19.05,
+        "reported_pb": 2.78,
+        "dividend_yield_pct": 1.52
+      },
+      "nov27": {
+        "date": "27-11-2026",
+        "close": 25607.2,
+        "reported_pe": 20.86,
+        "reported_pb": 3.14,
+        "dividend_yield_pct": 1.33
+      },
+      "price_change_pct": 13.306194690265482
+    },
+    {
+      "index": "Nifty 500",
+      "oct23": {
+        "date": "23-10-2026",
+        "close": 21427.6,
+        "reported_pe": 20.84,
+        "reported_pb": 3.0,
+        "dividend_yield_pct": 1.35
+      },
+      "nov27": {
+        "date": "27-11-2026",
+        "close": 23949.35,
+        "reported_pe": 22.37,
+        "reported_pb": 3.35,
+        "dividend_yield_pct": 1.19
+      },
+      "price_change_pct": 11.768700181074877
+    },
+    {
+      "index": "Nifty Bank",
+      "oct23": {
+        "date": "23-10-2026",
+        "close": 54287.35,
+        "reported_pe": 12.46,
+        "reported_pb": 1.63,
+        "dividend_yield_pct": 1.15
+      },
+      "nov27": {
+        "date": "27-11-2026",
+        "close": 63040.9,
+        "reported_pe": 13.93,
+        "reported_pb": 1.9,
+        "dividend_yield_pct": 0.99
+      },
+      "price_change_pct": 16.124474670434275
+    },
+    {
+      "index": "Nifty IT",
+      "oct23": {
+        "date": "23-10-2026",
+        "close": 31995.5,
+        "reported_pe": 19.79,
+        "reported_pb": 5.6,
+        "dividend_yield_pct": 3.57
+      },
+      "nov27": {
+        "date": "27-11-2026",
+        "close": 32758.1,
+        "reported_pe": 19.91,
+        "reported_pb": 5.69,
+        "dividend_yield_pct": 3.52
+      },
+      "price_change_pct": 2.383460174086971
+    },
+    {
+      "index": "Nifty Smallcap 250",
+      "oct23": {
+        "date": "23-10-2026",
+        "close": 16385.15,
+        "reported_pe": 31.2,
+        "reported_pb": 3.15,
+        "dividend_yield_pct": 0.82
+      },
+      "nov27": {
+        "date": "27-11-2026",
+        "close": 17829.9,
+        "reported_pe": 32.22,
+        "reported_pb": 3.44,
+        "dividend_yield_pct": 0.75
+      },
+      "price_change_pct": 8.817435299646315
+    },
+    {
+      "index": "Nifty Midcap 150",
+      "oct23": {
+        "date": "23-10-2026",
+        "close": 20592.75,
+        "reported_pe": 26.42,
+        "reported_pb": 3.61,
+        "dividend_yield_pct": 1.04
+      },
+      "nov27": {
+        "date": "27-11-2026",
+        "close": 22652.7,
+        "reported_pe": 28.09,
+        "reported_pb": 3.97,
+        "dividend_yield_pct": 0.92
+      },
+      "price_change_pct": 10.003277852642324
+    }
+  ],
+  "dhanuka_price_closure": {
+    "close_inr": 911.95,
+    "last_trade_inr": 905.15,
+    "status": "Official NSE close confirms earlier911.95 secondary reference. Original28Nov case preserved. No new financial underwriting."
+  },
+  "method_limits": [
+    "Scenarios have no assigned probabilities.",
+    "Nominal INR gross shareholder returns include modeled dividends and exit, before investor taxes,costs and inflation.",
+    "Central assumptions differ by business. Scenario ranges are not calibrated risk intervals or a cross-company expected-return ranking.",
+    "8%,10% and12% are preference sensitivities. No universal user hurdle has been assumed.",
+    "Five full cases and four bounded peers do not establish the best stocks in the whole Indian market.",
+    "No live trade, portfolio sizing, automation change, frozen forecast edit or main merge."
+  ],
+  "review_files": [
+    "audit.md",
+    "cams_banks_review.md"
+  ],
+  "evidence_manifest": "evidence_manifest.json",
+  "cms_additional_fss_reserve_sensitivity": {
+    "conditional_extra_upfront_reserve_cr": 55,
+    "annual_return": 0.099817,
+    "value_at_10pct_inr": 209.9029,
+    "condition": "Only if outside modeled forward capex. Actual unpaid balance not established."
+  },
+  "opportunity_cost": {
+    "review_file": "opportunity_cost.md",
+    "data_file": "opportunity_cost.json",
+    "date": "2026-11-27",
+    "five_year_indicative_gsec_ytm_percent": 7.1521,
+    "ten_year_indicative_gsec_ytm_percent": 7.2805,
+    "source_url": "https://dr.ccilindia.com/web/ccil/tenorwise-indicative-yields",
+    "status": "Captured dated indicative yields, not executable quotes",
+    "decision_implication": "An 8% equity preference alone does not justify a BUY. ICICI conditional qualification additionally requires accepting a modest scenario increment over government debt. No probability-weighted equity premium is established."
+  }
+}
