@@ -40,3 +40,7 @@ The [earlier screen](../discovery-continuation-2026-11-29/README.md) used 75,268
 At the retained official 27 November close of ₹750.05, current equity value is ₹5,646.428678485 crore and trailing owner-PAT P/E is 12.3096330466. This is a 0.0160% share-count correction. It does not change the preliminary screen judgment. Exercise proceeds were not stated and are not credited. Earlier screen files are preserved and superseded on this denominator only.
 
 The next full case examines whether TCI's current spending creates adequately profitable capacity after replacement, working capital, cash tax, leases and debt. High returns on a depreciated fleet do not establish returns on new vessels. A debt authorization is not cash received. These are the decisive underwriting questions, not yet a completed investment conclusion in this review packet.
+
+## Native CI runtime addendum
+
+The first final-head run caught a Python summation-version mismatch. The subsequent [runtime correction](runtime_correction.md) keeps legacy accounting on Python 3.11 and pins published research checks to Python 3.12.14, without changing stored values or weakening exact comparisons. Read that addendum together with the earlier local review.

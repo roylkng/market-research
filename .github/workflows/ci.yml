@@ -13,6 +13,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      # Published research outputs use Python 3.12's float summation. Keep
+      # the older accounting/test environment on 3.11 and call this explicitly.
+      - name: Set up the published research runtime
+        id: research-python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+          update-environment: false
       - name: Set up Node for frozen research calculators
         uses: actions/setup-node@v7
         with:
@@ -26,11 +34,13 @@ jobs:
       # These tests live outside pytest's configured tests/ discovery path.
       # Run only the reviewed calculators, with generated output kept temporary.
       - name: Verify assisted research calculations and frozen inputs
+        env:
+          RESEARCH_PYTHON: ${{ steps.research-python.outputs.python-path }}
         run: |
-          python -m unittest discover -s research/integrated/forecast-supplement-2026-11-28 -p test_calculate.py
+          "$RESEARCH_PYTHON" -m unittest discover -s research/integrated/forecast-supplement-2026-11-28 -p test_calculate.py
           node research/integrated/forecast-pilot-2026-11-27/calculate_forecasts.mjs > "$RUNNER_TEMP/forecast-pilot-check.json"
           node research/integrated/forecast-scale-2026-11-27/calculate.mjs > "$RUNNER_TEMP/forecast-scale-check.json"
-          python - <<'PY'
+          "$RESEARCH_PYTHON" - <<'PY'
           import json
           from pathlib import Path
           import shutil
@@ -38,6 +48,7 @@ jobs:
           import sys
           import tempfile
 
+          assert sys.version_info[:3] == (3, 12, 14), sys.version
           repo = Path.cwd()
           supplement = repo / "research/integrated/forecast-supplement-2026-11-28"
           result = subprocess.run(
