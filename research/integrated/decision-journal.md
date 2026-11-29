@@ -311,3 +311,12 @@ The original MPS annual report corrects provisional FY26 CFO from ₹106.7953 cr
 
 Earlier decisions, frozen forecasts, protocols and schedules are preserved. No capital action, portfolio weights or main-branch merge.
 
+
+
+## 29 November: reviewed accounting correction and authorized merge
+
+The user now authorizes review and merge of PR 620. The final review corrected six missing result-artifact registrations and explicitly accounted for three pending forecast protocols. Original records, frozen forecasts and existing FDR outcomes remain unchanged. CI now runs the research checks previously outside pytest discovery. Independent code, arithmetic, source-custody and accounting reviews passed. The final exact-head remote CI run remains the merge gate at the time of this entry. Earlier no-merge statements describe their original sessions and are preserved.
+
+TCI is the next full investment case, focused on cash tax, new-vessel economics and eventual replacement. A dated ESOP correction raises shares to 75,280,697 and market value to ₹5,646.43 crore at the retained ₹750.05 close. Previous screen bytes remain preserved.
+
+[Review and source correction](merge-review-2026-11-29/README.md).

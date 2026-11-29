@@ -1,5 +1,14 @@
 # Start here for current investment research
 
+## 29 November: reviewed accounting correction and authorized merge
+
+The user now authorizes review and merge of PR 620. The final review corrected six missing result-artifact registrations and explicitly accounted for three pending forecast protocols. Original records, frozen forecasts and existing FDR outcomes remain unchanged. CI now runs the research checks previously outside pytest discovery. Independent code, arithmetic, source-custody and accounting reviews passed. The final exact-head remote CI run remains the merge gate at the time of this entry. Earlier no-merge statements describe their original sessions and are preserved.
+
+TCI is the next full investment case, focused on cash tax, new-vessel economics and eventual replacement. A dated ESOP correction raises shares to 75,280,697 and market value to ₹5,646.43 crore at the retained ₹750.05 close. Previous screen bytes remain preserved.
+
+[Full review and limits](research/integrated/merge-review-2026-11-29/README.md).
+
+
 ## 29 November continuation: four funded cases and wider discovery
 
 Completed Gandhi Special Tubes and Mayur Uniquoters as fresh full cases, and deepened the existing MPS and Roto cases. Eight screened names cover ten distinct companies with the four detailed cases. Central 5y/10y returns at official 27 November closes: Gandhi 6.78%/8.36%, MPS 5.67%/7.17%, Mayur 3.50%/6.76%, Roto −7.24%/1.55%. None reaches 10% centrally at the reference price.

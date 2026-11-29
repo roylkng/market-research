@@ -1,0 +1,92 @@
+{
+  "reviewed_head": "e49c5e366e595940c8eb2ee50483571fdcbcc349",
+  "exact_remote_blobs_verified": 9,
+  "python": "3.12.14",
+  "node": "v24.22.3",
+  "results": {
+    "supplement_tests": {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/workspace/scratch/cf8910f564c4/review_receipts/merge620_code/repo/research/integrated/forecast-supplement-2026-11-28",
+        "-p",
+        "test_calculate.py"
+      ],
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.008s\n\nOK\n"
+    },
+    "supplement_current_score": {
+      "command": [
+        "python3",
+        "/workspace/scratch/cf8910f564c4/review_receipts/merge620_code/repo/research/integrated/forecast-supplement-2026-11-28/calculate.py"
+      ],
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "exact_stored_scorecard_match": true,
+      "coverage": {
+        "original_cohort": 100,
+        "attempted": 12,
+        "source_valid": 12,
+        "assisted_forecasted": 12,
+        "abstained": 0,
+        "source_input_difference_over_original_tolerance": 0,
+        "original_cohort_actuals_observed": 0,
+        "attempted_actuals_observed": 0,
+        "assisted_actuals_observed": 0,
+        "attempted_actuals_missing": 12
+      },
+      "primary_comparison": {
+        "lhs": "assisted_driver",
+        "rhs": "normalized_seasonal_additive",
+        "available_pairs": 12,
+        "matured_pairs": 0,
+        "missing_pairs": 12,
+        "mean_lhs_scaled_abs": null,
+        "mean_rhs_scaled_abs": null,
+        "mean_paired_improvement": null,
+        "mean_lhs_signed_scaled": null,
+        "wins": null,
+        "ties": null,
+        "losses": null
+      }
+    },
+    "scale_node": {
+      "command": [
+        "node",
+        "/workspace/scratch/cf8910f564c4/review_receipts/merge620_code/repo/research/integrated/forecast-scale-2026-11-27/calculate.mjs"
+      ],
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "tests": {
+        "reproduced_predictions": 100,
+        "reproduced_assisted": 3,
+        "identity_and_denominator_checks": 2,
+        "missing_and_synthetic_partial_checks": 2,
+        "rejection_checks": 6
+      },
+      "observed_count": 0,
+      "missing_count": 100
+    },
+    "pilot_node": {
+      "command": [
+        "node",
+        "/workspace/scratch/cf8910f564c4/review_receipts/merge620_code/repo/research/integrated/forecast-pilot-2026-11-27/calculate_forecasts.mjs"
+      ],
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "tests": {
+        "forecast_arithmetic": 5,
+        "missing_case": 1,
+        "synthetic_partial_case": 1,
+        "rejection_cases": 5,
+        "actual_observations": 0
+      },
+      "observed_count": 0,
+      "missing_count": 4
+    }
+  }
+}
