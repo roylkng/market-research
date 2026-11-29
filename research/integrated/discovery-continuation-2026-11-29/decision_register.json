@@ -1,0 +1,387 @@
+{
+  "title": "Funded discovery continuation",
+  "assessment_date_ist": "2026-11-29",
+  "market_reference_date": "2026-11-27",
+  "scope": {
+    "completed_full_cases": 4,
+    "prior_cases_deepened": [
+      "ROTO",
+      "MPSLTD"
+    ],
+    "new_full_cases": [
+      "GANDHITUBE",
+      "MAYURUNIQ"
+    ],
+    "discovery_screen_names": 8,
+    "distinct_companies": 10,
+    "full_market_screen": false
+  },
+  "return_convention": "Gross nominal INR shareholder IRR from dividends and terminal equity proceeds, before investor tax, fees, slippage and inflation. Model scenarios are unweighted. No probabilities, expected-return estimates or portfolio weights are assigned.",
+  "entry_price_convention": "Scenario-dependent maximum entry prices for illustrative 8%, 10% and 12% return preferences. Not buy orders, fair-value guarantees, support levels or mandatory user hurdles. Evidence gates remain separate. Roto financing dilution is recomputed with entry price.",
+  "sovereign_context": {
+    "near_5y_quoted_ytm": 0.071521,
+    "near_5y_annual_effective": 0.07279981336,
+    "near_10y_quoted_ytm": 0.072805,
+    "near_10y_annual_effective": 0.07413014200624968,
+    "source": "CCIL indicative table dated 27 November 2026",
+    "formula": "(1 + quoted decimal YTM / 2)^2 - 1",
+    "not_executable_or_risk_matched": true
+  },
+  "cases": [
+    {
+      "symbol": "GANDHITUBE",
+      "name": "Gandhi Special Tubes",
+      "price": 889.75,
+      "short_status": "Watch price and cycle",
+      "case_file": "gandhi.md",
+      "source_and_model_file": "gandhi.json",
+      "calculator": "gandhi_model.py",
+      "scenarios": {
+        "adverse": {
+          "5": {
+            "irr": -0.09246537546789063
+          },
+          "10": {
+            "irr": -0.012638107235512008
+          }
+        },
+        "central": {
+          "5": {
+            "irr": 0.06782195808881164
+          },
+          "10": {
+            "irr": 0.08362757483925709
+          }
+        },
+        "favorable": {
+          "5": {
+            "irr": 0.17404163028893505
+          },
+          "10": {
+            "irr": 0.149703621513689
+          }
+        }
+      },
+      "central_entry_prices": {
+        "5": {
+          "8": 842.2769119346143,
+          "10": 770.8669441469759,
+          "12": 706.7537775488246
+        },
+        "10": {
+          "8": 917.9122693010837,
+          "10": 774.4455299964418,
+          "12": 656.3418270206528
+        }
+      },
+      "decision_code": "WATCH_PRICE_AND_CYCLE",
+      "next_decisive_check": "Cycle-normal cash after inventory rebuild, treasury realization and a resolution of the PPE-table inconsistency.",
+      "key_model_assumptions": "7% annual revenue growth in years 1–5 and 5% in years 6–10. Core EBIT margin settles at 38%. Maintenance at 2.5% of sales plus separate capacity and working-capital funding. Twelve times next-year funded cash at exit.",
+      "primary_links": [
+        [
+          "H1 results",
+          "https://nsearchives.nseindia.com/corporate/GANDHITUBE_03112026172354_Outcome_of_BM_signed.pdf"
+        ],
+        [
+          "FY26 annual report",
+          "https://nsearchives.nseindia.com/annual_reports/AR_29841_GANDHITUBE_2025_2026_A_13478303_17072026110309.pdf"
+        ]
+      ],
+      "brief_paragraphs": [
+        "H1 cash includes a material inventory release. Central ten-year return depends on durable manufacturing margins and realization of retained financial assets."
+      ],
+      "evidence_caveat": "An unmodified audit opinion does not resolve the disclosed audit-trail limitations, the vehicle-table inconsistency or unquantified customer concentration."
+    },
+    {
+      "symbol": "MPSLTD",
+      "name": "MPS",
+      "price": 2097.5,
+      "short_status": "Wait for price and durability",
+      "case_file": "mps.md",
+      "source_and_model_file": "mps.json",
+      "calculator": "mps_model.py",
+      "scenarios": {
+        "adverse": {
+          "5": {
+            "irr": -0.16720320689459817
+          },
+          "10": {
+            "irr": -0.0687723738198443
+          }
+        },
+        "central": {
+          "5": {
+            "irr": 0.05673341865746073
+          },
+          "10": {
+            "irr": 0.07171720069567311
+          }
+        },
+        "favorable": {
+          "5": {
+            "irr": 0.1940343876175873
+          },
+          "10": {
+            "irr": 0.15620763089370582
+          }
+        }
+      },
+      "central_entry_prices": {
+        "5": {
+          "8": 1885.18714367885,
+          "10": 1723.2229058306332,
+          "12": 1577.8480718328453
+        },
+        "10": {
+          "8": 1950.961552574515,
+          "10": 1642.878868609295,
+          "12": 1389.2587012479848
+        }
+      },
+      "decision_code": "WAIT_PRICE_AND_DURABILITY",
+      "next_decisive_check": "Acquisition-cohort cash returns, organic growth and customer-advance durability after full reinvestment.",
+      "key_model_assumptions": "The central path funds ₹300 crore of acquisitions in five years and ₹500 crore in ten, software and PPE, leases, working capital and dilution. Acquired cash yield and growth remain analyst assumptions.",
+      "primary_links": [
+        [
+          "FY26 annual report, issuer original",
+          "https://www.mpslimited.com/investors/MPS-Annual-Report-2025-26.x26787.pdf"
+        ],
+        [
+          "Signed consolidated Q2/H1 FY27 financial results and board outcome",
+          "https://nsearchives.nseindia.com/corporate/MPSLIMITED_03112026220909_OUTCOME03112026.pdf"
+        ],
+        [
+          "Q2 FY27 call transcript, event 4 November 2026",
+          "https://nsearchives.nseindia.com/corporate/MPSLIMITED_11112026162033_TranscriptEarningsCall.pdf"
+        ]
+      ],
+      "brief_paragraphs": [
+        "FY26 operating cash is ₹196.7953 crore in the original annual report. The earlier ₹106.7953 crore research input is superseded. Cash after acquisition spending is a separate, much smaller amount."
+      ],
+      "evidence_caveat": "Goodwill impairment, acquisition-related releases and writebacks, weaker education businesses, customer float and audit-trail limitations remain open economic questions."
+    },
+    {
+      "symbol": "MAYURUNIQ",
+      "name": "Mayur Uniquoters",
+      "price": 647.4,
+      "short_status": "Wait for price, fire and capital clarity",
+      "case_file": "mayur.md",
+      "source_and_model_file": "mayur.json",
+      "calculator": "mayur_model.py",
+      "scenarios": {
+        "adverse": {
+          "5": {
+            "irr": -0.11548579872488113
+          },
+          "10": {
+            "irr": -0.028488646052774957
+          }
+        },
+        "central": {
+          "5": {
+            "irr": 0.0350311111013607
+          },
+          "10": {
+            "irr": 0.06758683718057423
+          }
+        },
+        "favorable": {
+          "5": {
+            "irr": 0.15652264899617319
+          },
+          "10": {
+            "irr": 0.13689838330739235
+          }
+        }
+      },
+      "central_entry_prices": {
+        "5": {
+          "8": 525.7975401374292,
+          "10": 480.75171666608685,
+          "12": 440.3300414891334
+        },
+        "10": {
+          "8": 580.2320768236779,
+          "10": 488.0318886867777,
+          "12": 412.205720996852
+        }
+      },
+      "decision_code": "WAIT_PRICE_FIRE_AND_CAPITAL_ALLOCATION",
+      "next_decisive_check": "Quantified fire loss and restored production, a committed capex schedule, repeat export margins and PU cash use.",
+      "key_model_assumptions": "Central assumptions: flat first-year sales, then 8% growth through year five and 5% thereafter. EBITDA margin declines from 25% to 24%. Funds a possible ₹250 crore project, separate PU work and a ₹25 crore fire allowance. Zero insurance recovery. Fourteen times continuing funded cash at exit. These amounts are assumptions, not disclosed fire-loss estimates or an approved project budget.",
+      "primary_links": [
+        [
+          "FY26 annual report, issuer original",
+          "https://www.mayuruniquoters.com/pdf/annual-report-2025-26.pdf"
+        ],
+        [
+          "Q2FY27 earnings call, event November5",
+          "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_07112026144937_TINVSDS.pdf"
+        ],
+        [
+          "Jaitpura Line3 fire filing",
+          "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_12112026181338_IFDSD.pdf"
+        ]
+      ],
+      "brief_paragraphs": [
+        "<b>The apparent bargain:</b> about 12.5 times reported TTM profit, with ₹87.95 crore H1 cash after disclosed capex and interest. FY26 other income includes ₹31.73 crore of foreign-exchange gains. The treasury also holds equity and alternative funds, so it receives a haircut and explicit reserves.",
+        "<b>The industrial problem:</b> the PU unit operates below management’s breakeven utilization. Its ₹102.72 crore carrying value has only ₹6.50 crore headroom to the stated recoverable value. This asset test does not demonstrate profitable operations. The 12 November fire adds an unquantified cash and production question.",
+        "<b>The capital decision:</b> the central model funds the possible ₹250 crore expansion without assuming a PU turnaround or insurance proceeds. Deferring that project and reducing growth still yields only 4.6% over five years and 6.2% over ten. The failed special executive-reappointment vote is a real disagreement, while the separate ordinary director-reappointment vote passed."
+      ],
+      "evidence_caveat": "Fire losses, recovery timing, future project approval and customer-program volumes are not verified. A favourable asset valuation does not demonstrate a viable PU operating business."
+    },
+    {
+      "symbol": "ROTO",
+      "name": "Roto Pumps",
+      "price": 69.98,
+      "short_status": "Pass price, evidence gate open",
+      "case_file": "roto.md",
+      "source_and_model_file": "roto.json",
+      "calculator": "roto_model.py",
+      "scenarios": {
+        "adverse": {
+          "5": {
+            "irr": -0.28241116761979634
+          },
+          "10": {
+            "irr": -0.11816589518724246
+          }
+        },
+        "central": {
+          "5": {
+            "irr": -0.07236924777111647
+          },
+          "10": {
+            "irr": 0.015491743214191112
+          }
+        },
+        "favorable": {
+          "5": {
+            "irr": 0.08733242166356592
+          },
+          "10": {
+            "irr": 0.10861859003901919
+          }
+        }
+      },
+      "central_entry_prices": {
+        "5": {
+          "8": 32.80709680368942,
+          "10": 29.94086914985691,
+          "12": 27.369856582243493
+        },
+        "10": {
+          "8": 38.30996366537424,
+          "10": 32.037926762202815,
+          "12": 26.88896467641068
+        }
+      },
+      "decision_code": "PASS_CURRENT_PRICE_WITH_SEPARATE_EVIDENCE_GATE",
+      "next_decisive_check": "Quantified recovery and control closure in South Africa, improved overseas assurance and funded cash conversion.",
+      "key_model_assumptions": "Funds maintenance at 4.5% of sales, working capital, capacity, a ₹9.6 crore first-year lease floor and a conservative ancillary-liquidity allowance. Conditional equity funding changes dilution with entry price.",
+      "primary_links": [
+        [
+          "Roto unaudited consolidated H1 FY27 results and limited review",
+          "https://nsearchives.nseindia.com/corporate/ROTO_11112026193318_SE_Intimation_Results.pdf"
+        ],
+        [
+          "Roto FY2025–26 annual report, original NSE copy",
+          "https://nsearchives.nseindia.com/annual_reports/AR_31823_ROTO_2025_2026_A_10473840_07092026231846.pdf"
+        ],
+        [
+          "Roto update on South African subsidiary embezzlement",
+          "https://nsearchives.nseindia.com/corporate/ROTO_14082025192128_SE_Intimation_SA_14082025.pdf"
+        ]
+      ],
+      "brief_paragraphs": [
+        "Revenue and profit recovery do not yet establish owner cash after expansion and collections. The ₹6 crore admitted embezzlement remains a separate evidence question."
+      ],
+      "evidence_caveat": "The hypothetical ₹1.43 crore financing need is model-dependent, not an announced issue or a finding of an actual current funding shortfall. Price alone cannot resolve assurance questions."
+    }
+  ],
+  "discovery_screen": [
+    {
+      "symbol": "GANDHITUBE",
+      "name": "Gandhi Special Tubes",
+      "price": 889.75,
+      "ttm_pe": 13.056397738784629,
+      "selected_cash_h1_cr": 59.24049999999999,
+      "status": "Full case: watch price and cycle"
+    },
+    {
+      "symbol": "MAYURUNIQ",
+      "name": "Mayur Uniquoters",
+      "price": 647.4,
+      "ttm_pe": 12.54296582646242,
+      "selected_cash_h1_cr": 87.94789999999999,
+      "status": "Full case: wait for price and clarity"
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "name": "Time Technoplast",
+      "price": 200.17,
+      "ttm_pe": 18.98140587478147,
+      "selected_cash_h1_cr": 158.26999999999998,
+      "status": "Watch reinvestment and dilution"
+    },
+    {
+      "symbol": "NESCO",
+      "name": "NESCO",
+      "price": 1059.9,
+      "ttm_pe": 18.53496375912228,
+      "selected_cash_h1_cr": 139.28,
+      "status": "Watch project allocation"
+    },
+    {
+      "symbol": "TCI",
+      "name": "TCI",
+      "price": 750.05,
+      "ttm_pe": 12.307661855700895,
+      "selected_cash_h1_cr": -212.7,
+      "status": "Watch capex payback"
+    },
+    {
+      "symbol": "NRBBEARING",
+      "name": "NRB Bearings",
+      "price": 436.7,
+      "ttm_pe": 29.735246995994657,
+      "selected_cash_h1_cr": -19.490000000000002,
+      "status": "Pass current cash and price"
+    },
+    {
+      "symbol": "GABRIEL",
+      "name": "Gabriel India",
+      "price": 1546.8,
+      "ttm_pe": 66.00661907158413,
+      "selected_cash_h1_cr": -20.314,
+      "status": "Pass price and complexity"
+    },
+    {
+      "symbol": "VSTIND",
+      "name": "VST Industries",
+      "price": 193.7,
+      "ttm_pe": 12.63610185114064,
+      "selected_cash_h1_cr": 187.64000000000001,
+      "status": "Pass turnaround assumption"
+    }
+  ],
+  "material_source_correction": {
+    "company": "MPS",
+    "measure": "FY26 consolidated operating cash, crore INR",
+    "prior_provisional_research_value": 106.7953,
+    "verified_original_value": 196.7953,
+    "difference": 90,
+    "issuer_restatement": false,
+    "prior_case_preserved": "../priced-discovery-2026-11-22.md",
+    "superseding_evidence": "mps.md"
+  },
+  "audit_file": "audit.md",
+  "original_source_manifest": "evidence_manifest.json",
+  "boundaries": [
+    "Earlier dated cases are preserved",
+    "No change to frozen forecasts or source-acceptance protocols",
+    "No schedule changes",
+    "No trade or portfolio-weight action",
+    "Research PR remains separate from main"
+  ]
+}

@@ -299,3 +299,15 @@ Read [the 100-company baseline and nested assisted challenge](forecast-scale-202
 **Scope:** five full companies, four bounded priced peers, 15 official security-price rows, six index comparisons. The official Dhanuka close 911.95 confirms the earlier selected reference. The source archive retains actual public originals and receipts, while invalid HDFC truncated PDFs are excluded as complete originals. Detailed coverage, page checks, assumptions, reverse valuations and reopening conditions are in [the new packet](decision-deepening-2026-11-28/README.md).
 
 **Preservation:** earlier dated decisions, 28 November scheduled Dhanuka/competitive work, all frozen forecasts/cohorts and H/PF/HG/AE protocols, schedules and main remain unchanged. Research is published on the existing PR620 branch with a guarded ref update. No live trade, position sizing or main merge.
+
+
+## 29 November continuation: four funded cases and wider discovery
+
+Completed Gandhi Special Tubes and Mayur Uniquoters as fresh full cases, and deepened the existing MPS and Roto cases. Eight screened names cover ten distinct companies with the four detailed cases. Central 5y/10y returns at official 27 November closes: Gandhi 6.78%/8.36%, MPS 5.67%/7.17%, Mayur 3.50%/6.76%, Roto −7.24%/1.55%. None reaches 10% centrally at the reference price.
+
+The original MPS annual report corrects provisional FY26 CFO from ₹106.7953 crore to ₹196.7953 crore. This is a dated research-source correction, not an issuer restatement. Prior files remain preserved. Mayur's initial screen lead is now a completed WAIT case. Gandhi's financial assets and cycle, MPS's acquisition durability, and Roto's cash funding and separate assurance gate remain material.
+
+[Full packet](discovery-continuation-2026-11-29/README.md) · [Decision register](discovery-continuation-2026-11-29/decision_register.json) · [Independent review](discovery-continuation-2026-11-29/audit.md).
+
+Earlier decisions, frozen forecasts, protocols and schedules are preserved. No capital action, portfolio weights or main-branch merge.
+

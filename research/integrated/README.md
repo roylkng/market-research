@@ -1,5 +1,16 @@
 # Investment research: persistent handoff
 
+## 29 November continuation: four funded cases and wider discovery
+
+Completed Gandhi Special Tubes and Mayur Uniquoters as fresh full cases, and deepened the existing MPS and Roto cases. Eight screened names cover ten distinct companies with the four detailed cases. Central 5y/10y returns at official 27 November closes: Gandhi 6.78%/8.36%, MPS 5.67%/7.17%, Mayur 3.50%/6.76%, Roto −7.24%/1.55%. None reaches 10% centrally at the reference price.
+
+The original MPS annual report corrects provisional FY26 CFO from ₹106.7953 crore to ₹196.7953 crore. This is a dated research-source correction, not an issuer restatement. Prior files remain preserved. Mayur's initial screen lead is now a completed WAIT case. Gandhi's financial assets and cycle, MPS's acquisition durability, and Roto's cash funding and separate assurance gate remain material.
+
+[Full packet](discovery-continuation-2026-11-29/README.md) · [Decision register](discovery-continuation-2026-11-29/decision_register.json) · [Independent review](discovery-continuation-2026-11-29/audit.md).
+
+Earlier decisions, frozen forecasts, protocols and schedules are preserved. No capital action, portfolio weights or main-branch merge.
+
+
 ## 29 November 2026 | Deeper cash, capital and competitive underwriting
 
 Read [the five-company synthesis](decision-deepening-2026-11-28/README.md), [register](decision-deepening-2026-11-28/decision_register.json), [economic audit](decision-deepening-2026-11-28/audit.md) and [source manifest](decision-deepening-2026-11-28/evidence_manifest.json). Research began 28 November and completed after midnight IST. Four existing cases are materially deepened and Shilchar adds a new full case. KFin, CDSL, Voltamp and TARIL remain bounded comparisons. 15 official EQ close rows and six index comparisons do not constitute a market-wide underwriting.

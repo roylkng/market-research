@@ -1,0 +1,1093 @@
+{
+  "title": "Eight-company discovery continuation, 29 November 2026",
+  "created_at_utc": "2026-11-29T05:01:35.837360+00:00",
+  "research_cutoff_date": "2026-11-29",
+  "price_date": "2026-11-27",
+  "scope": {
+    "selected_company_count": 8,
+    "selection": "Judgmental fresh triage from eight named leads, not an exchange-wide screen or independent probability sample. These are not repeated completed cases from the active handoff. Gandhi is routed into the concurrent full case.",
+    "completed_full_underwriting_in_this_file": false,
+    "coverage": "Current results, cash/balance/ownership diagnostic and targeted material filings. Annual-report customer/management/integrity work is incomplete for most names. No all-ten-lens clearance, portfolio sizing or personal suitability claim."
+  },
+  "recommendation": {
+    "screen_priority_completed": "MAYURUNIQ",
+    "current_action": "WAIT_PRICE_FIRE_AND_CAPITAL_ALLOCATION",
+    "reason": "The initial lead has now received full underwriting. The funded base scenario gives 3.50% over five years and 6.76% over ten at the same official close. Fire, PU and capital-allocation evidence gates remain.",
+    "routed_current_full_cases": {
+      "GANDHITUBE": "gandhi.md",
+      "MAYURUNIQ": "mayur.md"
+    },
+    "next_full_case_not_selected_by_this_screen": true,
+    "rejected_shortcuts": [
+      "Treating half-year CFO as recurring owner earnings",
+      "Subtracting financial assets that must fund projected growth without charging that growth",
+      "Using weighted historical EPS shares after buybacks or share-funded acquisitions",
+      "Calling 27 November one-day volume normal liquidity"
+    ]
+  },
+  "units": "All company amounts INR crore unless stated. Prices INR/share. Shares crore. Multiple ratios dimensionless.",
+  "methods": {
+    "ttm": "FY26 + H1FY27 - H1FY26, within the reported current perimeter. No forward growth forecast.",
+    "market_cap": "27 November EQ ClsPric times current issued shares. Rounded paid-capital shares are explicitly a screen proxy, not a full dilution clearance. TCI uses exact post-buyback issued shares.",
+    "core_ebit_proxy": "TTM pre-exception PBT before equity-method JV profit + finance expense - all other income. This strips more than pure treasury income for some issuers. It is not normalized intrinsic earnings.",
+    "screen_ev_bounds": "Market cap + reported borrowing + leases + book NCI + known post-balance-sheet funding use. First bound deducts the specified mechanical financial-asset pool in full, second gives zero asset credit. These are asset-credit bounds, not estimates of distributable surplus or fair value. Other bank balances, strategic/JV holdings and held-for-sale property are not credited. Unclassified claims can make the simple EV bridge incomplete.",
+    "cash": "Reported H1 CFO + operating JV dividends where explicit - all cash PPE/intangibles - cash interest - lease principal - identified NCI dividends. Financial-investment receipts, property-sale proceeds and exceptional grants/insurance are excluded. For Time and Gabriel, unidentified NCI payout remains an explicit limitation. No annualizing H1 and no claim that this is sustainable owner free cash flow.",
+    "tax": "Reported cash taxes are retained in CFO. No blanket 25% tax normalization is applied across shipping, tobacco, overseas and other businesses.",
+    "management_statements": "Guidance and issuer assertions remain separate from independently verified outcomes. Senior departures alone are not wrongdoing evidence.",
+    "time_bounds": "Latest targeted filings found through 29 November, not a guarantee that every exchange disclosure was enumerated. No post-cutoff operating outcome is assumed.",
+    "source_quality": "Seventeen complete primary originals captured, plus signed NESCO PDF read via web and a complete retained iXBRL. Two malformed local NESCO PDF captures are excluded. Signed tables govern where XBRL tag semantics differ."
+  },
+  "price_evidence": {
+    "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/market/selected_price_rows.json",
+    "source": "Official NSE daily bhavcopy",
+    "zip_sha256": "bcccf336c474fc1ba098a210dc13eba11a2d20f2b5cbc99ec1720ca4dddf7124",
+    "price_field": "ClsPric",
+    "series": "EQ",
+    "official_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+    "receipt": {
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "final_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "observed_at_utc": "2026-11-29T04:47:24.605820+00:00",
+      "bytes": 209250,
+      "sha256": "bcccf336c474fc1ba098a210dc13eba11a2d20f2b5cbc99ec1720ca4dddf7124",
+      "content_type": "application/zip",
+      "file": "nse_20261127.zip",
+      "csv_member": "BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv",
+      "csv_sha256": "2c2af4f26d7e76098e5e9ddcb6654fafdf6eb418b64a5f3cd8c80aed21a5685e",
+      "row_count": 3756
+    }
+  },
+  "cases": [
+    {
+      "symbol": "GANDHITUBE",
+      "name": "Gandhi Special Tubes",
+      "scope": "standalone",
+      "shares": 1.1284,
+      "pat": [
+        68.3643,
+        47.8322,
+        39.2998
+      ],
+      "pbt_pre_exception_before_jv": [
+        91.9088,
+        62.6744,
+        51.2933
+      ],
+      "finance": [
+        0.0932,
+        0.0769,
+        0.0764
+      ],
+      "other_income": [
+        11.8447,
+        10.8934,
+        11.2767
+      ],
+      "debt": 0,
+      "leases": 0.062,
+      "nci_book": 0,
+      "financial_pool": {
+        "cash": 3.7361,
+        "current_portfolio_investments": 11.9314,
+        "noncurrent_portfolio_investments": 175.441
+      },
+      "post_bs_funding_use": 0,
+      "cfo": 60.5759,
+      "capex": 1.2188,
+      "interest_cash": 0.0769,
+      "lease_cash": 0.0397,
+      "nci_dividend": 0,
+      "jv_dividend": 0,
+      "disposition": "ROUTED_TO_FULL_CASE",
+      "source": "gandhi_h1",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "route": "gandhi.md",
+      "cash_scope": "standalone selected cash",
+      "limitation": "Current shares are rounded from paid capital. Exact post-buyback shares and sustainable cash are resolved in the routed full case. Inventory release adds 20.8841 to H1 CFO. September balance sheet already includes the buyback.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 889.75,
+        "one_day_volume_shares": 2322,
+        "one_day_turnover_inr": 2069299.5
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 1003.9939,
+        "ttm_owner_pat_crore": 76.89670000000001,
+        "ttm_owner_pe": 13.056397738784629,
+        "ttm_core_ebit_proxy_crore": 91.9222,
+        "mechanical_financial_asset_pool_crore": 191.1085,
+        "screen_ev_all_pool_credited_crore": 812.9474,
+        "screen_ev_zero_asset_credit_crore": 1004.0559000000001,
+        "screen_ev_core_ebit_all_pool_credited": 8.843863615100595,
+        "screen_ev_core_ebit_zero_asset_credit": 10.922888050982245,
+        "h1_selected_cash_crore": 59.24049999999999
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "Different small-cap route combining core manufacturing cash, financial assets and a completed buyback. Root performs full underwriting, not a second fresh case here.",
+      "adverse_facts": [
+        "H1 CFO includes inventory release of 20.8841 and cash tax below accounting tax expense.",
+        "Only 2,322 shares traded on 27 November. One day is not average daily liquidity."
+      ],
+      "kill_condition": "Do not pay for repeat inventory release or count September buyback cash twice. Sustained operating margins, customer concentration, portfolio realizability and position liquidity must support the full case.",
+      "evidence_visual_pages": [
+        "gandhi_h1.pdf#page=5",
+        "gandhi_h1.pdf#page=6"
+      ]
+    },
+    {
+      "symbol": "MAYURUNIQ",
+      "name": "Mayur Uniquoters",
+      "scope": "consolidated, wholly owned subsidiaries",
+      "shares": 4.34526,
+      "pat": [
+        191.74,
+        114.1117,
+        81.5729
+      ],
+      "pbt_pre_exception_before_jv": [
+        258.9823,
+        153.4322,
+        110.5849
+      ],
+      "finance": [
+        1.3943,
+        0.4973,
+        0.6599
+      ],
+      "other_income": [
+        55.0582,
+        32.071,
+        32.4018
+      ],
+      "debt": 0.9837,
+      "leases": 1.5824,
+      "nci_book": 0,
+      "financial_pool": {
+        "cash": 89.9707,
+        "current_portfolio_investments": 157.9025,
+        "noncurrent_portfolio_investments": 182.8769
+      },
+      "post_bs_funding_use": 0,
+      "cfo": 98.0071,
+      "capex": 9.8976,
+      "interest_cash": 0.1616,
+      "lease_cash": 0,
+      "nci_dividend": 0,
+      "jv_dividend": 0,
+      "disposition": "ROUTED_TO_COMPLETED_FULL_CASE",
+      "source": "mayur_h1",
+      "pages": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "cash_scope": "owner selected cash before post-period fire costs",
+      "limitation": "Other income includes more than portfolio income. Excluding all other income is a conservative screening convention. Fire loss, repair capex, restart and insurance collection are not quantified. Rounded zero lease principal means below reported precision.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 647.4,
+        "one_day_volume_shares": 42636,
+        "one_day_turnover_inr": 27654020.15
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 2813.1213239999997,
+        "ttm_owner_pat_crore": 224.2788,
+        "ttm_owner_pe": 12.54296582646242,
+        "ttm_core_ebit_proxy_crore": 248.33389999999997,
+        "mechanical_financial_asset_pool_crore": 430.7501,
+        "screen_ev_all_pool_credited_crore": 2384.9373239999995,
+        "screen_ev_zero_asset_credit_crore": 2815.6874239999997,
+        "screen_ev_core_ebit_all_pool_credited": 9.603752544457281,
+        "screen_ev_core_ebit_zero_asset_credit": 11.338312747474268,
+        "h1_selected_cash_crore": 87.94789999999999
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "Strongest additional candidate for full underwriting after the currently routed Gandhi case. Positive H1 selected cash and modest enterprise/core-earnings screen deserve work, subject to the fire gate.",
+      "adverse_facts": [
+        "12 November Jaitpura Line 3 fire has no quantified loss/insurance recovery in the captured filing. The issuer says operations are not materially affected, which is an assertion, not an independently confirmed outcome.",
+        "Q2 employee cost benefited from reversal of a Q1 labour-code provision. Consolidated improvement partly reflects US warehouse sell-through.",
+        "The 5 November call states PU utilization at about 25% versus about 40% breakeven. A turnaround is not assumed.",
+        "Two senior managers left on 6 November for stated personal/new-opportunity reasons. The call describes remuneration proposals being revisited after shareholder rejection."
+      ],
+      "kill_condition": "If restored production, repair cash, sustainable export margins and PU reinvestment cannot support owner cash without one-off reversals or portfolio gains, do not upgrade from WATCH.",
+      "additional_source_ids": [
+        "mayur_call",
+        "mayur_fire",
+        "mayur_departures"
+      ],
+      "additional_source_pages": {
+        "mayur_call": [
+          5,
+          7,
+          9,
+          10,
+          11
+        ],
+        "mayur_fire": [
+          1,
+          2
+        ],
+        "mayur_departures": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "evidence_visual_pages": [
+        "mayur_h1.pdf#page=13",
+        "mayur_h1.pdf#page=14"
+      ],
+      "initial_screen_disposition": "WATCH_FIRE_AND_OWNER_CASH",
+      "full_case": "mayur.md",
+      "full_case_disposition": "WAIT_PRICE_FIRE_AND_CAPITAL_ALLOCATION"
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "name": "Time Technoplast",
+      "scope": "consolidated",
+      "shares": 49.36,
+      "pat": [
+        468.72,
+        262.35,
+        210.54
+      ],
+      "pbt_pre_exception_before_jv": [
+        638.22,
+        355.26,
+        285.95
+      ],
+      "finance": [
+        79.78,
+        31.91,
+        43.32
+      ],
+      "other_income": [
+        9.2,
+        2.99,
+        2.02
+      ],
+      "debt": 557.73,
+      "leases": 113.77,
+      "nci_book": 81.72,
+      "financial_pool": {
+        "cash": 547.65
+      },
+      "post_bs_funding_use": 0,
+      "cfo": 371.81,
+      "capex": 174.08,
+      "interest_cash": 31.91,
+      "lease_cash": 7.55,
+      "nci_dividend": null,
+      "jv_dividend": 0,
+      "disposition": "WATCH_REINVESTMENT_AND_DILUTION",
+      "source": "time_h1",
+      "pages": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "cash_scope": "group selected cash before minority payout",
+      "limitation": "Cash includes funding whose permitted use needs closure. Book NCI is only a screening proxy. Reported CFO adds minority interest of 3.82 to group PBT and needs reconciliation, not silent correction. Call CFO of 344 differs from statutory 371.81. Not all group cash belongs to listed owners.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 200.17,
+        "one_day_volume_shares": 3157233,
+        "one_day_turnover_inr": 636182635.64
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 9880.3912,
+        "ttm_owner_pat_crore": 520.5300000000001,
+        "ttm_owner_pe": 18.98140587478147,
+        "ttm_core_ebit_proxy_crore": 765.73,
+        "mechanical_financial_asset_pool_crore": 547.65,
+        "screen_ev_all_pool_credited_crore": 10085.9612,
+        "screen_ev_zero_asset_credit_crore": 10633.6112,
+        "screen_ev_core_ebit_all_pool_credited": 13.17169393911692,
+        "screen_ev_core_ebit_zero_asset_credit": 13.886893813746358,
+        "h1_selected_cash_crore": 158.26999999999998
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "Operating growth is real in reported revenue and owner PAT, but the investable issue is cash reinvestment after dilution and funding restrictions.",
+      "adverse_facts": [
+        "H1 paid capital is 49.36 crore shares versus 45.39 crore in prior H1. Owner PAT growth overstates per-share growth.",
+        "The call discusses 220 crore unutilized monitored QIP money and 75 crore automation spending. The financial-asset lower EV bound is not a surplus-cash claim.",
+        "Management says maintenance and brownfield spending may fall to at most 250 crore after FY27. This is guidance, not a demonstrated steady-state cash need.",
+        "TPL Plastech merger is proposed subject to approvals. MD reappointment from February 2027 is subject to members."
+      ],
+      "kill_condition": "No upgrade without reconciling statutory/call CFO and group/owner cash, then showing customer-backed product growth exceeds fully funded capex and working-capital needs.",
+      "additional_source_ids": [
+        "time_call"
+      ],
+      "additional_source_pages": {
+        "time_call": [
+          3,
+          5,
+          13
+        ]
+      }
+    },
+    {
+      "symbol": "NESCO",
+      "name": "Nesco",
+      "scope": "consolidated",
+      "shares": 7.045,
+      "pat": [
+        412.74,
+        205.17,
+        215.05
+      ],
+      "pbt_pre_exception_before_jv": [
+        515.61,
+        262.85,
+        267.31
+      ],
+      "finance": [
+        25.23,
+        12.83,
+        9.2
+      ],
+      "other_income": [
+        99.53,
+        67.73,
+        52.51
+      ],
+      "debt": 0,
+      "leases": 92.64,
+      "nci_book": 0,
+      "financial_pool": {
+        "cash": 26.8,
+        "current_portfolio_investments": 446.51,
+        "noncurrent_investments": 1206.89
+      },
+      "post_bs_funding_use": 0,
+      "cfo": 210.86,
+      "capex": 70.54,
+      "interest_cash": 0.75,
+      "lease_cash": 0.29,
+      "nci_dividend": 0,
+      "jv_dividend": 0,
+      "disposition": "WATCH_PROJECT_ALLOCATION",
+      "source": "nesco_ixbrl",
+      "pages": [
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cash_scope": "owner selected cash at current construction spend",
+      "limitation": "Shares rounded from paid capital. Signed PDF read on the web but both local PDF downloads are invalid and excluded from valid-original counts. Complete NSE iXBRL retained. Its investment/property and interest-sign tags are imperfect, so signed PDF labels govern. Project commitments and other financial liabilities prevent treating all financial assets as surplus.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 1059.9,
+        "one_day_volume_shares": 41822,
+        "one_day_turnover_inr": 44242295.2
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 7466.995500000001,
+        "ttm_owner_pat_crore": 402.85999999999996,
+        "ttm_owner_pe": 18.53496375912228,
+        "ttm_core_ebit_proxy_crore": 425.26,
+        "mechanical_financial_asset_pool_crore": 1680.2,
+        "screen_ev_all_pool_credited_crore": 5879.435500000001,
+        "screen_ev_zero_asset_credit_crore": 7559.635500000001,
+        "screen_ev_core_ebit_all_pool_credited": 13.8255079245638,
+        "screen_ev_core_ebit_zero_asset_credit": 17.7765026101679,
+        "h1_selected_cash_crore": 139.28
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "Existing rental/exhibition assets and large financial assets make a plausible allocation case, but the value depends on committed construction and wayside returns.",
+      "adverse_facts": [
+        "H1 owner PAT is 205.17 versus 215.05 a year earlier. H1 selected cash falls to 139.28 from 179.67.",
+        "CWIP is 813.93. The September presentation budgets 125 for four wayside sites, not all corporate projects.",
+        "NHLML imposed a 2.0972 penalty on 22 September for project implementation delay. The company intends to represent its case."
+      ],
+      "kill_condition": "Do not upgrade by adding all investments to equity value while also funding new projects from the same money. Project occupancy, remaining capex, refundable liabilities and incremental return need a full allocation model.",
+      "additional_source_ids": [
+        "nesco_presentation",
+        "nesco_penalty"
+      ],
+      "additional_source_pages": {
+        "nesco_presentation": [
+          7,
+          13
+        ],
+        "nesco_penalty": [
+          3
+        ]
+      },
+      "signed_pdf_url": "https://nsearchives.nseindia.com/corporate/NESCOSEC_23102026190743_Outcome.pdf",
+      "source_capture_limitation": "Signed PDF read through web retrieval. Local bytes invalid. Complete issuer iXBRL captured and cross-checked for current totals. Prior/FY26 comparatives are signed-PDF web observations."
+    },
+    {
+      "symbol": "TCI",
+      "name": "Transport Corporation of India",
+      "scope": "consolidated with equity-method JVs",
+      "shares": 7.5268642,
+      "pat": [
+        456.3,
+        221.5,
+        219.1
+      ],
+      "pbt_pre_exception_before_jv": [
+        415.2,
+        206.6,
+        200.9
+      ],
+      "finance": [
+        22.8,
+        14.3,
+        11.3
+      ],
+      "other_income": [
+        48.2,
+        16.2,
+        23.8
+      ],
+      "debt": 355.7,
+      "leases": 110.1,
+      "nci_book": 40.7,
+      "financial_pool": {
+        "cash": 108.1,
+        "current_investments": 120.2
+      },
+      "post_bs_funding_use": 150,
+      "cfo": 165.9,
+      "capex": 390.2,
+      "interest_cash": 9.4,
+      "lease_cash": 11.7,
+      "nci_dividend": 0.6,
+      "jv_dividend": 33.3,
+      "disposition": "WATCH_CAPEX_PAYBACK",
+      "source": "tci_h1",
+      "pages": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "cash_scope": "selected cash including actual JV dividends, after NCI dividends",
+      "limitation": "EV adds the completed post-September 150 buyback cash use and uses exact post-buyback shares. JV investments receive no cash credit and JV profit is excluded from core EBIT, so this is not a sum-of-parts valuation. Growth capex is charged in full. Shipping taxation needs segment treatment in any full model.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 750.05,
+        "one_day_volume_shares": 261776,
+        "one_day_turnover_inr": 193681966.3
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 5645.5244932099995,
+        "ttm_owner_pat_crore": 458.69999999999993,
+        "ttm_owner_pe": 12.307661855700895,
+        "ttm_core_ebit_proxy_crore": 406.09999999999997,
+        "mechanical_financial_asset_pool_crore": 228.3,
+        "screen_ev_all_pool_credited_crore": 6073.724493209999,
+        "screen_ev_zero_asset_credit_crore": 6302.0244932099995,
+        "screen_ev_core_ebit_all_pool_credited": 14.9562287446688,
+        "screen_ev_core_ebit_zero_asset_credit": 15.518405548411721,
+        "h1_selected_cash_crore": -212.7
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "A less expensive earnings screen than many logistics peers, but capex payback, shipping economics and JV cash conversion determine value.",
+      "adverse_facts": [
+        "H1 selected cash is negative 212.7 despite owner PAT of 221.5. All 390.2 cash capex is charged.",
+        "Completed buyback extinguished 1,562,500 shares on 30 October. Exact remaining shares 75,268,642, total consideration 150 crore at 960 per share.",
+        "TCI invests heavily in assets. Negative current cash does not by itself prove bad economics, but future returns cannot be assumed."
+      ],
+      "kill_condition": "No upgrade unless funded capex and shipping/JV returns clear the applicable return preference. The completed 960 buyback is neither a future tender opportunity nor fair-value evidence.",
+      "additional_source_ids": [
+        "tci_buyback"
+      ],
+      "additional_source_pages": {
+        "tci_buyback": [
+          1,
+          2
+        ]
+      },
+      "ttm_selected_cash_crore": -190.1
+    },
+    {
+      "symbol": "NRBBEARING",
+      "name": "NRB Bearings",
+      "scope": "consolidated",
+      "shares": 9.69,
+      "pat": [
+        142.75,
+        72.28,
+        72.72
+      ],
+      "pbt_pre_exception_before_jv": [
+        201.23,
+        97.45,
+        97.38
+      ],
+      "finance": [
+        8.61,
+        4.79,
+        5.07
+      ],
+      "other_income": [
+        34.37,
+        9.6,
+        23.72
+      ],
+      "debt": 192.09,
+      "leases": 14.36,
+      "nci_book": 20.69,
+      "financial_pool": {
+        "cash": 29.68,
+        "current_investments": 44.68
+      },
+      "post_bs_funding_use": 0,
+      "cfo": 80.29,
+      "capex": 92.93,
+      "interest_cash": 4.42,
+      "lease_cash": 0.99,
+      "nci_dividend": 1.44,
+      "jv_dividend": 0,
+      "disposition": "PASS_CURRENT_CASH_AND_PRICE",
+      "source": "nrb_h1",
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "cash_scope": "selected cash after NCI dividends, before any separately identifiable acquisition cash",
+      "limitation": "FY26 and H1 exception items are excluded from core EBIT, without assuming recurring clean margins. Mahant acquisition cash classification is not separately reconciled, so 37.5 is not deducted a second time. Foreign receivable regularization and customer exposure remain open.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 436.7,
+        "one_day_volume_shares": 288548,
+        "one_day_turnover_inr": 125908264.65
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 4231.623,
+        "ttm_owner_pat_crore": 142.31,
+        "ttm_owner_pe": 29.735246995994657,
+        "ttm_core_ebit_proxy_crore": 189.38,
+        "mechanical_financial_asset_pool_crore": 74.36,
+        "screen_ev_all_pool_credited_crore": 4384.402999999999,
+        "screen_ev_zero_asset_credit_crore": 4458.762999999999,
+        "screen_ev_core_ebit_all_pool_credited": 23.151351779490966,
+        "screen_ev_core_ebit_zero_asset_credit": 23.544001478508815,
+        "h1_selected_cash_crore": -19.490000000000002
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "Weaker growth counterexample. Revenue growth does not translate into current owner earnings or owner cash at the price.",
+      "adverse_facts": [
+        "H1 owner PAT 72.28 is slightly below 72.72 despite higher revenue.",
+        "Cash capex rises to 92.93 from 42.86. The Mahant acquisition adds execution and cash-classification work.",
+        "23.04 of overseas receivables are beyond FEMA timelines. Provisioning/regularization are described and penalty cannot be ascertained. This is an unresolved exposure, not a finding of fraud."
+      ],
+      "kill_condition": "Do not revisit merely because revenue grows. Require a funded capital cycle, collection resolution and per-share cash improvement at a more attractive valuation."
+    },
+    {
+      "symbol": "GABRIEL",
+      "name": "Gabriel India",
+      "scope": "consolidated, restated pooling perimeter and equity-method investees",
+      "shares": 19.163,
+      "pat": [
+        430.573,
+        230.464,
+        211.971
+      ],
+      "pbt_pre_exception_before_jv": [
+        380.798,
+        190.386,
+        182.589
+      ],
+      "finance": [
+        26.351,
+        20.704,
+        11.259
+      ],
+      "other_income": [
+        28.623,
+        11.236,
+        11.373
+      ],
+      "debt": 1269.279,
+      "leases": 91.08,
+      "nci_book": 43.962,
+      "financial_pool": {
+        "gross_bank_cash": 141.952,
+        "current_investments": 128.299
+      },
+      "post_bs_funding_use": 0,
+      "cfo": 111.839,
+      "capex": 108.312,
+      "interest_cash": 14.319,
+      "lease_cash": 9.522,
+      "nci_dividend": null,
+      "jv_dividend": 0,
+      "disposition": "PASS_PRICE_AND_COMPLEXITY",
+      "source": "gabriel_h1",
+      "pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "cash_scope": "group selected cash before acquisition and any unisolated NCI distributions",
+      "limitation": "Current paid capital, not weighted EPS denominator, drives market capitalization. Core EBIT excludes JV earnings while their investment value remains in EV. Other noncurrent financial liability of 231.202 requires classification and is outside this simple EV bridge. Acquisition outflow of 1060.224 is additional. H1 prior automotive-undertaking figures are restated but were not limited reviewed for that component.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 1546.8,
+        "one_day_volume_shares": 215692,
+        "one_day_turnover_inr": 330698310.5
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 29641.3284,
+        "ttm_owner_pat_crore": 449.06600000000003,
+        "ttm_owner_pe": 66.00661907158413,
+        "ttm_core_ebit_proxy_crore": 395.905,
+        "mechanical_financial_asset_pool_crore": 270.251,
+        "screen_ev_all_pool_credited_crore": 30775.3984,
+        "screen_ev_zero_asset_credit_crore": 31045.6494,
+        "screen_ev_core_ebit_all_pool_credited": 77.73430090552027,
+        "screen_ev_core_ebit_zero_asset_credit": 78.41691668455816,
+        "h1_selected_cash_crore": -20.314
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "Exclusion at this screen price. Paying about 66 times owner PAT while debt, acquisition accounting and capital structure change is not a demonstrated pricing mismatch.",
+      "adverse_facts": [
+        "Additional acquisition cash outflow 1060.224, beyond negative selected operating cash.",
+        "A 1000 crore 8.15% NCD has a September 2029 bullet maturity.",
+        "Promoter-related HL Mando stake transaction combines issued shares and cash. Current issued shares differ materially from weighted EPS shares.",
+        "Interim KMP/compliance officer appointed 20 November. No governance clearance follows from this appointment alone."
+      ],
+      "kill_condition": "Reopen only after acquisition integration, fully diluted ownership and debt/deferred claims are reconciled against recurring cash, or a sufficiently lower price changes the economics.",
+      "additional_source_ids": [
+        "gabriel_compliance"
+      ],
+      "additional_source_pages": {
+        "gabriel_compliance": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "symbol": "VSTIND",
+      "name": "VST Industries",
+      "scope": "standalone, no subsidiaries/associates/JVs disclosed in results",
+      "shares": 16.986,
+      "pat": [
+        292.26,
+        83.46,
+        115.34
+      ],
+      "pbt_pre_exception_before_jv": [
+        390.04,
+        111.58,
+        154.4
+      ],
+      "finance": [
+        0,
+        0,
+        0
+      ],
+      "other_income": [
+        41.31,
+        40.66,
+        22.76
+      ],
+      "debt": 0,
+      "leases": 0,
+      "nci_book": 0,
+      "financial_pool": {
+        "cash": 7.69,
+        "current_investments": 593.87
+      },
+      "post_bs_funding_use": 0,
+      "cfo": 198.8,
+      "capex": 11.16,
+      "interest_cash": 0,
+      "lease_cash": 0,
+      "nci_dividend": 0,
+      "jv_dividend": 0,
+      "disposition": "PASS_TURNAROUND_ASSUMPTION",
+      "source": "vst_h1",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "cash_scope": "standalone selected cash with material liability-financed working capital",
+      "limitation": "Share count uses current post-corporate-action capital. Gross sales are not comparable across the February 2026 excise/cess change. The 192.55 increase in other liabilities/provisions supports CFO. Held-for-sale property is not cash. Zero debt/lease here reflects the supplied balance sheet, not a complete contingent-obligation clearance.",
+      "price": {
+        "date": "2026-11-27",
+        "series": "EQ",
+        "field": "ClsPric",
+        "inr": 193.7,
+        "one_day_volume_shares": 64865,
+        "one_day_turnover_inr": 12538090.65
+      },
+      "inputs_unit": "INR crore, except current issued shares in crore",
+      "period_array_order": [
+        "FY2026",
+        "H1FY2027",
+        "H1FY2026"
+      ],
+      "diagnostics": {
+        "market_cap_crore": 3290.1882,
+        "ttm_owner_pat_crore": 260.38,
+        "ttm_owner_pe": 12.63610185114064,
+        "ttm_core_ebit_proxy_crore": 288.01000000000005,
+        "mechanical_financial_asset_pool_crore": 601.5600000000001,
+        "screen_ev_all_pool_credited_crore": 2688.6282,
+        "screen_ev_zero_asset_credit_crore": 3290.1882,
+        "screen_ev_core_ebit_all_pool_credited": 9.335190444776222,
+        "screen_ev_core_ebit_zero_asset_credit": 11.423867921252732,
+        "h1_selected_cash_crore": 187.64000000000001
+      },
+      "financial_source_pages_are_one_based": true,
+      "routing_reason": "Explicit weak counterexample to cheap P/E plus cash yield. Current cash benefit is heavily funded by liabilities while underlying earnings fall.",
+      "adverse_facts": [
+        "H1 PBT excluding all other income is 70.92 versus 131.64. Gross revenue comparisons are distorted by excise/cess changes.",
+        "Other liabilities/provisions contribute 192.55 to CFO. Flatting only that line would turn selected cash from 187.64 to negative 4.91. This is a diagnostic, not a forecast.",
+        "Dividend cash 203.45 exceeds H1 selected cash. Held-for-sale property of 348.73 is not realized liquidity.",
+        "VP Sales and Marketing resigned 12 November with departure effective 14 February 2027. No wrongdoing is inferred."
+      ],
+      "kill_condition": "Reopen only on evidence of recurring post-tax-regime earnings and cash recovery, not a presumed reversal or property realization.",
+      "additional_source_ids": [
+        "vst_departure"
+      ],
+      "additional_source_pages": {
+        "vst_departure": [
+          1,
+          2
+        ]
+      },
+      "evidence_visual_pages": [
+        "vst_h1.pdf#page=4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gandhi_h1",
+      "url": "https://nsearchives.nseindia.com/corporate/GANDHITUBE_03112026172354_Outcome_of_BM_signed.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/GANDHITUBE_03112026172354_Outcome_of_BM_signed.pdf",
+      "captured_at_utc": "2026-11-29T04:48:10.320492+00:00",
+      "bytes": 2685421,
+      "sha256": "3e7a02912a3deb4a9edac85419fcabf7a04933d0ea480bf810eee50465b4daf0",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/gandhi_h1.pdf",
+      "pdf_magic": true,
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "initial_receipts.json"
+    },
+    {
+      "id": "mayur_h1",
+      "url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_04112026193636_OBMSD04112026.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_04112026193636_OBMSD04112026.pdf",
+      "captured_at_utc": "2026-11-29T04:48:08.215742+00:00",
+      "bytes": 5079867,
+      "sha256": "642c3414461a1a2799e60ab9683e9bac1ae894adf7b4f786c91b563aabff9905",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/mayur_h1.pdf",
+      "pdf_magic": true,
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "initial_receipts.json"
+    },
+    {
+      "id": "vst_h1",
+      "url": "https://www.vsthyd.com/mainsite/documents/unaudited_financial_results_for_the_quarter_ended_30th_sep_2026.pdf",
+      "final_url": "https://www.vsthyd.com/mainsite/documents/unaudited_financial_results_for_the_quarter_ended_30th_sep_2026.pdf",
+      "captured_at_utc": "2026-11-29T04:48:11.372150+00:00",
+      "bytes": 3449337,
+      "sha256": "6189ded67397c6a14d4dff2a8f443242b2afaaf14b49af9bdf1bfa3730bfb3df",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/vst_h1.pdf",
+      "pdf_magic": true,
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "initial_receipts.json"
+    },
+    {
+      "id": "time_h1",
+      "url": "https://nsearchives.nseindia.com/corporate/TIMETECHNO_05112026202626_Outcome05112026.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/TIMETECHNO_05112026202626_Outcome05112026.pdf",
+      "captured_at_utc": "2026-11-29T04:48:11.367807+00:00",
+      "bytes": 12673720,
+      "sha256": "e3001ba4e6ccd453176cc77ae11c871a3543c01a0a921affd4fe54d0b9b5c5aa",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/time_h1.pdf",
+      "pdf_magic": true,
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "initial_receipts.json"
+    },
+    {
+      "id": "tci_h1",
+      "url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+      "final_url": "https://tcil.com/wp-content/uploads/2026/10/Statement-of-Unaudited-Financial-Results-for-the-quarter-and-half-year-ended-September-30-2026-2.pdf",
+      "captured_at_utc": "2026-11-29T04:48:11.570445+00:00",
+      "bytes": 4415729,
+      "sha256": "867e20c4ccab9a2aafa6d3be26485db68502934fb4fc4c3e6d787889e5f7bbb7",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/tci_h1.pdf",
+      "pdf_magic": true,
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "initial_receipts.json"
+    },
+    {
+      "id": "gabriel_h1",
+      "url": "https://nsearchives.nseindia.com/corporate/GABRIEL_04112026115003_BM_outcome_signed.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/GABRIEL_04112026115003_BM_outcome_signed.pdf",
+      "captured_at_utc": "2026-11-29T04:48:08.167288+00:00",
+      "bytes": 6174589,
+      "sha256": "4c72cb927515e4ebc86d972c13ba3100ac0685cd07a875913bf6423e18dad4d7",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/gabriel_h1.pdf",
+      "pdf_magic": true,
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "initial_receipts.json"
+    },
+    {
+      "id": "nrb_h1",
+      "url": "https://nsearchives.nseindia.com/corporate/NRBBEARING1_04112026203418_Signed_NRB_Outcome_November_04_2026_for_upload.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/NRBBEARING1_04112026203418_Signed_NRB_Outcome_November_04_2026_for_upload.pdf",
+      "captured_at_utc": "2026-11-29T04:48:08.427488+00:00",
+      "bytes": 1342591,
+      "sha256": "322844739fb6c2e3a36dc1b4c143ef9be082fcf13020faa3e0593081e43ae3d7",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/nrb_h1.pdf",
+      "pdf_magic": true,
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "initial_receipts.json"
+    },
+    {
+      "id": "mayur_call",
+      "url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_07112026144937_TINVSDS.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_07112026144937_TINVSDS.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/mayur_call.pdf",
+      "captured_at_utc": "2026-11-29T04:50:07.563945+00:00",
+      "bytes": 663842,
+      "sha256": "af71b67a4483e7081579797be50195243123bf8b6d0bc289f90266dc977d7d09",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "material_receipts.json"
+    },
+    {
+      "id": "mayur_fire",
+      "url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_12112026181338_IFDSD.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_12112026181338_IFDSD.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/mayur_fire.pdf",
+      "captured_at_utc": "2026-11-29T04:50:07.452761+00:00",
+      "bytes": 427854,
+      "sha256": "bdc15be78ab383fe4efb7082bb6669d1fcc9ae48d96d3142016cc169e589f73a",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "material_receipts.json"
+    },
+    {
+      "id": "mayur_departures",
+      "url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_06112026204539_DSRSMP06112026SD.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_06112026204539_DSRSMP06112026SD.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/mayur_departures.pdf",
+      "captured_at_utc": "2026-11-29T04:50:07.472269+00:00",
+      "bytes": 743846,
+      "sha256": "e410d81326be764ab073cfbfce459779a1741bae5084d3e3961f292564dda5bc",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "material_receipts.json"
+    },
+    {
+      "id": "vst_departure",
+      "url": "https://nsearchives.nseindia.com/corporate/VSTIND_12112026160559_ChangeinManagement.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/VSTIND_12112026160559_ChangeinManagement.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/vst_departure.pdf",
+      "captured_at_utc": "2026-11-29T04:50:07.623982+00:00",
+      "bytes": 765790,
+      "sha256": "8aa851995287e25e358ebdbd11d726e6d8a353baa64e2b4fd75e3e19dde2b5ba",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "material_receipts.json"
+    },
+    {
+      "id": "nesco_presentation",
+      "url": "https://nsearchives.nseindia.com/corporate/NESCOSEC_02092026210257_Final.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/NESCOSEC_02092026210257_Final.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/nesco_presentation.pdf",
+      "captured_at_utc": "2026-11-29T04:50:07.754920+00:00",
+      "bytes": 4845374,
+      "sha256": "0e4e64c3dcd5d784ffacfcf4aae5f8050d1048e00f01a1896f7dddd0f0e91725",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "material_receipts.json"
+    },
+    {
+      "id": "tci_buyback",
+      "url": "https://nsearchives.nseindia.com/corporate/ak_bansal_tcil_com_02112026182258_TCIL.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/ak_bansal_tcil_com_02112026182258_TCIL.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/tci_buyback.pdf",
+      "captured_at_utc": "2026-11-29T04:51:31.284670+00:00",
+      "bytes": 860922,
+      "sha256": "ee0163325afdecb95249a2dc7ad30c8c014d5e432127d806595c93b744413118",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "additional_receipts.json"
+    },
+    {
+      "id": "time_call",
+      "url": "https://www.timetechnoplast.com/wp-content/uploads/2026/11/q2-transcript-2026.pdf",
+      "final_url": "https://www.timetechnoplast.com/wp-content/uploads/2026/11/q2-transcript-2026.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/time_call.pdf",
+      "captured_at_utc": "2026-11-29T04:51:30.403518+00:00",
+      "bytes": 392436,
+      "sha256": "98c53612a1542090282d917e030948c5d56be941524d4abd96cf098f6e783cf4",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "additional_receipts.json"
+    },
+    {
+      "id": "nesco_ixbrl",
+      "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_203687_23102026193132_iXBRL_WEB.html",
+      "final_url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_203687_23102026193132_iXBRL_WEB.html",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/nesco_ixbrl.html",
+      "captured_at_utc": "2026-11-29T04:51:31.326793+00:00",
+      "bytes": 83285,
+      "sha256": "0ff016fd63513d432c35455312a163fd955fa59c8a515516987a915b8baa5c0b",
+      "pdftotext_exit": null,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "additional_receipts.json"
+    },
+    {
+      "id": "nesco_penalty",
+      "url": "https://nsearchives.nseindia.com/corporate/NESCOSEC_22092026201910_DisclosurunderRegulation30paraA_Part_A.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/NESCOSEC_22092026201910_DisclosurunderRegulation30paraA_Part_A.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/nesco_penalty.pdf",
+      "captured_at_utc": "2026-11-29T04:53:38.427627+00:00",
+      "bytes": 317465,
+      "sha256": "8378149c23f1b1f5b81a021d3595d683e386737a678993bf6beab8e214549d7b",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "last_receipts.json"
+    },
+    {
+      "id": "gabriel_compliance",
+      "url": "https://nsearchives.nseindia.com/corporate/GABRIEL_20112026105859_SE_Intimation_signed_CO.pdf",
+      "final_url": "https://nsearchives.nseindia.com/corporate/GABRIEL_20112026105859_SE_Intimation_signed_CO.pdf",
+      "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/gabriel_compliance.pdf",
+      "captured_at_utc": "2026-11-29T04:53:38.508939+00:00",
+      "bytes": 540519,
+      "sha256": "d6c130300bbd78aa86c58a5bed37d06ca51db0bf6903dbcdee000c5cedfae384",
+      "pdftotext_exit": 0,
+      "capture_status": "COMPLETE_PRIMARY_ORIGINAL_CAPTURED",
+      "receipt_file": "last_receipts.json"
+    }
+  ],
+  "invalid_capture_receipts": [
+    {
+      "receipt_file": "nesco_receipt.json",
+      "capture_status": "INVALID_PDF_BYTES_EXCLUDED",
+      "details": {
+        "id": "nesco_h1",
+        "url": "https://nsearchives.nseindia.com/corporate/NESCOSEC_23102026190743_Outcome.pdf",
+        "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/nesco_h1.pdf",
+        "bytes": 6422528,
+        "sha256": "ca60ced45012299be0fb8e6022d9671c80b756ae84c9a744cdcdf9fa5182ca9c",
+        "captured_at_utc": "2026-11-29T04:48:55.229010+00:00",
+        "pdftotext_exit": 99
+      }
+    },
+    {
+      "receipt_file": "nesco_retry_receipt.json",
+      "capture_status": "INVALID_PDF_BYTES_EXCLUDED",
+      "details": {
+        "id": "nesco_h1_retry",
+        "url": "https://nsearchives.nseindia.in/corporate/NESCOSEC_23102026190743_Outcome.pdf",
+        "path": "/workspace/scratch/cf8910f564c4/research_evidence_20261129/discovery/nesco_h1_retry.pdf",
+        "bytes": 6422528,
+        "sha256": "ca60ced45012299be0fb8e6022d9671c80b756ae84c9a744cdcdf9fa5182ca9c",
+        "captured_at_utc": "2026-11-29T04:50:33.020664+00:00",
+        "pdftotext_exit": 99
+      }
+    }
+  ],
+  "verification": {
+    "financial_arithmetic": "Computed mechanically from retained inputs and primary current-period comparatives. Key Mayur, VST and Gandhi tables visually inspected. No backtest or predictive test performed.",
+    "material_ocr_repairs": [
+      "Gandhi FY26 PAT 68.3643, NC investments 175.4410 and pre-exception PBT91.9088 confirmed by page image.",
+      "Gandhi CFO60.5759, cash capex1.2188, lease0.0397 and interest0.0769 confirmed by page image."
+    ],
+    "independent_full_case_review": "This triage is not an independent audit of every underlying company. Gandhi full model receives a separate review."
+  },
+  "initial_screen_recommendation": {
+    "next_full_underwriting_after_current_gandhi": "MAYURUNIQ",
+    "current_action": "WATCH_FIRE_AND_OWNER_CASH",
+    "reason": "Positive owner selected cash and modest screening valuation, offset by a real post-results fire and earnings-quality/capital-allocation gates. No BUY implied.",
+    "routed_current_full_case": "gandhi.md",
+    "rejected_shortcuts": [
+      "Treating half-year CFO as recurring owner earnings",
+      "Subtracting financial assets that must fund projected growth without charging that growth",
+      "Using weighted historical EPS shares after buybacks or share-funded acquisitions",
+      "Calling 27 November one-day volume normal liquidity"
+    ]
+  }
+}

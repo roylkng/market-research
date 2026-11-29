@@ -1,5 +1,16 @@
 # Start here for current investment research
 
+## 29 November continuation: four funded cases and wider discovery
+
+Completed Gandhi Special Tubes and Mayur Uniquoters as fresh full cases, and deepened the existing MPS and Roto cases. Eight screened names cover ten distinct companies with the four detailed cases. Central 5y/10y returns at official 27 November closes: Gandhi 6.78%/8.36%, MPS 5.67%/7.17%, Mayur 3.50%/6.76%, Roto −7.24%/1.55%. None reaches 10% centrally at the reference price.
+
+The original MPS annual report corrects provisional FY26 CFO from ₹106.7953 crore to ₹196.7953 crore. This is a dated research-source correction, not an issuer restatement. Prior files remain preserved. Mayur's initial screen lead is now a completed WAIT case. Gandhi's financial assets and cycle, MPS's acquisition durability, and Roto's cash funding and separate assurance gate remain material.
+
+[Full packet](research/integrated/discovery-continuation-2026-11-29/README.md) · [Decision register](research/integrated/discovery-continuation-2026-11-29/decision_register.json) · [Independent review](research/integrated/discovery-continuation-2026-11-29/audit.md).
+
+Earlier decisions, frozen forecasts, protocols and schedules are preserved. No capital action, portfolio weights or main-branch merge.
+
+
 **29 November decision deepening, begun 28 November:** [Five complete cash/capital cases and four bounded peer comparisons](research/integrated/decision-deepening-2026-11-28/README.md), [decision register](research/integrated/decision-deepening-2026-11-28/decision_register.json) and [economic audit](research/integrated/decision-deepening-2026-11-28/audit.md). Official 27 November closes. ICICI qualifies conditionally for ten years and an 8% preference, central 9.26%, while five-year central 5.40% does not qualify. The dated ten-year government indicative yield is 7.2805%, so passing 8% alone does not establish adequate equity compensation. Read the [opportunity-cost qualification](research/integrated/decision-deepening-2026-11-28/opportunity_cost.md). HDFC 8.91% ten-year economics remain behind a governance/transition evidence gate. CMS 210.07 waits because 200 cr initial capex leaves only 2.43 cr headroom at 10%. CAMS 740 and Shilchar 3126.40 are funded current-price passes, ten-year central 6.80% and 6.70%. Three preference sensitivities, funded growth, dilution and terminal risks are explicit. Source originals are retained separately. Earlier dated decisions,28 November Dhanuka/competitor work and all frozen forecasts remain preserved. No portfolio allocation or main merge.
 
 
