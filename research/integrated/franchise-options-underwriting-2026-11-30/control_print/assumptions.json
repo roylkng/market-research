@@ -1,0 +1,169 @@
+{
+  "model_version": "1.3-finite-funding-extension",
+  "as_of": "2026-11-30",
+  "price": 623.8,
+  "units": "INR crore except rupees per share and exact shares",
+  "probabilities": null,
+  "baseline": {
+    "calculator_sha256": "92b7ad23d63c77ad7936ef46652b262e7566df949a3c7250d14a9fc62e690d2e",
+    "assumptions_sha256": "0e3629cbf654b65e50b71728faf89d6dd6919189e2c9c88f1098bbe662dc96d5",
+    "results_sha256": "fb854398205200c4bada10133390fd8853c14e7f0bc2b332c7a666fce17f2644",
+    "annual_paths_sha256": "e9aa154fa1884502ed3423f60ec7aba98eb00c586b529b68b64b58791d5ce701",
+    "expected_python_runtime": "3.12.14"
+  },
+  "funding": {
+    "annual_interest_rate": 0.12,
+    "new_draw_interest_fraction": 0.5,
+    "facility_reference_ceiling": 57.0,
+    "restricted_facility_ceiling": 35.0,
+    "restricted_ceiling_reason": "Illustrative 57 less full 22 interchangeable nonfund use, not observed actual utilisation or sanctioned drawable headroom.",
+    "cash_credit_current_asset_advance_fraction": 0.5,
+    "core_ebit_interest_coverage_floor": 4.0,
+    "gross_equity_cap": 25.0,
+    "equity_fees_fraction": 0.03,
+    "equity_price_fraction_of_lower_market_or_core_value": 0.5,
+    "equity_price_core_ebit_multiple": 7.0,
+    "loss_cash_reserve_years_for_equity_price": 3,
+    "facility_maturity_year": null,
+    "failure_equity_recovery": 0.0,
+    "facility_access_warning": "Limits are scenario ceilings, not committed lending. All annual renewals, security/borrowing-base permission and covenants remain unverified. Zero-credit variant tests complete lack of access. 50% current-assets advance and 4x interest coverage are analyst constraints, not lender terms."
+  },
+  "staged_spend": {
+    "incremental_revenue": [
+      40,
+      35,
+      30,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "incremental_ebit": [
+      -40,
+      -15,
+      -5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "incremental_capex": [
+      12,
+      6,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "minimum_option_maintenance_capex": 2.0,
+    "restructuring_cash": [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dividend_blackout_years": 2,
+    "March26_contracts_remaining_screen": 4.6584,
+    "known_contract_screen_in_year1_capex": 4.6584,
+    "asset_disposal_proceeds": 0.0,
+    "future_loss_reserve_years_at_exit": 0,
+    "description": "Hypothetical stage gate after year1: honour planned/contracted machine spend, protect core maintenance and service, pay 10cr employee/contract/reconfiguration cash in year2, reduce loss to15cr then5cr and reach EBIT break-even in year4. No disposal proceeds, loan recovery, tax losses or released creditors fund it. No board cap or legal exit right is established."
+  },
+  "required_return_views": [
+    0.08,
+    0.1,
+    0.12
+  ],
+  "scenarios": [
+    {
+      "name": "working_no_external_finance",
+      "operating_path": "working",
+      "debt_ceiling": 0.0,
+      "equity_cap": 0.0
+    },
+    {
+      "name": "bounded_failure_no_external_finance",
+      "operating_path": "failure",
+      "debt_ceiling": 0.0,
+      "equity_cap": 0.0
+    },
+    {
+      "name": "success_restricted_no_equity",
+      "operating_path": "success",
+      "debt_ceiling": 35.0,
+      "equity_cap": 0.0
+    },
+    {
+      "name": "continued_support_no_external_finance",
+      "operating_path": "capital_discipline_failure",
+      "debt_ceiling": 0.0,
+      "equity_cap": 0.0
+    },
+    {
+      "name": "continued_support_facility57_no_equity",
+      "operating_path": "capital_discipline_failure",
+      "debt_ceiling": 57.0,
+      "equity_cap": 0.0
+    },
+    {
+      "name": "continued_support_restricted35_no_equity",
+      "operating_path": "capital_discipline_failure",
+      "debt_ceiling": 35.0,
+      "equity_cap": 0.0
+    },
+    {
+      "name": "continued_support_restricted35_equity25",
+      "operating_path": "capital_discipline_failure",
+      "debt_ceiling": 35.0,
+      "equity_cap": 25.0
+    },
+    {
+      "name": "staged_working_core_no_external_finance",
+      "operating_path": "working",
+      "debt_ceiling": 0.0,
+      "equity_cap": 0.0,
+      "staged": true
+    },
+    {
+      "name": "staged_working_core_restricted35",
+      "operating_path": "working",
+      "debt_ceiling": 35.0,
+      "equity_cap": 0.0,
+      "staged": true
+    },
+    {
+      "name": "staged_adverse_core_restricted35",
+      "operating_path": "capital_discipline_failure",
+      "debt_ceiling": 35.0,
+      "equity_cap": 0.0,
+      "staged": true
+    }
+  ],
+  "assumption_notes": [
+    "Original v1.2 economics and annual cash flows are preserved as a frozen import. First reproduce old full JSON/CSV exactly in a temporary directory. Output no duplicate old results.json in this extension.",
+    "The extension changes financing and explicit staged operating overrides only. Same opening treasury haircut, tax/award/rent/maintenance/NWC/ownership conventions. Core replacement capex never cut below3.5% of revenue. Domestic newer initiatives remain in standalone core sleeve.",
+    "Cash credit is secured working capital finance, not an established acquisition or loss-financing facility. Rated existing57 is only an optimistic access ceiling. Rated proposed20 is excluded. Interchangeable22 is not additive. Rate12%, 50% current-assets borrowing base, 4x core economic EBIT to interest and half-year interest on new draws are assumptions, not lender quotes.",
+    "Cash reserve breach is reported separately from actual modeled cash exhaustion. Available cash may fall below3% reserve before failure. Once full annual planned uses cannot be financed, model stops the operating path. The failure row shows unperformed/unpaid planned uses to reconcile zero actual closing cash. This gap is not financing or assumed creditor forbearance. Timing within the year is unknown.",
+    "No going-concern terminal value, option value or continuing dividends is assigned after financing failure. Zero recovery is an explicit severe modeling convention, not legal prediction. Any recapitalisation or court recovery would require a separate funded case.",
+    "Equity cap25cr gross is an illustrative finite access allowance, not a planned or assured issue. Issue price is half the lower of initial market price and contemporaneous core-only pre-money value per share after debt and three years of negative option cash. Zero pre-money value means no issue. Fees3%.",
+    "Staged alternatives are costed hypothetical decisions, not management guidance. A minimum2cr annual option-maintenance spend is an analyst reserve. Year1 capex12 includes the4.6584 March contractual floor as a conservative screen, not an assertion those commitments remained unpaid at September. Actual October ordered-machine budget is undisclosed. Extra spending beyond modeled cap must be added before relying on this path.",
+    "10cr restructuring cash is unsupported by a detailed local exit quote. Sensitivities20/40cr test cost uncertainty. No business disposal or patent proceeds assumed. Existing intercompany advances and loans are not available cash or additional new external losses. A parent guarantee is not added twice to consolidated debt.",
+    "3% reserve, 8/10/12% return views, leverage constraints and zero recovery are analytical conventions, not company policy, probabilities, recommendations or a universal hurdle."
+  ]
+}

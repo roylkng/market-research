@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "reviewer": "control_funding",
+  "reviewed_at_utc": "2026-11-30T18:29:50.493336+00:00",
+  "scope": "Read-only publication scope and accounting review. No research expansion or staged mutations. Remote commit and CI remain separate publication gates.",
+  "base_commit": "83e1474e509c05ba2b90f826a5794e1786e33eee",
+  "python": "3.11.18",
+  "baseline": {
+    "verified_restored_git_blobs": 37,
+    "old_trial_records_preserved": 90,
+    "old_source_feasibility_paths_preserved": 77,
+    "all_non_trial_manifest_fields_unchanged": true,
+    "old_fdr_inputs_and_conclusions_unchanged": true,
+    "old_summary_reproduction": "EXACT_JSON_EQUALITY",
+    "new_summary_reproduction": "EXACT_JSON_EQUALITY",
+    "old_total_objects": 167,
+    "new_total_objects": 182
+  },
+  "publication_scope": {
+    "existing_paths_changed": [
+      ".github/workflows/ci.yml",
+      "INVESTMENT_RESEARCH.md",
+      "research/integrated/README.md",
+      "research/integrated/decision-journal.md",
+      "research/rta001-summary-v1.json",
+      "research/rta001-trials-v1.json"
+    ],
+    "other_staged_files_confined_to": "research/integrated/franchise-options-underwriting-2026-11-30/",
+    "historical_handoffs_retained_without_line_removal": true,
+    "current_control_print_wait_supersedes_historical_label": true,
+    "ci_change": "Only adds invocation of the new packet verify_packet.py to the existing research step",
+    "frozen_policy_or_old_result_paths_changed": false,
+    "staged_compiled_python_files": 0,
+    "packet_verifier_disables_bytecode_writes": true
+  },
+  "accounting": {
+    "new_result_artifacts": 15,
+    "current_outputs": 4,
+    "superseded_drafts": 11,
+    "full_old_tree_plus_stage_result_inventory": 163,
+    "result_inventory_matches_manifest_exactly": true,
+    "result_anchors_and_git_blob_hashes": "PASS",
+    "independent_market_trial_increment": 0,
+    "independent_validation_evidence_increment": 0,
+    "registered_results": [
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/control_print/results.json",
+        "git_blob_sha": "0754d6f6ea119ddee20bbf4aa68d8675940921b3",
+        "state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/results.json",
+        "git_blob_sha": "ba74ead87d4b9f27de86bcef1b78c37b5c21bc0a",
+        "state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_0_project_reserve_release/results.json",
+        "git_blob_sha": "47b3ef2c06b7f59678e6bc600e6384e9138d2559",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_1_terminal_compensation/results.json",
+        "git_blob_sha": "61c15903416b60706283778de793cbbf870f6d45",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_2_pre_september_option_bridge/results.json",
+        "git_blob_sha": "71ccdfaced9c4e13fad4823145d99a5a563c35a1",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_3_terminal_cash_buffer/results.json",
+        "git_blob_sha": "21335bf06a687fdb8a3bd7aaf378431595e71b87",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/fiem/results.json",
+        "git_blob_sha": "3351c6b6fdd3943b9bee64c35494629fea559ecf",
+        "state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/results.json",
+        "git_blob_sha": "40a3310332fa537b0a15c07ee90ddd15bfb68921",
+        "state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T175445645389Z_results.json",
+        "git_blob_sha": "e4dad6cdac8c6dbab2bfa09543f1e9643f638ec1",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T175817858802Z_results.json",
+        "git_blob_sha": "dd7653085cd9f40c26a8b2112e32b4b9f13d6ac5",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T180020076081Z_results.json",
+        "git_blob_sha": "5f32aa3de1c89b95816e8e6a5332cee0c0f100eb",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T180350938637Z_results.json",
+        "git_blob_sha": "39dcb178a6cbc74092528a630a65548d4564fdcf",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T181253099263Z_results.json",
+        "git_blob_sha": "0cac73f44bc8e24dc337055d926fb367db0af1d5",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/v1_2_complete_snapshot_before_control_review/results.json",
+        "git_blob_sha": "39dcb178a6cbc74092528a630a65548d4564fdcf",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/v1_3_complete_before_deterministic_output/results.json",
+        "git_blob_sha": "0cac73f44bc8e24dc337055d926fb367db0af1d5",
+        "state": "SUPERSEDED_PRE_REVIEW_DRAFT"
+      }
+    ],
+    "separately_enumerated_zip_drafts": [
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/fiem/revision_history/v1_1_before_terminal_cash_buffer.zip",
+        "sha256": "05c6d82d2d3411c0ff9a7cceb119e1079aa7818a6d1f505346a0eb0521bf8aaa",
+        "git_blob_sha": "66aee06f766e8448bf6a07bcd936ad5bcd2c3b90",
+        "members": 4,
+        "result_members": [
+          "results.json"
+        ]
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/fiem/revision_history/initial_v1_0.zip",
+        "sha256": "87b344b31d2d07ae4e685d3f37526f446f6e0f0cb5f6b06f839f235a9ea5a50f",
+        "git_blob_sha": "2380dd2ea5daf25533c50f62bc22f2b93747bd43",
+        "members": 4,
+        "result_members": [
+          "results.json"
+        ]
+      },
+      {
+        "path": "research/integrated/franchise-options-underwriting-2026-11-30/control_print/numerical_drafts/initial_20261130.zip",
+        "sha256": "8f5f277bdbaed283557bdf641779b34b5b877caeac994924d1269bcd51eb7dd5",
+        "git_blob_sha": "4cc3f5bf4dc23bdb6364d72a6aeb538f551bb228",
+        "members": 5,
+        "result_members": [
+          "results.json"
+        ]
+      }
+    ]
+  },
+  "reviewed_file_sha256": {
+    ".github/workflows/ci.yml": "b366983bd320e8d4c1ace66c30ae8e0feac4fae6d0de282219cd77747112c899",
+    "INVESTMENT_RESEARCH.md": "5585f1782a190004cb446eddc4caa70a8f715fb71ec3e689e58d12d21b66f08e",
+    "research/integrated/README.md": "b33f754e2b7f68e9e011601262b5514f42c1d48e9bd5d65e2ae2ea49a6000a45",
+    "research/integrated/decision-journal.md": "4a8271fad8fc56c4f19d22b4b2743f0c3d0378145809dd46ce6feee6836b2c57",
+    "research/rta001-summary-v1.json": "5227ddbc4a150b86e145f8fa3396b71cdba9eb4b23c536a952a5666cbd1f46fe",
+    "research/rta001-trials-v1.json": "b4305b4b06b908d2613e8943556f7e48721b634605537e2b8bd848299e9bf4c7"
+  },
+  "accounting_receipt_sha256": "b3fbb71fabc90b2a0cb6462eb4af721944339e26e29db7aa93243ac7493763aa",
+  "blocking_findings": [],
+  "packet_verifier_sha256": "485434c696e9fc5e0363150a536adbab3b8bcfa889ac488d34dd578be4b05b8b"
+}

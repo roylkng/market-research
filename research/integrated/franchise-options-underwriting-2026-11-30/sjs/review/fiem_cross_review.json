@@ -1,0 +1,45 @@
+{
+  "scope": "Independent arithmetic and economic-convention review of finalFIEM model. Not an independent source-document audit.",
+  "result_sha256": "11a094fff86bb02a1cfba694a483c85d5ae3156ab97116e3bda55302a29d674b",
+  "assumptions_sha256": "8042065c753505e79918b24c3fb9e48a4d48c16184cb13bd15b362c120e658bd",
+  "calculator_sha256": "19a541f7af0e95be5f600da24beef6b63c6c1a94d8ac66f080aff3c144970181",
+  "checks": [
+    {
+      "scenario": "slower_content_adoption",
+      "recreated_exactly": true,
+      "irr5": 0.0048518505080653584,
+      "irr10": 0.04541313184512974,
+      "failure_year": null
+    },
+    {
+      "scenario": "working_adoption",
+      "recreated_exactly": true,
+      "irr5": 0.08614941130316123,
+      "irr10": 0.10333957548245498,
+      "failure_year": null
+    },
+    {
+      "scenario": "strong_franchise_adoption",
+      "recreated_exactly": true,
+      "irr5": 0.13509230990781507,
+      "irr10": 0.13860890853700158,
+      "failure_year": null
+    },
+    {
+      "scenario": "customer_and_execution_stress",
+      "recreated_exactly": true,
+      "irr5": -0.13249952521508473,
+      "irr10": -0.0369016860332812,
+      "failure_year": null
+    }
+  ],
+  "max_cash_identity_error": 0,
+  "max_independent_terminal_equity_error": 0,
+  "blockers": [],
+  "disclosure_points": [
+    "Forecast equipment capital intensity must include any additional owned building/floor-space costs if lease rent only grows4% while sales grow much faster. Alternatively a revenue-linked extra-rent sensitivity would bound this, but no demonstrated double count or omitted known contracted rent was found.",
+    "FIEM terminal reinvestment includes growth equipment and NWC, but not an additional operatingcash-bufferincrement. At4%growth and3%buffer thisis0.12%ofcurrentrevenue, a modest conservative difference versusSJS, not material toWAIT.",
+    "Reported28.71x currentprice-implied owner-cashmultiple is mechanicallyderivedfromtheworkingassumptions. ItisnotanobservedP/E orindependentcomparablesevidence. This distinctionisalreadyexplicit.",
+    "Currentreferenceclosepredateslicenceterminationdisclosure. Thepricecannotbe representedasapostnewsavailabletrade."
+  ]
+}
