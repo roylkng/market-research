@@ -1,5 +1,9 @@
 # Investment research: persistent handoff
 
+## 30 November evening: PI index transition and cash recovery
+
+[PI Industries bounded decision](priced-index-dislocation-2026-11-30.md): WATCH_RECOVERY_AND_CASH at ₹1,629 secondary reference. TTM selected cash −₹265.3cr; H1 CFO recovery partly WC release. A 10% illustrative return with 8% cash growth/15x exit/₹2500cr terminal treasury requires ₹1260cr starting residual cash. Index event is not a valuation floor. Official Nov30 original price archive reported by newer main but not available to this run; seven fixed forward marks remain null pending original rows/actions, no change of entry date. Main separately contains newer Control Print/Garware cases, not superseded by this branch. No promotion or frozen edits.
+
 
 ## 29 November evening: NESCO project economics and Supriya source upgrade
 
