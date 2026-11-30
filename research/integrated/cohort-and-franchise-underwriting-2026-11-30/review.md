@@ -33,6 +33,8 @@ The completed local run checked 40 annual rows for each new funded case and eigh
 
 This verifies arithmetic and current output provenance. It does not verify every source claim, the probability of the paths, financing availability, future execution or investment skill. Tests do not convert a management assertion into independent evidence.
 
+The first full CI run passed the model checks and all 3,841 tests, with five skips and 18 passing subtests. The global accounting gate then identified an accidentally packaged reviewer working copy of Control Print. Its calculator, inputs, annual CSV and result were exact duplicates of the current canonical case. That temporary directory and its captured standard output were removed from publication. All three genuine superseded calculation drafts remain preserved and accounted for. Assembly now asserts exact coverage of every result artifact before publication. The global accounting gate was retained without modification.
+
 ## Source custody and disclosure quality
 
 Original filings, issuer materials, regulator documents and dated market captures are retained separately in the source archive. The [custody manifest](source_custody.json) records aliases, canonical originals, exact bytes and SHA256 values. The [archive receipt](source_archive_receipt.json) records PDF inspection and ZIP round-trip checks. Duplicate aliases are not counted as separate original evidence. Failed downloads and a non-substantive JavaScript shell are explicitly excluded.
