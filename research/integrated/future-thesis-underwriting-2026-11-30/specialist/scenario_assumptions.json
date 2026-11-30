@@ -1,0 +1,535 @@
+{
+  "as_of": "2026-11-30",
+  "reference_price_date": "2026-11-27",
+  "purpose": "Discretionary unweighted forward investment scenarios. Not an experiment, expected return, target-price forecast, live trade, or change to frozen forecasts. All numerical outputs must be registered by the integrating root consistently with repository experiment accounting.",
+  "timing": "Generic years1\u201310 from27Nov2026. Fiscal source anchors end30Sep2026. NotFY27/FY31 forecasts. Future equity issuance prices are scenario assumptions, not trading prices.",
+  "funding_method": "Annual balance with cash reserve5% of sales, costed debt capped1.0x annual EBITDA, and explicit equity issuance with3% fees for any residual shortfall. Funding availability is conditional, not an observed committed facility. A case requiring new capital is economically funded in the illustration, not asserted bankable. Intrayear scheduling is not modeled.",
+  "lease_method": "Opening debt includes lease liabilities. Operating EBIT is after depreciation includingROU. Modeled total reinvestment includes economic replacement of leased assets. No second cash-rent subtraction or separate terminal lease subtraction. Debt repayment is financing. Noncash lease additions and actual loan repayment dates are not a contractual ledger.",
+  "reinvestment_method": "EBIT includes all normal channel, staff, R&D and management expense. Add back modeled D&A. Capex is max(D&A plus sales above the previous sales peak divided by incremental sales/capex, disclosed-schedule floor). Recovery below existing peak sales does not buy the same capacity again. Floor spending can include land, R&D, qualification and product-specific modules and is not banked as guaranteed immediately fungible revenue capacity. This is an economic approximation, not a unit-by-unit fixed-asset ledger. Do not also deduct an ROIC reinvestment charge. Core WC uses inventories + receivables - trade payables. Initial actual balances and future ratios are explicit. The core WC proxy omits other operating assets, supplier/customer advances, accruals and provisions. +5/+10 percentage-point WC-ratio sensitivities are supplied, not treated as a complete contractual working-capital forecast.",
+  "cash_method": "No interest income is included in projected operating profit and cash earns0% in the model. Cash after capex, WC, debt service and dividends enters terminal value once. Cash taxes based onEBIT less modeled interest, no cash tax benefit assumed from tax losses. Optional cash-haircut sensitivities retain same business assumptions. Only cash above the5% sales operating reserve is added to terminal business value or subtracted in entry operatingEV diagnostics. Required operating cash remains inside the business value. Issuance pre-money equity valuation uses cash after this reserve too.",
+  "multiple_method": "Operating enterprise value / NOPAT, not reportedPAT P/E. Explicit exit multiples describe a range of continuing-quality businesses. They are not predictions of market normalization. Same initial operating multiple supplied as a counterfactual, and +/-5x exit sensitivities supplied. Equity includes terminal cash minus debt then divides by actual modeled diluted shares.",
+  "return_method": "InvestorIRR from one initial purchase price, year-end dividends and terminal equity price, prepersonal tax/transactioncost.8/10/12% are alternative preferences, no universal hurdle. No probabilities or expected-value average.",
+  "companies": {
+    "GRWRHITECH": {
+      "tax_rate": 0.25,
+      "debt_interest_rate": 0.09,
+      "equity_issuance_cost_pct": 0.03,
+      "minimum_cash_pct_sales": 0.05,
+      "payout_of_positive_free_cash": 0.1,
+      "reference_price": 7580,
+      "shares_crore": 2.3232394,
+      "ltm_sales": 2384.04,
+      "normalized_ltm_ebit": 486.56000000000006,
+      "usable_cash": 903.37,
+      "debt_including_leases": 12.61,
+      "starting_core_working_capital": 347.34,
+      "extra_cash_haircuts": [
+        0,
+        50,
+        100
+      ],
+      "input_sources": {
+        "reference_price": "../market/official_prices_20261127.json, NSE EQ ClsPric",
+        "shares": "G-AR26 note12, corroborated by Q2 EPS. Current issuance after Sep30 not established by an exhaustive registry scan.",
+        "financials": "G-Q2, group, INR crore, LTM FY26 + H1FY27 - H1FY26",
+        "cash": "G-Q2 note assets, G-AR26 note6. Excludes all 29.45 other-bank balances, excludes 101.58 noncurrent investments. No separate deduction of capex commitments because future capex is already charged.",
+        "normalized_ltm_ebit": "Subtract all other income and provisional11cr net tariff benefit. 11cr is reported as retained in books at23Oct call. Exact H1 allocation not independently disaggregated. 0\u201311 sensitivity changes starting multiple, not the prospective revenue/margin cases."
+      },
+      "scenarios": {
+        "failure": {
+          "sales_growth": [
+            0.02,
+            0.02,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ],
+          "ebit_margin": [
+            0.17,
+            0.15,
+            0.16,
+            0.17,
+            0.18,
+            0.18,
+            0.18,
+            0.18,
+            0.18,
+            0.18
+          ],
+          "core_working_capital_pct_sales": [
+            0.22,
+            0.22,
+            0.21,
+            0.2,
+            0.19,
+            0.19,
+            0.19,
+            0.19,
+            0.19,
+            0.19
+          ],
+          "depreciation_pct_sales": 0.025,
+          "incremental_sales_to_growth_capex": 1.5,
+          "minimum_total_capex": [
+            180,
+            150,
+            100,
+            100,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 18,
+            "10": 18
+          },
+          "equity_issue_nopat_multiple": 18
+        },
+        "working": {
+          "sales_growth": [
+            0.18,
+            0.18,
+            0.17,
+            0.16,
+            0.15,
+            0.14,
+            0.13,
+            0.12,
+            0.11,
+            0.1
+          ],
+          "ebit_margin": [
+            0.235,
+            0.24,
+            0.245,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "core_working_capital_pct_sales": [
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15
+          ],
+          "depreciation_pct_sales": 0.025,
+          "incremental_sales_to_growth_capex": 2.0,
+          "minimum_total_capex": [
+            180,
+            150,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 35,
+            "10": 30
+          },
+          "equity_issue_nopat_multiple": 30
+        },
+        "success": {
+          "sales_growth": [
+            0.23,
+            0.24,
+            0.23,
+            0.22,
+            0.2,
+            0.18,
+            0.16,
+            0.15,
+            0.14,
+            0.12
+          ],
+          "ebit_margin": [
+            0.24,
+            0.255,
+            0.265,
+            0.275,
+            0.28,
+            0.28,
+            0.28,
+            0.28,
+            0.28,
+            0.28
+          ],
+          "core_working_capital_pct_sales": [
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15
+          ],
+          "depreciation_pct_sales": 0.025,
+          "incremental_sales_to_growth_capex": 2.0,
+          "minimum_total_capex": [
+            220,
+            180,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 40,
+            "10": 35
+          },
+          "equity_issue_nopat_multiple": 35
+        },
+        "underwriting_guardrail": {
+          "sales_growth": [
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "ebit_margin": [
+            0.23,
+            0.23,
+            0.23,
+            0.23,
+            0.23,
+            0.23,
+            0.23,
+            0.23,
+            0.23,
+            0.23
+          ],
+          "core_working_capital_pct_sales": [
+            0.17,
+            0.17,
+            0.17,
+            0.17,
+            0.17,
+            0.17,
+            0.17,
+            0.17,
+            0.17,
+            0.17
+          ],
+          "depreciation_pct_sales": 0.025,
+          "incremental_sales_to_growth_capex": 2.0,
+          "minimum_total_capex": [
+            180,
+            150,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 30,
+            "10": 25
+          },
+          "equity_issue_nopat_multiple": 25
+        }
+      }
+    },
+    "NEULANDLAB": {
+      "tax_rate": 0.25,
+      "debt_interest_rate": 0.09,
+      "equity_issuance_cost_pct": 0.03,
+      "minimum_cash_pct_sales": 0.05,
+      "payout_of_positive_free_cash": 0.1,
+      "reference_price": 21435,
+      "shares_crore": 1.2829889,
+      "ltm_sales": 2307.1936,
+      "normalized_ltm_ebit": 600.5723999999999,
+      "usable_cash": 422.1437,
+      "debt_including_leases": 342.3072,
+      "starting_core_working_capital": 637.7879999999999,
+      "extra_cash_haircuts": [
+        0,
+        50,
+        100
+      ],
+      "input_sources": {
+        "reference_price": "../market/official_prices_20261127.json, NSE EQ ClsPric",
+        "shares": "N-AR26 note12 and N-SHP26. Reported capital includes forfeited capital. Live shares are12829889, not headline capital divided by face value. No warrants, convertibles or outstanding ESOP inSep26SHP.",
+        "financials": "N-Q2 consolidated INR lakhs divided by100, LTM FY26 + H1FY27 - H1FY26",
+        "cash": "N-Q2 consolidated cash and other banks, less N-AR26 March26 bank margin28.0617 and unpaid dividend0.2328 used as conservative carry-forward. September restriction detail unresolved. All leases included with debt.",
+        "capex": "N-CALL2 broad1700\u20131800cr next3years, including projects not finalized. Working scenario minimum600+600+550=1750. Failure550+400+250=1200 explicitly assumes deferral. Already spent module1~250 is sunk in opening asset/cash and is not charged again. Growth capex rule can exceed floors."
+      },
+      "scenarios": {
+        "failure": {
+          "sales_growth": [
+            -0.15,
+            0,
+            0.05,
+            0.07,
+            0.08,
+            0.08,
+            0.08,
+            0.08,
+            0.08,
+            0.08
+          ],
+          "ebit_margin": [
+            0.15,
+            0.1,
+            0.15,
+            0.18,
+            0.2,
+            0.21,
+            0.22,
+            0.22,
+            0.22,
+            0.22
+          ],
+          "core_working_capital_pct_sales": [
+            0.42,
+            0.45,
+            0.4,
+            0.38,
+            0.35,
+            0.35,
+            0.35,
+            0.35,
+            0.35,
+            0.35
+          ],
+          "depreciation_pct_sales": 0.055,
+          "incremental_sales_to_growth_capex": 1.3,
+          "minimum_total_capex": [
+            550,
+            400,
+            250,
+            180,
+            180,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 22,
+            "10": 20
+          },
+          "equity_issue_nopat_multiple": 20
+        },
+        "working": {
+          "sales_growth": [
+            0.15,
+            0.2,
+            0.22,
+            0.22,
+            0.2,
+            0.18,
+            0.17,
+            0.16,
+            0.15,
+            0.14
+          ],
+          "ebit_margin": [
+            0.22,
+            0.23,
+            0.26,
+            0.27,
+            0.28,
+            0.28,
+            0.28,
+            0.28,
+            0.28,
+            0.28
+          ],
+          "core_working_capital_pct_sales": [
+            0.3,
+            0.3,
+            0.29,
+            0.28,
+            0.28,
+            0.28,
+            0.28,
+            0.28,
+            0.28,
+            0.28
+          ],
+          "depreciation_pct_sales": 0.05,
+          "incremental_sales_to_growth_capex": 1.5,
+          "minimum_total_capex": [
+            600,
+            600,
+            550,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 40,
+            "10": 35
+          },
+          "equity_issue_nopat_multiple": 35
+        },
+        "success": {
+          "sales_growth": [
+            0.25,
+            0.3,
+            0.32,
+            0.3,
+            0.25,
+            0.23,
+            0.22,
+            0.2,
+            0.18,
+            0.16
+          ],
+          "ebit_margin": [
+            0.23,
+            0.26,
+            0.29,
+            0.31,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32
+          ],
+          "core_working_capital_pct_sales": [
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3
+          ],
+          "depreciation_pct_sales": 0.05,
+          "incremental_sales_to_growth_capex": 1.5,
+          "minimum_total_capex": [
+            650,
+            650,
+            600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 50,
+            "10": 45
+          },
+          "equity_issue_nopat_multiple": 40
+        },
+        "underwriting_guardrail": {
+          "sales_growth": [
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.15,
+            0.12,
+            0.12,
+            0.12,
+            0.12,
+            0.12
+          ],
+          "ebit_margin": [
+            0.22,
+            0.23,
+            0.24,
+            0.24,
+            0.24,
+            0.24,
+            0.24,
+            0.24,
+            0.24,
+            0.24
+          ],
+          "core_working_capital_pct_sales": [
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32
+          ],
+          "depreciation_pct_sales": 0.05,
+          "incremental_sales_to_growth_capex": 1.5,
+          "minimum_total_capex": [
+            600,
+            600,
+            550,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "debt_limit_ebitda": 1.0,
+          "exit_nopat_multiples": {
+            "5": 35,
+            "10": 30
+          },
+          "equity_issue_nopat_multiple": 30
+        }
+      }
+    }
+  },
+  "underwriting_guardrail_method": "A separate conservative underwriting comparison, not another probability-weighted outcome. Garware15% annual sales growth for5years then10%, EBIT23%, WC17%, exit30x/25x. Neuland15% for5years then12%, EBIT24% after ramp, WC32%, exit35x/30x. Shows whether a less optimistic business and valuation combination supports an entry before unproven new platforms mature. It is included in the single calculation artifact and all numeric output accounting."
+}

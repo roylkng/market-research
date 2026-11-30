@@ -1,5 +1,21 @@
 # Start here for current investment research
 
+## 30 November: five funded future-business cases and fresh challengers
+
+Completed full underwritings for **Garware, Neuland, TD Power, Elecon and Netweb**, using official 27 November NSE closes. **Garware is the leading candidate for investment-policy review.** Its manufacturing and channel capabilities provide a credible route into architectural films and input integration. The lower underwriting comparison earns 8.9% / 8.3% over five / ten years, versus 15.7% / 12.7% in the working illustration. The modest lower-case premium and mixed governance remain explicit. Candidate promotion is not integrity clearance or a trade.
+
+Neuland retains substantial custom-manufacturing and peptide promise, but remains **WAIT_FOR_PRICE_OR_EVIDENCE** at ₹21,435. Its lower comparison earns 1.2% / 5.4%, versus 11.7% / 12.8% in the working illustration. The gap concerns commercial volumes, utilization and margins through a funded capital program. An unfinished future is not a universal veto.
+
+Working five / ten-year returns are **6.4% / 8.3% for TD, 7.7% / 8.3% for Elecon and −0.3% / 6.9% for Netweb**. TD's ₹617.65 quote and Netweb's ₹4,131.60 quote need stronger capture or a continuing premium multiple. Elecon's overseas margin deterioration materially reduced its valuation. At a 10% comparison, working entry values are about ₹525 / ₹530 for TD, ₹397 / ₹378 for Elecon and ₹2,531 / ₹3,109 for Netweb. These are conditional examples, not standing buy limits or a universal hurdle. Constant-multiple sensitivities remain visible.
+
+**Prudent and Rainbow are the next full discovery priorities.** Adviser and hospital cohorts offer different ways to test expansion. Affle's proposed Perion transaction requires a closing, funding and accounting model. Azad needs qualification-to-cash underwriting. All four are bounded fresh discoveries. E2E remains a bounded alternative with GPU-cohort economics. None is a new current-price buy conclusion. Newgen's targeted follow-up and earlier dated cases are preserved.
+
+Three current calculators reproduce 170 annual funding rows. Reviews corrected operating-cash double counting, actual-to-forward NWC transitions, unsupported foreign margins, idle-capacity reinvestment and rescue-share pricing. The companion archive retains 66 unique source files, with an invalid Elecon response excluded. Four dependent calculation artifacts, including one superseded draft, are registered without additional independent trials or validation evidence. The earlier 79 RTA objects and FDR results remain unchanged.
+
+No live order, portfolio size, schedule, frozen forecast or H/PF/HG/AE protocol is changed. Publication and merge status are recorded in the focused PR and delivery receipt.
+
+[Complete cases, decisions, sources and review](research/integrated/future-thesis-underwriting-2026-11-30/README.md).
+
 ## 30 November: future-thesis discovery across twelve businesses
 
 The next five active investigations are **TD Power, Garware Hi-Tech Films, Neuland Laboratories, Netweb and Elecon**. These are priorities for new learning, not a stock-return ranking or price-qualified buy list. Elecon is the least secure fifth slot, with E2E retained as a serious alternative. Newgen moves to targeted paid-AI and collections follow-up because its strategic case is already developed.

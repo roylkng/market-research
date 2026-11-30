@@ -1,0 +1,1178 @@
+{
+  "classification": "DISCRETIONARY_SCENARIO_ASSUMPTIONS",
+  "as_of": "2026-11-30",
+  "probabilities": null,
+  "timing": {
+    "reference_date": "2026-11-27",
+    "reference_session": "NSE completed EQ session closing price, ClsPric",
+    "year_definition": "Year 1 ends one generic year after the reference date. Years 5 and 10 end 27Nov2031 and 27Nov2036. Fiscal FY27 figures are starting operating anchors, not historical observations or precise dated fiscal cash forecasts. Annual periods are equally spaced, so the calculator uses annual IRR, not XIRR.",
+    "prices_source": "../market/official_prices_20261127.json"
+  },
+  "general_limitations": [
+    "No probability-weighted expected value. Failure/working/success are deliberately different coherent business paths.",
+    "All future revenue, margin, working capital, capex, payout and terminal multiples are analyst assumptions, not issuer guidance.",
+    "8/10/12 percent are return sensitivity columns, not a mandated hurdle or portfolio recommendation.",
+    "No interest on accumulated cash is forecast, so terminal net cash does not duplicate capitalized interest earnings.",
+    "Elecon cash lease/finance costs are charged before operating NOPAT and therefore lease liabilities are not deducted again.",
+    "Opening cash is a September balance adjusted for known subsequent capital actions and dividends. No claim of an audited 27 November cash balance.",
+    "No future external equity issue is assumed. TD uses a rounded diluted modeling ceiling. Future discretionary capital raises would require a revised model.",
+    "Annual cash paths may use debt at 10 percent to maintain operating cash. Debt above 2 times EBITDA is flagged as a funding failure rather than hidden. No committed bank facility is asserted.",
+    "Strategic equity investments are excluded from Elecon terminal liquid assets. Sensitivity to monetization can be added separately, not counted as recurring earnings.",
+    "All September other-bank balances excluded from cash available to both scenarios and terminal equity. Main financial tables therefore do not assume margin or earmarked deposits are freely distributable. A separate working-case sensitivity restores all other-bank balances.",
+    "Review correction: opening NWC now uses30Sep actualbalance proxies, notforwardFY27 sales\u00d7ratio. Year1 fullyfunds thetransition. SuccessfulElecon foreignexpansion isorganicthrough theexistingnetwork. FutureM&A needsseparatepurchasefunding and isnot included.",
+    "Growthcapex usespriorpeak revenue-supported capacity, so recovering froma decline doesnot payfor alreadyownedslack capacity twice. Product-mix capacitychanges duringdownturns areoutside this approximation."
+  ],
+  "companies": {
+    "TDPOWERSYS": {
+      "reference_price": 617.65,
+      "issued_shares": 321448795,
+      "model_diluted_shares": 321700000,
+      "share_basis": "H1 note9 confirms 321,448,795 shares after Oct QIP. FY26 note50 plus May14 ESAR grant and H1 exercises allow a conservative approximately223k potential additional-share envelope. Use321.7m rounded modeling ceiling, not an exchange-certified fully diluted share register. ESAR net-settlement can be lower. No fresh primary equity funding assumed after reference date.",
+      "opening_liquid_assets_after_known_actions_cr": 857.990890825,
+      "opening_cash_bridge": {
+        "sep_cash_and_other_bank_balances_cr": 418.5212,
+        "oct_qip_gross_cr": 599.9999625,
+        "estimated_issue_fees_cr": 10,
+        "declared_interim_dividend_cr": 20.894171675,
+        "customer_advance_caveat": "Gross September cash includes customer advances.10% of future sales stays as operating cash, and NWC ratios are net of operating liabilities. Neither all gross cash nor new QIP money is treated as distributable surplus.",
+        "excluded_all_sep_other_bank_balances_cr": 129.6361,
+        "restriction_convention": "Base excludes all other-bank balances because September restricted/unrestricted split is unresolved. Annual notes establish margin/earmarked balances exist. This is conservative funding treatment, not a finding the entire amount is legally restricted. Sensitivity restores all."
+      },
+      "opening_financial_debt_cr": 0,
+      "anchor_operating_nopat_cr": 398.25,
+      "anchor_note": "FY27 operating sales anchor2950cr aligns with management Nov13 range2900-3000.19.5% operating EBITDA excluding treasury is an analyst midrange, with1.5% depreciation. Future own-design rows are incremental growth assumptions, not disclosed segment sales.",
+      "segments": [
+        {
+          "name": "existing_generators",
+          "anchor_revenue_cr": 2950
+        },
+        {
+          "name": "own_design_incremental",
+          "anchor_revenue_cr": 0
+        },
+        {
+          "name": "siemens_build_to_print",
+          "anchor_revenue_cr": 0
+        }
+      ],
+      "scenarios": {
+        "failure": {
+          "tax_rate": 0.25,
+          "borrowing_rate": 0.1,
+          "maintenance_to_owned_da": 1.0,
+          "dividend_payout": 0.12,
+          "operating_cash_reserve_fraction": 0.1,
+          "owned_da_fraction": [
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015
+          ],
+          "owned_da_excluded_segments": [
+            "siemens_build_to_print"
+          ],
+          "project_fixed_da_cr": [
+            0,
+            25,
+            60,
+            65,
+            65,
+            70,
+            75,
+            80,
+            85,
+            90
+          ],
+          "cash_lease_finance_fraction": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_project_capex_cr": [
+            350,
+            300,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preopening_cost_cr": [
+            20,
+            35,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nwc_fraction": [
+            0.3,
+            0.32,
+            0.32,
+            0.31,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3
+          ],
+          "narrative": "OEM demand normalizes, own-design adoption is narrow, Siemens remains an underutilized contract plant. Initial capex continues despite weak utilization. No large rival OEM access is assumed.",
+          "segments": {
+            "existing_generators": {
+              "growth_path": [
+                0,
+                -0.1,
+                -0.05,
+                0.03,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.04
+              ],
+              "ebitda_margin_path": [
+                0.18,
+                0.15,
+                0.15,
+                0.16,
+                0.165,
+                0.17,
+                0.17,
+                0.17,
+                0.17,
+                0.17
+              ],
+              "incremental_revenue_to_owned_growth_capex": 5
+            },
+            "own_design_incremental": {
+              "revenue_path_cr": [
+                30,
+                60,
+                90,
+                140,
+                180,
+                220,
+                260,
+                300,
+                340,
+                380
+              ],
+              "ebitda_margin_path": [
+                0.16,
+                0.16,
+                0.16,
+                0.16,
+                0.16,
+                0.16,
+                0.16,
+                0.16,
+                0.16,
+                0.16
+              ],
+              "incremental_revenue_to_owned_growth_capex": 3,
+              "capacity_paid_by_explicit_project_cr": 0
+            },
+            "siemens_build_to_print": {
+              "revenue_path_cr": [
+                0,
+                0,
+                80,
+                180,
+                300,
+                350,
+                400,
+                450,
+                500,
+                550
+              ],
+              "ebitda_margin_path": [
+                0,
+                0,
+                0.05,
+                0.08,
+                0.1,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12
+              ],
+              "incremental_revenue_to_owned_growth_capex": 2.5,
+              "capacity_paid_by_explicit_project_cr": 1400
+            }
+          },
+          "exit_multiples": {
+            "5": 20,
+            "10": 18
+          }
+        },
+        "working": {
+          "tax_rate": 0.25,
+          "borrowing_rate": 0.1,
+          "maintenance_to_owned_da": 1.0,
+          "dividend_payout": 0.12,
+          "operating_cash_reserve_fraction": 0.1,
+          "owned_da_fraction": [
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015
+          ],
+          "owned_da_excluded_segments": [
+            "siemens_build_to_print"
+          ],
+          "project_fixed_da_cr": [
+            0,
+            25,
+            60,
+            65,
+            65,
+            70,
+            75,
+            80,
+            85,
+            90
+          ],
+          "cash_lease_finance_fraction": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_project_capex_cr": [
+            350,
+            300,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preopening_cost_cr": [
+            20,
+            35,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nwc_fraction": [
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "narrative": "Existing products retain OEM slots, own-design products qualify gradually, Siemens reaches commercial volume. Growth slows after the initial supply buildout and value capture is shared with powerful OEMs.",
+          "segments": {
+            "existing_generators": {
+              "growth_path": [
+                0.12,
+                0.13,
+                0.14,
+                0.12,
+                0.1,
+                0.09,
+                0.08,
+                0.08,
+                0.07,
+                0.06
+              ],
+              "ebitda_margin_path": [
+                0.195,
+                0.19,
+                0.19,
+                0.195,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              "incremental_revenue_to_owned_growth_capex": 5
+            },
+            "own_design_incremental": {
+              "revenue_path_cr": [
+                100,
+                220,
+                360,
+                520,
+                700,
+                900,
+                1100,
+                1350,
+                1600,
+                1850
+              ],
+              "ebitda_margin_path": [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              "incremental_revenue_to_owned_growth_capex": 3,
+              "capacity_paid_by_explicit_project_cr": 0
+            },
+            "siemens_build_to_print": {
+              "revenue_path_cr": [
+                0,
+                150,
+                600,
+                1000,
+                1200,
+                1450,
+                1700,
+                1950,
+                2200,
+                2450
+              ],
+              "ebitda_margin_path": [
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18
+              ],
+              "incremental_revenue_to_owned_growth_capex": 2.5,
+              "capacity_paid_by_explicit_project_cr": 1400
+            }
+          },
+          "exit_multiples": {
+            "5": 28,
+            "10": 25
+          }
+        },
+        "success": {
+          "tax_rate": 0.25,
+          "borrowing_rate": 0.1,
+          "maintenance_to_owned_da": 1.0,
+          "dividend_payout": 0.12,
+          "operating_cash_reserve_fraction": 0.1,
+          "owned_da_fraction": [
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015,
+            0.015
+          ],
+          "owned_da_excluded_segments": [
+            "siemens_build_to_print"
+          ],
+          "project_fixed_da_cr": [
+            0,
+            25,
+            60,
+            65,
+            65,
+            70,
+            75,
+            80,
+            85,
+            90
+          ],
+          "cash_lease_finance_fraction": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_project_capex_cr": [
+            350,
+            300,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preopening_cost_cr": [
+            20,
+            35,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nwc_fraction": [
+            0.26,
+            0.26,
+            0.26,
+            0.26,
+            0.26,
+            0.26,
+            0.26,
+            0.26,
+            0.26,
+            0.26
+          ],
+          "narrative": "Generator demand remains broad beyond data centres, own-design machines gain repeat qualifications, Siemens utilization is strong and TD funds a larger second phase. This is a multi-product engineering scale-up, not a generic data-centre multiplier.",
+          "segments": {
+            "existing_generators": {
+              "growth_path": [
+                0.17,
+                0.19,
+                0.2,
+                0.18,
+                0.15,
+                0.14,
+                0.13,
+                0.12,
+                0.11,
+                0.1
+              ],
+              "ebitda_margin_path": [
+                0.215,
+                0.215,
+                0.215,
+                0.215,
+                0.215,
+                0.215,
+                0.215,
+                0.215,
+                0.215,
+                0.215
+              ],
+              "incremental_revenue_to_owned_growth_capex": 5
+            },
+            "own_design_incremental": {
+              "revenue_path_cr": [
+                120,
+                300,
+                600,
+                950,
+                1350,
+                1750,
+                2200,
+                2750,
+                3300,
+                3900
+              ],
+              "ebitda_margin_path": [
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23
+              ],
+              "incremental_revenue_to_owned_growth_capex": 3,
+              "capacity_paid_by_explicit_project_cr": 0
+            },
+            "siemens_build_to_print": {
+              "revenue_path_cr": [
+                0,
+                250,
+                800,
+                1250,
+                1600,
+                2000,
+                2450,
+                2900,
+                3400,
+                3950
+              ],
+              "ebitda_margin_path": [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              "incremental_revenue_to_owned_growth_capex": 2.5,
+              "capacity_paid_by_explicit_project_cr": 1400
+            }
+          },
+          "exit_multiples": {
+            "5": 35,
+            "10": 30
+          }
+        }
+      },
+      "frontier_multiples": [
+        20,
+        28,
+        36,
+        45
+      ],
+      "excluded_other_bank_balances_cr": 129.6361,
+      "opening_net_working_capital_cr": 622.228,
+      "opening_nwc_bridge": {
+        "inventory_cr": 599.3312,
+        "trade_receivables_cr": 952.925,
+        "other_current_financial_assets_cr": 79.6639,
+        "other_current_assets_cr": 94.3026,
+        "trade_payables_cr": -456.5806,
+        "other_current_financial_liabilities_cr": -217.1473,
+        "other_current_liabilities_cr": -430.2668
+      },
+      "opening_nwc_scope": "Broad net operating current-asset proxy at30Sep2026. Excludes cash, bankdeposits, investments, taxbalances, lease debt, conventionaldebt andprovisions. Otherfinancial balances maycontain small nonoperatingcomponents, so a proxy ratherthan a certifiedoperatingNWC disclosure. All transition fromthis actual balance tofuture sales-ratioNWC ischarged toyear1 cashflow.",
+      "superseded_prefunded_forward_nwc_cr": 737.5,
+      "review_correction_cr": 115.27200000000005
+    },
+    "ELECON": {
+      "reference_price": 440.95,
+      "issued_shares": 224399930,
+      "model_diluted_shares": 224399930,
+      "share_basis": "FY26 note16 exact224,399,930 shares, face\u20b91. July2024 two-for-one split is already reflected. H1 paid-up capital\u20b92244lakhs and identical basic/dilutedEPS support unchanged shares. Annual board report says no options granted in FY26. No later dilution found in scoped filings, not a certification of all potential future authorization.",
+      "opening_liquid_assets_after_known_actions_cr": 801.0900035,
+      "opening_cash_bridge": {
+        "sep_current_investments_cr": 687.34,
+        "sep_cash_cr": 124.97,
+        "sep_other_bank_balances_cr": 172.49,
+        "nov_interim_dividend_cr": 11.2199965,
+        "excluded_noncurrent_equity_investments_cr": 229.33,
+        "lease_treatment": "\u20b9361cr September lease liability is not subtracted again after charging annual cash lease/finance costs. Current investment balances are assumed liquid. Their precise tax/liquidity composition remains a check.",
+        "excluded_all_sep_other_bank_balances_cr": 172.49,
+        "restriction_convention": "Base excludes all other-bank balances because September restricted/unrestricted split is unresolved. Annual notes establish margin/earmarked balances exist. This is conservative funding treatment, not a finding the entire amount is legally restricted. Sensitivity restores all."
+      },
+      "opening_financial_debt_cr": 0,
+      "anchor_operating_nopat_cr": 312.0,
+      "anchor_note": "2600cr sales is our forward operating anchor based on actualH1 1159.5cr and betterH2, not a reported FY27 outcome. Illustrative domestic/international gear split is an analyst allocation. Actual H1 geography is27% overseas across the group, and two operating segments, not the three modeled partitions.",
+      "segments": [
+        {
+          "name": "domestic_gears",
+          "anchor_revenue_cr": 1390
+        },
+        {
+          "name": "international_gears",
+          "anchor_revenue_cr": 610
+        },
+        {
+          "name": "material_handling",
+          "anchor_revenue_cr": 600
+        }
+      ],
+      "scenarios": {
+        "failure": {
+          "tax_rate": 0.25,
+          "borrowing_rate": 0.1,
+          "maintenance_to_owned_da": 1.0,
+          "dividend_payout": 0.18,
+          "operating_cash_reserve_fraction": 0.1,
+          "owned_da_fraction": [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ],
+          "owned_da_excluded_segments": [],
+          "project_fixed_da_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cash_lease_finance_fraction": [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ],
+          "explicit_project_capex_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preopening_cost_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nwc_fraction": [
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32,
+            0.32
+          ],
+          "narrative": "Domestic orders remain cyclical, overseas distribution grows slowly without pricing power, and lease cash costs persist. No new naval order is treated as guaranteed.",
+          "segments": {
+            "domestic_gears": {
+              "growth_path": [
+                0.02,
+                -0.05,
+                0,
+                0.04,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05
+              ],
+              "ebitda_margin_path": [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              "incremental_revenue_to_owned_growth_capex": 4
+            },
+            "international_gears": {
+              "growth_path": [
+                0.04,
+                0,
+                0.02,
+                0.04,
+                0.05,
+                0.06,
+                0.06,
+                0.06,
+                0.06,
+                0.06
+              ],
+              "ebitda_margin_path": [
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12
+              ],
+              "incremental_revenue_to_owned_growth_capex": 3
+            },
+            "material_handling": {
+              "growth_path": [
+                0,
+                -0.08,
+                0,
+                0.05,
+                0.06,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05
+              ],
+              "ebitda_margin_path": [
+                0.21,
+                0.21,
+                0.21,
+                0.21,
+                0.21,
+                0.21,
+                0.21,
+                0.21,
+                0.21,
+                0.21
+              ],
+              "incremental_revenue_to_owned_growth_capex": 5
+            }
+          },
+          "exit_multiples": {
+            "5": 16,
+            "10": 16
+          }
+        },
+        "working": {
+          "tax_rate": 0.25,
+          "borrowing_rate": 0.1,
+          "maintenance_to_owned_da": 1.0,
+          "dividend_payout": 0.18,
+          "operating_cash_reserve_fraction": 0.1,
+          "owned_da_fraction": [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ],
+          "owned_da_excluded_segments": [],
+          "project_fixed_da_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cash_lease_finance_fraction": [
+            0.045,
+            0.045,
+            0.045,
+            0.043,
+            0.043,
+            0.042,
+            0.042,
+            0.042,
+            0.042,
+            0.042
+          ],
+          "explicit_project_capex_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preopening_cost_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nwc_fraction": [
+            0.27,
+            0.27,
+            0.27,
+            0.27,
+            0.27,
+            0.27,
+            0.27,
+            0.27,
+            0.27,
+            0.27
+          ],
+          "narrative": "The domestic gear franchise compounds, overseas engineering and service convert to repeat business with useful but not exceptional economics, and MHE preserves the product/aftermarket reset. International mix improves without assuming the 50% target.",
+          "segments": {
+            "domestic_gears": {
+              "growth_path": [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ],
+              "ebitda_margin_path": [
+                0.24,
+                0.24,
+                0.24,
+                0.24,
+                0.24,
+                0.24,
+                0.24,
+                0.24,
+                0.24,
+                0.24
+              ],
+              "incremental_revenue_to_owned_growth_capex": 4
+            },
+            "international_gears": {
+              "growth_path": [
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12
+              ],
+              "ebitda_margin_path": [
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18,
+                0.18
+              ],
+              "incremental_revenue_to_owned_growth_capex": 3
+            },
+            "material_handling": {
+              "growth_path": [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ],
+              "ebitda_margin_path": [
+                0.245,
+                0.245,
+                0.245,
+                0.245,
+                0.245,
+                0.245,
+                0.245,
+                0.245,
+                0.245,
+                0.245
+              ],
+              "incremental_revenue_to_owned_growth_capex": 5
+            }
+          },
+          "exit_multiples": {
+            "5": 24,
+            "10": 22
+          }
+        },
+        "success": {
+          "tax_rate": 0.25,
+          "borrowing_rate": 0.1,
+          "maintenance_to_owned_da": 1.0,
+          "dividend_payout": 0.18,
+          "operating_cash_reserve_fraction": 0.1,
+          "owned_da_fraction": [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ],
+          "owned_da_excluded_segments": [],
+          "project_fixed_da_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cash_lease_finance_fraction": [
+            0.045,
+            0.045,
+            0.045,
+            0.045,
+            0.045,
+            0.045,
+            0.045,
+            0.045,
+            0.045,
+            0.045
+          ],
+          "explicit_project_capex_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preopening_cost_cr": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nwc_fraction": [
+            0.29,
+            0.29,
+            0.29,
+            0.29,
+            0.29,
+            0.29,
+            0.29,
+            0.29,
+            0.29,
+            0.29
+          ],
+          "narrative": "Overseas installed-base access becomes repeat local-service and application-engineering business. Existing network grows organically with ownedgrowthcapex and recurringcashleaseexpense. No futureacquisition purchaseconsideration is assumed. Any M&A needs aseparately fundedcase. The35% initialinternationalgrowth rate is deliberatelydemanding and is not issuer guidance.",
+          "segments": {
+            "domestic_gears": {
+              "growth_path": [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ],
+              "ebitda_margin_path": [
+                0.255,
+                0.255,
+                0.255,
+                0.255,
+                0.255,
+                0.255,
+                0.255,
+                0.255,
+                0.255,
+                0.255
+              ],
+              "incremental_revenue_to_owned_growth_capex": 4
+            },
+            "international_gears": {
+              "growth_path": [
+                0.35,
+                0.35,
+                0.35,
+                0.35,
+                0.35,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              "ebitda_margin_path": [
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23,
+                0.23
+              ],
+              "incremental_revenue_to_owned_growth_capex": 2.5
+            },
+            "material_handling": {
+              "growth_path": [
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              "ebitda_margin_path": [
+                0.265,
+                0.265,
+                0.265,
+                0.265,
+                0.265,
+                0.265,
+                0.265,
+                0.265,
+                0.265,
+                0.265
+              ],
+              "incremental_revenue_to_owned_growth_capex": 5
+            }
+          },
+          "exit_multiples": {
+            "5": 30,
+            "10": 26
+          }
+        }
+      },
+      "frontier_multiples": [
+        16,
+        22,
+        28,
+        34
+      ],
+      "excluded_other_bank_balances_cr": 172.49,
+      "international_margin_evidence": "FY26 board report: Benzlers/Radicon group revenueGBP30.66m, EBITDA excludingotherincome GBP3.47m (~11.3%), downfromGBP5.26monGBP29.8m (~17.7%). Modeled international stream combines Indian manufacturing value and final overseas channels. Working18% andsuccess23% are assumptions for combinedeconomics, not reportedsubsidiary margins. Replaced initial23.5% working margin after thissourcecrosscheck.",
+      "opening_net_working_capital_cr": 539.2,
+      "opening_nwc_bridge": {
+        "inventory_cr": 370.5,
+        "trade_receivables_cr": 602.46,
+        "other_current_financial_assets_cr": 49.2,
+        "other_current_assets_cr": 112.87,
+        "trade_payables_cr": -322.28,
+        "other_current_financial_liabilities_excluding_leases_cr": -104.22,
+        "other_current_liabilities_cr": -169.33
+      },
+      "opening_nwc_scope": "Broad net operating current-asset proxy at30Sep2026. Excludes cash, bankdeposits, investments, taxbalances, lease debt, conventionaldebt andprovisions. Otherfinancial balances maycontain small nonoperatingcomponents, so a proxy ratherthan a certifiedoperatingNWC disclosure. All transition fromthis actual balance tofuture sales-ratioNWC ischarged toyear1 cashflow.",
+      "superseded_prefunded_forward_nwc_cr": 702.0,
+      "review_correction_cr": 162.79999999999995,
+      "opening_nwc_source_mapping": "Valid issuerH1presentation consolidatedbalance sheet shows Othercurrentassets\u20b9113cr andnoncurrentincome-taxassets\u20b916cr. NSE XBRL maps exact\u20b9112.87cr toCurrenttaxassets and leavesOthercurrentassets blank. Crosscheck toissuerpresentation andtotalcurrentassets identifies\u20b9112.87cr asthe Othercurrentassets row. Thisis anexplicit cross-source labelcorrection, notan unmentioned relabeling. Otherfinancialcurrentliabilities\u20b9191.21cr lesslease\u20b986.99cr =\u20b9104.22cr."
+    }
+  },
+  "bounded_comparator": {
+    "symbol": "AZAD",
+    "reference_price": 2405.6,
+    "price_date": "2026-11-27",
+    "rounded_issued_shares": 64580000,
+    "share_source": "AZ_H1_xbrl:\u20b91291.60lakh paid-up capital/\u20b92 par. Rounded share inference, not an exact register.",
+    "new_option_grant_disclosed_20260512": 80000,
+    "issuer_guided_FY28_exit_annual_sales_runrate_cr": 1300,
+    "source_scope": "November7 call says annual run rate above\u20b91300cr byendFY28 on existing assetbase. This is guidance, not booked fiscal-year sales.",
+    "consolidated_H1_revenue_cr": 363.534,
+    "consolidated_H1_owner_PAT_cr": 66.62,
+    "consolidated_H1_group_PAT_cr": 66.087,
+    "standalone_H1_CFO_cr": -45.8,
+    "standalone_net_debt_cr": 423.8,
+    "consolidated_conventional_borrowings_cr": 561.625,
+    "consolidated_cash_and_other_bank_balances_cr": 87.556,
+    "cash_scope_warning": "Call debt/CFO are standalone. NSE XBRL amounts are consolidated. Do not combine the two scopes into a net-debt ratio."
+  }
+}
