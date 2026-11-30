@@ -340,3 +340,8 @@ The case separates finite newbuild payments, fleet renewal, routine maintenance,
 ## 29 November evening: NESCO project economics and Supriya source upgrade
 
 [Bounded project assessment](priced-project-allocation-2026-11-29.md): NESCO ₹1,059.90 retained official 27 Nov close, WATCH_PROJECT_ALLOCATION_AND_PRICE. A conditional ₹3,500cr five-year spend requires ₹427.36cr annual stabilized after-tax project cash for a 10% illustrative return, against ₹288.44cr in explicit office/hotel sensitivities. Remaining spend, scope and usable treasury are not verified; this is not a company valuation. Original Supriya 26 Nov notice visually confirms 2 Dec consideration, not an approved buyback. No promotion, forecast or frozen record change. PR620 already merged; continue via focused successor branch, no main merge. Targeted disclosure coverage only.
+
+
+## 2026-11-30 | PI Industries index transition and cash recovery
+
+[Bounded priced case](priced-index-dislocation-2026-11-30.md): ₹1,629 secondary closing reference, WATCH_RECOVERY_AND_CASH. Original signed cash pages establish TTM selected residual −₹265.3cr and H1 zero-WC diagnostic −₹140.9cr despite H1 reported CFO improvement. At 8% assumed cash growth, 15x exit and ₹2500cr terminal treasury, 10% preference requires ₹1260cr starting cash. Index migration is secondary-confirmed, not evidence of forced net selling or a price floor. No fresh official quote or bytes. Seven-name Nov30 entry source remains unresolved (main retained archive receipt but no matching selected rows); no invented marks. Main has later same-day funded cases, separate from this increment. No forecast/frozen edits or capital action.
