@@ -1,0 +1,171 @@
+{
+  "symbol": "GRWRHITECH",
+  "source": {
+    "repository": "roylkng/market-research",
+    "merge_commit": "0cf41b6af09face1c10896f1694a7931a0406e8f",
+    "path": "research/integrated/future-thesis-underwriting-2026-11-30/specialist",
+    "files": {
+      "scenario_assumptions.json": "4dfba6118ef722c13f04971b584fc12c8a8dfc989f6e476eb71ba94425f09144",
+      "scenario_cashflows.csv": "920c75979187dea0f5cc57fb39d46efedd8f3d5bd331ead193263f0d21995bc3",
+      "scenario_results.json": "17e50cf4b88a2b2f43901c93b73546fadf55973e3e09c4b3647c51c9ed6bb422",
+      "calculate_scenarios.py": "60bfac057295e1cede741c684abe438d4e9033ba61ca541fc1522a05aa20f924"
+    }
+  },
+  "scope": "Price-only continuation of four previously published scenarios, not new business forecasts. Future dividend timing, funding, shares and terminal multiples remain fixed. No probability weights. Gross of investor taxes/fees. Generic annual periods are unchanged by the three-calendar-day price refresh.",
+  "old_price_date": "2026-11-27",
+  "old_price": 7580.0,
+  "new_price_date": "2026-11-30",
+  "new_price": 7553.5,
+  "new_price_source": {
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
+    "sha256": "5f841ea34bd352e8d0f3f8efd58f6c62552de193740e2593cd8cd6a909f07e2c",
+    "field": "ClsPric",
+    "series": "EQ"
+  },
+  "scenarios": {
+    "failure": {
+      "dividends_per_share": [
+        0.11937032834305712,
+        7.7628362656039664,
+        9.83997053459063,
+        11.270814351250236,
+        12.820142623239336,
+        12.22523699959782,
+        12.83649884957771,
+        13.4783237920566,
+        14.152239981659418,
+        14.859851980742414
+      ],
+      "terminal": {
+        "5": {
+          "exit_price_per_share": 3701.2034824069738,
+          "exit_nopat_multiple": 18,
+          "annualized_return": -0.13192731391696694,
+          "terminal_sales": 2871.3212069220003,
+          "terminal_nopat": 387.62836293447003,
+          "cumulative_capex": 795.9011391820502,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        },
+        "10": {
+          "exit_price_per_share": 5121.847425525353,
+          "exit_nopat_multiple": 18,
+          "annualized_return": -0.03665284860923551,
+          "terminal_sales": 3664.614316409797,
+          "terminal_nopat": 494.7229327153226,
+          "cumulative_capex": 1741.2420946550078,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        }
+      }
+    },
+    "working": {
+      "dividends_per_share": [
+        8.875385442411796,
+        11.551807828327995,
+        14.929591552889471,
+        18.97428027530525,
+        22.907055107697815,
+        27.374536860447744,
+        32.382794795629074,
+        37.92123785449289,
+        43.959907700715924,
+        50.4473121948838
+      ],
+      "terminal": {
+        "5": {
+          "exit_price_per_share": 15602.113744586633,
+          "exit_nopat_multiple": 35,
+          "annualized_return": 0.15677815841153964,
+          "terminal_sales": 5181.067420850878,
+          "terminal_nopat": 971.4501414095396,
+          "cumulative_capex": 1891.086374707991,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        },
+        "10": {
+          "exit_price_per_share": 24709.49745318211,
+          "exit_nopat_multiple": 30,
+          "annualized_return": 0.1272869647937781,
+          "terminal_sales": 9127.171798002122,
+          "terminal_nopat": 1711.344712125398,
+          "cumulative_capex": 4801.149308141408,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        }
+      }
+    },
+    "success": {
+      "dividends_per_share": [
+        6.917964997493374,
+        10.242670668377956,
+        14.862727301895795,
+        20.91131147976486,
+        28.6530688206969,
+        36.86381706636548,
+        46.42586282651568,
+        55.55140491791678,
+        65.83613030063655,
+        79.50378193339945
+      ],
+      "terminal": {
+        "5": {
+          "exit_price_per_share": 24650.79683660763,
+          "exit_nopat_multiple": 40,
+          "annualized_return": 0.26720269633908467,
+          "terminal_sales": 6547.66607362176,
+          "terminal_nopat": 1375.0098754605697,
+          "cumulative_capex": 2657.938311314544,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        },
+        "10": {
+          "exit_price_per_share": 45025.390175215776,
+          "exit_nopat_multiple": 35,
+          "annualized_return": 0.19675727114277775,
+          "terminal_sales": 13159.737714572751,
+          "terminal_nopat": 2763.544920060278,
+          "cumulative_capex": 7261.599305275344,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        }
+      }
+    },
+    "underwriting_guardrail": {
+      "dividends_per_share": [
+        7.531101938955381,
+        11.550191609611998,
+        13.282720351053793,
+        15.27512840371187,
+        17.566397664268642,
+        25.335546465208893,
+        27.869101111729776,
+        30.656011222902766,
+        33.72161234519304,
+        37.09377357971236
+      ],
+      "terminal": {
+        "5": {
+          "exit_price_per_share": 11548.240427162818,
+          "exit_nopat_multiple": 30,
+          "annualized_return": 0.08926940114791149,
+          "terminal_sales": 4795.1559892874975,
+          "terminal_nopat": 827.1644081520934,
+          "cumulative_capex": 1667.6885592571862,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        },
+        "10": {
+          "exit_price_per_share": 16531.2621199243,
+          "exit_nopat_multiple": 25,
+          "annualized_return": 0.08298353186732499,
+          "terminal_sales": 7722.646672307411,
+          "terminal_nopat": 1332.1565509730285,
+          "cumulative_capex": 3936.4938385976184,
+          "cumulative_equity_gross": 0.0,
+          "dilution_pct": 0.0
+        }
+      }
+    }
+  }
+}
