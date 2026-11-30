@@ -1,0 +1,35 @@
+# 30 November 2026 | PI Industries: index transition versus business impairment
+
+## Decision
+WATCH_RECOVERY_AND_CASH, provisional price reference ₹1,629 (30 Nov, secondary exchange-labelled close at 15:30 IST). PIIND, BSE 523642, ISIN INE603J01030 per secondary broker; official identity/close and latest action clearance incomplete. 15.2 crore approximate shares inferred from rounded ₹152m paid-up capital at ₹1 face value; equity value ₹24,760.8cr. No executable fill or promotion. Selected because Reuters/PTI report removal from MSCI Standard after 30 Nov close and PTI reports addition to Small Cap; primary MSCI list not retrieved, actual net selling unknown. No causal attribution of the price decline to index flows: underlying operating deterioration is real.
+
+## Original statement reconciliation
+Issuer-hosted 4 Nov signed consolidated September H1 results, PDF pages 7, 9 and 10 (1-based), and 19 May FY26 audited result PDF pages 22–23 visually inspected in web viewer. No local original bytes or hashes captured. All below INR crore (original million divided by ten). Consolidated cash before minority allocation, separate treasury interest, acquisitions and debt movements; not distributable owner cash.
+
+| Period | CFO after tax | Gross PPE/intangible/CWIP/advances | Lease principal | Interest | Selected cash |
+|---|---:|---:|---:|---:|---:|
+| FY25 | 1412.9 | 850.0 | 25.8 | 13.9 | 523.2 |
+| FY26 | 474.0 | 1117.8 | 30.0 | 16.4 | -690.2 |
+| H1 FY26 | 247.6 | 447.5 | 17.6 | 6.5 | -224.0 |
+| H1 FY27 | 889.9 | 655.2 | 17.5 | 16.3 | 200.9 |
+| TTM Sep26 | 1116.3 | 1325.5 | 29.9 | 26.2 | -265.3 |
+
+H1 FY27 operating cash before WC and after actual tax = 637.9-89.8=548.1; adding WC release of 341.8 reaches 889.9. Prior H1 WC consumed 654.9 (1083.6 pre-WC, 428.7 generated). H1 selected cash without WC movements is -140.9. FY26 zero-WC diagnostic 254.6; prior H1 430.9; TTM -317.2. This is a diagnostic, not a steady-state cash projection. Reported H1 cash improved, but partly through collection and liability timing, with profit materially worse. Do not substitute presentation capex of 567.4 for signed gross cash spend 655.2; scope/timing likely differ and reconciliation pending. TTM reported consolidated profit 1320.8+366.4-809.3=877.9, mechanically ~28.2x on approximate equity value; FY26 includes 103.1cr net exceptional pretax gain, including 126cr contingent consideration writeback and 22.9cr labor code expense (issuer note). Do not call entire profit recurring or certify owner attribution. Q2 profit 122.2 versus 409.3 (−70.1%), revenue 1701.8 versus 1872.3 (−9.1%). Q2 FY27 PBT 184.0 after associates; prior 525.3. 
+
+## Long-term mechanism and priced sensitivity
+Customer qualification and process know-how may retain export custom manufacturing contracts, but genericization, weak end-demand and pricing pressure can erode rents. Domestic biologicals and pharma CDMO are credible growth options, not funded profits; broker summary of management reports Q2 pharma segment losses and input cost pressure. Issuer-reported net cash surplus 3573.7cr via secondary coverage is not verified unrestricted treasury. Management's deployment into pharma and other platforms must be judged on actual cash contribution, not pipeline announcements. No current incentive or full governance diligence; no inference of misconduct.
+
+Reverse cash valuation (not a funded forecast): fixed 15.2cr shares, post-all-investment attributable residual cash grows 8% pa, every year's residual distributed, 15x year-five residual terminal value plus 2500cr assumed remaining surplus treasury at exit, zero interest income on that pool in residual. No separate retained cash counted, no growth financing assumed outside the residual; future growth must be financed before distribution. No investor tax/costs. At ₹1629 the required starting normalized residual cash for 8/10/12% gross annual return is respectively 1153/1260/1373cr; with zero treasury credit 1238/1344/1457cr. Equation P=sum(C0*(1.08)^t/(1+r)^t,t=1..5)+(15*C0*(1.08)^5+2500)/(1+r)^5. These are optimistic recovery hurdles rather than price targets. At 10% the starting cash exceeds FY25's actual 523.2 by 2.4x. Growth-capex cash loss is a financing question, not an automatic veto. Reopen with credible customer renewal/volume/price, recovered gross margins, cash capex and pharma funding plan supporting the required residual, or price low enough against a rebuilt funded downside. No purchase at this reference.
+
+## Sources and coverage
+- https://www.piindustries.com/wp-content/uploads/2026/11/Quarter-September-30-2026-Standalone-and-Consolidated.pdf (4 Nov; visually inspected consolidated P&L and cash pages)
+- https://www.piindustries.com/wp-content/uploads/2026/05/Audited-financial-Results-March-31-2026-1.pdf (19 May; visually inspected consolidated cash pages)
+- https://www.reuters.com/world/india/msci-adds-four-indian-stocks-key-global-index-part-november-review-2026-11-12/ (12 Nov, secondary index event)
+- https://money.rediff.com/news/market/msci-rejig-adani-green-coforge-lic-meesho-added-pi-out/57960620261112 (PTI 12 Nov, Small Cap migration)
+- https://www.alphave.in/chart/pi-industries (30 Nov closing reference; secondary)
+- https://upstox.com/stocks/pi-industries-ltd-share-price/ (30 Nov intraday, identity)
+- https://www.icicidirect.com/research/equity/blog/p-i-industries-reported-q2fy27-revenues-of-rs-1702-crore (5 Nov, secondary management/economics)
+- https://www.capitalmarket.com/markets/news/live-news/pi-industries-slumps-as-q2-pat-drops-70-yoy/1744998 (secondary management capex/net cash)
+- https://bazaarwatch.com/announcement/341461/pi-industries-ltd-intimation-for-interaction-with-aikya-investment-management (27 Nov meeting notice reproduction; no new economics)
+
+Targeted web routing only, through 30 Nov, not full exchange announcement reconciliation. No company promotion. Official close ZIP direct fetch failed DNS, web API/ZIP inaccessible, quote page no price. Main's later 30 Nov cohort packet has an official close archive receipt and 18 selected rows, none of the seven forward names or PIIND. Original archive not accessed here. Do not convert receipt into fresh byte verification. Seven fixed comparison members HDFCBANK/ICICIBANK/CMSINFO/RSYSTEMS/TCS/INFY/POWERGRID: first regular session 30 Nov established from current main market packet, individual official entries, action checks and TRI entries remain null pending access to that session's original archive; do not roll forward to a different date. Preserve 63/126/252/756 session horizons and all outcomes null. No new forecast in this increment. Current main separately contains Control Print and Garware conditional policy review cases; these are existing same-day work, not new results of this run. 15/100 assisted forecast coverage remains recorded, distinct four-name pilot. PR620 merged; successor PR624 open and diverged from main. Preserve concurrent work, no merge. No complete universe census; one new bounded valuation, no fully funded forecast or buy, no frozen changes.
