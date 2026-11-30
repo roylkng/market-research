@@ -386,3 +386,14 @@ Next decisive work is specific: paid reliable Control Print adoption and an enfo
 
 All scenarios are unweighted analytical assumptions. No expected return, calibrated probability, live trade or new independent investment-validation evidence is claimed. Models, source custody and reviews are in [`research/integrated/cohort-and-franchise-underwriting-2026-11-30`](cohort-and-franchise-underwriting-2026-11-30/README.md). Existing frozen H/PF/HG/AE protocols, cohorts, outcomes, schedules and capital authority remain unchanged.
 
+## 2026-11-30 | Franchise options, finite rights and funded capital
+
+**Reference clock:** Official30November completed closes, with FIEM explicitly pre-news. The sensor termination is signed/filed after that close.
+
+**Decision change:** Control Print moves from conditional candidate to WAIT because its support-stop assumption is not established. New full SJS, Vimta and FIEM cases remain WAIT under their explicit prices and economics. FIEM is a high fresh research priority. Jash remains a bounded lead.
+
+**Corrections and challenge:** SJS executed five-year licence and full later space/rent funding. Vimta terminal reserve growth, ongoing compensation and latest option count. FIEM finite sensor sales and fully funded terminal growth. Control Print finite support, priced dilution and costed retreat. Ordinary unknowns, process findings and material integrity evidence remain distinct. Numerical drafts are preserved.
+
+**Evidence:**65 unique archived originals,106 source records, one explicit web-only competitor source. Four current calculators and nine exact outputs pass reproduction. Final independent reviews cover the economic changes. Global calculation accounting is extended without changing old trials or FDR conclusions. Remote CI and merge status are recorded in the focused PR, not assumed by this entry. No capital action or frozen protocol change.
+
+[Complete packet](franchise-options-underwriting-2026-11-30/README.md).

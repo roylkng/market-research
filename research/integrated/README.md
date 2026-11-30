@@ -1,5 +1,23 @@
 # Investment research: persistent handoff
 
+## 30 November close: franchise options, rights and finite funding
+
+Completed full **SJS, Vimta and FIEM** cases, extended **Control Print** through finite financing and a costed retreat, and added **Jash** as a bounded discovery. The objective remains future business value. This pass separates reusable capabilities from expiring rights and measures owner cash after funding that future.
+
+**Control Print is now WAIT at ₹623.80**, superseding the earlier conditional-candidate label. Its recurring core is still attractive for research, but the old conclusion depended on a loss-support stop rule that disclosures do not establish. Continued-support stress fails in years two to four under finite financing. A costed staged retreat with working core economics survives and returns 11.6% / 10.6% over five / ten years. It is an assumption path, not a verified management commitment.
+
+**SJS is WAIT at ₹2,169.60.** The executed BOE technology agreement grants five-year India rights, so the larger display ambition intersects renewal. The model pays for essential components, machinery, space, leases, working capital and continued growth. Measured returns are 4.6% / 7.3%, versus favorable 11.9% / 13.1% at the same 24x funded-owner-cash exit. Measured display sales add approximately zero ten-year entry value at the 10% comparison. Most favorable value still requires existing capabilities to compound.
+
+**Vimta is WAIT at ₹480.35.** Scientific qualification and biologics merit a larger-business case. Management's ₹80 crore capital plan includes ₹45–50 crore maintenance. Final v1.4 working returns are 1.8% / 6.2% at 22x funded owner cash. Keeping the starting analytical 43.89x multiple instead produces 14.4% / 12.4%. Renewal instruments, working capital, the operating reserve and ongoing equity compensation are funded. Valuation dependence is explicit.
+
+**FIEM is the highest-priority fresh lead for further research, and remains WAIT at ₹2,094.50.** Lighting design, validation and rising content can compound. Its sensor licence termination was disclosed after the reference close and takes effect 31 March 2028. Product revenue was small but profit is unknown. The model stops those sales and funds the exit while retaining the continuing lighting opportunity. Working returns are 8.2% / 10.1% at 22x funded owner cash, or 14.3% / 13.0% with the starting analytical 29.28x multiple unchanged. All main scenarios survive without debt, but the adverse one loses owner value.
+
+**Jash is a bounded WAIT_FOR_FUNDED_SUBSIDIARY_RETURNS lead.** Water-control designs and distribution matter more than a generic data-centre label. Overseas losses, delivery-based recognition and future plant funding must be reconciled before a full valuation. Jash and FIEM are absent from the retained 196-symbol forecast roster and scoped existing-case checks. This is limited novelty evidence, not a universal first-discovery claim.
+
+The packet retains 65 unique original source files, four executable current models and the real numerical revisions. Nine current output files reproduce exactly. Cross-review corrected leases, terminal growth reserves, ongoing compensation and the interpretation of expiring rights. These are dependent calculations with no new realized investment outcomes or independent validation evidence. Ordinary commercial unknowns and promoter pledges are not automatically classified as misconduct. No single-stock WAIT implies an all-market cash allocation. Frozen cohorts, scientific protocols, schedules and capital authority remain unchanged.
+
+[Full cases, evidence, decisions and review](franchise-options-underwriting-2026-11-30/README.md).
+
 ## 30 November, later pass: funded cohorts and capital discipline
 
 Completed new funded cases for **Prudent, Rainbow and Control Print**, plus a focused **Garware** update, using the official **30 November NSE completed close**. The earlier five-company packet retains its original 27 November prices and assumptions. The broader lens now connects customer adoption, competitive value capture, management decisions and funding to per-share outcomes.

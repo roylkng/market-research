@@ -90,6 +90,11 @@ jobs:
               [sys.executable, str(cohort / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          franchise = repo / "research/integrated/franchise-options-underwriting-2026-11-30"
+          subprocess.run(
+              [sys.executable, str(franchise / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test

@@ -1,0 +1,55 @@
+{
+  "scope": "Narrow final cross-review of the added FIEM terminal operating cash buffer and the all-PPE growth-capital clarification. The earlier broader accounting review is preserved separately. This is not a new source-document audit.",
+  "status": "PASS",
+  "result_sha256": "2011308a410ba3041316d886c7b21c769ddd9ed3085feb4cb5269cee992ea95f",
+  "assumptions_sha256": "4b19659d2e966c5489f92a73266a61db27ebf56e28d18caf707113253bf62ff1",
+  "calculator_sha256": "59348c9643507bdc20c592e184025cb3001785494c76fe4a7b1341851092a7fa",
+  "annual_csv_sha256": "ce96bee2610dd252b60aabb98bf7fa4bbcb9ae05cbb3639098775713d3da815b",
+  "prior_review": "fiem_cross_review.json",
+  "prior_complete_snapshot": "../../fiem/revision_history/v1_1_before_terminal_cash_buffer.zip",
+  "checks": [
+    {
+      "scenario": "slower_content_adoption",
+      "recreated_exactly": true,
+      "annual_path_unchanged": true,
+      "irr5": 0.0006440645767625819,
+      "irr10": 0.04344243390234126,
+      "failure_year": null
+    },
+    {
+      "scenario": "working_adoption",
+      "recreated_exactly": true,
+      "annual_path_unchanged": true,
+      "irr5": 0.08212985489795155,
+      "irr10": 0.10144696514692153,
+      "failure_year": null
+    },
+    {
+      "scenario": "strong_franchise_adoption",
+      "recreated_exactly": true,
+      "annual_path_unchanged": true,
+      "irr5": 0.13097281298877184,
+      "irr10": 0.13667995569625713,
+      "failure_year": null
+    },
+    {
+      "scenario": "customer_and_execution_stress",
+      "recreated_exactly": true,
+      "annual_path_unchanged": true,
+      "irr5": -0.1375733428885641,
+      "irr10": -0.03940758048899279,
+      "failure_year": null
+    }
+  ],
+  "terminal_cash_buffer_formula": "Incremental continuing revenue times 3 percent operating cash buffer, using 4 percent terminal revenue growth. This equals 0.12 percent of the last explicit year's continuing revenue.",
+  "independent_terminals_checked": 32,
+  "max_independent_terminal_error": 0.0,
+  "max_owner_cash_change_vs_buffer_error": 3.730349362740526e-14,
+  "max_irr_cashflow_residual": 3.410605131648481e-12,
+  "annual_csv_matches_pre_correction_snapshot_byte_for_byte": true,
+  "working_price_implied_owner_cash_multiple": 29.284645338624905,
+  "working_constant_multiple_irr5": 0.14296581943150277,
+  "working_constant_multiple_irr10": 0.13006345477131231,
+  "capital_scope_clarified": "Growth PPE includes owned production space. Capital turnover remains an explicit underwriting assumption, not a measured future capacity entitlement.",
+  "blockers": []
+}

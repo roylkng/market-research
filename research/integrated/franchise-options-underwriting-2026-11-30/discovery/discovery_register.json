@@ -1,0 +1,136 @@
+{
+  "classification": "TARGETED_PRIMARY_SOURCE_EXPLORATION_NOT_STATISTICAL_SCAN",
+  "as_of": "2026-11-30",
+  "novelty_scope": "Absent from all196 retained forecast symbols, company-named main-tree paths and retained handoff/journal text, plus parent review of current open-PR titles. No claim never discussed or exhaustive full-repository content search. Vimta is correctly treated as a prior lead deepening.",
+  "inputs": {
+    "forecast_register": {
+      "path": "baseline/research/integrated/forecast-scale-2026-11-27/forecast_register.json",
+      "sha256": "be7769872a5260c3878e6bdabc4225bf59beca7aae61647c8dca4c852c6e600a",
+      "counts": {
+        "selected": 100,
+        "eligible_not_selected": 30,
+        "excluded": 66
+      }
+    },
+    "main_tree": {
+      "path": "repo_tree_index.json",
+      "sha256": "31f0489750679619ae0ad4bc9ac8bb969e7bae0f02ec5a16b23836f1bd5f4943",
+      "commit": "83e1474e509c05ba2b90f826a5794e1786e33eee",
+      "file_count": 5670
+    },
+    "retained_texts": [
+      {
+        "path": "baseline/INVESTMENT_RESEARCH.md",
+        "sha256": "210881e0ab34abb1ea7e6469d4da6e262699ef0e69476f7d5d7dc300814bddab"
+      },
+      {
+        "path": "baseline/research/integrated/README.md",
+        "sha256": "4f1ac56b4b67f520b236606a201d5e7eb3facfb7ce1a0f016e19369c24318202"
+      },
+      {
+        "path": "baseline/research/integrated/decision-journal.md",
+        "sha256": "a64e3d937790ec2de11ea96247c84d3c25519b87c521e43207b0f76a896b41a5"
+      },
+      {
+        "path": "baseline/docs/integrated-investment-framework-v1.md",
+        "sha256": "a9f13b0c4a68f1d82622ae8e72cf3a647166796de1970e114fe6624b81f939cf"
+      }
+    ],
+    "open_pr_check": {
+      "source": "Parent agent live tool review communicated2026-11-30",
+      "named_prs_in_parent_review": [
+        624,
+        622,
+        621,
+        619,
+        618,
+        611,
+        602
+      ],
+      "jash_or_fiem_title_found": false,
+      "caplin_existing_pr": 621,
+      "limitation": "This record does not claim local custody of the parent API response. Root integration owns the complete live review receipt."
+    }
+  },
+  "entries": [
+    {
+      "symbol": "VIMTALABS",
+      "forecast_membership": {
+        "selected": false,
+        "eligible_not_selected": false,
+        "excluded": false
+      },
+      "company_name_tree_paths": [],
+      "retained_handoff_journal_mentions": [
+        {
+          "path": "baseline/INVESTMENT_RESEARCH.md",
+          "line": 15,
+          "text": "Exploration covered **Control Print, SJS, Vimta, Mold-Tek Packaging, CCL Products, AIA Engineering, Tips Music and Poly Medicure**. Mold-Tek and AIA were already selected in the frozen forecast roster. Six other names were absent from the retained selected/eligible/excluded sets, which is not proof they were never discussed elsewhere. **SJS is the second substantive bounded case**, focusing on OEM"
+        },
+        {
+          "path": "baseline/research/integrated/README.md",
+          "line": 15,
+          "text": "Exploration covered **Control Print, SJS, Vimta, Mold-Tek Packaging, CCL Products, AIA Engineering, Tips Music and Poly Medicure**. Mold-Tek and AIA were already selected in the frozen forecast roster. Six other names were absent from the retained selected/eligible/excluded sets, which is not proof they were never discussed elsewhere. **SJS is the second substantive bounded case**, focusing on OEM"
+        },
+        {
+          "path": "baseline/research/integrated/decision-journal.md",
+          "line": 383,
+          "text": "Exploration covered **Control Print, SJS, Vimta, Mold-Tek Packaging, CCL Products, AIA Engineering, Tips Music and Poly Medicure**. Mold-Tek and AIA were already selected in the frozen forecast roster. Six other names were absent from the retained selected/eligible/excluded sets, which is not proof they were never discussed elsewhere. **SJS is the second substantive bounded case**, focusing on OEM"
+        }
+      ],
+      "classification": "PRIOR_DISCOVERY_LEAD_DEEPENED",
+      "decision": "WAIT_FOR_PRICE_OR_EVIDENCE",
+      "price": 480.35,
+      "full_case": "vimta/README.md",
+      "model_version": "1.4"
+    },
+    {
+      "symbol": "JASH",
+      "forecast_membership": {
+        "selected": false,
+        "eligible_not_selected": false,
+        "excluded": false
+      },
+      "company_name_tree_paths": [],
+      "retained_handoff_journal_mentions": [],
+      "classification": "ADDITIONAL_LEAD_WITHIN_CHECKED_SCOPE",
+      "decision": "WAIT_FOR_FUNDED_SUBSIDIARY_RETURNS",
+      "price": 531.5,
+      "full_case": null,
+      "lead": "fresh_leads/jash.md",
+      "valuation_status": "BOUNDED_PRIMARY_SOURCE_LEAD_NOT_FULL_OWNER_CASH_CASE"
+    },
+    {
+      "symbol": "FIEMIND",
+      "forecast_membership": {
+        "selected": false,
+        "eligible_not_selected": false,
+        "excluded": false
+      },
+      "company_name_tree_paths": [],
+      "retained_handoff_journal_mentions": [],
+      "classification": "ADDITIONAL_LEAD_WITHIN_CHECKED_SCOPE",
+      "decision": "ADVANCED_TO_SEPARATE_FUNDED_CASE",
+      "price": 2094.5,
+      "full_case": "../fiem/README.md",
+      "lead": "fresh_leads/fiem.md",
+      "event_after_reference_close": true
+    },
+    {
+      "symbol": "CAPLIPOINT",
+      "forecast_membership": {
+        "selected": false,
+        "eligible_not_selected": false,
+        "excluded": false
+      },
+      "company_name_tree_paths": [],
+      "retained_handoff_journal_mentions": [],
+      "classification": "REJECTED_AS_FRESH_ALREADY_COVERED",
+      "reason": "Parent current open-PR review identified substantial Caplin priced case in PR621, head018c993fa7291ac53094db70fe8d05362a773907. Filename-only main-tree search would miss this."
+    }
+  ],
+  "selection_logic": "Choose plausible durable value capture with current-price relevance. Jash combines water engineering and subsidiaries with weak margins. FIEM combines qualified lighting content growth with working-capital demands and expiring licensed sensor economics. Avoid fashionable-sector membership as the selection rule.",
+  "probabilities": null,
+  "portfolio_weights": null,
+  "outcomes": null
+}

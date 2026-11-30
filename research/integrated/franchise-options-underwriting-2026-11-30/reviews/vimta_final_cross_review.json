@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "scope": "Narrow final review of Vimta v1.4 terminal and starting operating cash reserve growth, continuing compensation and the resulting return calculations. No additional research or source-document audit.",
+  "reviewed_hashes": {
+    "results.json": "d09eac785593a4441f66054165bb40d9dd890543c03f4e89ea805187de331a9b",
+    "assumptions.json": "4855450473188982aef4a9e6b2fcd919ba991221d7ed9de473e7193d69063dc7",
+    "calculate.py": "ead907a9e889752643ff9ac196e6e7ac9c614e70055175952b617729837131a2",
+    "annual_paths.csv": "aef8042940e4ecc6bdd6b516ab750aad3810b862d2c42ded57675bd9b6e65f63"
+  },
+  "results_recreated_byte_for_byte": true,
+  "annual_paths_match_preserved_v1_3_byte_for_byte": true,
+  "operating_cash_reserve_formula": "Terminal revenue increment times the 10 percent operating cash reserve. The working scenario uses 5 percent terminal growth, so incremental reserve funding is 0.5 percent of final explicit-year revenue. The same convention applies to starting owner cash.",
+  "starting_cash_reserve_increment_crore": 2.1439700000000004,
+  "compensation_formula": "V = (m * F + excess cash - debt) / (1 + m * d), with continuing compensation equal to d * V and no assumed tax shield. F includes incremental operating reserve funding. Continuing compensation applies after the explicit annual dilution period, so the periods do not overlap.",
+  "starting_compensation_cash_equivalent_crore": 5.374538158600001,
+  "starting_implied_owner_cash_multiple": 43.88541313704049,
+  "funded_terminal_and_constant_multiple_checks": 8,
+  "max_independent_owner_cash_error": 0.0,
+  "max_independent_terminal_equity_error": 0.0,
+  "max_compensation_identity_error": 9.094947017729282e-13,
+  "max_change_in_owner_cash_vs_added_buffer_error": 1.4210854715202004e-14,
+  "max_irr_cashflow_residual": 1.0265122085684197e-12,
+  "scenarios": [
+    {
+      "scenario": "slower_conversion",
+      "irr5": -0.06693843531882687,
+      "irr10": 0.005430914259991426,
+      "cash_failure_year": null
+    },
+    {
+      "scenario": "working",
+      "irr5": 0.017604870997198208,
+      "irr10": 0.06179440872562403,
+      "cash_failure_year": null
+    },
+    {
+      "scenario": "successful_scope_expansion",
+      "irr5": 0.10966577730339655,
+      "irr10": 0.12343463172770297,
+      "cash_failure_year": null
+    },
+    {
+      "scenario": "quality_and_customer_stress",
+      "irr5": -1.0,
+      "irr10": -1.0,
+      "cash_failure_year": 2
+    }
+  ],
+  "working_constant_starting_multiple_irr5": 0.14445281353705763,
+  "working_constant_starting_multiple_irr10": 0.12407157005398506,
+  "prior_results_are_superseded": "The previous approximately 6.53 percent working ten-year return excludes incremental terminal reserve funding. The current result is 6.179440872562403 percent.",
+  "files_modified": "Only reviews/vimta_final_cross_review.json was written by this review.",
+  "blockers": []
+}

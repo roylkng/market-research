@@ -1,0 +1,507 @@
+{
+  "model_version": "1.1",
+  "classification": "DETERMINISTIC_UNWEIGHTED_FUNDED_OWNER_CASH_SCENARIOS_NOT_EXPECTED_RETURNS",
+  "as_of": "2026-11-30",
+  "actual_python_runtime": "3.12.14",
+  "probabilities": null,
+  "portfolio_weight": null,
+  "entry_price": 480.35,
+  "starting_owner_cash_diagnostic": {
+    "initial_enterprise_value_after_buffer_and_commitment": 2136.8996634400005,
+    "terminal_basis": {
+      "next_revenue": 450.2337,
+      "cash_ebitda": 159.99795,
+      "depreciation_tax_proxy": 49.525707,
+      "cash_tax": 27.8058635631,
+      "maintenance_capex": 52.5,
+      "growth_capex": 16.079775,
+      "working_capital_funding": 7.401094000000001,
+      "sustainable_owner_fcff": 56.211217436900014
+    },
+    "implied_owner_cash_multiple": 38.015537838844715,
+    "scope": "Analytical like-for-like sustainable owner-cash basis, not a quoted market multiple."
+  },
+  "scenarios": {
+    "slower_conversion": {
+      "horizons": {
+        "5": {
+          "horizon_years": 5,
+          "return_status": "FUNDED_ASSUMPTION_PATH",
+          "irr_after_assumed_transaction_costs_before_personal_tax": -0.05392950076336339,
+          "cumulative_dividends_per_original_share": 9.534755493218631,
+          "exit_price_per_share_before_sale_cost": 359.04199664421066,
+          "net_exit_per_share": 357.2467866609896,
+          "terminal": {
+            "next_revenue": 643.1627165556605,
+            "cash_ebitda": 204.25206929781137,
+            "depreciation_tax_proxy": 70.74789882112266,
+            "cash_tax": 33.60299970898255,
+            "maintenance_capex": 64.93469734456188,
+            "growth_capex": 18.55277066987482,
+            "working_capital_funding": 8.905329921539915,
+            "sustainable_owner_fcff": 78.25627165285219,
+            "operating_value": 1408.6128897513395,
+            "excess_cash": 227.98520698043072,
+            "debt": 0.0,
+            "equity_value": 1636.5980967317703,
+            "diluted_shares": 4.558235838782787
+          },
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 249.41102389922742,
+            "10%": 227.80408008351867,
+            "12%": 208.4217744226562,
+            "15%": 182.95350022774454
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            1.6369696352698284,
+            1.727524473747607,
+            1.8895067812527442,
+            2.052859735737709,
+            359.47468152820034
+          ]
+        },
+        "10": {
+          "horizon_years": 10,
+          "return_status": "FUNDED_ASSUMPTION_PATH",
+          "irr_after_assumed_transaction_costs_before_personal_tax": 0.012074009107050254,
+          "cumulative_dividends_per_original_share": 23.263271621970112,
+          "exit_price_per_share_before_sale_cost": 522.5283875537393,
+          "net_exit_per_share": 519.9157456159706,
+          "terminal": {
+            "next_revenue": 860.6967978534841,
+            "cash_ebitda": 273.86297531311493,
+            "depreciation_tax_proxy": 94.67664776388325,
+            "cash_tax": 45.10119864414161,
+            "maintenance_capex": 86.89727286020754,
+            "growth_capex": 24.82779224577358,
+            "working_capital_funding": 11.91734027797132,
+            "sustainable_owner_fcff": 105.11937128502089,
+            "operating_value": 1892.148683130376,
+            "excess_cash": 519.5807706843749,
+            "debt": 0.0,
+            "equity_value": 2411.7294538147507,
+            "diluted_shares": 4.615499389622572
+          },
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 254.4586972223988,
+            "10%": 212.89046626186078,
+            "12%": 178.79232218273174,
+            "15%": 138.57040628778466
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            1.6369696352698284,
+            1.727524473747607,
+            1.8895067812527442,
+            2.052859735737709,
+            2.227894867210742,
+            2.394981047520797,
+            2.567998641056195,
+            2.7519277822762205,
+            2.903537822643923,
+            523.025816451225
+          ]
+        }
+      },
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null,
+      "terminal_multiple": 18
+    },
+    "working": {
+      "horizons": {
+        "5": {
+          "horizon_years": 5,
+          "return_status": "FUNDED_ASSUMPTION_PATH",
+          "irr_after_assumed_transaction_costs_before_personal_tax": 0.035196315977599535,
+          "cumulative_dividends_per_original_share": 12.448524058153016,
+          "exit_price_per_share_before_sale_cost": 563.4649239530552,
+          "net_exit_per_share": 560.6475993332899,
+          "terminal": {
+            "next_revenue": 836.7362766030648,
+            "cash_ebitda": 281.86533404504206,
+            "depreciation_tax_proxy": 92.04099042633713,
+            "cash_tax": 47.77878728882802,
+            "maintenance_capex": 83.67362766030648,
+            "growth_capex": 29.88343845010946,
+            "working_capital_funding": 13.746381687050352,
+            "sustainable_owner_fcff": 106.78309895874776,
+            "operating_value": 2349.2281770924506,
+            "excess_cash": 219.17783316738326,
+            "debt": 0.0,
+            "equity_value": 2568.4060102598337,
+            "diluted_shares": 4.558235838782787
+          },
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 389.39245051091257,
+            "10%": 355.5802641280427,
+            "12%": 325.2519034610524,
+            "15%": 285.40483976178757
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            1.9628949066660257,
+            2.2055406339993224,
+            2.471067318310743,
+            2.728380324327604,
+            563.7282402081393
+          ]
+        },
+        "10": {
+          "horizon_years": 10,
+          "return_status": "FUNDED_ASSUMPTION_PATH",
+          "irr_after_assumed_transaction_costs_before_personal_tax": 0.0707288498015094,
+          "cumulative_dividends_per_original_share": 33.202211733085015,
+          "exit_price_per_share_before_sale_cost": 917.2461117177251,
+          "net_exit_per_share": 912.6598811591364,
+          "terminal": {
+            "next_revenue": 1347.5721408320023,
+            "cash_ebitda": 453.97452788288086,
+            "depreciation_tax_proxy": 148.23293549152027,
+            "cash_tax": 76.95515880490545,
+            "maintenance_capex": 134.75721408320027,
+            "growth_capex": 48.1275764582858,
+            "working_capital_funding": 22.138685170811474,
+            "sustainable_owner_fcff": 171.99589336567786,
+            "operating_value": 3783.9096540449127,
+            "excess_cash": 449.6392147219252,
+            "debt": 0.0,
+            "equity_value": 4233.548868766838,
+            "diluted_shares": 4.615499389622572
+          },
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 441.42026088971033,
+            "10%": 368.862293551409,
+            "12%": 309.3683110515097,
+            "15%": 239.2291860230248
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            1.9628949066660257,
+            2.2055406339993224,
+            2.471067318310743,
+            2.728380324327604,
+            3.08064087484932,
+            3.4080363224676447,
+            3.767769093188138,
+            4.08180140808366,
+            4.51431335429875,
+            917.6416486560302
+          ]
+        }
+      },
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null,
+      "terminal_multiple": 22
+    },
+    "successful_scope_expansion": {
+      "horizons": {
+        "5": {
+          "horizon_years": 5,
+          "return_status": "FUNDED_ASSUMPTION_PATH",
+          "irr_after_assumed_transaction_costs_before_personal_tax": 0.13322381584295095,
+          "cumulative_dividends_per_original_share": 8.04319891294315,
+          "exit_price_per_share_before_sale_cost": 896.6669493169851,
+          "net_exit_per_share": 892.1836145704002,
+          "terminal": {
+            "next_revenue": 1197.4227158875196,
+            "cash_ebitda": 418.72506414006943,
+            "depreciation_tax_proxy": 131.71649874762716,
+            "cash_tax": 72.24005590927771,
+            "maintenance_capex": 119.74227158875198,
+            "growth_capex": 50.833983221639976,
+            "working_capital_funding": 21.68916617456639,
+            "sustainable_owner_fcff": 154.21958724583337,
+            "operating_value": 4009.7092683916676,
+            "excess_cash": 77.51015543704244,
+            "debt": 0.0,
+            "equity_value": 4087.21942382871,
+            "diluted_shares": 4.558235838782787
+          },
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 610.3956756390811,
+            "10%": 557.0768158254501,
+            "12%": 509.2626429851964,
+            "15%": 446.46023928886655
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            1.0459486065909773,
+            1.3021737981606896,
+            1.5787019449582154,
+            1.888864010264396,
+            894.4111251233691
+          ]
+        },
+        "10": {
+          "horizon_years": 10,
+          "return_status": "FUNDED_ASSUMPTION_PATH",
+          "irr_after_assumed_transaction_costs_before_personal_tax": 0.1352360936074012,
+          "cumulative_dividends_per_original_share": 22.218013162067525,
+          "exit_price_per_share_before_sale_cost": 1688.7785371370599,
+          "net_exit_per_share": 1680.3346444513745,
+          "terminal": {
+            "next_revenue": 2284.7805389884556,
+            "cash_ebitda": 799.4370913409017,
+            "depreciation_tax_proxy": 251.32585928873013,
+            "cash_tax": 137.95959710753158,
+            "maintenance_capex": 228.4780538988456,
+            "growth_capex": 96.99540024007592,
+            "working_capital_funding": 41.3847041024324,
+            "sustainable_owner_fcff": 294.61933599201626,
+            "operating_value": 7660.102735792423,
+            "excess_cash": 149.15871998657678,
+            "debt": 14.70514841519983,
+            "equity_value": 7794.5563073638,
+            "diluted_shares": 4.615499389622572
+          },
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 787.9336581386932,
+            "10%": 656.6945880402048,
+            "12%": 549.1971524106319,
+            "15%": 422.6417939970791
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            1.0459486065909773,
+            1.3021737981606896,
+            1.5787019449582154,
+            1.888864010264396,
+            2.2275105529688717,
+            0.0,
+            2.913249138928323,
+            3.3153602950644374,
+            3.754230761779612,
+            1684.5266185047265
+          ]
+        }
+      },
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null,
+      "terminal_multiple": 26
+    },
+    "quality_and_customer_stress": {
+      "horizons": {
+        "5": {
+          "horizon_years": 5,
+          "return_status": "CAPITAL_LOSS_STRESS_NOT_VIABLE_PLAN",
+          "irr_after_assumed_transaction_costs_before_personal_tax": -1.0,
+          "cumulative_dividends_per_original_share": 0.0,
+          "exit_price_per_share_before_sale_cost": 0.0,
+          "net_exit_per_share": 0.0,
+          "terminal": null,
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 0.0,
+            "10%": 0.0,
+            "12%": 0.0,
+            "15%": 0.0
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "10": {
+          "horizon_years": 10,
+          "return_status": "CAPITAL_LOSS_STRESS_NOT_VIABLE_PLAN",
+          "irr_after_assumed_transaction_costs_before_personal_tax": -1.0,
+          "cumulative_dividends_per_original_share": 0.0,
+          "exit_price_per_share_before_sale_cost": 0.0,
+          "net_exit_per_share": 0.0,
+          "terminal": null,
+          "entry_price_at_diagnostic_discount_rates": {
+            "8%": 0.0,
+            "10%": 0.0,
+            "12%": 0.0,
+            "15%": 0.0
+          },
+          "cashflows_per_original_share": [
+            -482.75174999999996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "first_cash_buffer_breach_year": 1,
+      "cash_failure_year": 2,
+      "terminal_multiple": 12
+    }
+  },
+  "sensitivities": [
+    {
+      "variant": "working_exit_14x",
+      "five_year_irr": -0.04390122948076708,
+      "ten_year_irr": 0.03071095313801553,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_exit_18x",
+      "five_year_irr": -0.0012124809781112744,
+      "ten_year_irr": 0.052440523631178126,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_exit_22x",
+      "five_year_irr": 0.035196315977599535,
+      "ten_year_irr": 0.0707288498015094,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_exit_26x",
+      "five_year_irr": 0.06708624618522807,
+      "ten_year_irr": 0.08655768004544984,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_exit_30x",
+      "five_year_irr": 0.09555235034440634,
+      "ten_year_irr": 0.10053627166393764,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_constant_starting_owner_cash_multiple",
+      "five_year_irr": 0.14500643347079623,
+      "ten_year_irr": 0.12448376218488832,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "successful_operations_at_working_22x_exit",
+      "five_year_irr": 0.09700820301022184,
+      "ten_year_irr": 0.11701113724653223,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_maintenance_20_percent_higher",
+      "five_year_irr": -0.0020365822710580184,
+      "ten_year_irr": 0.04955471567210157,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_trade_nwc_5_percentage_points_higher",
+      "five_year_irr": 0.028119065589163328,
+      "ten_year_irr": 0.06701229059386915,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_cash_margin_3_percentage_points_lower",
+      "five_year_irr": -0.0069311141781241425,
+      "ten_year_irr": 0.04664236658994969,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_conditional_release_of_unresolved_project_funds",
+      "five_year_irr": 0.03650829830616498,
+      "ten_year_irr": 0.07121127576165509,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    },
+    {
+      "variant": "working_future_incentive_dilution_0_5_percent",
+      "five_year_irr": 0.03366544312603048,
+      "ten_year_irr": 0.06861337085510633,
+      "first_cash_buffer_breach_year": null,
+      "cash_failure_year": null
+    }
+  ],
+  "reverse_operating_requirements": [
+    {
+      "target_irr": 0.08,
+      "years": 5,
+      "constant_revenue_cagr": 0.1938171755193182,
+      "terminal_revenue": 1039.771271504015,
+      "terminal_cash_ebitda": 351.02223231136514,
+      "cumulative_capex": 651.2713117418965,
+      "cash_buffer_breach": 7,
+      "assumption_scope": "Working margin, cash/tax/capex/NWC/dilution path held, constant sales growth solved. Not a management forecast."
+    },
+    {
+      "target_irr": 0.1,
+      "years": 5,
+      "constant_revenue_cagr": 0.22077531097829628,
+      "terminal_revenue": 1162.5921528993767,
+      "terminal_cash_ebitda": 392.78133198578814,
+      "cumulative_capex": 735.9622687920184,
+      "cash_buffer_breach": 7,
+      "assumption_scope": "Working margin, cash/tax/capex/NWC/dilution path held, constant sales growth solved. Not a management forecast."
+    },
+    {
+      "target_irr": 0.12,
+      "years": 5,
+      "constant_revenue_cagr": 0.2474633164182759,
+      "terminal_revenue": 1295.3514532619415,
+      "terminal_cash_ebitda": 437.91949410906017,
+      "cumulative_capex": 826.782724711073,
+      "cash_buffer_breach": 6,
+      "assumption_scope": "Working margin, cash/tax/capex/NWC/dilution path held, constant sales growth solved. Not a management forecast."
+    },
+    {
+      "target_irr": 0.15,
+      "years": 5,
+      "constant_revenue_cagr": null,
+      "status": "NO_FUNDED_SOLUTION_IN_0_TO_40_PERCENT_SEARCH"
+    },
+    {
+      "target_irr": 0.08,
+      "years": 10,
+      "constant_revenue_cagr": 0.13075960079196347,
+      "terminal_revenue": 1465.384313270262,
+      "terminal_cash_ebitda": 494.2306665118891,
+      "cumulative_capex": 1670.9625275861756,
+      "cash_buffer_breach": null,
+      "assumption_scope": "Working margin, cash/tax/capex/NWC/dilution path held, constant sales growth solved. Not a management forecast."
+    },
+    {
+      "target_irr": 0.1,
+      "years": 10,
+      "constant_revenue_cagr": 0.15662196009687335,
+      "terminal_revenue": 1837.2279219332709,
+      "terminal_cash_ebitda": 620.6574934573122,
+      "cumulative_capex": 2059.1957716299266,
+      "cash_buffer_breach": null,
+      "assumption_scope": "Working margin, cash/tax/capex/NWC/dilution path held, constant sales growth solved. Not a management forecast."
+    },
+    {
+      "target_irr": 0.12,
+      "years": 10,
+      "constant_revenue_cagr": null,
+      "status": "NO_FUNDED_SOLUTION_IN_0_TO_40_PERCENT_SEARCH"
+    },
+    {
+      "target_irr": 0.15,
+      "years": 10,
+      "constant_revenue_cagr": null,
+      "status": "NO_FUNDED_SOLUTION_IN_0_TO_40_PERCENT_SEARCH"
+    }
+  ],
+  "verification": {
+    "annual_rows": 40,
+    "funding_cash_identity_checked": true,
+    "nonnegative_fixed_assets_checked": true,
+    "debt_caps_checked": true,
+    "assumption_validation_claimed": false,
+    "independent_validation_evidence_added": 0
+  },
+  "assumptions_sha256": "89f3a1b89142d537adab5b527d6d219bcf40fd187d3047dddcc260bea2e263e6"
+}

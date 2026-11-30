@@ -1,0 +1,86 @@
+{
+  "review_id": "FRANCHISE_OPTIONS_SOURCE_CUSTODY_CROSS_REVIEW_20261130",
+  "status": "PASS",
+  "reviewer": "control_funding",
+  "reviewed_at_utc": "2026-11-30T18:24:31.375608+00:00",
+  "archive_sha256": "a29d1964e5b33691d8ccc1d6ccec8c685b3b4eb6bc75fe9e8d3c4414f39b18bb",
+  "custody_sha256": "6bf46ef0c1558f186425f4ee966c7a909f107a891b732d6495e1fe2be7cf87f6",
+  "counts": {
+    "canonical_originals": 65,
+    "file_aliases": 69,
+    "duplicate_byte_aliases": 4,
+    "canonical_bytes": 176190342,
+    "source_records": 106,
+    "records_without_original": 1
+  },
+  "scope": "Independent full archive fingerprint, all manifest/name/size/alias/record relationships, plus archived and workspace bytes for five inherited Control Print sources, five new Control Print sources, four duplicate canonical groups and FIEM deck. Not a second full semantic review of65documents.",
+  "canonical_archive_member_bytes_checked": [
+    "originals/control_print/crisil_20260901.html",
+    "originals/control_print/icra_20260313.pdf",
+    "originals/control_print/laser_product.html",
+    "originals/control_print/nse_h1_rpt_20261028.html",
+    "originals/control_print/q3fy26_call_20260204.pdf",
+    "originals/discovery/fresh_leads/fiem_h1_deck.pdf",
+    "originals/discovery/fresh_leads/fiem_h1_results_nse.pdf",
+    "originals/discovery/fresh_leads/fiem_q2_call.pdf",
+    "originals/discovery/fresh_leads/fiem_sensor_exit_20261130.pdf",
+    "originals/inherited_control_print/cp_ar26.pdf",
+    "originals/inherited_control_print/cp_call.pdf",
+    "originals/inherited_control_print/cp_deck.pdf",
+    "originals/inherited_control_print/cp_fy26.pdf",
+    "originals/inherited_control_print/cp_h1.pdf",
+    "originals/sjs/h1fy27_signed.pdf"
+  ],
+  "inherited_publication_and_observation_clocks": [
+    {
+      "id": "cp_call",
+      "original_observation_preserved": "2026-11-30T12:29:41.466640+00:00",
+      "publication_date": "2026-11-03",
+      "sha256": "b772577e2118bd80de0a97d1e7f92c6e94d6b689af56b14fc3ec7fbd518661ee"
+    },
+    {
+      "id": "cp_deck",
+      "original_observation_preserved": "2026-11-30T12:29:41.985869+00:00",
+      "publication_date": "2026-10-29",
+      "sha256": "d71784abfdf88d05f76d97bfbe6252ffaa6792d1378a43502590c76f54a74718"
+    },
+    {
+      "id": "cp_h1",
+      "original_observation_preserved": "2026-11-30T12:30:31.125351+00:00",
+      "publication_date": "2026-10-28",
+      "sha256": "8b0ce4a2097a614fea01dfff0a8f79206cb231d2993adf17f372141f9e6e151d"
+    },
+    {
+      "id": "cp_fy26",
+      "original_observation_preserved": "2026-11-30T12:30:31.259728+00:00",
+      "publication_date": "2026-05-20",
+      "sha256": "f7f1e050160fbb21fcc3c65aaeee9ec95c7f27dae2582ec5005748299122a662"
+    },
+    {
+      "id": "cp_ar26",
+      "original_observation_preserved": "2026-11-30T12:30:31.457301+00:00",
+      "publication_date": null,
+      "sha256": "ca52b0dbddc6d0ad2b4e99a8a97d3046a1bece7fd730b46082422618f99a2069"
+    }
+  ],
+  "assertions": {
+    "archive_fingerprint_matches_receipt": true,
+    "embedded_manifest_identical": true,
+    "no_duplicate_archive_names": true,
+    "all65canonical_names_sizes_and_urls": true,
+    "69aliases_resolve_to65unique_hashes": true,
+    "106unique_record_ids": true,
+    "four_duplicate_groups_are_same_bytes": true,
+    "inherited_five_CP_original_hashes_and_clocks_preserved": true,
+    "FIEM_F7_deck_retained": true,
+    "sole_missing_original_explicit_SGS_404": true,
+    "PDF_validation_label_limited_to_signature": true
+  },
+  "scope_limits": [
+    "Hash equality proves byte identity, not company truth or independent corroboration.",
+    "106source records and69file aliases are not106 or69independent pieces of evidence.",
+    "The SGS record is web-text-only with failed local404capture, not archived original evidence.",
+    "Publication dates remain separate from observation clocks and unknown dates remain null."
+  ],
+  "blocking_findings": []
+}
