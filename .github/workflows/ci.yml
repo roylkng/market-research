@@ -95,6 +95,11 @@ jobs:
               [sys.executable, str(franchise / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          options = repo / "research/integrated/option-economics-2026-12-01"
+          subprocess.run(
+              [sys.executable, str(options / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test
