@@ -428,3 +428,13 @@ The packet retains **76 unique original sources**, four calculators and **121 ch
 
 
 [Complete packet](customer-returns-and-discovery-2026-12-01/README.md).
+
+## 2026-12-02 | Capability economics and continued discovery
+
+Completed Shaily and CarTrade full cases at 1 December prices, both pass at current price under the stated normalized-cash convention. Kept current-valuation sensitivities prominent. RateGain retains conditional status with its margin-versus-growth dependence quantified. Pricol and Rishabh advance as bounded discovery priorities. Foseco does not qualify on its simple offer spread.
+
+Shaily direct exchange dilution supersedes the lower reconstructed award bridge. The reconstructed diagnostic is explicitly not preserved original model custody. Continued growth pays for subsequent capacity. Recall-program association remains distinct from proof of device causation or liability. CarTrade now makes the parent fund 100% of negative segment and transaction cash, with positive cash allocated by diluted entitlement. The preserved earlier draft had implicitly assigned part of losses to unexercised option holders and minorities. Capital-return legality and subsidiary cash ownership retain scoped limitations. Pricol transaction proceeds belong to sellers. Foseco price enhancement runs to the detailed public statement.
+
+Four current calculators reproduce eight outputs and 308 annual cash rows. Six dependent accounting artifacts add zero independent market trials or validation evidence. Exact-diff review, source custody and final CI are documented separately. No portfolio, schedule or frozen-protocol change.
+
+[Complete packet](capability-economics-2026-12-02/README.md).

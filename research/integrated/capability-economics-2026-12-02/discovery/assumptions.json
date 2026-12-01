@@ -1,0 +1,56 @@
+{
+  "classification": "UNWEIGHTED_ANALYST_ASSUMPTIONS_NOT_ISSUER_FORECASTS",
+  "pricol_p3l_project": {
+    "scope": "Finite unlevered illustration of the entire 350 crore program. Not a company equity model, remaining-spend estimate, or verified incremental order book.",
+    "capex_total_cr": 350,
+    "capex_at_time_zero_fraction": 0.5,
+    "capex_at_end_year_one_fraction": 0.5,
+    "operating_years": 10,
+    "revenue_start_year": 2,
+    "first_three_operating_year_utilization": [0.5, 0.85, 1.0],
+    "nominal_revenue_and_maintenance_inflation": 0.03,
+    "working_capital_fraction_revenue": 0.15,
+    "maintenance_fraction_initial_capex": 0.03,
+    "cash_tax_rate": 0.25,
+    "depreciation_years": 10,
+    "working_capital_recovery_at_end": 0.90,
+    "terminal_business_value_cr": 0,
+    "salvage_value_cr": 0,
+    "discount_rates": [0.08, 0.10, 0.12, 0.15],
+    "cases": [
+      {"name": "lower_margin", "asset_turn": 3.0, "ebitda_margin": 0.08},
+      {"name": "current_margin_illustration", "asset_turn": 3.0, "ebitda_margin": 0.099},
+      {"name": "better_margin", "asset_turn": 3.0, "ebitda_margin": 0.12},
+      {"name": "higher_asset_turn", "asset_turn": 3.25, "ebitda_margin": 0.099},
+      {"name": "higher_working_capital", "asset_turn": 3.0, "ebitda_margin": 0.099, "working_capital_fraction_revenue": 0.20},
+      {"name": "one_year_delay", "asset_turn": 3.0, "ebitda_margin": 0.099, "revenue_start_year": 3}
+    ],
+    "limits": [
+      "Asset-turn guidance is interpreted as incremental revenue per project rupee only for this sensitivity. That interpretation is unverified.",
+      "Ten operating years and zero business or fixed-asset terminal value form a finite project comparison. This is not a claim the enterprise ends then.",
+      "Maintenance is explicitly funded. No asset sale value, operating subsidy, leverage or tax-loss benefit is credited.",
+      "Annual depreciation shields tax only on positive EBIT. Maintenance is not separately capitalized in the tax depreciation schedule.",
+      "All early negative cash is assumed supplied by project equity. It is not proof that Pricol can fund every other commitment."
+    ]
+  },
+  "foseco_event": {
+    "entry_date": "2026-12-01",
+    "dps_dates": ["2027-11-30", "2028-05-30", "2028-11-30"],
+    "settlement_days_after_dps": 90,
+    "day_count_enhancement": 365,
+    "annualized_return_day_count": 365.25,
+    "entry_cost_fraction": 0.005,
+    "exit_cost_fraction": 0.005,
+    "residual_prices_rupees": [4500, 5976.50, 6238.50],
+    "break_prices_rupees": [4500, 5976.50],
+    "break_date": "2028-05-30",
+    "taxes_and_dividends": "Personal taxes and future dividends excluded. No probabilities assigned.",
+    "acceptance_convention": "All currently eligible public shares tender proportionately, using exact current share counts. Hypothetical participation and allocation, not guaranteed acceptance.",
+    "limits": [
+      "Offer completion depends on the underlying global acquisition. Initial offer value is not a guaranteed floor.",
+      "Ten percent enhancement applies only through the DPS date if proceeding, not to the assumed settlement date or untendered residual shares.",
+      "DPS dates, 90-day settlement lag, future residual prices and costs are sensitivity inputs. They are not announced schedules or fee quotations.",
+      "The simple ACT/365 enhancement convention operationalizes the stated annual rate for illustration. Final detailed offer terms govern actual entitlement."
+    ]
+  }
+}
