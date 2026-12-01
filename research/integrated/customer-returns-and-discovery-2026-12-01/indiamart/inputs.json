@@ -1,0 +1,77 @@
+{
+  "assessment_date": "2026-12-01",
+  "units": "INR crore except shares, rupees per share and customer counts",
+  "security": {"symbol": "INDIAMART", "isin": "INE933S01016", "price": 1557.9, "issued_shares": 60143148, "price_date": "2026-12-01", "share_date": "2026-09-30"},
+  "observed": {
+    "web_h1_revenue": 764.676, "software_h1_revenue": 78.335,
+    "h1_ebitda": 305.752, "h1_pat": 262.975,
+    "paying_suppliers": 217000, "qoq_paying_supplier_change": -615,
+    "treasury_current_investments": 3008.706, "cash": 38.061,
+    "bank_deposits_current": 21.158, "bank_deposits_noncurrent": 72.351,
+    "intercorporate_deposits": 92.828,
+    "contract_liabilities": 2028.996,
+    "trade_receivables": 4.216, "operating_current_assets": 36.231,
+    "trade_payables": 36.869, "other_financial_liabilities": 18.985,
+    "unpaid_dividend_within_other_financial_liabilities": 0.171,
+    "other_current_liabilities": 28.591,
+    "current_income_tax_liability": 31.351,
+    "current_and_noncurrent_employee_provisions": 65.817,
+    "tax_contingencies": 50.648,
+    "h1_cfo": 298.798, "h1_capex": 0.914, "h1_lease_cash": 6.273,
+    "h1_sbc": 12.045, "h1_working_capital_cash_source": 54.372,
+    "h1_strategic_cash_investments": 82.235,
+    "h1_dividend_already_paid": 360.678,
+    "strategic_investments_excluded_from_terminal_value": 808.095
+  },
+  "common_assumptions": {
+    "entry_cost": 0.005, "exit_cost": 0.005, "tax_rate": 0.26,
+    "initial_claims_dilution_buffer": 0.02,
+    "treasury_realization_and_mark_to_market_haircut": 150,
+    "cash_capex_revenue_fraction": 0.01,
+    "owned_tax_depreciation_revenue_fraction": 0.005,
+    "year_one_lease_cash": 13, "lease_cash_growth": 0.07,
+    "selected_other_nwc_revenue_fraction": 0.01,
+    "base_operating_reserve": 100,
+    "reserve_contract_liability_fraction": 0.5,
+    "annual_distribution_of_funded_surplus": 0.7,
+    "terminal_owner_cash_multiple": 20,
+    "after_tax_treasury_cash_yield": 0.035,
+    "capitalize_required_reserve_income": true,
+    "strategic_funding_years_one_to_five": 100,
+    "strategic_funding_year_six_onward": 50
+  },
+  "scenarios": {
+    "working": {
+      "supplier_growth": [0,0,0,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01],
+      "arpu_growth": [0,0.05,0.05,0.05,0.05,0.03,0.03,0.03,0.03,0.03,0.03],
+      "software_growth": [0,0.18,0.18,0.18,0.18,0.12,0.12,0.12,0.12,0.12,0.12],
+      "web_ebitda_margin": [0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33],
+      "software_ebitda_margin": [0,0.04,0.08,0.12,0.15,0.17,0.18,0.19,0.2,0.2,0.2],
+      "contract_liability_to_revenue": [1.1,1.075,1.05,1.05,1.05,1.05,1.05,1.05,1.05,1.05,1.05]
+    },
+    "success": {
+      "supplier_growth": [0,0.03,0.03,0.03,0.03,0.02,0.02,0.02,0.02,0.02,0.02],
+      "arpu_growth": [0,0.05,0.05,0.05,0.05,0.04,0.04,0.04,0.04,0.04,0.04],
+      "software_growth": [0,0.22,0.22,0.22,0.22,0.15,0.15,0.15,0.15,0.15,0.15],
+      "web_ebitda_margin": [0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35],
+      "software_ebitda_margin": [0.02,0.07,0.12,0.17,0.2,0.22,0.23,0.24,0.25,0.25,0.25],
+      "contract_liability_to_revenue": [1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2]
+    },
+    "adverse": {
+      "supplier_growth": [0,-0.05,-0.05,-0.05,-0.05,-0.03,-0.03,-0.03,-0.03,-0.03,-0.03],
+      "arpu_growth": [0,0.02,0.02,0.02,0.02,0,0,0,0,0,0],
+      "software_growth": [0,0.08,0.08,0.08,0.08,0.05,0.05,0.05,0.05,0.05,0.05],
+      "web_ebitda_margin": [0.32,0.3,0.28,0.26,0.25,0.24,0.23,0.22,0.22,0.22,0.22],
+      "software_ebitda_margin": [-0.05,-0.02,0,0.03,0.05,0.06,0.07,0.08,0.09,0.1,0.1],
+      "contract_liability_to_revenue": [0.9,0.8,0.7,0.7,0.7,0.7,0.7,0.7,0.7,0.7,0.7]
+    },
+    "severe": {
+      "supplier_growth": [-0.05,-0.1,-0.1,-0.08,-0.08,-0.05,-0.05,-0.05,-0.05,-0.05,-0.05],
+      "arpu_growth": [0,0,0,0,0,0,0,0,0,0,0],
+      "software_growth": [0,0,0,0,0,0,0,0,0,0,0],
+      "web_ebitda_margin": [0.3,0.25,0.22,0.2,0.18,0.18,0.18,0.18,0.18,0.18,0.18],
+      "software_ebitda_margin": [-0.08,-0.08,-0.08,-0.05,-0.05,0,0,0,0,0,0],
+      "contract_liability_to_revenue": [0.7,0.5,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4]
+    }
+  }
+}

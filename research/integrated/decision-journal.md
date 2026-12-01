@@ -413,3 +413,18 @@ All scenarios are unweighted analytical assumptions. No expected return, calibra
 Four current analytical lanes and their source limits are complete. The evidence archive contains 38 unique originals across 40 cited groups. Current calculations have independent review and deterministic reproduction. Added accounting records are dependent artifacts with zero new independent market trials or validation evidence. No portfolio, frozen protocol or schedule change.
 
 [Full decisions, models, evidence and review](option-economics-2026-12-01/README.md).
+
+## 2026-12-01 | Customer returns, funded rights and device discovery
+
+Deeper cases now connect customer value, reinvestment and per-share outcomes. **RateGain remains a conditional candidate at ₹654.65**, with unchanged operating assumptions and working five / ten-year returns of **12.06% / 11.93%**. New Sojern billing and buyer evidence separates repeat use from incremental hotel profit and group cash capture.
+
+**Tips Music has a full funded rights case at ₹777.80**, with working **8.06% / 9.86%**, and remains WAIT for price or better cohort evidence. **IndiaMART is a new full discovery case at ₹1,557.90**, with working **9.17% / 9.28%** and success **14.91% / 13.41%** under the common 20x funded-cash convention. Treasury, customer advances, selling expense, strategic funding and required-reserve income are modeled separately.
+
+**Poly Medicure has a full acquisition/device case at ₹1,586.90**, with an unresolved same-year recall-reporting discrepancy. Its FY26 standalone BRSR reports zero safety recalls while its January manufacturer notice orders affected UK/Ireland blood-set withdrawals. Scope and terminology need reconciliation, with no allegation of intent. Working returns vary from **−0.10% / 5.39%** under a 30x normalized 5%-growth cash convention to **14.88% / 12.55%** if the current EV/EBITDA valuation persists. Neither convention resolves the disclosure gate.
+
+**Shaily and CarTrade extend discovery.** Shaily's reusable device platforms require customer-funded capital and qualified-utilization evidence. CarTrade's OLX / Landmark partnership is counterparty-confirmed, but inventory funding and executed transaction economics remain decisive. These are bounded discoveries, not completed buy valuations.
+
+The packet retains **76 unique original sources**, four calculators and **121 checked annual cash rows**. Four dependent RTA records add zero independent market trials or validation evidence. Existing portfolio rules, frozen protocols and schedules remain unchanged. Previous company cases retain their own price dates.
+
+
+[Complete packet](customer-returns-and-discovery-2026-12-01/README.md).

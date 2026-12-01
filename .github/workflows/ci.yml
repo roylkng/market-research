@@ -100,6 +100,11 @@ jobs:
               [sys.executable, str(options / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          customers = repo / "research/integrated/customer-returns-and-discovery-2026-12-01"
+          subprocess.run(
+              [sys.executable, str(customers / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test

@@ -1,0 +1,81 @@
+{
+  "assessment_date": "2026-12-01",
+  "security": {"symbol": "TIPSMUSIC", "isin": "INE716B01029", "scope": "standalone, no subsidiaries/associates/JVs disclosed", "price": 777.8, "price_date": "2026-12-01", "issued_shares": 127159644},
+  "units": "INR crore, except prices, actual shares and percentages expressed as fractions",
+  "source_facts": {
+    "fy26": {"revenue": 375.5149, "rights_expense": 38.484, "advertising": 14.8987, "royalty": 5.8547, "employees": 20.3316, "other_expense": 20.1507, "other_income": 18.7783, "pat": 216.7454, "cfo": 196.9949, "cash_tax": 72.7583, "ppe_cash": 6.387, "lease_cash": 1.6687, "dividends_paid": 166.181, "rights_advances": 36.0721, "related_rights_expense": 17.2569, "related_rights_advances": 15.53},
+    "fy25": {"revenue": 310.6873, "rights_expense": 52.7777, "advertising": 13.8834, "royalty": 4.3383, "pat": 166.5615, "cfo": 120.2271, "ppe_cash": 1.5359, "lease_cash": 1.8314, "rights_advances": 17.1267},
+    "h1fy27": {"revenue": 226.5758, "rights_expense": 52.0729, "advertising": 15.9948, "royalty": 2.7016, "employees": 7.632, "other_expense": 9.9773, "pat": 109.439, "cfo": 82.598, "cash_tax": 35.6994, "ppe_cash": 0.1938, "lease_cash": 1.2212, "buyback_cash_including_cost": 45.145, "shares_bought_back": 671946, "dividends_paid": 0, "cash": 8.5492, "current_investments": 211.0794, "other_financial_assets_current": 88.5619, "other_financial_assets_noncurrent": 5.9053, "receivables": 48.2159, "other_current_assets": 24.3835, "other_noncurrent_assets": 6.3971, "trade_payables": 23.2511, "other_current_liabilities": 50.4214, "other_financial_liabilities": 4.3032, "provisions": 1.2217, "current_tax_liability": 2.5929, "lease_liability": 4.0782},
+    "h1fy26": {"revenue": 177.2926, "cfo": 46.3118, "ppe_cash": 0.8851, "lease_cash": 0.824},
+    "post_h1_dividend_per_share": 6.5,
+    "contingent_tax_claims_fy26": 2.3154,
+    "management_claims": {"older_content_revenue_fraction": 0.85, "warner_revenue_fraction_range": [0.25, 0.3], "digital_revenue_fraction": 0.73, "paid_subscription_fraction_of_digital_range": [0.1, 0.15], "target_content_capital_recovery_years": [4, 5], "fy27_content_expense_guidance": [90, 100]},
+    "source_map": {"fy26_and_fy25": "T1 FY26 annual report", "h1fy27_and_h1fy26": "T2 H1 signed financial statements, visual pages 2-5, T4 exchange iXBRL", "claims": "T3 original October 15 call", "price": "T8 official December 1 NSE close"}
+  },
+  "common_assumptions": {
+    "entry_cost": 0.005,
+    "exit_cost": 0.005,
+    "tax_rate": 0.25168,
+    "terminal_owner_cash_multiple": 30,
+    "distribution_fraction_of_available_surplus": 0.8,
+    "interest_on_retained_cash": 0,
+    "equity_dilution_rate": 0,
+    "cash_compensation_in_employee_costs": true,
+    "first_year_lease_cash": 2.5,
+    "lease_cash_growth": 0.05,
+    "cash_capex_fraction_of_revenue": 0.006,
+    "owned_tax_depreciation_fraction_of_revenue": 0.003,
+    "claim_reserve": 2.3154,
+    "current_tax_settlement_reserve": 2.5929,
+    "cash_definition": "September cash plus current investments at disclosed carrying values, minus October-declared dividend, tax-claim reserve and current tax settlement. No October-November operating cash assumed. Other financial assets are excluded from distributable cash because the September decomposition is unavailable.",
+    "horizon_convention": "Model years are successive twelve-month analytical periods from entry, not reported fiscal-year forecasts. Annual distributions occur at each year end. Terminal EV is a multiple of the following year's fully funded owner cash after required operating cash growth. Remaining surplus cash is added exactly once.",
+    "rights_cost_convention": "Rights release/acquisition cost is charged fully in its year. Cash funding also includes movements in rights/prepaid operating assets and supplier credit. No content cost addback, no separate catalogue asset value, no unsupported acquisition revenue.",
+    "vintage_convention": "The 85/15 split is an approximate issuer attribution applied to annualized H1 revenue, not an audited revenue-by-age table. Existing younger content is kept separate forever, avoiding reclassification double counting. Future rights cohorts are generated only from fully charged acquisition budgets. Their yields are explicit assumptions, not validated observations."
+  },
+  "scenarios": {
+    "stress": {
+      "legacy_growth_first5": 0.03, "legacy_growth_later": 0.0, "legacy_year2_reset": 0.9,
+      "existing_young_annual_change": -0.15,
+      "first_rights_budget": 80, "rights_budget_growth_first5": 0.05, "rights_budget_growth_later": 0.03,
+      "new_cohort_revenue_per_rights_rupee_ages1to5": [0.10, 0.16, 0.18, 0.17, 0.16], "cohort_revenue_decay_after5": 0.05,
+      "catalogue_advertising_fraction": 0.025, "launch_advertising_per_rights_rupee": 0.25,
+      "royalty_fraction": 0.03, "employee_fraction": 0.06, "other_cash_cost_fraction": 0.075,
+      "receivable_fraction": 0.14, "rights_and_prepaid_asset_budget_fraction": 0.65,
+      "other_prepaid_asset_revenue_fraction": 0.015, "supplier_credit_fraction_of_cash_costs": 0.08,
+      "customer_advance_fraction": 0.0, "other_liability_fraction": 0.01, "operating_cash_fraction": 0.12
+    },
+    "working": {
+      "legacy_growth_first5": 0.10, "legacy_growth_later": 0.06, "legacy_year2_reset": 1.0,
+      "existing_young_annual_change": -0.05,
+      "first_rights_budget": 85, "rights_budget_growth_first5": 0.12, "rights_budget_growth_later": 0.08,
+      "new_cohort_revenue_per_rights_rupee_ages1to5": [0.18, 0.28, 0.32, 0.30, 0.28], "cohort_revenue_decay_after5": 0.03,
+      "catalogue_advertising_fraction": 0.02, "launch_advertising_per_rights_rupee": 0.20,
+      "royalty_fraction": 0.017, "employee_fraction": 0.045, "other_cash_cost_fraction": 0.05,
+      "receivable_fraction": 0.11, "rights_and_prepaid_asset_budget_fraction": 0.40,
+      "other_prepaid_asset_revenue_fraction": 0.01, "supplier_credit_fraction_of_cash_costs": 0.10,
+      "customer_advance_fraction": 0.05, "other_liability_fraction": 0.01, "operating_cash_fraction": 0.08
+    },
+    "success": {
+      "legacy_growth_first5": 0.14, "legacy_growth_later": 0.09, "legacy_year2_reset": 1.0,
+      "existing_young_annual_change": 0.0,
+      "first_rights_budget": 100, "rights_budget_growth_first5": 0.18, "rights_budget_growth_later": 0.12,
+      "new_cohort_revenue_per_rights_rupee_ages1to5": [0.25, 0.40, 0.45, 0.42, 0.40], "cohort_revenue_decay_after5": 0.02,
+      "catalogue_advertising_fraction": 0.02, "launch_advertising_per_rights_rupee": 0.25,
+      "royalty_fraction": 0.02, "employee_fraction": 0.05, "other_cash_cost_fraction": 0.05,
+      "receivable_fraction": 0.11, "rights_and_prepaid_asset_budget_fraction": 0.40,
+      "other_prepaid_asset_revenue_fraction": 0.01, "supplier_credit_fraction_of_cash_costs": 0.10,
+      "customer_advance_fraction": 0.07, "other_liability_fraction": 0.01, "operating_cash_fraction": 0.08
+    },
+    "severe": {
+      "legacy_growth_first5": -0.03, "legacy_growth_later": -0.05, "legacy_year2_reset": 0.8,
+      "existing_young_annual_change": -0.25,
+      "first_rights_budget": 80, "rights_budget_growth_first5": 0.0, "rights_budget_growth_later": 0.0,
+      "new_cohort_revenue_per_rights_rupee_ages1to5": [0.05, 0.08, 0.08, 0.07, 0.06], "cohort_revenue_decay_after5": 0.08,
+      "catalogue_advertising_fraction": 0.03, "launch_advertising_per_rights_rupee": 0.3,
+      "royalty_fraction": 0.04, "employee_fraction": 0.07, "other_cash_cost_fraction": 0.085,
+      "receivable_fraction": 0.16, "rights_and_prepaid_asset_budget_fraction": 0.8,
+      "other_prepaid_asset_revenue_fraction": 0.02, "supplier_credit_fraction_of_cash_costs": 0.06,
+      "customer_advance_fraction": 0.0, "other_liability_fraction": 0.01, "operating_cash_fraction": 0.15
+    }
+  }
+}
