@@ -1,0 +1,37 @@
+{
+  "assessment_date": "2026-12-01",
+  "symbol": "GRWRHITECH",
+  "reference_price": 7553.5,
+  "reference_price_date": "2026-11-30",
+  "price_status": "Retained official completed close from the prior case. Not a new quote retrieval or executable offer.",
+  "inherited_directory": "future-thesis-underwriting-2026-11-30/specialist",
+  "inherited_sha256": {
+    "scenario_assumptions.json": "4dfba6118ef722c13f04971b584fc12c8a8dfc989f6e476eb71ba94425f09144",
+    "calculate_scenarios.py": "60bfac057295e1cede741c684abe438d4e9033ba61ca541fc1522a05aa20f924",
+    "scenario_results.json": "17e50cf4b88a2b2f43901c93b73546fadf55973e3e09c4b3647c51c9ed6bb422"
+  },
+  "purpose": "A dated dependent sensitivity of an existing investment case. Isolate how much value depends on repeat capacity creation beyond the announced projects, without treating current nominal revenue capacity as an eternal physical ceiling. No forecast probability, independent market trial, stock-return validation or broker authority.",
+  "announced_project_revenue_envelope_cr_at_reference_mix": 3500.0,
+  "envelope_source": "Garware's 23 October 2026 call, filed 26 October, PDF page 7, transcript page 6. Management describes approximately INR3500cr full-utilization revenue potential after the two planned capacities, depending on mix. This is an issuer estimate, not an engineering capacity audit or booked demand.",
+  "less_compressed_exit_multiples": {"5": 40.0, "10": 35.0},
+  "forward_growth_project_cash_cr": [180, 150, 0, 0, 0, 0, 0, 0, 0, 0],
+  "project_cash_basis": "Analyst allowance of INR330cr future project cash, deliberately paid in addition to maintenance. The announced projects cost INR118cr and INR191cr, but exact cash already spent and still payable were not reconciled. The allowance is not a disclosed remaining commitment. It replaces the generic sales-driven growth capex in this bounded counterfactual and is not added to the inherited full-growth case.",
+  "envelope_paths": [
+    {"name": "announced_envelope_constant_price_mix", "annual_price_mix_change": 0.0},
+    {"name": "announced_envelope_three_percent_price_mix", "annual_price_mix_change": 0.03}
+  ],
+  "method": {
+    "sales": "Each year's sales equal the lesser of the inherited working growth trajectory from the prior actual modeled year and 3500*(1+annual_price_mix_change)^year. The envelope may bind after the initial ramp. No physical expansion beyond the two planned capacities is assumed. The 3% rate is an analyst change in nominal INR revenue per unit of available capacity, combining price, product mix and currency translation. It is not an assumption of 3% extra physical volume or independently observed USD pricing power. No separate USD/INR forecast is made.",
+    "expenses": "Retain the inherited working EBIT margins, tax rate, maintenance/depreciation at 2.5% of sales, 15% core working capital, operating cash reserve, leases/debt method and payout. Keeping the improved 25% EBIT margin is favorable to the capacity-limited case and does not validate that margin.",
+    "capex": "Maintenance plus the explicit two-year future project allowance. Nominal price/mix growth does not automatically require the same new physical capital as volume growth. Maintenance still rises with nominal sales. No value from later unannounced physical expansion is included.",
+    "exit": "Primary comparison holds the published working 35x five-year and 30x ten-year operating NOPAT exits. Alternatives use a lighter compression of 40x/35x and hold the current entry operating EV/NOPAT multiple. Holding premium multiples despite limited physical growth is an isolating assumption, not a claim those multiples are justified.",
+    "retained_cash": "Inherited zero yield, 10% payout of positive free cash and excess cash credited once on exit. Different future distribution/deployment policies could alter value. No frozen inputs are overwritten."
+  },
+  "limits": [
+    "Neither envelope is a lower confidence bound or expected outcome.",
+    "The inherited model already funds substantial additional capex. The question is evidenced commercial productivity, not a discovered omission of all growth spending.",
+    "An aggregate capacity-to-revenue statement does not establish individual product capacity, price, currency, mix or customer uptake.",
+    "Prior financial anchors and terminal assumptions are inherited research and are not all re-underwritten here.",
+    "The regulator gate remains separate from all financial sensitivity results."
+  ]
+}

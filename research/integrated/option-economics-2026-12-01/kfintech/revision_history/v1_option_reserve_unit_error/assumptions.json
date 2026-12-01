@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-01",
+  "units": "INR crore, except price in INR and returns as fractions",
+  "price": 980.0,
+  "price_date": "2026-11-30",
+  "issued_shares_crore": 17.2909242,
+  "observed_h1": {
+    "revenue": 758.332,
+    "domestic_mf_revenue": 452.457,
+    "issuer_revenue": 91.731,
+    "international_other_revenue": 214.144,
+    "ascent_revenue_issuer_deck": 115.0,
+    "cfo": 233.374,
+    "cash_ppe": 17.192,
+    "cash_intangibles": 41.914,
+    "lease_principal": 10.237,
+    "lease_interest": 2.659,
+    "cash_tax": 46.851,
+    "book_tax": 66.839,
+    "sbc_addback": 6.573,
+    "dividends_paid": 207.353
+  },
+  "historical_selected_cash": {"fy26": 240.811, "h1_fy26": 128.513},
+  "starting_annualized_revenue": {"domestic_mf": 904.914, "issuer": 183.462, "international_ex_ascent": 198.288, "ascent": 230.0},
+  "starting_liquidity": {
+    "cash": 61.837,
+    "other_bank": 219.703,
+    "current_investments": 199.089,
+    "restriction_and_claim_allowance_assumption": 30.0,
+    "existing_option_count_at_march_2026": 2501792,
+    "gross_option_cash_reserve_no_strike_credit": 24.5175616,
+    "explanation": "Known September balance-sheet subset. Excludes unclassified deposits in broader issuer liquidity. INR30cr is a conservative assumption, not a September restricted-cash measurement. Existing options reserved at full reference share price, with no exercise proceeds. Future compensation is paid economically in cash inside forecast margins."
+  },
+  "common": {
+    "tax_rate": 0.28,
+    "owned_asset_tax_depreciation_ratio": 0.045,
+    "initial_cash_lease": 40.0,
+    "lease_growth": 0.04,
+    "buffer_revenue_ratio": 0.05,
+    "entry_cost": 0.005,
+    "exit_cost": 0.005,
+    "payment_years": [2, 3, 4],
+    "payment_weights": [0.30, 0.33, 0.37],
+    "common_terminal_owner_cash_multiple": 30.0,
+    "multiple_sensitivity": [20.0, 30.0, 40.0, 60.0],
+    "hurdles": [0.10, 0.12, 0.15],
+    "external_finance_allowed": false,
+    "forecast_clock": "Ten annual periods beginning 1 December 2026. Payments after July 2028/2029/2030 map to periods 2/3/4 and are conservatively reserved in advance. Returns use annual end-period timing, not exact contractual payment dates."
+  },
+  "scenarios": {
+    "slower": {
+      "growth_first_five": {"domestic_mf": 0.06, "issuer": 0.06, "international_ex_ascent": 0.12, "ascent": 0.10},
+      "growth_next_five": {"domestic_mf": 0.05, "issuer": 0.05, "international_ex_ascent": 0.10, "ascent": 0.10},
+      "core_ebitda_margin": 0.40,
+      "ascent_ebitda_margin": [0.08, 0.10, 0.12, 0.14, 0.15, 0.16, 0.17, 0.18, 0.18, 0.18],
+      "cash_capex_and_software_ratio": 0.085,
+      "incremental_working_capital_ratio": 0.18,
+      "remaining_ascent_payments_nominal": 700.0,
+      "scenario_exit_multiples": {"5": 24.0, "10": 22.0}
+    },
+    "working": {
+      "growth_first_five": {"domestic_mf": 0.10, "issuer": 0.10, "international_ex_ascent": 0.18, "ascent": 0.25},
+      "growth_next_five": {"domestic_mf": 0.08, "issuer": 0.08, "international_ex_ascent": 0.15, "ascent": 0.18},
+      "core_ebitda_margin": 0.425,
+      "ascent_ebitda_margin": [0.10, 0.16, 0.20, 0.22, 0.24, 0.26, 0.27, 0.28, 0.29, 0.30],
+      "cash_capex_and_software_ratio": 0.075,
+      "incremental_working_capital_ratio": 0.14,
+      "remaining_ascent_payments_nominal": 850.0,
+      "scenario_exit_multiples": {"5": 32.0, "10": 28.0}
+    },
+    "successful_international_scaling": {
+      "growth_first_five": {"domestic_mf": 0.13, "issuer": 0.12, "international_ex_ascent": 0.25, "ascent": 0.30},
+      "growth_next_five": {"domestic_mf": 0.10, "issuer": 0.10, "international_ex_ascent": 0.18, "ascent": 0.25},
+      "core_ebitda_margin": 0.44,
+      "ascent_ebitda_margin": [0.12, 0.20, 0.26, 0.31, 0.35, 0.36, 0.37, 0.38, 0.38, 0.38],
+      "cash_capex_and_software_ratio": 0.07,
+      "incremental_working_capital_ratio": 0.10,
+      "remaining_ascent_payments_nominal": 1100.0,
+      "scenario_exit_multiples": {"5": 36.0, "10": 32.0}
+    }
+  },
+  "scope": [
+    "Scenarios are analyst assumptions with no assigned probabilities, not management forecasts or validated returns.",
+    "The public purchase documents do not disclose a complete reproducible Ascent price formula. Payment totals and weights are bounded illustrations, not contractual amounts or equal cash installments.",
+    "Full cash compensation is built into normalized forecast EBITDA. A conservative separate reserve covers existing options. No further modeled share issuance or SBC addback.",
+    "Forecast rent is INR40cr in period one versus H1 annualized cash leases INR25.792cr and disclosed new office rent INR9.6cr annually. The balance is a cost allowance, not a verified lease schedule.",
+    "Future cash software and PPE are charged every year. Terminal value capitalizes owner cash after that spending, cash leases, cash tax and growth working capital.",
+    "No credit for future acquisitions, treasury income, IPO-event windfalls or unclosed sales pipeline. These omissions are not predictions of zero realized benefit."
+  ]
+}
