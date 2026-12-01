@@ -1,5 +1,21 @@
 # Start here for current investment research
 
+## 2 December: capability economics, funded growth and fresh discovery
+
+**Shaily and CarTrade now have full funded cases**, superseding their bounded discovery status. At official 1 December closes, Shaily is **pass at ₹3,437.60**, with working five / ten-year returns **−4.01% / 3.06%** at 30x normalized owner cash. Its reusable device platform remains worth following, but the working expansion pays ₹2,250cr investment over ten years and needs ₹170.32cr assumed new project borrowing. Specific Canadian recall lots create program risk without establishing Shaily's responsibility. Apotex's later results still show semaglutide contributing to growth.
+
+**CarTrade is pass at ₹2,503.70**, with working **−4.53% / 3.34%** at 25x normalized owner cash. The full case pays minority claims, options, future compensation, leases, inventory and operating reserves. A 60-day inventory illustration earns only 6.40% incremental return before loss stress. An asset-light partnership can improve the economics, but the executed funding and fee split is not disclosed.
+
+**Valuation dependence is explicit.** Preserving current analytical valuation conventions instead gives Shaily **18.81% / 14.09%** and CarTrade **15.26% / 13.20%**. The weaker normalized-cash returns partly reflect lower exit valuations, not an assumption that the businesses stop growing.
+
+**RateGain retains conditional policy-review candidacy at ₹654.65.** The unchanged 23% margin / 12% near-term growth path returns 12.06% / 11.93%. A 20% margin with the same growth gives 8.00% / 10.04%. Achieving 12% at 20% margin requires 21.00% growth in years 2–5 for a five-year holding, or 17.27% for ten years, with later growth still 8%. Customer investment must improve retained contribution after media and service costs.
+
+**Pricol and Rishabh are the new discovery priorities.** Pricol's maximum ₹1,663cr promoter consideration is not company funding. Separate post-demerger cash, debt and dilution need underwriting. Rishabh's electrical-instrument growth must be separated from die-casting losses and lower-margin solar/EMS expansion. **Foseco is passed as a simple offer-spread trade** because completion is expected in H1 2028, acceptance is uncertain and the 10% enhancement clock ends at the detailed public statement.
+
+Four current calculators reproduce eight outputs and check 308 annual cash rows. Six dependent calculation-accounting records include one explicitly reconstructed Shaily diagnostic and one preserved CarTrade draft. They add zero independent market trials or validation evidence. Source custody, numerical corrections and separate reviews are retained. Earlier trial records, frozen protocols, portfolio rules and schedules remain intact. Other companies retain their prior dated decisions.
+
+[Full cases, evidence and review](research/integrated/capability-economics-2026-12-02/README.md).
+
 ## 1 December completed close: customer returns and broader discovery
 
 Deeper cases now connect customer value, reinvestment and per-share outcomes. **RateGain remains a conditional candidate at ₹654.65**, with unchanged operating assumptions and working five / ten-year returns of **12.06% / 11.93%**. New Sojern billing and buyer evidence separates repeat use from incremental hotel profit and group cash capture.
