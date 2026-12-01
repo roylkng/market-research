@@ -1,5 +1,19 @@
 # Start here for current investment research
 
+## 1 December completed close: customer returns and broader discovery
+
+Deeper cases now connect customer value, reinvestment and per-share outcomes. **RateGain remains a conditional candidate at ₹654.65**, with unchanged operating assumptions and working five / ten-year returns of **12.06% / 11.93%**. New Sojern billing and buyer evidence separates repeat use from incremental hotel profit and group cash capture.
+
+**Tips Music has a full funded rights case at ₹777.80**, with working **8.06% / 9.86%**, and remains WAIT for price or better cohort evidence. **IndiaMART is a new full discovery case at ₹1,557.90**, with working **9.17% / 9.28%** and success **14.91% / 13.41%** under the common 20x funded-cash convention. Treasury, customer advances, selling expense, strategic funding and required-reserve income are modeled separately.
+
+**Poly Medicure has a full acquisition/device case at ₹1,586.90**, with an unresolved same-year recall-reporting discrepancy. Its FY26 standalone BRSR reports zero safety recalls while its January manufacturer notice orders affected UK/Ireland blood-set withdrawals. Scope and terminology need reconciliation, with no allegation of intent. Working returns vary from **−0.10% / 5.39%** under a 30x normalized 5%-growth cash convention to **14.88% / 12.55%** if the current EV/EBITDA valuation persists. Neither convention resolves the disclosure gate.
+
+**Shaily and CarTrade extend discovery.** Shaily's reusable device platforms require customer-funded capital and qualified-utilization evidence. CarTrade's OLX / Landmark partnership is counterparty-confirmed, but inventory funding and executed transaction economics remain decisive. These are bounded discoveries, not completed buy valuations.
+
+The packet retains **76 unique original sources**, four calculators and **121 checked annual cash rows**. Four dependent RTA records add zero independent market trials or validation evidence. Existing portfolio rules, frozen protocols and schedules remain unchanged. Previous company cases retain their own price dates.
+
+[Full cases, source evidence and review](research/integrated/customer-returns-and-discovery-2026-12-01/README.md).
+
 ## 1 December: funded growth options and continued discovery
 
 **RateGain is the strongest new conditional candidate for policy review**, at the official 30 November close of ₹662.10. The reviewed working path returns approximately **11.8% over both five and ten years**, after financing, employee claims, reinvestment, ordinary dilution and 0.5% entry/exit costs. Holding the corrected entry multiple unchanged gives **11.0% / 11.4%**. The working ten-year entry illustrations are approximately ₹779 for a 10% preference, ₹651 for 12%, and ₹500 for 15%. No universal hurdle is imposed. The reference predates after-close refinancing approval, which was unsigned and conditional at disclosure. A current event-informed quote and financing terms remain part of the decision.

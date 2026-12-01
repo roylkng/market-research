@@ -1,0 +1,216 @@
+{
+  "observation_date": "2026-12-01",
+  "scope": "Core decision claims. Detailed source dates, original hashes and URLs are in source_manifest.json. Scenario arrays are in assumptions.json.",
+  "claims": [
+    {
+      "claim_id": "P01",
+      "claim_type": "FACT",
+      "claim": "Current completed close ₹1,586.90 on 1 December 2026, NSE EQ, ISIN INE205C01021.",
+      "source_ids": [
+        "S14"
+      ],
+      "period_and_scope": "Exchange market observation",
+      "verification_limit": "No executable fill is implied."
+    },
+    {
+      "claim_id": "P02",
+      "claim_type": "REPORTED_FACT",
+      "claim": "H1 group revenue ₹1,105.9011 crore, CFO ₹109.0089 crore and cash fixed-asset purchases ₹124.2868 crore including advances.",
+      "source_ids": [
+        "S02"
+      ],
+      "period_and_scope": "Consolidated H1 FY27",
+      "verification_limit": "Cash capex need not equal incurred asset additions."
+    },
+    {
+      "claim_id": "P03",
+      "claim_type": "ISSUER_ADJUSTED_MEASURE",
+      "claim": "H1 organic revenue ₹967.5 crore, organic growth 14.4% and acquisition contribution ₹138.4 crore.",
+      "source_ids": [
+        "S04"
+      ],
+      "period_and_scope": "H1 FY27 issuer-adjusted organic bridge",
+      "verification_limit": "Rounded issuer measures, not an independently audited segment decomposition."
+    },
+    {
+      "claim_id": "P04",
+      "claim_type": "INFERENCE",
+      "claim": "Native cardiology is approximately ₹9.1 crore by subtraction. Acquired revenue ₹138.4 crore less Citieffe ₹91.9 crore implies PendraCare ₹46.5 crore, against total cardiology ₹55.6 crore.",
+      "source_ids": [
+        "S04"
+      ],
+      "period_and_scope": "H1 FY27 rounded therapy/acquisition bridge",
+      "verification_limit": "Not a disclosed native cardiology result. Do not extrapolate total growth of 478.5% as native adoption."
+    },
+    {
+      "claim_id": "P05",
+      "claim_type": "REPORTED_FACT",
+      "claim": "Exceptional gain of ₹9.5621 crore on derecognizing PendraCare contingent consideration.",
+      "source_ids": [
+        "S02"
+      ],
+      "period_and_scope": "H1 FY27 consolidated P&L",
+      "verification_limit": "Excluded from recurring EBITDA."
+    },
+    {
+      "claim_id": "P06",
+      "claim_type": "ISSUER_ASSERTION",
+      "claim": "A PendraCare project failed regulatory/clinical trials and was shelved.",
+      "source_ids": [
+        "S03"
+      ],
+      "period_and_scope": "5 November 2026 management statement",
+      "verification_limit": "No independent clinical project file or OEM identity was inspected."
+    },
+    {
+      "claim_id": "P07",
+      "claim_type": "REPORTED_FACT",
+      "claim": "March contingent consideration had a carrying total of ₹42.6909 crore. The parent has 90% economic rights in PendraCare.",
+      "source_ids": [
+        "S01"
+      ],
+      "period_and_scope": "FY26 consolidated financial statements",
+      "verification_limit": "The carrying value is not a contractual maximum. The later reversal and possible payments affect the remaining balance."
+    },
+    {
+      "claim_id": "P08",
+      "claim_type": "ISSUER_TRANSACTION_TERMS",
+      "claim": "Remaining 10% stake is to be acquired in 2030 based on actual CY2029 EBITDA.",
+      "source_ids": [
+        "S10",
+        "S17"
+      ],
+      "period_and_scope": "September 2025 issuer transaction statement",
+      "verification_limit": "Exact formula and price are unknown. Model cash bounds of ₹25/45/85 crore are assumptions."
+    },
+    {
+      "claim_id": "P09",
+      "claim_type": "FACT_ABOUT_PUBLISHED_DOCUMENT",
+      "claim": "FY26 standalone BRSR product-recall table reports zero voluntary and zero forced recalls.",
+      "source_ids": [
+        "S05"
+      ],
+      "period_and_scope": "FY2025–26 standalone reporting",
+      "verification_limit": "PDF page 54, printed page 53. This does not prove absence of every public safety action."
+    },
+    {
+      "claim_id": "P10",
+      "claim_type": "FACT_ABOUT_PUBLISHED_DOCUMENT",
+      "claim": "Manufacturer FSN dated 13 January describes voluntary withdrawal of affected UK/Ireland blood sets, instructions to stop use/distribution and notification to competent authorities.",
+      "source_ids": [
+        "S07"
+      ],
+      "period_and_scope": "Poly Medicure Limited manufacturer notice, January 2026",
+      "verification_limit": "No serious patient harm reported at the notice date. Specified batches only."
+    },
+    {
+      "claim_id": "P11",
+      "claim_type": "INFERENCE_UNRESOLVED_GATE",
+      "claim": "January manufacturer withdrawal and NHS recall classification versus FY26 BRSR zero creates a reporting/classification discrepancy requiring reconciliation.",
+      "source_ids": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "period_and_scope": "Same financial year and named manufacturer entity",
+      "verification_limit": "Definitions and reporting boundary might explain the difference. There is no finding about intent, illegality or a company-wide ban."
+    },
+    {
+      "claim_id": "P12",
+      "claim_type": "FACT_ABOUT_COUNTERPARTY_NOTICE",
+      "claim": "May 2026 NHS notice records back-check-valve joint leakage, quarantined affected batches and continuing supply of unaffected stock.",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "period_and_scope": "May 2026, FY27",
+      "verification_limit": "Not used as a contradiction of the FY26 zero table."
+    },
+    {
+      "claim_id": "P13",
+      "claim_type": "ISSUER_ASSERTION",
+      "claim": "Management reports 1,250 dialysis machines cumulatively and 18,000 stents implanted by October.",
+      "source_ids": [
+        "S03"
+      ],
+      "period_and_scope": "November 2026 issuer claim",
+      "verification_limit": "No independently verified consumables attachment, per-machine cash, clinical efficacy or cohort margin."
+    },
+    {
+      "claim_id": "P14",
+      "claim_type": "REGISTRY_RECORD_FACT",
+      "claim": "PACIFIER is a 2,000-participant, single-arm, unmasked sponsor record with no posted results and a last update in August 2025.",
+      "source_ids": [
+        "S13"
+      ],
+      "period_and_scope": "ClinicalTrials.gov NCT07098195",
+      "verification_limit": "The stale recruitment field does not disprove later issuer enrollment. Registry existence is not clinical success."
+    },
+    {
+      "claim_id": "P15",
+      "claim_type": "REPORTED_FACT",
+      "claim": "FY26 combined remuneration for three Baid executives is approximately ₹45.18 crore in the corporate-governance table.",
+      "source_ids": [
+        "S01"
+      ],
+      "period_and_scope": "FY26 remuneration, PDF page 55, printed page 109",
+      "verification_limit": "Already included in operating expense. High pay does not establish improper conduct."
+    },
+    {
+      "claim_id": "P16",
+      "claim_type": "REPORTED_FACT",
+      "claim": "August 7 filing grants 1,476 options and allots 1,975 shares, with 101,361,465 ordinary shares after allotment.",
+      "source_ids": [
+        "S18"
+      ],
+      "period_and_scope": "7 August 2026 board outcome",
+      "verification_limit": "March option balance of 104,076 is in S01. Adjusted snapshot is 103,577 without inventing later grants or cancellations."
+    },
+    {
+      "claim_id": "P17",
+      "claim_type": "SCENARIO_ASSUMPTION",
+      "claim": "Opening existing operating NWC is estimated at ₹995.311 crore, including ₹56.942 crore estimated other net assets over reported trade NWC of ₹938.369 crore.",
+      "source_ids": [
+        "S02"
+      ],
+      "period_and_scope": "Analyst starting balance classification",
+      "verification_limit": "Not an operating-cash target. An upfront charge of the whole ₹56.942 crore is tested to bound possible misclassification."
+    },
+    {
+      "claim_id": "P18",
+      "claim_type": "SCENARIO_ASSUMPTION",
+      "claim": "Opening current cash/investment subset is ₹776.2733 crore. The model earns no treasury return, pays cash rentals and funds capex, WC and reserves without new external capital.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "period_and_scope": "Analyst funding model",
+      "verification_limit": "September portfolio composition, disposal tax frictions and full legal payout maxima remain incomplete."
+    },
+    {
+      "claim_id": "P19",
+      "claim_type": "SCENARIO_ASSUMPTION",
+      "claim": "Common 30x cash, normalized 3%/5% growth and unchanged entry EV/EBITDA are separate valuation conventions.",
+      "source_ids": [
+        "S02",
+        "S14"
+      ],
+      "period_and_scope": "Analyst return model",
+      "verification_limit": "No probabilities, objective price target or independent trial count are asserted."
+    },
+    {
+      "claim_id": "P20",
+      "claim_type": "UNKNOWN",
+      "claim": "BRSR classification reconciliation, corrective-action closure, affected sales/cost scope, native cardiology cash, consumables attachment and the exact 2030 purchase formula remain unresolved.",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S05",
+        "S07",
+        "S10"
+      ],
+      "period_and_scope": "Decision-sensitive unknowns",
+      "verification_limit": "Growth or a lower price does not compensate for the disclosure review gate."
+    }
+  ]
+}

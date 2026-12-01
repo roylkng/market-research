@@ -1,0 +1,429 @@
+{
+  "model_version": "1.0",
+  "as_of": "2026-12-01",
+  "units": "INR crore except per-share prices and absolute share counts",
+  "forecast_clock": "Eleven indicative one-year periods starting from the 1 December 2026 reference. Year 0 is annualized H1 FY27 operations, not a completed FY27 forecast. Sep30 balance sheet is carried to the entry date without assuming unreported Oct-Nov cash. Year11 is solely a terminal cash-flow input.",
+  "fact_scenario_boundary": "Forecast revenue splits, margins, capex division, cash tax, current liquid-investment availability, future consideration and minority purchase prices are analyst scenarios, not company guidance or legal payout estimates.",
+  "reference": {
+    "price": 1586.9,
+    "date": "2026-12-01",
+    "exchange": "NSE",
+    "symbol": "POLYMED",
+    "series": "EQ",
+    "isin": "INE205C01021",
+    "ordinary_shares": 101361465,
+    "outstanding_options_upper_snapshot": 103577,
+    "diluted_shares": 101465042,
+    "option_method": "All 103577 outstanding options from March104076 plus Aug1476 less Aug1975 exercises are assumed immediately dilutive. Zero strike proceeds. Future normal economic compensation stays inside EBITDA as cash, with no stock-pay addback or additional grants. The double-charge risk for remaining accounting vesting expense is small and conservative. Snapshot may miss subsequent undiscovered grants.",
+    "entry_cost": 0.005,
+    "exit_cost": 0.005
+  },
+  "opening": {
+    "reported_cash_and_equivalents": 58.2079,
+    "current_investments": 718.0654,
+    "usable_cash": 776.2733,
+    "excluded_other_bank_balances": 41.3798,
+    "issuer_broad_liquidity": 839.1,
+    "current_bank_and_deferred_asset_debt": 338.0353,
+    "noncurrent_bank_and_deferred_asset_debt": 39.1093,
+    "total_nonlease_debt": 377.1446,
+    "lease_liabilities_not_separately_net_debt": 34.7122,
+    "lease_method": "All principal plus interest rentals deducted as cash operating costs. Terminal operating cash is after recurring rentals, so no second deduction of lease debt.",
+    "annualized_revenue": 2211.8022,
+    "annualized_operating_ebitda_ex_associate": 525.3542,
+    "annualized_cash_leases": 11.4106,
+    "annualized_tax_depreciation_assumed": 110.59011000000001,
+    "trade_nwc_reported": 938.3692,
+    "opening_nwc_assumed": 995.3109900000001,
+    "operating_buffer_ratio": 0.05,
+    "treasury_return": 0.0,
+    "cash_scope": "Known current subset, cash plus all current investments. March holdings were largely liquid mutual funds. September portfolio mix, treasury tax on liquidation, restrictions and remittance frictions not fully mapped. Other bank and noncurrent deposits omitted. An explicit cash haircut sensitivity reduces the included investment value by10%. QIP uses fund capex and operating investment before potential terminal distribution.",
+    "base_segments": {
+      "organic": {
+        "revenue": 1935.0022000000001,
+        "ebitda_margin": 0.2630085898610347
+      },
+      "pendracare": {
+        "revenue": 93.0,
+        "ebitda_margin": -0.1
+      },
+      "citieffe": {
+        "revenue": 183.8,
+        "ebitda_margin": 0.14
+      }
+    },
+    "segment_note": "H1 organic sales and acquisition bridge rounded. PendraCare residual is acquisitions138.4 minus Citieffe91.9, annualized. Segment margins are a calibration to reported aggregate cash EBITDA, not disclosed profit segments. No separate double counting of native renal/cardio sales.",
+    "nwc_note": "995.31099 is an estimate of existing total operating NWC at Sep30, comprising reported net inventory+receivables-payables938.3692 plus56.94179 estimated other net operating assets. It is not a target to be built from cash at entry. Future cash funds incremental NWC only. Other current assets133.3792 and mixed financial/statutory balances exist, but a full operating/non-operating netting schedule is not verified. A56.94179 upfront cash top-up sensitivity is shown to bound possible misclassification."
+  },
+  "common": {
+    "cash_tax_rate": 0.27,
+    "tax_depreciation_ratio": 0.05,
+    "bank_interest_rate": 0.065,
+    "initial_dividend_per_diluted_share": 3.5,
+    "dividend_growth": 0.05,
+    "nci_fraction_before_purchase": 0.1,
+    "nci_purchase_year": 4,
+    "terminal_cash_multiple_grid": [
+      18,
+      24,
+      30,
+      36,
+      42
+    ],
+    "reverse_hurdles": [
+      0.1,
+      0.12,
+      0.15
+    ],
+    "cash_reserve_method": "Cash ledger retains actual buffer. Annual economic owner cash subtracts only growth of required buffer. Terminal capitalization uses year H+1 owner cash after required-buffer growth, with treasury interest excluded. Terminal adds end-H cash above current buffer and all unpaid acquisition/other obligations, less nonlease debt. Interim distributions are capped to cash after current buffer and all future modeled obligations.",
+    "normal_growth_terminal_sensitivity": [
+      0.03,
+      0.05
+    ],
+    "terminal_ebitda_multiple_grid": [
+      15,
+      20,
+      25
+    ],
+    "legacy_dividend_settlement_cash_year1": 3.2,
+    "legacy_dividend_note": "H1 FY27 cash statement dividend32.2913 vs issuer deck gross dividend about35.5. No wholly unpaid second dividend is assumed. Charge3.2 additional cash in year1 as a conservative unresolved withholding/unclaimed settlement allowance, not a claim that this is an actual outstanding payable. Forecast year1 regular dividend represents the next annual distribution."
+  },
+  "scenarios": {
+    "stress": {
+      "description": "Pricing and quality pressure, slower volume, weak PendraCare recovery, more capital tied up. No probabilities.",
+      "growth": {
+        "organic": [
+          0.03,
+          0.05,
+          0.06,
+          0.06,
+          0.06,
+          0.05,
+          0.05,
+          0.05,
+          0.04,
+          0.04,
+          0.04
+        ],
+        "pendracare": [
+          -0.1,
+          0,
+          0.03,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.04,
+          0.04,
+          0.04
+        ],
+        "citieffe": [
+          0.02,
+          0.04,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.04,
+          0.04,
+          0.04
+        ]
+      },
+      "ebitda_margin": {
+        "organic": [
+          0.22,
+          0.225,
+          0.23,
+          0.23,
+          0.23,
+          0.23,
+          0.23,
+          0.23,
+          0.23,
+          0.23,
+          0.23
+        ],
+        "pendracare": [
+          -0.15,
+          -0.1,
+          -0.05,
+          0,
+          0.05,
+          0.08,
+          0.1,
+          0.12,
+          0.12,
+          0.12,
+          0.12
+        ],
+        "citieffe": [
+          0.1,
+          0.1,
+          0.11,
+          0.12,
+          0.12,
+          0.12,
+          0.12,
+          0.12,
+          0.12,
+          0.12,
+          0.12
+        ]
+      },
+      "maintenance_capex_ratio": 0.04,
+      "expansion_capex_per_incremental_revenue": 0.65,
+      "expansion_capex_floor_years1_2": [
+        150,
+        90
+      ],
+      "incremental_nwc_ratio": 0.52,
+      "required_cash_buffer_ratio": 0.07,
+      "earnout_cash_years1_4": [
+        10,
+        10,
+        10,
+        5
+      ],
+      "minority_buyout_cash_year4": 25,
+      "additional_deferred_asset_payments_years1_2": [
+        15,
+        10
+      ],
+      "quality_registration_cash_years1_2": [
+        50,
+        25
+      ],
+      "relocation_capex_year2": 15,
+      "incremental_annual_lease_cash_from_year2": 4,
+      "terminal_cash_multiple": 30,
+      "future_obligations_note": "Earnouts are cash scenarios using March contingent consideration42.6909 less Sep derecognition9.5621 as a scale reference, not verified outstanding contractual maxima. Separate minority purchase price is not disclosed. Deferred asset payment allowance25 is conservative versus March other non-financial deferred liabilities23.9753, distinct from debt. No pre-entry acquisition cash is recharged."
+    },
+    "working": {
+      "description": "Organic growth close to the observed14.4% initially then decelerates, modest acquisition integration and strong but not frictionless capacity utilization.",
+      "growth": {
+        "organic": [
+          0.14,
+          0.14,
+          0.13,
+          0.12,
+          0.11,
+          0.1,
+          0.1,
+          0.09,
+          0.09,
+          0.08,
+          0.08
+        ],
+        "pendracare": [
+          0.03,
+          0.1,
+          0.15,
+          0.15,
+          0.12,
+          0.1,
+          0.1,
+          0.08,
+          0.08,
+          0.08,
+          0.07
+        ],
+        "citieffe": [
+          0.1,
+          0.12,
+          0.14,
+          0.14,
+          0.12,
+          0.11,
+          0.1,
+          0.09,
+          0.09,
+          0.08,
+          0.08
+        ]
+      },
+      "ebitda_margin": {
+        "organic": [
+          0.262,
+          0.265,
+          0.268,
+          0.27,
+          0.27,
+          0.27,
+          0.27,
+          0.27,
+          0.27,
+          0.27,
+          0.27
+        ],
+        "pendracare": [
+          -0.05,
+          0.02,
+          0.08,
+          0.12,
+          0.15,
+          0.16,
+          0.17,
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "citieffe": [
+          0.14,
+          0.15,
+          0.16,
+          0.17,
+          0.18,
+          0.19,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      },
+      "maintenance_capex_ratio": 0.035,
+      "expansion_capex_per_incremental_revenue": 0.4,
+      "expansion_capex_floor_years1_2": [
+        120,
+        80
+      ],
+      "incremental_nwc_ratio": 0.45,
+      "required_cash_buffer_ratio": 0.05,
+      "earnout_cash_years1_4": [
+        10,
+        10,
+        10,
+        5
+      ],
+      "minority_buyout_cash_year4": 45,
+      "additional_deferred_asset_payments_years1_2": [
+        15,
+        10
+      ],
+      "quality_registration_cash_years1_2": [
+        10,
+        5
+      ],
+      "relocation_capex_year2": 10,
+      "incremental_annual_lease_cash_from_year2": 4,
+      "terminal_cash_multiple": 30,
+      "future_obligations_note": "Earnouts are cash scenarios using March contingent consideration42.6909 less Sep derecognition9.5621 as a scale reference, not verified outstanding contractual maxima. Separate minority purchase price is not disclosed. Deferred asset payment allowance25 is conservative versus March other non-financial deferred liabilities23.9753, distinct from debt. No pre-entry acquisition cash is recharged."
+    },
+    "success": {
+      "description": "Sustained organic scale-up plus PendraCare/Citieffe clinical-commercial execution. This is an ambitious combination, not the most likely outcome.",
+      "growth": {
+        "organic": [
+          0.18,
+          0.18,
+          0.18,
+          0.17,
+          0.16,
+          0.15,
+          0.14,
+          0.13,
+          0.12,
+          0.11,
+          0.1
+        ],
+        "pendracare": [
+          0.08,
+          0.2,
+          0.25,
+          0.25,
+          0.2,
+          0.18,
+          0.15,
+          0.13,
+          0.12,
+          0.1,
+          0.1
+        ],
+        "citieffe": [
+          0.15,
+          0.18,
+          0.18,
+          0.18,
+          0.16,
+          0.15,
+          0.14,
+          0.12,
+          0.12,
+          0.1,
+          0.1
+        ]
+      },
+      "ebitda_margin": {
+        "organic": [
+          0.27,
+          0.28,
+          0.29,
+          0.295,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "pendracare": [
+          0,
+          0.1,
+          0.18,
+          0.22,
+          0.24,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "citieffe": [
+          0.16,
+          0.19,
+          0.22,
+          0.24,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "maintenance_capex_ratio": 0.035,
+      "expansion_capex_per_incremental_revenue": 0.5,
+      "expansion_capex_floor_years1_2": [
+        140,
+        120
+      ],
+      "incremental_nwc_ratio": 0.45,
+      "required_cash_buffer_ratio": 0.05,
+      "earnout_cash_years1_4": [
+        10,
+        15,
+        15,
+        10
+      ],
+      "minority_buyout_cash_year4": 85,
+      "additional_deferred_asset_payments_years1_2": [
+        15,
+        10
+      ],
+      "quality_registration_cash_years1_2": [
+        5,
+        5
+      ],
+      "relocation_capex_year2": 10,
+      "incremental_annual_lease_cash_from_year2": 4,
+      "terminal_cash_multiple": 30,
+      "future_obligations_note": "Earnouts are cash scenarios using March contingent consideration42.6909 less Sep derecognition9.5621 as a scale reference, not verified outstanding contractual maxima. Separate minority purchase price is not disclosed. Deferred asset payment allowance25 is conservative versus March other non-financial deferred liabilities23.9753, distinct from debt. No pre-entry acquisition cash is recharged."
+    }
+  }
+}
