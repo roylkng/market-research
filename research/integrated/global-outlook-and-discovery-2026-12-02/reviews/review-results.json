@@ -1,0 +1,141 @@
+{
+  "scope": "Independent targeted code, ownership and funding review. The scenario sensitivities remain dependent on the author's operating model and assumptions.",
+  "runtime": "3.12.14",
+  "reviewed_baseline_hashes": {
+    "inputs.json": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+    "calculate.py": "14483a94611e4bb93e282ffc3a4e4aa6fc428826467e9259c001b4e01191ea5e",
+    "results.json": "4a88322cdf0da9362fe3f53acfb98ac935aa2c7e8081cae03d4ee8c3d6a52191",
+    "annual_ledger.csv": "00814432fc41c53dee7a5fd193da6987fedd27cd267acac44dcb6f089a95d023",
+    "valuation_grid.csv": "e98b279c550eb1746e7e5c63a622ab775fa86c288ea7b9886801d87e9631c79c"
+  },
+  "baseline_files_unchanged": true,
+  "ledger_rows_checked": 247,
+  "maximum_cash_reconciliation_error_crore": 4.263256414560601e-14,
+  "maximum_debt_reconciliation_error_crore": 1.1368683772161603e-13,
+  "working_issuance_timing": [
+    {
+      "entity": "autotech",
+      "year": 2,
+      "gross_equity_crore": 185.63317664734802,
+      "issue_price_inr": 280.0,
+      "new_shares_crore": 0.6629756308833858
+    },
+    {
+      "entity": "autotech",
+      "year": 3,
+      "gross_equity_crore": 234.1853316326531,
+      "issue_price_inr": 280.0,
+      "new_shares_crore": 0.8363761844023324
+    },
+    {
+      "entity": "autotech",
+      "year": 4,
+      "gross_equity_crore": 10.566631741982622,
+      "issue_price_inr": 280.0,
+      "new_shares_crore": 0.0377379705070808
+    },
+    {
+      "entity": "retained",
+      "year": 1,
+      "gross_equity_crore": 34.22936734693889,
+      "issue_price_inr": 180.0,
+      "new_shares_crore": 0.1901631519274383
+    },
+    {
+      "entity": "retained",
+      "year": 2,
+      "gross_equity_crore": 111.31377551020412,
+      "issue_price_inr": 180.0,
+      "new_shares_crore": 0.6184098639455785
+    }
+  ],
+  "working_growth": {
+    "autotech": {
+      "opening_revenue_proxy_crore": 3050,
+      "year_one_revenue_crore": 3500,
+      "year_five_revenue_crore": 5405,
+      "first_five_year_cagr": 0.12124152080711204,
+      "year_ten_revenue_crore": 7794,
+      "ten_year_cagr": 0.09836340868555404
+    },
+    "retained": {
+      "opening_revenue_proxy_crore": 1980,
+      "year_one_revenue_crore": 2800,
+      "year_five_revenue_crore": 4899,
+      "first_five_year_cagr": 0.19863912599667644,
+      "year_ten_revenue_crore": 7065,
+      "ten_year_cagr": 0.13565050298825954
+    }
+  },
+  "baseline_returns_reproduced": {
+    "5": {
+      "irr": 0.19112401833727144,
+      "terminal_per_original_share_inr": 1466.9991916544923,
+      "terminal_share_of_undiscounted_receipts": 1.0
+    },
+    "10": {
+      "irr": 0.14451408878665062,
+      "terminal_per_original_share_inr": 2255.8555061555962,
+      "terminal_share_of_undiscounted_receipts": 0.9605647167456162
+    }
+  },
+  "terminal_cash_basis_sensitivity": {
+    "classification": "DEPENDENT_ACCOUNTING_CONVENTION_SENSITIVITY",
+    "description": "Subtracts only required minimum cash from the terminal equity addition, leaving surplus cash and all other assumptions unchanged. Addresses valuation convention, not demonstrated error.",
+    "outcomes": {
+      "5": {
+        "minimum_operating_cash_excluded_per_original_share_inr": 15.414824495928048,
+        "irr": 0.1886102295422719
+      },
+      "10": {
+        "minimum_operating_cash_excluded_per_original_share_inr": 22.229150292792514,
+        "irr": 0.14342699424067573
+      }
+    }
+  },
+  "dependent_operating_sensitivities": [
+    {
+      "name": "freeze_each_segment_margin_at_year_one",
+      "classification": "DEPENDENT_CONDITIONAL_SENSITIVITY",
+      "explanation": "Retains working revenue, capital and funding rules, removes modeled margin expansion. Not an independent operating forecast.",
+      "terminal_multiples": {
+        "autotech": 16,
+        "retained": 14
+      },
+      "outcomes": {
+        "5": {
+          "status": "CONDITIONALLY_FEASIBLE",
+          "irr": 0.15148234132145466,
+          "terminal_per_original_share_inr": 1238.6008544891715
+        },
+        "10": {
+          "status": "CONDITIONALLY_FEASIBLE",
+          "irr": 0.12329582040038722,
+          "terminal_per_original_share_inr": 1925.5662755704047
+        }
+      }
+    },
+    {
+      "name": "margin_minus_2pp_and_lower_exit_multiples",
+      "classification": "DEPENDENT_CONDITIONAL_SENSITIVITY",
+      "explanation": "Combines the author's two-percentage-point margin stress with the low end of its exit grid. Dependent joint sensitivity, not a forecast or empirical observation.",
+      "terminal_multiples": {
+        "autotech": 12,
+        "retained": 10
+      },
+      "outcomes": {
+        "5": {
+          "status": "CONDITIONALLY_FEASIBLE",
+          "irr": 0.061196910410565075,
+          "terminal_per_original_share_inr": 823.4265175517974
+        },
+        "10": {
+          "status": "CONDITIONALLY_FEASIBLE",
+          "irr": 0.08123773547733293,
+          "terminal_per_original_share_inr": 1322.121036287258
+        }
+      }
+    }
+  ],
+  "review_decision": "NO_BLOCKING_ARITHMETIC_OR_OWNERSHIP_ERROR_FOUND. CONDITIONAL_ACTIVE_UNDERWRITING_SUPPORTED. FINANCING_AND_OPERATING_EVIDENCE_GATES_REMAIN."
+}

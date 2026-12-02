@@ -1,0 +1,35 @@
+{
+  "assessment_date_ist": "2026-12-02",
+  "scope": "Global research outlook and educational return arithmetic. No allocation, trading instruction, calibrated scenario probability or independent experiment.",
+  "index_snapshot_date": "2026-11-30",
+  "index_scope_note": "MSCI live index profiles. Forward earnings estimates, sector composition, accounting and country exposure differ. These are not comparable expected returns. World covers developed markets.",
+  "indices": [
+    {"name": "World", "source_id": "O010", "trailing_pe": 21.19, "forward_pe": 16.54, "dividend_yield_pct": 1.58, "price_book": 3.91},
+    {"name": "USA", "source_id": "O011", "trailing_pe": 23.13, "forward_pe": 17.68, "dividend_yield_pct": 1.16, "price_book": 5.27},
+    {"name": "Europe", "source_id": "O012", "trailing_pe": 16.56, "forward_pe": 13.75, "dividend_yield_pct": 2.91, "price_book": 2.47},
+    {"name": "Japan", "source_id": "O013", "trailing_pe": 18.00, "forward_pe": 13.84, "dividend_yield_pct": 2.03, "price_book": 1.87},
+    {"name": "India", "source_id": "O014", "trailing_pe": 23.74, "forward_pe": 20.44, "dividend_yield_pct": 1.21, "price_book": 3.35},
+    {"name": "China", "source_id": "O015", "trailing_pe": 11.71, "forward_pe": 9.35, "dividend_yield_pct": 2.69, "price_book": 1.26},
+    {"name": "Brazil", "source_id": "O016", "trailing_pe": 8.77, "forward_pe": 7.81, "dividend_yield_pct": 5.56, "price_book": 1.73}
+  ],
+  "macro": {
+    "imf_october_forecast": {"source_id": "O001", "published": "2026-10-13", "statistical_cutoff": "2026-09-30", "global_growth_2026_pct": 3.1, "global_growth_2027_pct": 3.4, "global_inflation_2026_pct": 4.7, "global_inflation_2027_pct": 4.1},
+    "oecd_september_forecast": {"source_id": "O002", "published": "2026-09-23", "global_growth_2026_pct": 2.9, "global_growth_2027_pct": 3.0, "note": "Different forecast vintage and method. Not averaged with IMF. December edition scheduled December 4, after this assessment."},
+    "wto_october_forecast": {"source_id": "O004", "published": "2026-10-08", "merchandise_trade_volume_growth_2026_pct": 3.9, "merchandise_trade_volume_growth_2027_pct": 4.1, "note": "Trade volume, not GDP growth."},
+    "fed_target_pct": {"source_id": "O008", "decision_date": "2026-10-28", "low": 3.75, "high": 4.0},
+    "treasury_ten_year_pct": {"source_id": "O021", "observation_date": "2026-11-30", "value": 4.93, "retrieved_date": "2026-12-02", "note": "Latest dated observation displayed by the captured FRED page. Not asserted to be the December 1 close or a future holding-period return."}
+  },
+  "illustrative_currency": {
+    "base_currency": "USD",
+    "annual_usd_asset_return": 0.08,
+    "annual_change_in_inr_per_usd": [-0.03, 0.0, 0.03],
+    "note": "Positive INR per USD change means rupee depreciation. Hypothetical, constant annual rates, before personal taxes and conversion costs. Neither an asset forecast nor an FX forecast. The same multiplication applies from a foreign operating currency to USD."
+  },
+  "illustrative_multiple": {
+    "annual_eps_growth": 0.10,
+    "years": 10,
+    "entry_pe": 30,
+    "exit_pe_cases": [20, 30, 40],
+    "note": "Price CAGR only, excludes dividends. EPS is already per diluted share. Growth, terminal prices and reinvestment feasibility are assumptions, not an investment recommendation."
+  }
+}

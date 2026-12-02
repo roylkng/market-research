@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "conventions": {
+    "research_date_ist": "2026-12-02",
+    "comparison_price_date": "2026-12-01",
+    "base_currency": "USD",
+    "price_panel_policy": "Common completed 1 December local sessions, not simultaneous executable quotes. Nintendo also records latest completed 2 December Tokyo close.",
+    "entry_and_exit_cost_each": 0.005,
+    "investor_tax": "Excluded. No personalized tax or withholding assumption. Gross dividend cash flows are not net spendable proceeds.",
+    "horizons_years": [
+      5,
+      10
+    ],
+    "scenario_weighting": "Unweighted conditions, not forecasts or probabilities. Return sensitivities are 10%, 12%, 15%, not a changed user hurdle.",
+    "cash_flow_timing": "Annual end-of-year dividends and terminal sale. No dividend reinvestment.",
+    "no_extra_net_cash_value": true
+  },
+  "fx": {
+    "source_ids": [
+      "ecb_rates",
+      "cbc_rates"
+    ],
+    "date": "2026-12-01",
+    "currency_units_per_eur": {
+      "EUR": 1,
+      "USD": 1.0907,
+      "JPY": 174.37,
+      "CNY": 7.2691,
+      "HKD": 8.5486,
+      "BRL": 6.0606,
+      "INR": 100.8933
+    },
+    "twd_per_usd": 32.943,
+    "convention": "ECB reference FX is informational and does not align exactly with each stock close. CBC Taiwan interbank closing FX used for TSMC local cash and EPS translation. No FX forecast."
+  },
+  "prices": {
+    "wartsila": {
+      "ticker": "WRT1V",
+      "exchange": "Nasdaq Helsinki",
+      "security": "ordinary share",
+      "currency": "EUR",
+      "close": 25.5,
+      "date": "2026-12-01",
+      "provider_clock": "18:29 EET",
+      "source_id": "wartsila_quote",
+      "quality": "secondary vendor completed daily close",
+      "adr_ratio": null
+    },
+    "tencent": {
+      "ticker": "00700",
+      "exchange": "HKEX",
+      "security": "HKD counter ordinary share",
+      "currency": "HKD",
+      "close": 350,
+      "date": "2026-12-01",
+      "provider_clock": "daily official close, exact print time unspecified",
+      "source_id": "hkex_daily",
+      "quality": "primary exchange daily quotation",
+      "adr_ratio": null,
+      "excluded_alternative": "80700 RMB counter and OTC ADR"
+    },
+    "meli": {
+      "ticker": "MELI",
+      "exchange": "NASDAQ",
+      "security": "common share",
+      "currency": "USD",
+      "close": 1551.04,
+      "date": "2026-12-01",
+      "provider_clock": "16:00 EST",
+      "source_id": "meli_quote",
+      "quality": "secondary vendor completed daily close",
+      "adr_ratio": null
+    },
+    "tsmc": {
+      "ticker": "TSM",
+      "exchange": "NYSE",
+      "security": "American depositary share",
+      "currency": "USD",
+      "close": 378.32,
+      "date": "2026-12-01",
+      "provider_clock": "dated daily completed row, exact print time unspecified",
+      "source_id": "tsmc_quote",
+      "quality": "secondary vendor completed daily close",
+      "adr_ratio": {
+        "ordinary_shares_per_ads": 5,
+        "source_id": "tsmc_securities"
+      },
+      "underlying": "TWSE:2330 ordinary shares, TWD"
+    },
+    "nintendo": {
+      "ticker": "7974",
+      "exchange": "Tokyo Stock Exchange",
+      "security": "ordinary share",
+      "currency": "JPY",
+      "close": 8719,
+      "date": "2026-12-01",
+      "provider_clock": "completed daily row",
+      "source_id": "nintendo_quote",
+      "quality": "secondary vendor completed daily close",
+      "adr_ratio": null,
+      "latest_completed_close": 8664,
+      "latest_completed_date": "2026-12-02",
+      "latest_completed_clock": "15:30 JST",
+      "excluded_alternative": "OTC Nintendo ADR"
+    },
+    "weg": {
+      "ticker": "WEGE3",
+      "exchange": "B3",
+      "security": "ordinary share",
+      "currency": "BRL",
+      "close": 49.51,
+      "date": "2026-12-01",
+      "provider_clock": "completed daily row, exact print time unspecified",
+      "source_id": "weg_quote",
+      "quality": "secondary vendor completed daily close, corroborated by Clube FII and ADVFN",
+      "adr_ratio": null,
+      "excluded_alternative": "WEGZY OTC ADR"
+    },
+    "schneider": {
+      "ticker": "SU",
+      "exchange": "Euronext Paris",
+      "security": "ordinary share",
+      "currency": "EUR",
+      "close": 230.2,
+      "date": "2026-12-01",
+      "provider_clock": "17:36 CET",
+      "source_id": "schneider_quote",
+      "quality": "secondary vendor completed daily close",
+      "adr_ratio": null
+    },
+    "alphabet": {
+      "ticker": "GOOGL",
+      "exchange": "NASDAQ",
+      "security": "Class A common share",
+      "currency": "USD",
+      "close": 299.98,
+      "date": "2026-12-01",
+      "provider_clock": "16:00 EST",
+      "source_id": "alphabet_quote",
+      "quality": "secondary vendor completed daily close",
+      "adr_ratio": null,
+      "excluded_alternative": "GOOG Class C trading price"
+    }
+  },
+  "reported": {
+    "wartsila": {
+      "source_ids": [
+        "wartsila_results",
+        "wartsila_summary"
+      ],
+      "period": "Nine months ended 30 September 2026 unless field says otherwise",
+      "units": "EUR million except EPS, shares and percentages",
+      "values": {
+        "fy2025_continuing_diluted_eps_eur": 1.02,
+        "nine_month_2025_continuing_diluted_eps_eur": 0.73,
+        "nine_month_2026_continuing_diluted_eps_eur": 0.78,
+        "fy2025_comparable_ebit": 805,
+        "nine_month_2025_comparable_ebit": 558,
+        "nine_month_2026_comparable_ebit": 623,
+        "cfo": 1087,
+        "wc_source": 551,
+        "net_cash_capex": 134,
+        "advances_end": 2014,
+        "advances_begin": 1347,
+        "net_cash_including_held_for_sale": 2165,
+        "ordinary_dividend_for_fy2025": 0.54,
+        "extraordinary_dividend_for_fy2025": 0.52,
+        "outside_shares_at_september_end": 589801254,
+        "potential_share_plan_shares": 1455277,
+        "order_book": 9876,
+        "order_intake": 7302,
+        "sales": 4497,
+        "nine_month_service_sales_reported_growth_percent": -6,
+        "nine_month_service_sales_organic_growth_percent": -1,
+        "nine_month_equipment_sales_reported_growth_percent": 12,
+        "nine_month_equipment_sales_organic_growth_percent": 23,
+        "q3_service_sales_organic_growth_percent": 0
+      },
+      "limitations": [
+        "Cash-flow statement includes discontinued storage operations, continuing EPS excludes them.",
+        "Net cash is not assumed surplus. Advances are already a component of the working-capital source and are not subtracted a second time.",
+        "TTM diluted EPS is a rounded-period bridge. Future dilution is incremental to this opening diluted base."
+      ]
+    },
+    "meli": {
+      "source_ids": [
+        "meli_release",
+        "meli_10q"
+      ],
+      "period": "Nine months ended 30 September 2026, Q3 operating facts separately labeled",
+      "units": "USD million except per-share fields and shares",
+      "values": {
+        "nine_month_diluted_eps_usd": 26.25,
+        "nine_month_diluted_weighted_shares": 50697234,
+        "cfo": 8687,
+        "cfo_adjustments": 38,
+        "increase_restricted_customer_funds_investments_and_cost_equity": 3574,
+        "capex": 1215,
+        "increase_net_loans": 6212,
+        "net_fintech_funding": 2719,
+        "net_other_funding": 974,
+        "other_flows": -11,
+        "fx_flow": 10,
+        "reported_adjusted_fcf": 443,
+        "net_income": 1331,
+        "loan_loss_provision": 3862,
+        "q3_revenue": 10750,
+        "q3_operating_profit": 676,
+        "q3_net_income": 448,
+        "q3_nimal_percent": 20.1,
+        "q3_gmv": 22818,
+        "q3_tpv": 108801
+      },
+      "limitations": [
+        "Restricted-funds adjustment is broader than customer-funds growth alone.",
+        "Loan funding is a normal element of financial business economics. Full capital sufficiency and credit-cycle returns remain unmodeled.",
+        "Nine-month EPS annualization does not establish TTM or future EPS."
+      ]
+    },
+    "tencent": {
+      "source_ids": [
+        "tencent_release",
+        "tencent_results",
+        "tencent_dividend"
+      ],
+      "period": "Q3 and nine months ended 30 September 2026, dividend table published March 18",
+      "units": "CNY billion unless label says otherwise",
+      "values": {
+        "q3_cfo": 2.6,
+        "q3_capex_cash_payments": 65.1,
+        "q3_content_payments": 4.6,
+        "q3_lease_payments": 2.0,
+        "q3_reported_fcf": -69.1,
+        "q3_fcf_ex_compute_prepayments": 16.9,
+        "q3_capex_recognized": 81.433,
+        "q3_diluted_weighted_average_shares_million": 9125,
+        "nine_month_ifrs_diluted_eps_cny": 19.354,
+        "q3_revenue": 207.336,
+        "q3_non_ifrs_operating_profit": 68.073,
+        "q3_non_ifrs_operating_profit_ex_new_ai_products": 83.3,
+        "september_net_debt": 13.702,
+        "q3_buybacks_hkd_billion": 7,
+        "cash_dividend_listed_for_2026_hkd": 5.3
+      },
+      "limitations": [
+        "Q3 diluted weighted-average count is not a current issued-share register.",
+        "No subtraction or addition of listed/unlisted investment marks in the per-share return scenarios.",
+        "Reported rounded cash-flow components sum to negative 69.1bn within floating-point tolerance."
+      ]
+    },
+    "tsmc": {
+      "source_ids": [
+        "tsmc_release",
+        "tsmc_management",
+        "tsmc_securities",
+        "tsmc_october"
+      ],
+      "period": "Q3 ended 30 September 2026, with quarterly TTM FCF series ending Q3",
+      "units": "TWD billion except EPS, ratios and ordinary count in billions",
+      "values": {
+        "q3_diluted_ordinary_shares_billion": 25.932,
+        "ordinary_shares_per_ads": 5,
+        "quarterly_reported_fcf_twd_billion": [
+          368.6,
+          348.21,
+          287.36,
+          476.56
+        ],
+        "q3_diluted_eps_twd_ordinary": 29.43,
+        "q3_cfo": 919.77,
+        "q3_capex": 443.21,
+        "q3_gross_margin_percent": 66.4,
+        "nine_month_capex_usd_billion": 40.64,
+        "q3_hpc_revenue_percent": 68,
+        "q3_advanced_node_wafer_revenue_percent": 79,
+        "october_revenue_twd_billion": 586.89,
+        "october_revenue_yoy_percent": 59.7
+      },
+      "limitations": [
+        "CFO less capex is issuer FCF, not fully normalized owner cash.",
+        "Quarterly diluted weighted-average ordinary count is a market-capitalization proxy, not exact December issued shares.",
+        "The 5:1 ADS ratio is mandatory for count and per-share comparability."
+      ]
+    },
+    "nintendo": {
+      "source_ids": [
+        "nintendo_results",
+        "nintendo_briefing"
+      ],
+      "period": "FY27 first half ended September 30, 2026 and unchanged management FY27 guidance",
+      "units": "JPY million except EPS, dividend and share counts",
+      "values": {
+        "h1_sales": 966041,
+        "h1_operating_profit": 216500,
+        "h1_parent_net_income": 220917,
+        "h1_eps_jpy": 191.63,
+        "fy27_guidance_parent_net_income": 310000,
+        "fy27_guidance_eps_jpy": 268.9,
+        "fy27_guidance_dividend_jpy": 162,
+        "september_outside_shares": 1152918950,
+        "september_inventory": 814570,
+        "march_inventory": 539804
+      },
+      "limitations": [
+        "H1 tariff refund and associate earnings make simple doubling of H1 EPS misleading.",
+        "Company guidance is an issuer expectation, not verified outcome."
+      ]
+    },
+    "weg": {
+      "source_ids": [
+        "weg_results"
+      ],
+      "period": "Nine months ended September 30, 2026",
+      "units": "BRL million except EPS",
+      "values": {
+        "nine_month_eps_brl": 1.11564,
+        "cfo": 3872.617,
+        "fixed_asset_spend": 2207.771,
+        "intangible_spend": 56.32,
+        "nine_month_net_income": 4681.042,
+        "q3_roic_percent": 33.2,
+        "q3_ebitda_margin_percent": 21.6,
+        "q3_overseas_revenue_percent": 62.5
+      },
+      "limitations": [
+        "Annualizing nine-month EPS is a diagnostic, not a TTM or forward forecast.",
+        "ROIC is the issuer definition and does not prove return on current incremental capex."
+      ]
+    },
+    "schneider": {
+      "source_ids": [
+        "schneider_h1",
+        "schneider_q3",
+        "schneider_ptc",
+        "schneider_regulated",
+        "schneider_shares"
+      ],
+      "period": "H1 June30, Q3 revenue October16, capital/debt releases October-November, October31 share count",
+      "units": "EUR million except share counts, ratios and deal USD fields",
+      "values": {
+        "h1_fcf": 1631,
+        "june_net_debt": 15360,
+        "ptc_deal_equity_usd_billion": 22.6,
+        "ptc_deal_ev_usd_billion": 23.7,
+        "equity_raise_eur_billion": 6,
+        "october_eur_bond_issue_billion": 6,
+        "november_usd_bonds_priced_billion": 10,
+        "september_issued_shares": 578605363,
+        "october_issued_shares": 603605363
+      },
+      "limitations": [
+        "Share count accessed through web extraction, original bytes blocked by HTTP403. Manifest records that failure.",
+        "Issued count includes suspended-vote shares and is not current outside or diluted count.",
+        "No pro forma EV or owner-cash valuation without exact remaining funding, leases, cash restrictions, conversion and closing adjustments."
+      ]
+    },
+    "alphabet": {
+      "source_ids": [
+        "alphabet_release"
+      ],
+      "period": "Q3 and TTM ended September30, 2026",
+      "units": "USD million and millions of common shares",
+      "values": {
+        "ttm_cfo": 179551,
+        "ttm_capex": 159804,
+        "q3_cfo": 42290,
+        "q3_capex": 51355,
+        "september_total_common_shares_million": 12294,
+        "december2025_total_common_shares_million": 12088,
+        "preferred_book_value": 18023,
+        "long_term_debt": 125102,
+        "q3_revenue": 127577,
+        "q3_cloud_revenue": 30709,
+        "q3_common_net_income": 26170
+      },
+      "limitations": [
+        "Class A price applied across A/B/C shares is a proxy, not exact separate-class market capitalization.",
+        "New mandatory-convertible preferred securities and economic SBC claims require full future per-share underwriting."
+      ]
+    }
+  },
+  "assumptions": {
+    "wartsila": {
+      "model_type": "Conditional diluted EPS and ordinary dividend model, not funded owner-cash forecast",
+      "annual_share_dilution": 0.0025,
+      "dividend_payout": 0.5,
+      "return_sensitivities": [
+        0.1,
+        0.12,
+        0.15
+      ],
+      "paths": {
+        "slower": {
+          "growth_first_five_years": 0.04,
+          "growth_years_six_to_ten": 0.03,
+          "exit_pe": 18
+        },
+        "middle": {
+          "growth_first_five_years": 0.1,
+          "growth_years_six_to_ten": 0.06,
+          "exit_pe": 24
+        },
+        "faster": {
+          "growth_first_five_years": 0.14,
+          "growth_years_six_to_ten": 0.08,
+          "exit_pe": 30
+        }
+      },
+      "notes": [
+        "Growth is aggregate continuing profit before future dilution.",
+        "Only ordinary dividends are modeled, no repeat special dividend, automatic net-cash addition or storage-JV option value.",
+        "Retention identity g/(1-payout) is a rough incremental ROE requirement, not demonstrated feasibility.",
+        "At 50% payout, owner cash must fund retained growth and dividends after all other claims. Unknown from this bounded packet."
+      ]
+    },
+    "meli": {
+      "model_type": "Conditional earnings and terminal-multiple model, not funded commerce and credit valuation",
+      "annual_share_dilution": 0.005,
+      "dividend_payout": 0,
+      "return_sensitivities": [
+        0.1,
+        0.12,
+        0.15
+      ],
+      "paths": {
+        "slower": {
+          "growth_first_five_years": 0.15,
+          "growth_years_six_to_ten": 0.08,
+          "exit_pe": 25
+        },
+        "middle": {
+          "growth_first_five_years": 0.2,
+          "growth_years_six_to_ten": 0.12,
+          "exit_pe": 30
+        },
+        "faster": {
+          "growth_first_five_years": 0.3,
+          "growth_years_six_to_ten": 0.15,
+          "exit_pe": 40
+        }
+      },
+      "notes": [
+        "Growth is aggregate profit before incremental future dilution.",
+        "Revenue growth does not establish profit growth. Retained capital, loan losses, funding and commerce returns must support the path.",
+        "Starting EPS is nine-month run rate, with seasonality risk."
+      ]
+    },
+    "tencent": {
+      "model_type": "Reverse future owner-cash requirement and recovery sensitivity, not a cash forecast",
+      "annual_dividend_hkd": 5.3,
+      "return_sensitivities": [
+        0.1,
+        0.12,
+        0.15
+      ],
+      "terminal_owner_cash_multiples": [
+        20,
+        25,
+        30
+      ],
+      "illustrative_terminal_owner_cash_multiple": 25,
+      "same_denominator_cash_target_cny_billion": [
+        150,
+        200,
+        250
+      ],
+      "notes": [
+        "Constant HKD dividend is an assumption based on the March18 table listing HKD5.30 for 2026, not a promised future payment.",
+        "Cash target is sustainable annual cash attributable to each future ordinary share after reinvestment, debt needs, leases and economic compensation claims.",
+        "Group equivalents use a fixed Q3 diluted denominator for comparison only. Actual future share count is not forecast.",
+        "Constant CNY/HKD/USD FX in baseline. Country, ownership and capital-control risks are not probabilistically priced.",
+        "No separate net-cash or investee-value addition."
+      ]
+    }
+  }
+}

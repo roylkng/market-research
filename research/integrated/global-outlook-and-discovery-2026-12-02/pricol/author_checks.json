@@ -1,0 +1,28 @@
+{
+  "status": "AUTHOR_CHECKS_PASS_NOT_INDEPENDENT_VALIDATION",
+  "runtime": "3.12.14 (main, Sep 29 2026, 15:01:18) [Clang 22.1.3 ]",
+  "checked_at_utc": "2026-12-02T07:26:02.354582+00:00",
+  "input_sha256": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+  "output_sha256": {
+    "results.json": "4a88322cdf0da9362fe3f53acfb98ac935aa2c7e8081cae03d4ee8c3d6a52191",
+    "annual_ledger.csv": "00814432fc41c53dee7a5fd193da6987fedd27cd267acac44dcb6f089a95d023",
+    "valuation_grid.csv": "e98b279c550eb1746e7e5c63a622ab775fa86c288ea7b9886801d87e9631c79c"
+  },
+  "ledger_rows": 247,
+  "originals_rehashed": 21,
+  "checks": [
+    "Deterministic rerun output hashes identical",
+    "NWC and H1selectedcash arithmetic agrees with visually inspected statements",
+    "Secondary sale contributes zero primary company capital",
+    "Opening debt/cash/NWC conserved across entities in every allocation",
+    "Gross equity, fee, net cash and new shares reconcile",
+    "Ownership fractions conserve original issued share count",
+    "Dividend cash divided by then-diluted shares",
+    "IRR NPV independently recomputed from generated investor cash flows",
+    "Finite funding exhaustion produces null valuation, not negative-cash continuation",
+    "Cash/debt/financing-cap identities also asserted inside calculator"
+  ],
+  "working_central_10y_irr": 0.14451408878665062,
+  "working_terminal_share_of_receipts": 0.9605647167456162,
+  "coverage_limit": "Author arithmetic and source provenance checks only. No implied forecasting skill, causal validation, signed financing, exhaustive forensic review or independent assurance."
+}
