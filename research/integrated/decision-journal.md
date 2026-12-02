@@ -438,3 +438,18 @@ Shaily direct exchange dilution supersedes the lower reconstructed award bridge.
 Four current calculators reproduce eight outputs and 308 annual cash rows. Six dependent accounting artifacts add zero independent market trials or validation evidence. Exact-diff review, source custody and final CI are documented separately. No portfolio, schedule or frozen-protocol change.
 
 [Complete packet](capability-economics-2026-12-02/README.md).
+
+
+## 2026-12-02 | Global outlook and deeper Pricol / Rishabh cases
+
+Expanded the investment map to ten regional groups and eight named overseas businesses. The central view is constructive on useful productivity and electrification, with cash capture constrained by competition, power and funding. Current facts, institutional forecasts, analyst judgments and hypothetical return paths remain distinct. Live November 30 MSCI profiles supersede stale October snippets. FRED's 4.93% observation is explicitly November 30, not the page update date. December OECD forecasts remain future.
+
+Pricol moves from bounded discovery to active underwriting, with purchase evidence incomplete at ₹611.85. Its fully costed conditional working path returns 19.11% / 14.45% over five/ten years, requiring ₹575.93cr hypothetical primary equity and debt access. The promoter transaction supplies no company capital. The retained revenue ramp, debt rollover and terminal-value dependence remain material. The independent joint margin/multiple stress gives 6.12% / 8.12%.
+
+Rishabh's full case strengthens the product-capability evidence but retains a focused watch at ₹600.80. Working returns are 3.54% / 8.08% on 25x funded 5%-growth cash, with generous retained-EBITDA sensitivity 13.61% / 12.24%. Scoped audit-trail, bank-statement and renewed-loan findings require separate remediation evidence. Exact earlier numerical drafts, the opening-tax settlement correction and deduction of the already-paid PF deposit are retained.
+
+Wärtsilä is the most useful new industrial lead, with equipment-led current growth and an advance-heavy cash bridge. Tencent requires sustainable cash after compute commitments. MercadoLibre requires separate commerce and lending funding. TSMC produces substantial current cash after capex, with the correct 5:1 ADS ratio. Nintendo, WEG, Schneider and Alphabet remain differentiated discovery cases, not completed purchase valuations.
+
+Nine calculation/review executions reproduce 16 outputs and 471 current annual rows. Ninety original references cover 87 distinct captured payloads, saved with receipts. Nine dependent accounting entries raise explicit records from 124 to 133 and total objects from 201 to 210, with 77 source-feasibility references and all FDR families preserved. No independent market trial, validation evidence, realized outcome or capital authority is added. Prior cases and frozen protocols remain unchanged.
+
+[Complete packet and reviews](global-outlook-and-discovery-2026-12-02/README.md).

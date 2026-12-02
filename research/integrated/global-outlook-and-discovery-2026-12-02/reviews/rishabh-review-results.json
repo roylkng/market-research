@@ -1,0 +1,83 @@
+{
+  "classification": "DEPENDENT_REVIEW_SENSITIVITY_NOT_BASELINE_REVISION",
+  "reviewer": "Pricol lane agent independently reviewing Rishabh lane",
+  "baseline_model_version": "1.3",
+  "reference_python": "3.12.14",
+  "reviewed_baseline_sha256": {
+    "calculate.py": "5f44c56b559ed08dcdf733612e7bb16ed770b367f02f3a7bf765f49afd9a32dd",
+    "inputs.json": "73d8d4881254fcfc1fc328f2c006d280f899acf0c92fda7fb00748588113d8f3",
+    "results.json": "a657a98219d62cc8364f5ac055e38f42699e4c8b669aaf3ee8ed55551cf93ee1",
+    "annual.csv": "0f71924a06dd736316b3f7c12e11c3cd32156deba9f088dbb8fe9b68da5b11aa"
+  },
+  "convention": "Hold published entry analytical EV/adjusted-EBITDA multiple fixed. From the terminal numerator deduct that multiple times next-period lease cash and 25 times modeled next-period NCI cash, then retain the original continuing-grant divisor, shares and exit costs.",
+  "limits": [
+    "Hypothetical terminal-only claim budget, not independently valued legal NCI or lease claims",
+    "Current entry EV and EBITDA have not been converted to the same parent cash-rent basis",
+    "The principal owner-cash baseline already charges NCI and renewing leases",
+    "No inference that the EBITDA sensitivity is an independently reconciled fair value",
+    "No probabilities, forecasts, portfolio action or additional market trials"
+  ],
+  "reproduction": {
+    "baseline_results_exact_match": true,
+    "annual_csv_exact_match": true,
+    "annual_rows": 134,
+    "irr_npvs_recomputed": true
+  },
+  "probes": [
+    {
+      "horizon_years": 5,
+      "baseline_convention": "entry_adjusted_ebitda_multiple",
+      "baseline_irr": 0.13610727579088444,
+      "entry_multiple_held_unchanged": 16.082495367438593,
+      "next_period_cash_lease": 3.190703906250001,
+      "hypothetical_lease_claim_before_grants": 51.31448079113386,
+      "next_period_modeled_nci_cash": 2.4408639736233604,
+      "nci_claim_capitalization_multiple": 25.0,
+      "hypothetical_nci_claim_before_grants": 61.02159934058401,
+      "continuing_grant_divisor": 1.0482474861023159,
+      "terminal_equity_reduction_cr": 107.16560890540798,
+      "terminal_share_count": 39746333.584873565,
+      "terminal_per_share_reduction_before_exit_cost": 26.96238853744046,
+      "illustrative_haircut_irr": 0.13060539820596018,
+      "cash_flows_after_entry_and_exit_costs": [
+        -603.8039999999999,
+        11.05306734487389,
+        6.315910787440289,
+        4.342571615823649,
+        6.612254932688059,
+        1075.237883589423
+      ]
+    },
+    {
+      "horizon_years": 10,
+      "baseline_convention": "entry_adjusted_ebitda_multiple",
+      "baseline_irr": 0.122428373668927,
+      "entry_multiple_held_unchanged": 16.082495367438593,
+      "next_period_cash_lease": 4.072236566943605,
+      "hypothetical_lease_claim_before_grants": 65.49172572298457,
+      "next_period_modeled_nci_cash": 3.9470321978768252,
+      "nci_claim_capitalization_multiple": 25.0,
+      "hypothetical_nci_claim_before_grants": 98.67580494692064,
+      "continuing_grant_divisor": 1.0482474861023159,
+      "terminal_equity_reduction_cr": 156.61142320534157,
+      "terminal_share_count": 40346116.506286286,
+      "terminal_per_share_reduction_before_exit_cost": 38.81697589926409,
+      "illustrative_haircut_irr": 0.12003408738475418,
+      "cash_flows_after_entry_and_exit_costs": [
+        -603.8039999999999,
+        11.05306734487389,
+        6.315910787440289,
+        4.342571615823649,
+        6.612254932688059,
+        9.448343056201024,
+        13.770003323114885,
+        17.40220503526798,
+        20.525034961932597,
+        23.60331079700645,
+        1691.9778150685843
+      ]
+    }
+  ],
+  "independent_market_trials_added": 0,
+  "investment_validation_evidence_added": 0
+}

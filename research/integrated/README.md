@@ -1,5 +1,21 @@
 # Investment research: persistent handoff
 
+## 2 December: global outlook, Pricol opportunity and Rishabh control review
+
+The search now covers the wider world while preserving the existing Indian cases. **The central outlook is constructive on useful AI, electrification and industrial efficiency, with power, competition and financing constraining owner returns.** Ten regional groups, seven live 30 November MSCI valuation profiles and three unweighted regimes make the view explicit and falsifiable. Overseas comparisons use USD as the base, with INR translation separate.
+
+**Pricol advances to active underwriting at ₹611.85, with purchase evidence incomplete.** A fully costed working path gives **19.11% / 14.45% five/ten-year INR IRRs**, at 16x/14x terminal EBITDA after cash leases. It needs **₹575.93cr hypothetical primary equity**, debt redraw/rollover and substantial customer utilization. Promoter consideration contributes zero company cash. Preserving the current blended valuation gives 14.05% over ten years. A joint lower-margin and lower-multiple sensitivity gives 6.12% / 8.12%. None is a calibrated forecast.
+
+**Rishabh remains under focused watch at ₹600.80.** Product and data-centre integration evidence strengthens the instrumentation thesis. Working returns are **3.54% / 8.08%** at 25x owner cash funding continued 5% growth, versus **13.61% / 12.24%** using a generous consolidated adjusted-EBITDA mark. FY26 auditor findings on database audit trails, bank collateral statements and an overdue subsidiary loan remain separate review gates. They are scoped findings, not a fraud allegation. Subsequent remediation is unverified.
+
+**Wärtsilä, Tencent and MercadoLibre are priority global full-case questions. TSMC provides the clearest verified current AI-related cash capture.** Nintendo, WEG, Schneider and Alphabet extend the search through distinct capabilities and funding requirements. Global notes are bounded discovery, with explicit conditions and security identities. The common panel uses 1 December closes, with Nintendo's 2 December completed close separately disclosed. Geography alone does not diversify common customers or capex exposure.
+
+Nine calculators and review probes reproduce 16 outputs, including exact superseded Rishabh drafts. Current annual rows total 471. Ninety source references cover 87 distinct captured originals. Nine dependent accounting additions bring explicit records to 133 and total accounted objects to 210, while source-feasibility references remain 77 and FDR families remain unchanged. These are accounting counts, not independent investment evidence.
+
+The ten-page visual brief, source custody, full cases and independent reviews are retained. Existing RateGain, Shaily, CarTrade, Foseco and other dated decisions remain unchanged. No portfolio, trade, frozen-protocol or schedule action.
+
+[Complete global outlook and discovery packet](global-outlook-and-discovery-2026-12-02/README.md).
+
 ## 2 December: capability economics, funded growth and fresh discovery
 
 **Shaily and CarTrade now have full funded cases**, superseding their bounded discovery status. At official 1 December closes, Shaily is **pass at ₹3,437.60**, with working five / ten-year returns **−4.01% / 3.06%** at 30x normalized owner cash. Its reusable device platform remains worth following, but the working expansion pays ₹2,250cr investment over ten years and needs ₹170.32cr assumed new project borrowing. Specific Canadian recall lots create program risk without establishing Shaily's responsibility. Apotex's later results still show semaglutide contributing to growth.
