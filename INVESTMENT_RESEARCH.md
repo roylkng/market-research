@@ -1,5 +1,17 @@
 # Start here for current investment research
 
+## 2 December: humanity, everyday needs and testable predictions
+
+**The central 2035 scenario is a more capable, more electrified and older humanity, with uneven access to the benefits.** Affordable delivery, reliable physical systems, care, trust and retained human competence determine how much capability becomes useful. Eight regional archetypes and ten recurring household or workplace jobs connect global forces with observable needs.
+
+**Twelve new exploratory observations are recorded for 2027-2030**, drawn from seventeen preserved proposals. They cover electricity, renewables, AI use and barriers, industrial robots, household structure, meal preparation, payments, safe water, internet use and emergency cash resilience. Definitions, source families, thresholds, deadlines, competing mechanisms and unresolved rules are explicit. Numerical probabilities and outcomes are null. Several calls are consensus anchors or persistence hypotheses, with shared drivers. They do not add independent market trials or validate investment skill.
+
+**Rational and Veralto are the next new full-case research priorities.** Belimo and ResMed remain bounded challengers. Current issuer cash is distinguished from tariff benefits, working-capital timing, acquisition claims and divestiture proceeds. Customer payback, management, governance, through-cycle cash and valuation remain incomplete. This is research prioritisation, not an expected-return ranking. All earlier company decisions retain their dated status.
+
+Human outcomes are tracked through time autonomy, functional independence, learning, financial resilience, social connection and access. A correct business-adoption forecast need not imply progress on those measures. The ten-page visual brief accompanies exact source and forecast records, evidence cautions and independent challenge. Fifty source records include overlaps. No original-byte custody is claimed.
+
+[Complete humanity outlook and forecasts](research/integrated/humanity-needs-and-predictions-2026-12-02/README.md).
+
 ## 2 December: global outlook, Pricol opportunity and Rishabh control review
 
 The search now covers the wider world while preserving the existing Indian cases. **The central outlook is constructive on useful AI, electrification and industrial efficiency, with power, competition and financing constraining owner returns.** Ten regional groups, seven live 30 November MSCI valuation profiles and three unweighted regimes make the view explicit and falsifiable. Overseas comparisons use USD as the base, with INR translation separate.

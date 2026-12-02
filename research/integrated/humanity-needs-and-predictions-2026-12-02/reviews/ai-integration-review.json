@@ -1,0 +1,173 @@
+{
+  "reviewed_at_utc": "2026-12-02T11:47:52.804569+00:00",
+  "reviewer": "/root/ai_work_institutions",
+  "verdict": "PASS_FOR_BOUNDED_EXPLORATORY_PUBLICATION",
+  "unresolved_blocking_findings": [],
+  "scope": "Review of exact integrated narrative, AI/labour/learning/agency interpretation, forecast contracts and candidate preservation. Includes the added evidence-cautions.md.",
+  "independence_limit": "Reviewer authored the original AI research lane. This is an independent challenge to root integration, other-lane claims previously cross-reviewed, and resolution mechanics. It is not an independent re-audit of every original AI source.",
+  "reviewed_files": [
+    {
+      "path": "/workspace/scratch/7b209a17c4b0/market-research/research/integrated/humanity-needs-and-predictions-2026-12-02/README.md",
+      "bytes": 19241,
+      "sha256": "6dd6d358744a671095c1ceb6337ef2efdf33f39b838676cc815b8569cc136375"
+    },
+    {
+      "path": "/workspace/scratch/7b209a17c4b0/market-research/research/integrated/humanity-needs-and-predictions-2026-12-02/forecasts.json",
+      "bytes": 34786,
+      "sha256": "5b54dff250d7836ad7bf93b707ad635b7d08afb16506637147b71f7093575bb0"
+    },
+    {
+      "path": "/workspace/scratch/7b209a17c4b0/market-research/research/integrated/humanity-needs-and-predictions-2026-12-02/sources.json",
+      "bytes": 55569,
+      "sha256": "c15177685bc840cc1794f78f2882567ca3e844bdce9adeed5d8852e7d4fcf9e4"
+    },
+    {
+      "path": "/workspace/scratch/7b209a17c4b0/market-research/research/integrated/humanity-needs-and-predictions-2026-12-02/candidate-forecast-log.json",
+      "bytes": 27029,
+      "sha256": "ff7ebe896f81142e62e06c777e1cb981709e56d55f5297fedf770e1a8af37fb4"
+    },
+    {
+      "path": "/workspace/scratch/7b209a17c4b0/market-research/research/integrated/humanity-needs-and-predictions-2026-12-02/evidence-cautions.md",
+      "bytes": 7871,
+      "sha256": "75ca01bcbef5d96cdef77bdda54fc2913bbeec0ddeb3119319518caccc7bb76e"
+    }
+  ],
+  "mechanical_checks": {
+    "five_requested_files_read": true,
+    "source_record_count_matches_50": true,
+    "source_ids_unique": true,
+    "forecast_count_12": true,
+    "forecast_ids_unique": true,
+    "all_forecast_source_ids_resolve": true,
+    "all_probabilities_null": true,
+    "all_outcomes_and_scores_null": true,
+    "all_forecasts_issued_unresolved": true,
+    "all_forecasts_have_human_outcome_limit": true,
+    "proposal_count_17": true,
+    "selected_count_12": true,
+    "deferred_count_5": true,
+    "all_17_original_proposals_preserved_exactly": true,
+    "selected_proposals_map_one_to_one": true,
+    "all_deferrals_have_reasons": true,
+    "no_original_source_byte_custody_claimed": true,
+    "investment_validation_increment_zero": true,
+    "existing_frozen_protocols_unchanged": true,
+    "mechanism_counterforces_no_longer_failure_rule_copies": true,
+    "energy_post_period_rule_explicit": true,
+    "hf11_nowcast_exception_in_readme": true,
+    "hf04_absolute_demand_guard_in_investment_limit": true
+  },
+  "findings": [
+    {
+      "id": "FAR01",
+      "severity": "material",
+      "status": "RESOLVED",
+      "topic": "IEA forecast-versus-outcome leakage",
+      "finding": "HF01 and HF02 require a release after 2027-12-31 explicitly classifying calendar 2027 as historical or realised. The July 2026 agency forecast and already-known baseline cannot resolve either event.",
+      "evidence_files": [
+        "forecasts.json",
+        "README.md",
+        "evidence-cautions.md"
+      ]
+    },
+    {
+      "id": "FAR02",
+      "severity": "material",
+      "status": "RESOLVED",
+      "topic": "Conditional nonuser denominator and paid demand",
+      "finding": "HF04 now consistently describes a perceived expertise barrier among remaining AI-considering nonusers. It explicitly requires separate evidence for absolute implementation demand, spending and willingness to pay. Successful adopters may leave the denominator.",
+      "evidence_files": [
+        "forecasts.json",
+        "README.md",
+        "evidence-cautions.md"
+      ]
+    },
+    {
+      "id": "FAR03",
+      "severity": "moderate",
+      "status": "RESOLVED",
+      "topic": "Competing causal mechanisms",
+      "finding": "HF03, HF04, HF05 and HF11 now contain actual adoption, integration, capital-cycle and affordability counterforces. They are no longer copies of the numerical failure rule.",
+      "evidence_files": [
+        "forecasts.json"
+      ]
+    },
+    {
+      "id": "FAR04",
+      "severity": "material",
+      "status": "RESOLVED",
+      "topic": "ITU publication-estimate exception",
+      "finding": "README and cautions now explicitly state that HF11 targets the first ITU estimate for 2030 and permits an in-year end-2030 nowcast. It is not represented as a census-like realised count. Other calls retain their historical/observed-period requirements.",
+      "evidence_files": [
+        "forecasts.json",
+        "README.md",
+        "evidence-cautions.md"
+      ]
+    },
+    {
+      "id": "FAR05",
+      "severity": "interpretation_boundary",
+      "status": "RETAINED_AND_ADEQUATE",
+      "topic": "Public consensus and forecast edge",
+      "finding": "The electricity pair is labelled close to the public agency outlook and useful as monitoring anchors. Twelve observations are not described as twelve independent tests. Numerical probabilities remain null, thresholds are analyst judgments, and investment validation increment remains zero. A correct forecast cannot establish alpha or valuation advantage.",
+      "evidence_files": [
+        "README.md",
+        "forecasts.json",
+        "evidence-cautions.md"
+      ]
+    },
+    {
+      "id": "FAR06",
+      "severity": "interpretation_boundary",
+      "status": "RETAINED_AND_ADEQUATE",
+      "topic": "AI, labour and learning heterogeneity",
+      "finding": "The integration preserves context-dependent productivity, METR follow-up uncertainty, the difference between assisted performance and retained unaided learning, and the bundled Nigerian intervention. It does not convert task exposure or selected employment comparisons into inevitable aggregate unemployment.",
+      "evidence_files": [
+        "README.md",
+        "sources.json",
+        "evidence-cautions.md"
+      ]
+    },
+    {
+      "id": "FAR07",
+      "severity": "interpretation_boundary",
+      "status": "RETAINED_AND_ADEQUATE",
+      "topic": "Human agency, distribution and welfare",
+      "finding": "Time autonomy, independence, learning, financial resilience, social connection and reliable access are explicit outcome domains. Regional archetypes are labelled research inferences. Need, payer capacity, provider profit and security return remain separate. Deprivation forecasts can fail in a socially desirable direction.",
+      "evidence_files": [
+        "README.md",
+        "forecasts.json",
+        "evidence-cautions.md"
+      ]
+    },
+    {
+      "id": "FAR08",
+      "severity": "interpretation_boundary",
+      "status": "RETAINED_AND_ADEQUATE",
+      "topic": "Social-contact evidence",
+      "finding": "A targeted re-open of OECD evidence supports declining in-person contact across 21 European OECD countries and increasing remote contact, with pandemic and country limitations. The packet does not extrapolate this to a universal loneliness claim or a causal effect of AI.",
+      "evidence_files": [
+        "README.md",
+        "sources.json"
+      ],
+      "primary_ref": "turn573506030view0"
+    }
+  ],
+  "targeted_primary_verification": {
+    "source_id": "R01",
+    "url": "https://www.oecd.org/en/publications/social-connections-and-loneliness-in-oecd-countries_6df2d6a0-en/full-report/trends-in-social-connections-are-people-becoming-more-or-less-connected_6e2f6d9a.html",
+    "refs": [
+      "turn145247096view0",
+      "turn573506030view0"
+    ],
+    "scope": "Social-contact geography, direction, source survey and pandemic limitations only."
+  },
+  "exclusions": [
+    "Company-note underwriting and clinical/business substitution details were outside this review. New R11-R14 entries were checked for manifest integration, not independently audited for their substantive claims.",
+    "No review of website rendering, visual artifacts, PR mechanics or current market valuations.",
+    "No original source bytes were archived or hashed. Listed hashes concern authored packet files only.",
+    "Review is specific to these file hashes. Later changes require a delta review."
+  ],
+  "calibration_boundary": "Qualitative confidence is uncalibrated. There is no numerical probability score, independent validation increment, benchmark-adjusted accuracy result or inferred trading edge.",
+  "next_action": "Proceed with the bounded exploratory packet after other scoped reviews. Preserve issued event definitions and evaluate future observations under the recorded contracts."
+}
