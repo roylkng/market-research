@@ -1,0 +1,504 @@
+{
+  "as_of": "2026-12-02",
+  "proposal_count": 17,
+  "selected_count": 12,
+  "deferred_count": 5,
+  "proposals": [
+    {
+      "original_proposal": {
+        "id": "HS-P01",
+        "status": "PROPOSED_STRUCTURAL_ANCHOR",
+        "claim": "Global electricity consumption in calendar2027 will be at least30,500TWh.",
+        "baseline": {
+          "year": 2025,
+          "value": 28600,
+          "unit": "TWh",
+          "source": "S07"
+        },
+        "threshold": {
+          "operator": ">=",
+          "value": 30500,
+          "unit": "TWh"
+        },
+        "horizon": "2027-12-31",
+        "resolution": "First IEA Electricity annual or Mid-Year report published by2029-07-31 reporting calendar2027 demand. Record initial estimate and revisions separately. If unavailable, markunresolved.",
+        "agency_comparator": "IEA July2026 forecast30,700TWh.",
+        "confidence": "Medium-high direction, medium threshold",
+        "mechanism": "Industry, cooling, appliances, mobility and data centres widen demand.",
+        "countercase": "Recession, prolonged disruption, conservation, efficiency gains or weather suppress use.",
+        "investment_link": "Supports demand research in efficiency, controls and reliable power. Does not establish equipment pricing power or cheap shares.",
+        "independence": "Dependent onS07 consensus baseline and relatedP02. No independent alpha claim."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF01",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "HS-P02",
+        "status": "PROPOSED_STRUCTURAL_ANCHOR",
+        "claim": "Renewables provide at least36% of global electricity generation in calendar2027.",
+        "baseline": {
+          "year": 2025,
+          "value": 33,
+          "unit": "percent",
+          "source": "S07"
+        },
+        "threshold": {
+          "operator": ">=",
+          "value": 36,
+          "unit": "percent"
+        },
+        "horizon": "2027-12-31",
+        "resolution": "First comparable IEA Electricity report by2029-07-31. Include hydropower and all renewables underIEA definition. Record revisions separately.",
+        "agency_comparator": "IEA July2026 forecast37%.",
+        "confidence": "Medium",
+        "mechanism": "Installed capacity growth increases generation while flexibility becomes valuable.",
+        "countercase": "Drought, curtailment, delays or emergency fossil generation offsets renewable gains.",
+        "investment_link": "Investigate grid integration, monitoring and dispatch. Panel/battery oversupply can weaken producer returns.",
+        "independence": "Shares data and drivers withP01. Not an independent market experiment."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF02",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "HS-P03",
+        "status": "PROPOSED_STRUCTURAL_FORECAST",
+        "claim": "Single adults without children account for at least39% of EU households in2029.",
+        "baseline": {
+          "year": 2025,
+          "value": 37.5,
+          "unit": "percent_of_households",
+          "count_million": 76.1,
+          "source": "S03"
+        },
+        "threshold": {
+          "operator": ">=",
+          "value": 39,
+          "unit": "percent_of_households"
+        },
+        "horizon": "2029-12-31",
+        "resolution": "EurostatEU-LFS datasetlfst_hhnhtych,2029 annual observation, first publication by2031-05-31. FixedEU27composition where available. Flag method/composition changes and do not count as success.",
+        "agency_comparator": "No agency forecast cited. This is our directional extrapolation with a stated threshold.",
+        "confidence": "Medium",
+        "mechanism": "Ageing, separation and independent household formation increase demand for self-service and smaller household formats.",
+        "countercase": "Housing costs, migration and multigenerational living can reverse or slow fragmentation.",
+        "investment_link": "Test compact equipment, food portions, home safety and convenience against budget pressure.",
+        "independence": "Structural forecast. A success cannot validate a specific company or portfolio."
+      },
+      "disposition": "DEFERRED_UNSCORED",
+      "final_id": null,
+      "reason": "Household share duplicates the selected household-count mechanism. Retained as an alternative, not a second scored success."
+    },
+    {
+      "original_proposal": {
+        "id": "HS-P04",
+        "status": "PROPOSED_STRUCTURAL_ANCHOR",
+        "claim": "Global population aged60+ reaches at least1.35billion in2030.",
+        "baseline": {
+          "year": 2020,
+          "value": 1,
+          "unit": "billion_people",
+          "source": "S05"
+        },
+        "threshold": {
+          "operator": ">=",
+          "value": 1.35,
+          "unit": "billion_people"
+        },
+        "horizon": "2030-12-31",
+        "resolution": "UNWPP global population age60+ for2030, first post2030 release by2033-12-31. Compare current estimates with the lockedWHO/UN projection. If only projections remain, labelprojectionupdate,notobservedresolution.",
+        "agency_comparator": "WHO projects1.4billion in2030.",
+        "confidence": "High direction, medium-high threshold",
+        "mechanism": "Cohort ageing raises number of potential users of age-friendly services.",
+        "countercase": "Mortality shocks and census revisions alter counts. Healthy ageing changes service intensity without changing population forecast.",
+        "investment_link": "Care coordination, sensory support, accessible homes and chronic-care tools. Reimbursement and labour expense govern margins.",
+        "independence": "Consensus demographic anchor, not differentiated foresight."
+      },
+      "disposition": "DEFERRED_UNSCORED",
+      "final_id": null,
+      "reason": "Ageing is retained as an agency projection and structural anchor. Another near-consensus population threshold adds limited decision information."
+    },
+    {
+      "original_proposal": {
+        "id": "HS-P05",
+        "status": "PROPOSED_STRUCTURAL_ANCHOR_WITH_SOURCE_FLAG",
+        "claim": "Global electricity-access rate remains below95% in2030.",
+        "baseline": {
+          "year": 2024,
+          "value": 92,
+          "unit": "percent",
+          "without_access_million": 655,
+          "source": "S08"
+        },
+        "threshold": {
+          "operator": "<",
+          "value": 95,
+          "unit": "percent"
+        },
+        "horizon": "2030-12-31",
+        "resolution": "TrackingSDG7/UNSDG indicator7.1.1 first2030estimate by2033-12-31. Maintain this source family only. No substitution with unreconciledWEOcounts.",
+        "agency_comparator": "SDG2026 page projects92.5% by2030.",
+        "confidence": "Medium-high conditional on comparable definitions",
+        "mechanism": "Remaining deficit concentrated in costly remote and fragile contexts.",
+        "countercase": "Distributed technologies plus large public financing accelerate last-mile access.",
+        "investment_link": "Demand exists, but ability-to-pay and payment collection need independent proof. Reliability needs persist even after firstconnection.",
+        "independence": "Consensus anchor. Baseline family discrepancy withWEOis unresolved."
+      },
+      "disposition": "DEFERRED_UNSCORED",
+      "final_id": null,
+      "reason": "Electricity-access source families are not reconciled. Retained as a question rather than a selected event."
+    },
+    {
+      "original_proposal": {
+        "id": "HS-P06",
+        "status": "PROPOSED_STRUCTURAL_FORECAST",
+        "claim": "More than1.5billion people still lack safely managed drinking water in2030.",
+        "baseline": {
+          "year": 2024,
+          "value": 2.1,
+          "unit": "billion_people",
+          "source": "S09"
+        },
+        "threshold": {
+          "operator": ">",
+          "value": 1.5,
+          "unit": "billion_people"
+        },
+        "horizon": "2030-12-31",
+        "resolution": "WHO/UNICEFJMP, first comparable2030estimate by2033-12-31. Same safely-managed definition, not basic water. Record methodological revisions.",
+        "agency_comparator": "JMP warns universal safely-managed coverage is increasingly out of reach, but this1.5billion threshold is our judgment.",
+        "confidence": "Medium",
+        "mechanism": "Infrastructure, urban service quality, governance and funding restrict pace.",
+        "countercase": "Faster investment, decentralised treatment and improved utility operations reduce deficit faster.",
+        "investment_link": "Industrial water reliability and tested maintenance economics may monetise sooner than impoverished-household sales.",
+        "independence": "Structural forecast. Need is not addressable paid demand."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF10",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "MICRO-01",
+        "claim": "The EU will have more than 80 million single-adult households without children in observation year 2029.",
+        "baseline": {
+          "year": 2025,
+          "value": 76.1,
+          "unit": "million households",
+          "source_id": "E04"
+        },
+        "metric": "Eurostat lfst_hhnhtych EU aggregate count of single-adult households without children, with 2025 EU27 membership and comparable definition",
+        "outcome_observation_year": 2029,
+        "review_deadline": "2031-06-30",
+        "analyst_threshold": {
+          "operator": ">",
+          "value": 80,
+          "unit": "million households"
+        },
+        "confidence": "Medium",
+        "mechanism": "Ageing, household formation and separation can raise households per person, increasing independent provisioning and coordination needs.",
+        "failure_rule": "Comparable 2029 aggregate is at or below 80 million.",
+        "unresolved_rule": "No comparable 2029 release by deadline, or membership/definition break that cannot be bridged.",
+        "counterforce": "Housing costs or weak income encourage co-residence.",
+        "investment_test": "Can a business profitably reduce per-person provisioning, administration or service cost? More households alone does not prove greater dwelling demand or margins."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF06",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "MICRO-02",
+        "claim": "US average food-preparation and cleanup time will remain at least 0.60 hours per person per day in 2028.",
+        "baseline": {
+          "year": 2025,
+          "value": 0.71,
+          "unit": "hours/day, all civilian noninstitutional people age15+",
+          "source_id": "E02"
+        },
+        "metric": "BLS ATUS annual Table1 food preparation and cleanup, all persons, primary activity",
+        "outcome_observation_year": 2028,
+        "review_deadline": "2030-06-30",
+        "analyst_threshold": {
+          "operator": ">=",
+          "value": 0.6,
+          "unit": "hours/person/day"
+        },
+        "confidence": "Medium to high on persistence, uncalibrated on exact threshold",
+        "mechanism": "Digital ordering and planning remove only part of the physical, cleanup and household coordination work.",
+        "failure_rule": "Comparable 2028 annual estimate is below 0.60.",
+        "unresolved_rule": "No comparable annual release or a method break prevents comparison.",
+        "counterforce": "Prepared meals, better appliances, changing household composition or substitution of paid labour reduce measured unpaid time.",
+        "baseline_caveat": "2025 collection missed Sep30–Nov11 due to shutdown and reweighted later Q4 diaries.",
+        "investment_test": "Persistence of work supports finding low-cost time savings. It does not itself predict growth in paid services, device sales or a particular company."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF07",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "MICRO-03",
+        "claim": "Average daily UPI transaction count will exceed one billion during October–December 2028.",
+        "baseline": {
+          "period": "2026-11",
+          "monthly_volume_million": 24715.0,
+          "days": 30,
+          "daily_volume_million": 823.8333333333,
+          "source_id": "E12"
+        },
+        "metric": "Sum NPCI UPI total monthly successful transaction volumes for Oct, Nov, Dec2028 divided by92 calendar days",
+        "outcome_observation_period": "2028-Q4",
+        "review_deadline": "2029-06-30",
+        "analyst_threshold": {
+          "operator": ">",
+          "value": 1000,
+          "unit": "million transactions/day"
+        },
+        "confidence": "Medium",
+        "mechanism": "Repeated low-friction payments become embedded in routine transactions as acceptance and use broaden.",
+        "failure_rule": "Comparable Q4 average is at or below1000m/day.",
+        "unresolved_rule": "Source method changes or requested monthly observations are unavailable by deadline.",
+        "counterforce": "Saturation, competing rails, fees, service reliability or policy changes slow use.",
+        "baseline_caveat": "November2026 table observed through primary-site search extraction. Direct open returned a JavaScript shell. No original-download custody claimed.",
+        "investment_test": "Transaction frequency may enable merchant workflow or risk services, but volume is not unique users, merchant revenue or provider profit."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF08",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "MICRO-04",
+        "claim": "The urban India beverages/refreshments/processed-food category, including purchased cooked meals, will exceed 12% of total monthly per-capita consumption in the first comparable HCES wave ending in 2028 or later and available by the review deadline.",
+        "baseline": {
+          "period": "2023-24",
+          "value": 11.09,
+          "unit": "percent of urban MPCE excluding additional free-welfare imputation",
+          "source_id": "E03"
+        },
+        "metric": "First MoSPI HCES survey wave ending in2028 or later, all-India urban, identical category, without specified welfare imputation",
+        "outcome_selection_rule": "Use the earliest eligible wave by observation end date, not the wave most favourable to the prediction.",
+        "review_deadline": "2031-06-30",
+        "analyst_threshold": {
+          "operator": ">",
+          "value": 12,
+          "unit": "percent of total MPCE"
+        },
+        "confidence": "Medium to low because category and price composition are broad",
+        "mechanism": "Time constraints and smaller provisioning units can shift some spending toward purchased preparation and convenience.",
+        "failure_rule": "First comparable eligible estimate is at or below12%.",
+        "unresolved_rule": "No eligible comparable survey published by deadline.",
+        "counterforce": "Weak income, food inflation and inexpensive home preparation constrain paid convenience.",
+        "interpretation_guard": "Even a correct nominal-share prediction does not establish volume growth, healthier consumption, delivery growth or margins. Separately inspect component prices and category mix.",
+        "investment_test": "Require repeat purchasing without subsidy, sensible portion economics and cash generation after distribution."
+      },
+      "disposition": "DEFERRED_UNSCORED",
+      "final_id": null,
+      "reason": "Broad nominal consumption category is an ambiguous proxy for paid preparation. Relative prices and survey availability weaken interpretation."
+    },
+    {
+      "original_proposal": {
+        "id": "MICRO-05",
+        "claim": "At least half of adults in low- and middle-income economies will report a digital merchant payment in the first comparable Global Findex wave observed in2027 or later and published by the deadline.",
+        "baseline": {
+          "observation_year": 2024,
+          "value": 42,
+          "unit": "percent of adults in low- and middle-income economies",
+          "source_id": "E05"
+        },
+        "metric": "World Bank Findex digital merchant-payment participation using a matched2024 questionnaire definition and comparable country coverage",
+        "outcome_selection_rule": "Use the earliest eligible observation wave, with a documented definition bridge. Do not splice2021 headline37%, revised35% and2024 headline42% into an unadjusted trend.",
+        "review_deadline": "2031-06-30",
+        "analyst_threshold": {
+          "operator": ">=",
+          "value": 50,
+          "unit": "percent of adults"
+        },
+        "confidence": "Medium",
+        "mechanism": "More accounts, mobile connectivity and merchant acceptance enable repeated digital payment usage.",
+        "failure_rule": "Comparable first eligible estimate is below50%.",
+        "unresolved_rule": "No comparable wave by deadline or definition/country-coverage changes cannot be bridged.",
+        "counterforce": "Fraud, cost, access inequality, informality and cash preference constrain actual use despite account ownership.",
+        "interpretation_guard": "Inclusion of online/cash-on-delivery and grocery questions changes headline coverage. A rise must not be treated automatically as pure behavioural change.",
+        "investment_test": "Look for loss reduction, reliable collections and efficient distribution with demonstrated willingness to pay, not an assumed toll on every payment."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF09",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "MICRO-06",
+        "claim": "In US SHED2028, fewer than70% of adults will say they would cover a hypothetical$400 expense exclusively with cash or equivalent.",
+        "baseline": {
+          "observation_year": 2025,
+          "value": 63,
+          "unit": "percent of US adults",
+          "source_id": "E08"
+        },
+        "metric": "Federal Reserve SHED savings/emergency-expense question, unchanged nominal$400 threshold and cash-equivalent definition",
+        "outcome_observation_year": 2028,
+        "review_deadline": "2030-06-30",
+        "analyst_threshold": {
+          "operator": "<",
+          "value": 70,
+          "unit": "percent of adults"
+        },
+        "confidence": "Medium",
+        "mechanism": "Digital financial access and convenience need not resolve limited household buffers or income/expense timing.",
+        "failure_rule": "Comparable share is70% or higher.",
+        "unresolved_rule": "Question amount/wording or survey universe changes materially without a bridge, or release absent.",
+        "counterforce": "Real-income growth, transfers or improved saving behaviour lift buffers. Inflation makes an unchanged nominal$400 threshold easier over time.",
+        "interpretation_guard": "The complement is not the proportion unable to pay. Some choose borrowing to preserve cash. This is a hypothetical survey response, not an observed emergency transaction.",
+        "investment_test": "Affordable dependable products and cash management may have a wider addressable market than premium subscriptions. Lending requires separate credit and funding analysis."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF12",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "AW-P1",
+        "status": "PROPOSED_UNREGISTERED",
+        "issued": "2026-12-02",
+        "question": "Will at least 35% of covered EU enterprises report use of any AI technology in survey year 2028?",
+        "metric": "Eurostat isoc_eb_ai, EU27, all covered enterprise sizes 10+ persons, any AI",
+        "baseline": {
+          "value": 19.95,
+          "unit": "percent",
+          "year": 2025,
+          "source": "AW01"
+        },
+        "threshold": 35,
+        "operator": ">=",
+        "outcome_year": 2028,
+        "resolution_deadline": "2029-12-31",
+        "confidence": "moderate, subjective and uncalibrated",
+        "probability": null,
+        "reason": "Requires approximately five percentage points of net adoption per year, below 2024–25 increase, while allowing implementation friction.",
+        "falsifier": "Comparable 2028 estimate below 35%. Material definition or coverage changes cause unresolved status unless comparable official series is published.",
+        "dependency_cluster": "AI_DIFFUSION",
+        "investment_limit": "Adoption does not measure profits, subscription price, market share or shareholder return."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF03",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "AW-P2",
+        "status": "PROPOSED_UNREGISTERED",
+        "issued": "2026-12-02",
+        "question": "Will lack of relevant expertise still be cited by at least half of EU nonusers that considered AI in survey year 2028?",
+        "metric": "Eurostat AI non-use reasons, lack of expertise, same conditional denominator as 2025",
+        "baseline": {
+          "value": 70.89,
+          "unit": "percent",
+          "year": 2025,
+          "source": "AW01"
+        },
+        "threshold": 50,
+        "operator": ">=",
+        "outcome_year": 2028,
+        "resolution_deadline": "2029-12-31",
+        "confidence": "moderate-low, subjective and uncalibrated",
+        "probability": null,
+        "reason": "Cheaper tools do not automatically supply permissions, business context, process design or accountability.",
+        "falsifier": "Comparable 2028 conditional share below 50%. Question removal or changed denominator makes result unresolved.",
+        "dependency_cluster": "AI_DIFFUSION",
+        "investment_limit": "This establishes implementation demand only. Incumbents or customers may capture the economics."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF04",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "AW-P3",
+        "status": "PROPOSED_UNREGISTERED",
+        "issued": "2026-12-02",
+        "question": "Will the global operational industrial-robot stock reach at least 6.5 million units in 2029?",
+        "metric": "IFR World Robotics industrial operational stock",
+        "baseline": {
+          "value": 5,
+          "unit": "million units, rounded source headline",
+          "year": 2025,
+          "source": "AW10"
+        },
+        "threshold": 6.5,
+        "operator": ">=",
+        "outcome_year": 2029,
+        "resolution_deadline": "2030-12-31",
+        "confidence": "moderate, subjective and uncalibrated",
+        "probability": null,
+        "reason": "About 6.8% compounded annual stock growth from the rounded baseline, below reported 2025 growth, supported by recurring physical tasks. China dominates the exposure.",
+        "falsifier": "IFR 2029 stock below 6.5 million. Material definition revision requires comparable back-series or unresolved status.",
+        "dependency_cluster": "PHYSICAL_AUTOMATION",
+        "investment_limit": "Stock growth is not robot-maker margin growth. Integrators, components and service compete for value."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF05",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "AW-P4",
+        "status": "PROPOSED_UNREGISTERED",
+        "issued": "2026-12-02",
+        "question": "Will ITU estimate global internet use at at least 80% for 2030?",
+        "metric": "ITU Facts and Figures worldwide individuals using internet",
+        "baseline": {
+          "value": 76,
+          "unit": "percent, estimated",
+          "year": 2026,
+          "source": "AW11"
+        },
+        "threshold": 80,
+        "operator": ">=",
+        "outcome_year": 2030,
+        "resolution_deadline": "2031-12-31",
+        "confidence": "moderate, subjective and uncalibrated",
+        "probability": null,
+        "reason": "Four percentage points over four years permits slower diffusion at the hard-to-connect margin.",
+        "falsifier": "First comparable 2030 estimate below 80%. Preserve initial and later revised outcomes separately.",
+        "dependency_cluster": "DIGITAL_ACCESS",
+        "investment_limit": "Access growth does not identify a profitable provider or ability to pay."
+      },
+      "disposition": "SELECTED_WITH_CONSOLIDATED_DEFINITION",
+      "final_id": "HF11",
+      "reason": "Use final record in forecasts.json, with review clarifications."
+    },
+    {
+      "original_proposal": {
+        "id": "AW-P5",
+        "status": "PROPOSED_UNREGISTERED",
+        "issued": "2026-12-02",
+        "question": "Will at least half of EU residents aged 16–74 report GenAI use within the preceding three months in survey year 2028?",
+        "metric": "Eurostat isoc_ai_iaiu, EU27, ages16–74, any recent GenAI use",
+        "baseline": {
+          "value": 32.7,
+          "unit": "percent",
+          "year": 2025,
+          "source": "AW12"
+        },
+        "threshold": 50,
+        "operator": ">=",
+        "outcome_year": 2028,
+        "resolution_deadline": "2029-12-31",
+        "confidence": "moderate, subjective and uncalibrated",
+        "probability": null,
+        "reason": "Distribution through everyday software can broaden use, while observed country differences caution against uniform adoption.",
+        "falsifier": "Comparable 2028 estimate below 50%. Changes that count passive embedded AI rather than intentional use require a comparable series or unresolved status.",
+        "dependency_cluster": "AI_DIFFUSION",
+        "investment_limit": "Recent use is a weak proxy for habit, retention, learning or paid conversion."
+      },
+      "disposition": "DEFERRED_UNSCORED",
+      "final_id": null,
+      "reason": "Recent GenAI use is a weaker proxy for habit or value than enterprise adoption and implementation constraints. Retained without scoring."
+    }
+  ]
+}

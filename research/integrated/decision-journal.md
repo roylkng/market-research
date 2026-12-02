@@ -453,3 +453,24 @@ Wärtsilä is the most useful new industrial lead, with equipment-led current gr
 Nine calculation/review executions reproduce 16 outputs and 471 current annual rows. Ninety original references cover 87 distinct captured payloads, saved with receipts. Nine dependent accounting entries raise explicit records from 124 to 133 and total objects from 201 to 210, with 77 source-feasibility references and all FDR families preserved. No independent market trial, validation evidence, realized outcome or capital authority is added. Prior cases and frozen protocols remain unchanged.
 
 [Complete packet and reviews](global-outlook-and-discovery-2026-12-02/README.md).
+
+
+## 2026-12-02 | Humanity futures, everyday needs and prospective observations
+
+**Trigger:** Expand exploration to global trends and humanity's future, while also investigating small habits and requirements, then make predictions.
+
+**Change:** Added a dated outlook connecting six structural forces, eight regional research archetypes and ten recurring needs. The central 2035 scenario is uneven diffusion of greater technological capability. Reliable delivery, affordability, care, physical systems, trust and retained competence constrain the benefits. Human welfare is considered through usable time, independence, learning, financial buffers, connection and access, separately from supplier profit.
+
+**Predictions:** Selected twelve prospective observable events from seventeen preserved proposals. The selected series covers 2027-2030 observation periods with explicit publication deadlines. Every forecast has a source family, denominator, threshold, mechanism, counterforce and unresolved policy. Outcomes, scores and numerical probabilities are null. Several are consensus anchors or persistence hypotheses. Energy, AI and payment clusters are dependent. These are exploratory social and demand observations, not security-return forecasts or additions to a frozen market-validation roster.
+
+**New businesses:** Rational and Veralto receive priority for full customer-payback and owner-cash cases. Belimo and ResMed remain bounded challengers. Current cash supports further work, while Rational's separate tariff-provision benefit, Belimo's cash absorption and data-centre growth concentration, ResMed's divestiture-funded distributions and treatment alternatives, and Veralto's refunds and acquisition deployment constrain extrapolation. The ten connected investment lenses have explicit coverage gaps. No new reference price, purchase valuation or expected-return ranking is established.
+
+**Corrections from independent challenge:** HF04's selected residual-group expertise share does not establish absolute implementation demand. Four forecasts now state actual competing mechanisms. IEA calls resolve only from post-2027 historical estimates. HF11 explicitly targets the first ITU 2030 estimate, allowing an in-year nowcast. Findex predicts the published headline with disclosed composition sensitivity. The fixed EU geography, UPI 92-day denominator, ATUS collection gap, SHED nominal question and rounding-boundary rules remain explicit.
+
+**Evidence and limitations:** Fifty primary-source records include overlap across lanes. Primary page/PDF text and search excerpts were inspected, with retrieval limitations retained. No original-byte archive is claimed. UN/IEA electricity-access counts remain unreconciled. Inconsistent WHO regional ageing shares are excluded. Household counts, learning outcomes and reported fraud are kept within their measured scope. A ten-page visual brief and scoped reviews accompany the packet.
+
+**Next decisive work:** Independent customer payback and full funded cash for Rational and Veralto, while preserving the existing Indian and global case queue. Wider questions include housing and land, food productivity, healthspan, migration and institutional capacity, and frontier energy. Judge those through delivered costs and observed milestones rather than precise speculative arrival dates.
+
+No existing portfolio policy, frozen H/PF/HG/AE protocol, historical decision, schedule or live-capital authority changes. No trade or allocation follows from this packet.
+
+[Complete outlook, forecast definitions, evidence cautions and company notes](humanity-needs-and-predictions-2026-12-02/README.md).
