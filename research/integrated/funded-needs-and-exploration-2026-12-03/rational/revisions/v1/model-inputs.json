@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-03",
+  "security": {"issuer": "RATIONAL AG", "exchange": "Xetra", "ticker": "RAA", "isin": "DE0007010803", "currency": "EUR"},
+  "units": "EUR millions except per-share prices, share counts in millions, percentages as fractions",
+  "reference_price": {"price": 630.5, "date": "2026-12-02", "status": "Corroborated secondary completed close, not an exchange-certified close or executable fill", "sources": ["RAT06", "RAT07"]},
+  "shares_million": 11.37,
+  "historical": {
+    "fy2025": {"sales": 1259.558, "ebit": 332.552, "net_income": 253.847, "da": 37.014, "cfo": 253.079, "gross_capex": 33.704, "disposal_proceeds": 0.031, "lease_principal": 11.812, "interest_paid": 1.393, "interest_received": 12.177, "dividends": 170.550},
+    "nine_months2025": {"sales": 918.227, "ebit": 234.253, "net_income": 183.087, "da": 28.668, "cfo": 186.621, "gross_capex": 17.068, "disposal_proceeds": 0.022, "lease_principal": 8.815, "interest_paid": 1.033, "interest_received": 10.064, "dividends": 170.550},
+    "nine_months2026": {"sales": 973.697, "ebit": 261.194, "net_income": 201.685, "da": 28.150, "cfo": 221.695, "gross_capex": 25.560, "disposal_proceeds": 0.018, "lease_principal": 9.447, "interest_paid": 1.107, "interest_received": 8.193, "dividends": 227.400},
+    "source_ids": ["RAT01", "RAT02"]
+  },
+  "normalization": {
+    "tariff_refund": 14.0,
+    "provision_release_point_estimate": 3.6,
+    "provision_release_status": "Analyst point estimate only. Issuer says just over one percentage point of Q3 margin, implying more than 3.32164 million. Exact amount is undisclosed.",
+    "apply_provision_release_to_cfo": false,
+    "reason": "A noncash provision movement is already included in CFO. Do not subtract it from CFO again. Forward margins are normalized independently."
+  },
+  "opening_cash_bridge": {
+    "balance_date": "2026-09-30",
+    "reported_cash": 141.162,
+    "reported_current_other_financial_assets": 370.511,
+    "noncash_or_unverified_asset_haircut": 15.0,
+    "restricted_currency_reserve": 20.0,
+    "pension_reserve": 6.455,
+    "opening_net_tax_settlement_reserve": 23.364,
+    "remaining_2026_capex_reserve": 14.44,
+    "reserve_status": "Analytical deductions, not a verified December cash balance. The first two are conservative allowances against the incomplete interim asset split. Net tax reserve equals current and noncurrent tax liabilities less tax receivables. Capex reserve equals 40 million annual guidance less nine-month paid capex. No Q4 operating cash is credited.",
+    "source_ids": ["RAT01", "RAT02"]
+  },
+  "common": {
+    "tax_rate": 0.26,
+    "nonlease_da_sales_ratio": 0.02,
+    "maintenance_capex_sales_ratio": 0.02,
+    "growth_fixed_capital_per_incremental_sales": 0.25,
+    "initial_operating_nwc_sales_ratio": 0.24,
+    "minimum_cash_sales_ratio": 0.10,
+    "dividend_nopat_payout": 0.70,
+    "cash_interest_rate": 0.0,
+    "new_debt": 0.0,
+    "annual_dilution": 0.0,
+    "entry_cost_fraction": 0.005,
+    "exit_cost_fraction": 0.005,
+    "dividend_personal_tax_fraction": 0.0,
+    "capital_gains_personal_tax_fraction": 0.0,
+    "period_convention": "Ten forward annual periods from the 2 December 2026 reference. TTM September 2026 sales are the starting run rate. Cash and dividends occur at each period end. These are analytical annual periods, not dated statutory fiscal forecasts or dividend payment dates.",
+    "lease_convention": "Operating margins are AFTER full cash lease cost. Nonlease depreciation is added back. Lease liabilities are not separately subtracted from equity value because all future rent is paid in the operating and terminal paths. Leases cannot be added back again.",
+    "tax_and_cost_limit": "26% corporate tax is modeled. Personal withholding, capital gains tax, FX conversion fees and Indian access costs are excluded. The 0.5% entry and exit costs are analytical assumptions, not a broker quote or user policy.",
+    "funding_rationale": "Maintenance follows approximately 2% of sales, consistent with nonlease depreciation around 26 million on 1.26 billion revenue. Growth consumes 0.25 per incremental sales in fixed capital plus scenario NWC and 0.10 cash reserve. Expensed R&D, sales staff, service and cash pay remain within operating margins."
+  },
+  "scenarios": {
+    "adverse": {
+      "growth": [-0.10, 0.00, 0.02, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03],
+      "cash_lease_ebit_margin": [0.20, 0.21, 0.22, 0.23, 0.235, 0.235, 0.235, 0.235, 0.235, 0.235],
+      "nwc_sales_ratio": [0.28, 0.28, 0.27, 0.26, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25],
+      "terminal_growth": 0.02,
+      "terminal_required_return": 0.09,
+      "rationale": "Replacement deferrals and customer weakness cause a 10% first-year decline, less severe than the 23% 2020 decline. Lower utilization and competition compress margins. Inventory/receivable friction consumes cash despite the sales fall. Recovery remains slower than the historical business."
+    },
+    "working": {
+      "growth": [0.07, 0.07, 0.07, 0.07, 0.07, 0.06, 0.06, 0.06, 0.06, 0.06],
+      "cash_lease_ebit_margin": [0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25],
+      "nwc_sales_ratio": [0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24],
+      "terminal_growth": 0.03,
+      "terminal_required_return": 0.08,
+      "rationale": "Revenue follows the middle of issuer medium-term mid-to-high-single-digit ambition, then decelerates. Margin stays below reported recent peaks and the tariff-adjusted TTM EBIT margin, with no software re-rating. Reinvestment is fully funded."
+    },
+    "success": {
+      "growth": [0.09, 0.09, 0.09, 0.09, 0.09, 0.07, 0.07, 0.07, 0.07, 0.07],
+      "cash_lease_ebit_margin": [0.255, 0.26, 0.26, 0.26, 0.26, 0.26, 0.26, 0.26, 0.26, 0.26],
+      "nwc_sales_ratio": [0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24],
+      "terminal_growth": 0.04,
+      "terminal_required_return": 0.08,
+      "rationale": "Successful replacement, iVario and China execution sustain growth near the high end of issuer ambitions. Scale supports a 26% cash-lease margin while the same incremental capital charges remain. A 4% perpetual nominal growth convention is optimistic and is separately stressed."
+    }
+  }
+}

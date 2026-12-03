@@ -115,6 +115,11 @@ jobs:
               [sys.executable, str(global_outlook / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          funded_needs = repo / "research/integrated/funded-needs-and-exploration-2026-12-03"
+          subprocess.run(
+              [sys.executable, str(funded_needs / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test

@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-12-03",
+  "security": "NYSE VLTO common",
+  "reference_price": {
+    "date": "2026-12-02",
+    "usd": 120.05,
+    "source_id": "VL12",
+    "observation": "Yahoo historical daily close, raw chart endpoint dated timestamp 1796221800. Rounded from binary floating-point 120.05000305175781 to the two-decimal quoted close.",
+    "limitation": "Secondary market-data provider, not an exchange official closing-auction file. Issuer dynamic quote open was stale and is not the price anchor. Nasdaq endpoint returned an error envelope. This is a research reference, not an executable fill."
+  },
+  "disposition": "WAIT_FOR_PRICE_OR_EVIDENCE",
+  "reason": "Working cash paths do not support a 12% analytical USD hurdle at current price. A lower personal required return would produce a different choice.",
+  "hurdle_policy": "Analytical comparison only, not user policy",
+  "probabilities": null,
+  "benchmark_excess_return": null,
+  "investment_validation_increment": 0,
+  "decisive_unknowns": [
+    {
+      "id": "V-U1",
+      "question": "After-tax whole-deal cash returns for acquired businesses including full purchase capital and integration",
+      "decision_impact": "High. Could justify stronger growth or show capital destruction.",
+      "next_evidence": "FY26 purchase accounting and later acquired-business cash/capital disclosures",
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "V-U2",
+      "question": "Customer-level operating savings, full replacement economics, and price/volume durability outside selected municipal accounts",
+      "decision_impact": "High. Controls organic growth and moat duration.",
+      "next_evidence": "Public budgets, competing bids, performance and service-cost records",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V-U3",
+      "question": "Actual year-end cash, commercial-paper disposition, tax claims, foreign cash access and dilution",
+      "decision_impact": "High for precision, current reserve sensitivity alone is modest.",
+      "next_evidence": "FY26 audited statements and subsequent events",
+      "status": "UNKNOWN"
+    }
+  ],
+  "scope_limits": [
+    "Annual model not full intrayear liquidity proof",
+    "Secondary dated close, no exchange primary verification",
+    "No independent customer ROI or statistical retention sample",
+    "No integrity or team-culture clearance",
+    "No portfolio-specific suitability or allocation decision"
+  ],
+  "source_file": "sources.json",
+  "model_files": [
+    "inputs.json",
+    "calculate_veralto.py",
+    "results.json",
+    "annual-cash-ledger.csv"
+  ]
+}

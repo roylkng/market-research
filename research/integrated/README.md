@@ -1,6 +1,6 @@
 # Investment research: persistent handoff
 
-**Published conclusions through 2 December 2026. Navigation maintained on 3 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
+**Published conclusions through 3 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
 
 ## Resume here
 
@@ -10,7 +10,9 @@
 
 ## Work in progress
 
-**Rational and Veralto are the next full customer-payback and funded owner-cash cases under investigation on 3 December.** Their latest published notes remain bounded discovery, with no completed purchase valuation or expected-return ranking. Belimo and ResMed remain bounded challengers. See the [2 December company notes and decisive gaps](humanity-needs-and-predictions-2026-12-02/company-notes.md).
+**Rational and Veralto now have full cases and both remain WAIT_FOR_PRICE_OR_EVIDENCE at 2 December closing prices.** Their primary working five / ten-year quote-currency IRRs are 1.72% / 5.45% and 6.30% / 7.12%, respectively. Retaining current analytical valuation multiples produces materially higher returns. These are conditional cash paths, not probability-weighted expected returns or a cross-company risk ranking. See the [3 December decisions and model conventions](funded-needs-and-exploration-2026-12-03/README.md).
+
+**Next evidence:** Rational customer payback and growth-capital productivity, Veralto acquisition returns and funded maturity resilience. Geberit and Novonesis are new bounded leads for installation economics and process productivity. Belimo, ResMed and the earlier Indian and global queue remain available. Existing HF01-HF12 forecasts remain prospective and unresolved.
 
 The ongoing research connects global forces and small recurring needs to affordable customer outcomes, supplier economics and human welfare. More adoption or supplier revenue does not by itself establish better lives or attractive shareholder returns. Existing Indian and global cases retain their dated status until new evidence supports a dated change.
 
@@ -18,6 +20,7 @@ The ongoing research connects global forces and small recurring needs to afforda
 
 | Dated packet | What it establishes | Decisive continuation |
 |---|---|---|
+| [3 December: human needs and funded cash](funded-needs-and-exploration-2026-12-03/README.md) | Full Rational and Veralto cases both remain WAIT. Housing, food and functional independence extend the outlook. Geberit and Novonesis are bounded leads. | Independent customer outcomes, incremental capital returns, acquisition economics, maturity funding and price. Preserve alternative valuation conventions and failed drafts. |
 | [2 December: humanity, everyday needs and testable predictions](humanity-needs-and-predictions-2026-12-02/README.md) | A central 2035 scenario of greater capability, electrification and ageing with uneven access. Twelve exploratory 2027–2030 observations remain separate from market-return experiments. | Test affordability, delivered customer value, retained human competence and full owner economics. Keep forecasts and welfare outcomes distinct. |
 | [2 December: global outlook and Pricol / Rishabh cases](global-outlook-and-discovery-2026-12-02/README.md) | Pricol advances to active underwriting with purchase evidence incomplete. Rishabh remains under focused watch. Named overseas businesses remain bounded discovery. | Pricol funding, utilization and dilution. Rishabh cash quality and control remediation. Full customer and funded-cash cases for overseas leads. |
 | [2 December: capability economics](capability-economics-2026-12-02/README.md) | Shaily and CarTrade are completed passes at their dated prices under the stated normalized-cash conventions. RateGain retains conditional policy-review status. | Reopen for changed price or funded economics. Preserve the alternative valuation conventions and their limitations. |

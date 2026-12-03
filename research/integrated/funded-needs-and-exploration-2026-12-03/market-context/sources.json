@@ -1,0 +1,131 @@
+{
+  "prepared_at_utc": "2026-12-03T15:33:48.599611+00:00",
+  "scope": "Four primary-source records for bounded opportunity-cost context. No portfolio recommendation, security valuation model, expected index return or research-result artifact.",
+  "records": [
+    {
+      "id": "MC01",
+      "title": "MSCI ACWI official index page",
+      "url": "https://www.msci.com/indexes/index/892400/msci-acwi-index",
+      "observation_date": "2026-11-30",
+      "publication_date": null,
+      "web_refs": [
+        "turn938752987view0",
+        "turn542892861view3"
+      ],
+      "scope": "Developed- and emerging-market large and mid caps, approximately 85% of global investable equity opportunity set, not all financial assets or human wealth.",
+      "observations": {
+        "constituents": 2413,
+        "trailing_pe": 19.52,
+        "forward_pe": 14.8,
+        "price_book": 3.56,
+        "dividend_yield_percent": 1.66
+      },
+      "usable_evidence": "Official page content returned by web open and find, retained in web-open-response.json.",
+      "original_attempt": {
+        "id": "msci-acwi",
+        "url": "https://www.msci.com/indexes/index/892400/msci-acwi-index",
+        "resolved_url": "https://www.msci.com/indexes/index/892400/msci-acwi-index",
+        "status": 200,
+        "path": "retrievals/msci-acwi-original.html",
+        "retrieved_at_utc": "2026-12-03T15:31:55.068764+00:00",
+        "bytes": 1903,
+        "sha256": "ba56bdf05b98cdf674c7506347b739dd76e59d54499dc22a2e4bbcc2f8204cbc"
+      },
+      "original_content_validation": "HTTP200 was a Challenge Validation page, not usable original valuation data.",
+      "limitations": [
+        "No static factsheet PDF recovered in bounded pass.",
+        "Ratios are index-provider accounting/forecast aggregates, not distributable owner cash.",
+        "No index expected-return estimate or investor currency return inferred."
+      ]
+    },
+    {
+      "id": "MC02",
+      "title": "Federal Reserve H.15 current release",
+      "url": "https://www.federalreserve.gov/releases/h15/",
+      "observation_date": "2026-12-01",
+      "publication_date": "2026-12-02",
+      "web_refs": [
+        "turn938752987view1",
+        "turn706413907view0"
+      ],
+      "observations": {
+        "ten_year_nominal_constant_maturity_yield_percent": 5.06
+      },
+      "original_capture": {
+        "id": "fed-h15",
+        "url": "https://www.federalreserve.gov/releases/h15/",
+        "resolved_url": "https://www.federalreserve.gov/releases/h15/",
+        "status": 200,
+        "path": "retrievals/fed-h15-original.html",
+        "retrieved_at_utc": "2026-12-03T15:31:54.336983+00:00",
+        "bytes": 105483,
+        "sha256": "a8b8b2cb759d5a81240d741b9eaaf87cc8466b3cdd900b368a00a1db0e91106f"
+      },
+      "original_content_validation": "Original HTML contains dated table and 5.06 nominal ten-year cell.",
+      "scope": "US nominal Treasury constant maturity yield, percent per annum, based on a fitted yield curve.",
+      "limitations": [
+        "Observation date differs from release date.",
+        "This is not a cash deposit rate, an executable specific-bond quote or guaranteed one-year total return.",
+        "Duration, reinvestment, inflation, currency and investor taxes remain relevant."
+      ]
+    },
+    {
+      "id": "MC03",
+      "title": "FRED DGS10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-01",
+      "publication_date": "2026-12-02",
+      "updated_time_as_displayed": "3:16 PM CST",
+      "web_refs": [
+        "turn938752987view2"
+      ],
+      "observations": {
+        "ten_year_nominal_constant_maturity_yield_percent": 5.06
+      },
+      "original_attempt": {
+        "id": "fred-dgs10",
+        "url": "https://fred.stlouisfed.org/series/DGS10",
+        "capture_error": "HTTP Error 503: Service Unavailable"
+      },
+      "usable_evidence": "Official FRED page content returned by web open, retained in web-open-response.json.",
+      "limitations": [
+        "Original request HTTP503.",
+        "FRED republishes the Fed H.15 series, so this is a cross-check, not an independent yield source.",
+        "Next release listed as December3 at retrieval."
+      ]
+    },
+    {
+      "id": "MC04",
+      "title": "Treasury dynamic pages, current precision not established",
+      "url": "https://home.treasury.gov/",
+      "additional_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=202612",
+      "web_refs": [
+        "turn938752987search0",
+        "turn542892861view0",
+        "turn200644021view0",
+        "turn200644021view1"
+      ],
+      "original_capture": {
+        "id": "treasury-home",
+        "url": "https://home.treasury.gov/",
+        "resolved_url": "https://home.treasury.gov/",
+        "status": 200,
+        "path": "retrievals/treasury-home-original.html",
+        "retrieved_at_utc": "2026-12-03T15:31:54.315857+00:00",
+        "bytes": 74251,
+        "sha256": "e60d9f7ed9734557f964b903da9504d277401b77548e2498c54702879e2c60ff"
+      },
+      "observation_date_used": null,
+      "rejected_search_cache_candidate": {
+        "date": "2026-12-02",
+        "nominal_ten_year_percent": 5.07
+      },
+      "original_content_validation": "Downloaded home page displays March27 rate widget. Search cache indicates December2. Monthly selected page has zero rendered rows.",
+      "limitations": [
+        "December2 value is withheld from the analysis because direct current precision could not be established in this bounded pass.",
+        "Search and direct-page vintages differ. Neither stale March27 nor unverified December2 is relabeled as current."
+      ]
+    }
+  ],
+  "evidence_note": "Search/open text snapshots are distinct from publisher-byte originals. Hashes establish captured bytes only."
+}
