@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-03",
+  "status": "READ_ONLY_AUDIT_COMPLETE_AWAITING_SCOPE_SELECTION",
+  "repo": "/workspace/scratch/7b209a17c4b0/market-research",
+  "base_commit": "087bc7c178bcd825281a787dedc7f43fa9b760a7",
+  "branch_initial": "main",
+  "branch_at_inventory": "## research/deeper-needs-cleanup-20261203",
+  "branch_change_note": "Parent created the working branch while this read-only audit ran. No repo files were changed by this agent.",
+  "goal": "Make current investment work easy to find without rewriting history, sources, research protocols or outcomes.",
+  "reviewed_file_hashes": [
+    {
+      "path": "README.md",
+      "bytes": 8176,
+      "sha256": "ffd2a40860d3ea041d7e0661e41b62795aa02ebbfa8e434509d170004d11ace5",
+      "lines": 173
+    },
+    {
+      "path": "INVESTMENT_RESEARCH.md",
+      "bytes": 40362,
+      "sha256": "3e8c5209679ad3eff83ff86d47f55d5b83505eecc93d3728492c7a14933603a0",
+      "lines": 209
+    },
+    {
+      "path": "research/integrated/README.md",
+      "bytes": 92436,
+      "sha256": "d425fdd2646eda3eec3f118303825b713349628f763c7bff6f00b0134caff3de",
+      "lines": 433
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 4172,
+      "sha256": "793488c18fb0cd1fe89d96d005d0e2d2d28fa0c72e41e9c60d78eeaba9c93e14",
+      "lines": 32
+    },
+    {
+      "path": "research/integrated/decision-journal.md",
+      "bytes": 103757,
+      "sha256": "83de1202d320323967c5f12bca3b8ebb2a009177abd422a93a6f0a81a2edbeda",
+      "lines": 476
+    },
+    {
+      "path": "docs/integrated-investment-framework-v1.md",
+      "bytes": 15103,
+      "sha256": "a9f13b0c4a68f1d82622ae8e72cf3a647166796de1970e114fe6624b81f939cf",
+      "lines": 135
+    },
+    {
+      "path": "docs/analyst-fund-manager-operating-system-v1.md",
+      "bytes": 11685,
+      "sha256": "0a8843aaa5c52320d1538f990380437518a8db9378080bf2456a1a7e807c9dc3",
+      "lines": 374
+    },
+    {
+      "path": "docs/investment-approach-review-2026-11-10.md",
+      "bytes": 15341,
+      "sha256": "0fba9c5bf3e518cfd82be6cb008ac4d8d1fba1003b1cfe8b239d2fe7238bbe19",
+      "lines": 136
+    },
+    {
+      "path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/README.md",
+      "bytes": 32376,
+      "sha256": "03528edac656a761f7a89eceeb7a6766f9a6b6d5d7aed9ed61e51fc8a3662c31",
+      "lines": 252
+    },
+    {
+      "path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/market/ccil_context.json",
+      "bytes": 460,
+      "sha256": "98b05d3388ae6db89e41f1f3baf18e4b8fd62c464d2e8b0d5659f8eb182b6b2c",
+      "lines": 13
+    },
+    {
+      "path": "research/integrated/option-economics-2026-12-01/rategain/revision_history/v1_before_terminal_buffer_review/revision-custody.json",
+      "bytes": 1340,
+      "sha256": "061d5919fc3ad911184e744a03f8be687a1dcd7bf27f3031d131b9d77531e0f4",
+      "lines": 41
+    }
+  ],
+  "findings": [
+    {
+      "id": "NAV01",
+      "priority": "high",
+      "scope": "navigation_only",
+      "files": [
+        "INVESTMENT_RESEARCH.md",
+        "research/integrated/README.md"
+      ],
+      "evidence": [
+        "Root handoff is 40,362 bytes and 209 lines. Integrated handoff is 92,436 bytes and 433 lines.",
+        "109 initial lines after H1 match after removing the root research/integrated/ link prefix, covering 21,555 root-text bytes.",
+        "Both files duplicate price-specific dated conclusions and current language."
+      ],
+      "proposal": "Preserve complete old files byte-for-byte in same-directory dated history files. Keep root handoff as a short pointer. Make integrated README the single current research queue with dated packet links and decisive next questions.",
+      "proposed_history_paths": [
+        "INVESTMENT_RESEARCH-history-through-2026-12-02.md",
+        "research/integrated/handoff-history-through-2026-12-02.md"
+      ],
+      "validation": [
+        "Compare each history file SHA-256 with git-show base:path bytes, not a reconstructed text representation.",
+        "Keep original entrypoint paths working. Preserve all 57 old heading anchors across the two files through current headings or explicit compatibility links.",
+        "Check all relative history links still resolve identically because parent directories remain unchanged.",
+        "Do not repeat old prices or update old judgments as part of navigation."
+      ]
+    },
+    {
+      "id": "NAV02",
+      "priority": "high",
+      "scope": "current_vs_history",
+      "files": [
+        "INVESTMENT_RESEARCH.md",
+        "research/integrated/README.md"
+      ],
+      "evidence": [
+        "INVESTMENT_RESEARCH.md line208 calls 23 November the latest market checkpoint despite later December summaries.",
+        "Integrated README lines374-409 retain Read first, Current three-company review and Immediate work order from the 15 November checkpoint. The work order prioritizes TD/WABAG/Xpro, while line9 prioritizes Rational/Veralto as new full cases.",
+        "Integrated README line349 describes 15 November as last main checkpoint and line356 says PR620 not yet main. A 29 November section at line142 already supersedes the old publication state.",
+        "Git commit39fbe55f3d3c4b02904e67c964a1268fb211e281 is an ancestor of current base and records merged PR620."
+      ],
+      "interpretation": "The older statements are legitimate dated history. The error is presenting them inside a current handoff without a sufficiently clear current/history boundary.",
+      "proposal": "Move the complete historical text intact, retain dates, and state one current last-updated research queue. Link November 15 reviews as historical foundational context. Do not rewrite the old publication claims."
+    },
+    {
+      "id": "NAV03",
+      "priority": "medium",
+      "scope": "navigation_only",
+      "files": [
+        "README.md"
+      ],
+      "evidence": [
+        "The top-level README has no rendered Markdown links to either assisted-research entrypoint. Its Current status table describes only H001-H003.",
+        "AGENTS.md and the framework require reading integrated README, but human visitors entering through root README receive no obvious route."
+      ],
+      "proposal": "Add a concise top-of-file link to INVESTMENT_RESEARCH.md and optionally direct integrated README, with a sentence distinguishing assisted company research from the existing frozen experiment status. Preserve all scientific status and instructions."
+    },
+    {
+      "id": "LINK01",
+      "priority": "medium",
+      "scope": "link_target_only",
+      "files": [
+        "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/README.md"
+      ],
+      "evidence": [
+        "Line252 links CCIL context to ../../baseline/research/integrated/cohort-and-franchise-underwriting-2026-11-30/market/ccil_context.json. The resolved path does not exist.",
+        "The intended retained CCIL JSON exists in the sibling cohort-and-franchise packet, reports observation30November and data27November, and retains the referenced yield context."
+      ],
+      "old_target": "../../baseline/research/integrated/cohort-and-franchise-underwriting-2026-11-30/market/ccil_context.json",
+      "proposed_target": "../../../cohort-and-franchise-underwriting-2026-11-30/market/ccil_context.json",
+      "target_sha256": "98b05d3388ae6db89e41f1f3baf18e4b8fd62c464d2e8b0d5659f8eb182b6b2c",
+      "validation": [
+        "Only the Markdown destination changes. No numerical claim, date or source JSON changes.",
+        "Resolve the new target from the active Vimta README parent.",
+        "Preserve the revision-history copies exactly."
+      ]
+    },
+    {
+      "id": "LINK02",
+      "priority": "defer",
+      "scope": "immutable_revision_history",
+      "files": [
+        "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_3_terminal_cash_buffer/README.md",
+        "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_3_terminal_cash_buffer/discovery_README.md",
+        "research/integrated/option-economics-2026-12-01/rategain/revision_history/v1_before_terminal_buffer_review/packet-README.md"
+      ],
+      "evidence": [
+        "47 of48 missing local-link candidates are in three preserved revision-snapshot Markdown documents.",
+        "RateGain revision-custody.json explicitly records exact hashes and bytes for superseded drafts.",
+        "The old links preserve their original directory assumptions. Rewriting them would change historical evidence for no investment benefit."
+      ],
+      "proposal": "Do not edit revision snapshots. If historical usability becomes material later, add a separate companion navigation map that labels source snapshots and mapped current targets without altering original bytes. This is not needed for the bounded cleanup."
+    },
+    {
+      "id": "ARTIFACT01",
+      "priority": "no_change",
+      "scope": "tracked_artifact_inventory",
+      "evidence": [
+        "6,140 tracked files total534,448,847 bytes. The largest objects are research ledgers, original PDFs, prospective market archives and historical research outputs.",
+        "Tracked-name scan found no Python bytecode/cache, editor backup, operating-system thumbnail, or node_modules candidates.",
+        "Page-render images and page-text files appear in named source-evidence directories with manifests. Numeric drafts and archived outputs are intentional history."
+      ],
+      "proposal": "Delete no tracked generated artifact or large data file during this cleanup. No safe accidental artifact was established."
+    }
+  ],
+  "link_audit": {
+    "tracked_markdown_files": 802,
+    "local_link_occurrences": 747,
+    "external_link_occurrences": 1165,
+    "missing_path_candidates": 48,
+    "active_missing_path_candidates": 1,
+    "historical_missing_path_candidates": 47,
+    "entrypoint_missing_paths": 0,
+    "anchor_candidates": 0,
+    "inbound_entrypoint_markdown_links": 1,
+    "inbound_heading_anchor_links_found": 0,
+    "method_limit": "Conservative regex inventory excludes fenced code. Does not prove all external links work, inspect every plain-code path, or discover external bookmarks."
+  },
+  "preservation": {
+    "archive_strategy": "Complete-file byte copies in same directory, then replace entrypoint prose only. Preserve compatibility anchors.",
+    "root_old_sha256": "3e8c5209679ad3eff83ff86d47f55d5b83505eecc93d3728492c7a14933603a0",
+    "integrated_old_sha256": "d425fdd2646eda3eec3f118303825b713349628f763c7bff6f00b0134caff3de",
+    "journal_existing_sha256": "83de1202d320323967c5f12bca3b8ebb2a009177abd422a93a6f0a81a2edbeda",
+    "old_heading_anchors_to_preserve": 57,
+    "current_entrypoint_anchor_links_found": 0
+  },
+  "excluded_actions": [
+    "No edits to dated company judgments, prior prices, source custody, originals, revision snapshots, models or results.",
+    "No frozen H/PF/HG/AE protocols, rosters, ledgers, outcomes or trial accounting changes.",
+    "No CI, scripts, schedule, broker, portfolio or paid-service changes.",
+    "No closing or merging other open PRs.",
+    "No source-storage migration or wholesale link repair project."
+  ],
+  "open_prs_to_preserve": [
+    624,
+    622,
+    621,
+    619,
+    618,
+    611,
+    602
+  ],
+  "pr_status_scope": "Open PR list supplied by root. This agent did not call the GitHub API or alter PRs. Local git history independently confirms PR620 merge is in base.",
+  "pr620_merge_commit": "39fbe55f3d3c4b02904e67c964a1268fb211e281",
+  "pr620_merge_in_base": true,
+  "candidate_accidental_tracked_artifacts": [],
+  "validation_before_publication": [
+    "Record exact base commit and permitted changed-file allowlist.",
+    "Archive full old handoff bytes and compare SHA-256 to base git blobs.",
+    "Preserve57 heading anchors and every original relative link interpretation.",
+    "Check changed Markdown local destinations and all compatibility fragment targets.",
+    "Append a dated cleanup explanation to journal only if root chooses it. Assert old journal is a byte prefix.",
+    "Use git diff --check and inspect exact diff and no protected-path changes.",
+    "No model reruns or broad tests are needed for pure navigation and link changes."
+  ],
+  "repo_write_actions_performed": []
+}

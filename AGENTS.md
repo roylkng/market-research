@@ -30,3 +30,7 @@ Preserve old decisions and reasoning. Correct them with a dated superseding entr
 Publish supported conclusions company by company. A blocked document or local tool must block only the claims depending on it. Do not rerun an entire acquisition workflow just to recover a lost narrative. Do not claim local execution, downloaded bytes, screenshots, tests or hashes unless actually obtained.
 
 These are researcher/agent working instructions, not a new scheduled job or automatic fact-acceptance mechanism. Follow the existing repository's research-only and live-capital restrictions. Do not rewrite frozen experiments, execute broker actions, alter schedules or provision paid services under this documentation update.
+
+## Routine maintenance during research
+
+During substantive research sessions, check that current research navigation is usable and materially important active local links resolve. Apply bounded, reversible fixes when useful, keeping research the primary task. Preserve dated decisions and evidence, keep historical status separate from current instructions, and leave frozen protocols, source custody, results, schedules and live-capital restrictions unchanged. Retain exact historical bytes when restructuring handoffs. This is in-session maintenance, not a scheduled process.

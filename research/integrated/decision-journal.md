@@ -474,3 +474,18 @@ Nine calculation/review executions reproduce 16 outputs and 471 current annual r
 No existing portfolio policy, frozen H/PF/HG/AE protocol, historical decision, schedule or live-capital authority changes. No trade or allocation follows from this packet.
 
 [Complete outlook, forecast definitions, evidence cautions and company notes](humanity-needs-and-predictions-2026-12-02/README.md).
+
+
+## 2026-12-03 | Current navigation and bounded repository maintenance
+
+**Trigger:** Continue deeper investment exploration and clean the repository when useful during research.
+
+**Change:** The root investment page now points to one concise integrated current handoff. Complete prior handoffs are preserved byte for byte in their original directories, with compatibility links for all 57 prior heading anchors. Current navigation fell from 132,798 to 21,038 bytes. The repository README now exposes the assisted-research entrypoint, and AGENTS.md records bounded maintenance during research sessions.
+
+**Link repair:** Corrected one active Vimta CCIL-context destination. Its dated source, numbers, assumptions and conclusion are unchanged. Forty-seven missing-link occurrences inside immutable historical revision snapshots were documented and preserved.
+
+**Validation:** The cleanup author checked 231 local-link occurrences and fragments and 127 historical relative destinations. Independent review verified full base-to-snapshot byte identity, every author-recorded changed-file hash, current prose, exact small diffs, local navigation destinations and protected scope. Validation is limited to documentation and links, with no claim of investment-model or predictive validation.
+
+**Continuity:** Published conclusions remain through 2 December. Rational and Veralto are explicitly research in progress until a separately reviewed research packet supersedes their bounded discovery notes. Existing cases, original sources, results, frozen protocols, registries, workflows, schedules and other open PRs remain intact. No tracked file was deleted. This is in-session maintenance, with no new recurring job or capital authority.
+
+[Maintenance scope, historical hashes and review](repository-maintenance-2026-12-03/README.md).

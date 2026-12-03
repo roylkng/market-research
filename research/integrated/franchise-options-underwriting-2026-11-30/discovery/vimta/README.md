@@ -249,4 +249,4 @@ Earlier numerical drafts remain in [revision_history](revision_history). They re
 [^esop]: [24 November allotment](https://nsearchives.nseindia.com/corporate/VIMTALABS_24112026152441_Reg_30.pdf), exact issued-share update and printed distinctive-number discrepancy.
 [^cyber]: [21 August cyber disclosure](https://vimta.com/wp-content/uploads/2026/08/Reg_30_Signed.pdf), issuer status at the disclosure date.
 [^price]: [Official NSE EQ rows and source receipt](../../market/selected_prices_20261130.json), price date 30 November 2026, ISIN INE579C01029. A reference close is not an executable fill.
-[^rates]: Retained prior packet [CCIL context](../../baseline/research/integrated/cohort-and-franchise-underwriting-2026-11-30/market/ccil_context.json), 27 November indicative yield context. No new independent rate observation is claimed.
+[^rates]: Retained prior packet [CCIL context](../../../cohort-and-franchise-underwriting-2026-11-30/market/ccil_context.json), 27 November indicative yield context. No new independent rate observation is claimed.

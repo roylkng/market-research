@@ -2,6 +2,8 @@
 
 A research-first laboratory for testing Indian equity-market hypotheses with reproducible, falsifiable experiments.
 
+For current company research, global exploration and open underwriting questions, start with [Investment research](INVESTMENT_RESEARCH.md). The [integrated handoff](research/integrated/README.md) is the current assisted-research entrypoint.
+
 The project is deliberately **not** a stock-prediction product and does not permit live-capital deployment from unvalidated research. Its purpose is to build a durable evidence ledger: hypotheses are frozen before testing, every failed experiment is retained, and complexity must beat simple benchmarks before it is promoted.
 
 ## Current status
