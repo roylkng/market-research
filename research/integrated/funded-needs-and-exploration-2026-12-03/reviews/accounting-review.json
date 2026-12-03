@@ -1,0 +1,188 @@
+{
+  "status": "PASS_ACCOUNTING_AND_REPRODUCTION_ONLY",
+  "reviewed_at_utc": "2026-12-03T15:39:46.361154+00:00",
+  "base_commit": "a5feddf110d18e2034e829dd341f11d7d9260883",
+  "branch": "research/funded-needs-exploration-20261203",
+  "scope": "Seven dependent numerical artifacts, explicit temporary reproduction mapping, current accounting manifest/summary and exact retention of prior accounting semantics. No economic validation claim.",
+  "model_runtime": {
+    "python": "3.12.14",
+    "executed_path": "/home/agent/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12"
+  },
+  "accounting_runtime": {
+    "python": "3.11.14",
+    "pyyaml": "6.0.4",
+    "executed_path": "/workspace/scratch/7b209a17c4b0/work/deeper-needs-2026-12-03/accounting-runtime/bin/python"
+  },
+  "commands_executed": [
+    "/home/agent/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12 research/integrated/funded-needs-and-exploration-2026-12-03/verify_packet.py",
+    "/home/agent/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12 research/integrated/funded-needs-and-exploration-2026-12-03/verify_packet.py --originals-root /workspace/scratch/7b209a17c4b0/work/deeper-needs-2026-12-03",
+    "PYTHONPATH=src /workspace/scratch/7b209a17c4b0/work/deeper-needs-2026-12-03/accounting-runtime/bin/python scripts/build_rta001_summary.py",
+    "PYTHONPATH=src /workspace/scratch/7b209a17c4b0/work/deeper-needs-2026-12-03/accounting-runtime/bin/python scripts/validate_rta001_coverage.py --repo-root .",
+    "git hash-object for each of the seven appended result paths",
+    "git diff --check"
+  ],
+  "prior_records_preserved_in_order": 133,
+  "source_feasibility_entries_preserved": 77,
+  "unchanged_fdr_families": true,
+  "unchanged_nominal_supported_list": true,
+  "unchanged_unsupported_primary_list": true,
+  "unchanged_governance_conclusion": true,
+  "summary_changed_keys": [
+    "as_of_date",
+    "category_counts",
+    "explicit_trial_count",
+    "manifest_sha256",
+    "result_state_counts",
+    "summary_sha256",
+    "total_accounted_research_objects"
+  ],
+  "counts": {
+    "explicit_records": 140,
+    "source_feasibility_records": 77,
+    "total_accounted_objects": 217,
+    "actual_and_accounted_result_files": 198,
+    "solver_stability_records": 69,
+    "complete_numerical_reproduction_records": 41,
+    "superseded_draft_records": 26,
+    "new_author_outputs": 2,
+    "new_review_outputs": 2,
+    "new_draft_outputs": 3
+  },
+  "new_result_blob_checks": [
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-01-RATIONAL-AUTHOR",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/rational/results.json",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "git_blob_sha": "937396b4c9ba98b9f21817f7ab4e04bcbcd37960",
+      "sha256": "45c2139490fde20b8768d862e800efc23c1def3028ace750b25d377c52b20bdf",
+      "passed": true
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-02-VERALTO-AUTHOR",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/results.json",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "git_blob_sha": "0b4b3a59eb8085ecb99b3e1dcadb6aff16441d00",
+      "sha256": "dfe446d64d3a91f0758eb18162b283089b1dc6b6e90afcc3b2f9f5a90542d1b6",
+      "passed": true
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-03-RATIONAL-REVIEW",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/rational/review/review-results.json",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "git_blob_sha": "b7591857b2c525f1a2230161b98a5ca3ac9c6687",
+      "sha256": "6be10f555783d08371305d3253b7c1f26729a0a2ef41c3a1a218854d71b6a390",
+      "passed": true
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-04-VERALTO-REVIEW",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/review/review-results.json",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "git_blob_sha": "1b2b4c55de9869d3068b877229c4dfd6a4dc8570",
+      "sha256": "0f1d0ae988434b75ba0a4add288b422366c63740f315ffaa2a24e5c52d9fc2e0",
+      "passed": true
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-05-RATIONAL-V1",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/rational/revisions/v1/model-results.json",
+      "result_state": "SUPERSEDED_PRE_REVIEW_DRAFT",
+      "git_blob_sha": "aa3cd5494bbae93da043a9de2def60cf015d2ea9",
+      "sha256": "3bfbf25011bca09e7b97d01db794b277398771dc053a65cd38e52fce802ef491",
+      "passed": true
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-06-VERALTO-INITIAL",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/drafts/initial-executed/model-results.json",
+      "result_state": "SUPERSEDED_PRE_REVIEW_DRAFT",
+      "git_blob_sha": "775b8bda628448a741d4adfd53748cbe3c9198b7",
+      "sha256": "f3645feb2478bf95a1c21ad9e7a4fbe758c81d4700f31ee9ec090452809035e7",
+      "passed": true
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-07-VERALTO-PREFUNDING",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/drafts/one-year-maturity-prefunding/results.json",
+      "result_state": "SUPERSEDED_PRE_REVIEW_DRAFT",
+      "git_blob_sha": "272cc68a23fc126487f08bba06c4386ae94fdffd",
+      "sha256": "6db9e04e93c29b7180a601df0f27fa894d5e02222dceae385d3861d863ab9a60",
+      "passed": true
+    }
+  ],
+  "coverage": {
+    "accounted_result_artifact_count": 198,
+    "accounting_id": "RTA001-v1",
+    "ae001_registered_trial_count": 12,
+    "canonical_hypothesis_count": 4,
+    "coverage_complete": true,
+    "live_capital_allowed": false,
+    "manifest_trial_count": 140,
+    "research_result_artifact_count": 198,
+    "summary_sha256": "dbf8045cf4d68655aef3204b820845d0825a15f285c35243a1d99badebb2b80a"
+  },
+  "numerical_reproduction": {
+    "declared_entrypoints": 7,
+    "saved_result_json_files": 7,
+    "saved_annual_csv_files": 4,
+    "current_annual_rows": {
+      "rational": 30,
+      "veralto": 30
+    },
+    "original_packet_unchanged": true
+  },
+  "original_custody": {
+    "source_records": 48,
+    "original_files_rehashed": 42,
+    "by_lane": {
+      "rational": {
+        "source_records": 19,
+        "declared_captured_originals": 17,
+        "records_without_original_custody": 2
+      },
+      "veralto": {
+        "source_records": 15,
+        "declared_captured_originals": 13,
+        "records_without_original_custody": 2
+      },
+      "exploration": {
+        "source_records": 14,
+        "declared_captured_originals": 12,
+        "records_without_original_custody": 2
+      }
+    },
+    "six_records_without_original_bytes_remain_explicit": true,
+    "limit": "Rehashing verifies retained bytes, not economic claims or independent source corroboration."
+  },
+  "rational_v1_limit": "Input/result bytes are retained. The calculator was reconstructed by reversing recorded patches and is not exact independently captured prior calculator custody.",
+  "unarchived_generated_supporting_outputs": [
+    {
+      "path": "rational/revisions/v1/annual-cash-paths.csv",
+      "status": "Generated in temporary execution. No archived byte comparison or exact prior CSV custody claimed."
+    }
+  ],
+  "reviewed_file_sha256": {
+    "research/rta001-trials-v1.json": "5fc9c32657bc24fd3262305f297953170c8c087216f55e062685581125938809",
+    "research/rta001-summary-v1.json": "3d88ae76ddc9324ede71774ed684bc218f3f66d9bca2aab5b3c6f0e810067d47",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/verify_packet.py": "ee38c81997d1593d171fc0d82fd2ef6af36295f048a9614ddcb0c22b74ef6635",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/reviews/accounting-reproduction.json": "5162c7aab4cee0e1fe8c880bb1974e31e6cd3a4e95aeb05d406ae9d6a2fb88ad",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/rational/review/independent_review.py": "610fc536591c9499040a384473c7305ac763f402dd64736bae766be2e9a04a06",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/rational/review/review-results.json": "6be10f555783d08371305d3253b7c1f26729a0a2ef41c3a1a218854d71b6a390",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/rational/review/review.md": "b6257d2e3afbddd6ee7f0feaf53fee9aea5ed7f922863568e0c5816b5b5c94f8",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/rational/review/source-custody-receipt.json": "8df48da7718bcc02a2a83694ae637240bf373d115c38ed4411221060c7ef825d",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/rational/results.json": "45c2139490fde20b8768d862e800efc23c1def3028ace750b25d377c52b20bdf",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/results.json": "dfe446d64d3a91f0758eb18162b283089b1dc6b6e90afcc3b2f9f5a90542d1b6",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/review/review-results.json": "0f1d0ae988434b75ba0a4add288b422366c63740f315ffaa2a24e5c52d9fc2e0",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/rational/revisions/v1/model-results.json": "3bfbf25011bca09e7b97d01db794b277398771dc053a65cd38e52fce802ef491",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/drafts/initial-executed/model-results.json": "f3645feb2478bf95a1c21ad9e7a4fbe758c81d4700f31ee9ec090452809035e7",
+    "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/drafts/one-year-maturity-prefunding/results.json": "6db9e04e93c29b7180a601df0f27fa894d5e02222dceae385d3861d863ab9a60"
+  },
+  "independent_market_trial_increment": 0,
+  "independent_validation_evidence_increment": 0,
+  "live_capital_allowed": false,
+  "agent_scope_exclusions": [
+    "No CI edit",
+    "No journal edit",
+    "No main or packet README edit",
+    "No registry or frozen-protocol edit",
+    "No staging or commit by this agent",
+    "No source or numerical history deletion"
+  ],
+  "receipt_scope_limit": "Root may subsequently add source archives, prose and delivery reviews. Those later publication changes are outside this receipt and must receive their own final scope review."
+}

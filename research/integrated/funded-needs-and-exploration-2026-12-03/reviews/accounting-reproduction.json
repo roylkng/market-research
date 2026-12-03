@@ -1,0 +1,335 @@
+{
+  "status": "PASS_NUMERICAL_REPRODUCTION_ONLY",
+  "runtime": "3.12.14",
+  "declared_entrypoint_executions": 7,
+  "execution_count_note": "Rational's review additionally performs two isolated author-code checks internally.",
+  "numerical_result_artifacts_reproduced": 7,
+  "annual_csv_artifacts_reproduced": 4,
+  "outputs_reproduced": [
+    {
+      "job": "rational-author",
+      "generated": "rational/results.json",
+      "archived": "rational/results.json",
+      "sha256": "45c2139490fde20b8768d862e800efc23c1def3028ace750b25d377c52b20bdf"
+    },
+    {
+      "job": "rational-author",
+      "generated": "rational/annual-cash-paths.csv",
+      "archived": "rational/annual-cash-paths.csv",
+      "sha256": "9b848d6b1ef37514a0dd81389d23ed26c53741e21089b6f9c9ae29c5846262c5"
+    },
+    {
+      "job": "veralto-author",
+      "generated": "veralto/results.json",
+      "archived": "veralto/results.json",
+      "sha256": "dfe446d64d3a91f0758eb18162b283089b1dc6b6e90afcc3b2f9f5a90542d1b6"
+    },
+    {
+      "job": "veralto-author",
+      "generated": "veralto/annual-cash-ledger.csv",
+      "archived": "veralto/annual-cash-ledger.csv",
+      "sha256": "e082bd5d443b9c9413a281359442566a946a5534ca3e18c266528cbf2f944604"
+    },
+    {
+      "job": "rational-review",
+      "generated": "rational/review/review-results.json",
+      "archived": "rational/review/review-results.json",
+      "sha256": "6be10f555783d08371305d3253b7c1f26729a0a2ef41c3a1a218854d71b6a390"
+    },
+    {
+      "job": "veralto-review",
+      "generated": "veralto/review/review-results.json",
+      "archived": "veralto/review/review-results.json",
+      "sha256": "0f1d0ae988434b75ba0a4add288b422366c63740f315ffaa2a24e5c52d9fc2e0"
+    },
+    {
+      "job": "rational-v1-reconstructed-calculator",
+      "generated": "rational/revisions/v1/model-output.json",
+      "archived": "rational/revisions/v1/model-results.json",
+      "sha256": "3bfbf25011bca09e7b97d01db794b277398771dc053a65cd38e52fce802ef491"
+    },
+    {
+      "job": "veralto-initial-executed-draft",
+      "generated": "veralto/drafts/initial-executed/model-output.json",
+      "archived": "veralto/drafts/initial-executed/model-results.json",
+      "sha256": "f3645feb2478bf95a1c21ad9e7a4fbe758c81d4700f31ee9ec090452809035e7"
+    },
+    {
+      "job": "veralto-initial-executed-draft",
+      "generated": "veralto/drafts/initial-executed/annual-cash-ledger.csv",
+      "archived": "veralto/drafts/initial-executed/annual-cash-ledger.csv",
+      "sha256": "0eb7530e98dd482d6b9354e82121ea235f66001be9c45341364361fdad513e50"
+    },
+    {
+      "job": "veralto-one-year-prefunding-draft",
+      "generated": "veralto/drafts/one-year-maturity-prefunding/results.json",
+      "archived": "veralto/drafts/one-year-maturity-prefunding/results.json",
+      "sha256": "6db9e04e93c29b7180a601df0f27fa894d5e02222dceae385d3861d863ab9a60"
+    },
+    {
+      "job": "veralto-one-year-prefunding-draft",
+      "generated": "veralto/drafts/one-year-maturity-prefunding/annual-cash-ledger.csv",
+      "archived": "veralto/drafts/one-year-maturity-prefunding/annual-cash-ledger.csv",
+      "sha256": "652d1428e4ce6869a78a3897128e14f84ee98beee96e4983c60d77d665197e75"
+    }
+  ],
+  "current_annual_rows": {
+    "rational": 30,
+    "veralto": 30
+  },
+  "archive_file_hashes_checked": [
+    "rational/revisions/v1/model-results.json",
+    "rational/revisions/v1/model-inputs.json",
+    "rational/revisions/v1/calculate.py",
+    "veralto/drafts/initial-executed/calculate_veralto.py",
+    "veralto/drafts/initial-executed/inputs.json",
+    "veralto/drafts/initial-executed/model-results.json",
+    "veralto/drafts/initial-executed/annual-cash-ledger.csv",
+    "veralto/drafts/one-year-maturity-prefunding/calculate_veralto.py",
+    "veralto/drafts/one-year-maturity-prefunding/inputs.json",
+    "veralto/drafts/one-year-maturity-prefunding/results.json",
+    "veralto/drafts/one-year-maturity-prefunding/annual-cash-ledger.csv"
+  ],
+  "rational_v1_custody_limit": "Input/result bytes are retained. The calculator was reconstructed by reversing recorded patches and is not exact independently captured prior calculator custody.",
+  "unarchived_generated_supporting_outputs": [
+    {
+      "path": "rational/revisions/v1/annual-cash-paths.csv",
+      "status": "Generated in temporary execution. No archived byte comparison or exact prior CSV custody claimed."
+    }
+  ],
+  "source_custody_counts": {
+    "rational": {
+      "source_records": 19,
+      "declared_captured_originals": 17,
+      "records_without_original_custody": 2
+    },
+    "veralto": {
+      "source_records": 15,
+      "declared_captured_originals": 13,
+      "records_without_original_custody": 2
+    },
+    "exploration": {
+      "source_records": 14,
+      "declared_captured_originals": 12,
+      "records_without_original_custody": 2
+    }
+  },
+  "source_original_hashes_reverified_in_this_run": true,
+  "original_source_hashes_verified": [
+    {
+      "lane": "rational",
+      "source_id": "RAT01",
+      "sha256": "84ff01a4178f91d552252e51db0acb7bb539e89e66e4845e4233662f1975cd81"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT02",
+      "sha256": "e779a19607522295612b7c326d56c12d9bbccfa2594acb1a9ec2d54bec674e46"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT03",
+      "sha256": "288bb2a2d8f6c34120ae0366f369558f8ef56b2f6c9fb7e7f911ab401bb92e71"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT04",
+      "sha256": "f4db7fa2e4d67a4249b3c0062e2cb4cf08a4099879750bfc18f93490ed27f66b"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT05",
+      "sha256": "4883d90d8d25d180d2c6a7dd4de0afcf4100bde0f80e15cf6c1ec938989fac90"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT06",
+      "sha256": "467475bd359556a5f2643362d763b78891a6e54cfd5d70e846029865f6e2596a"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT08",
+      "sha256": "065c04b02449f7dc6b5984377fbde600cf8438cf8e31c8feb1abf283e2ace4b1"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT09",
+      "sha256": "f15c64bfb306de855373bba113a0d838a2193a37bb875a69afb315320cda7f60"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT10",
+      "sha256": "d0cb6b75f2f018b72fb0cacdbd10a5efc12003c7ae5d0eda1f00e09282ea7557"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT11",
+      "sha256": "c5e9fe0ebdd0ef45e0668c10596fe6b018dc5ff8958a92d3beb5695f0d4033c8"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT12",
+      "sha256": "1347c7b0cd03563df37d2fa595508b0721876286da5d2d7c7c5ee0b9286187ca"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT13",
+      "sha256": "27ce179278b42efb32df75e24397d941ac4e42beb333465e7e91e4cb3d702ab4"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT14",
+      "sha256": "59e157ad4eed0eb69d6c903f8546cd3241ba4342b7031c183ec48dad5a5bd772"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT15",
+      "sha256": "276f4a1d04a826b27a7db43401570ed830367dc0d6b6ee8b00c90d2249856c92"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT17",
+      "sha256": "1e9699cb131f1e43f446a58a51ac3a87dbc8dd1ae2e1ac75ba42ed2affba2937"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT18",
+      "sha256": "0f0e42162602f99d438f6ba5c1e3d94c280c600e4512b7ab152695a09b1a5762"
+    },
+    {
+      "lane": "rational",
+      "source_id": "RAT19",
+      "sha256": "8ea2e6f7c818a0f67c12abaea3f0fb921e088e855ccf64a0f9498dac2d57c4ec"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL01",
+      "sha256": "c6f8f23bb0a609a81ba792d2629f2dafc21ce383deca1193024f5c50936c36b6"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL02",
+      "sha256": "702c1398493fd48578d9d6b6dc8b2329f4798668a9081ad4e3ce717e613a2ed0"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL03",
+      "sha256": "e5067eacef322ed2d621c9b70df69ee1305930b1475847cad2c29858ede6d055"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL04",
+      "sha256": "f3bd7f5fef72dfbfcfee3e581819abceed1e09ae8ced279d8a5081c630265206"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL05",
+      "sha256": "3fa9d0bbaff45f1afda82d5e8d589449647ec0fe8af1253a8397129b335def8a"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL06",
+      "sha256": "2d9688aff8049742b4231c5be388a8775c30771ddf105fca5c79b4e5a0887eef"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL07",
+      "sha256": "c4ee11d94c64c63922e324ed3c276eba7275f80993ea20eb98eb3b2212081779"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL09",
+      "sha256": "518dae50aabb6e971a856ed29fc059d10e4b677c5a0dd10b24b67cae3b7a202f"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL10",
+      "sha256": "c1d33ebb54ed3a268bc88e4e65eb65c31096eedae5d022c435171df738b9f451"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL11",
+      "sha256": "a99c40bc8ca1c0eefb274457ea0d0bedbeadba39308ddef30fec977e529fb080"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL12",
+      "sha256": "f81e8d7b6336eb5debebc69ef7f07b5944b7a5585679e9b1b9eb987838a1f375"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL14",
+      "sha256": "42daae48bf42bbea31ef4301c8ca8e4693527a03689efd986da4991f8419bdd3"
+    },
+    {
+      "lane": "veralto",
+      "source_id": "VL15",
+      "sha256": "ef8854cbafa86e767981d88dc8007656debf99a929b23807824685fc2e959fd6"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E02",
+      "sha256": "fb143f0c3600df7485b1626d65fff98c7c247a44dedafd4b9b72350ab7043942"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E03",
+      "sha256": "b669a8072f7bccf092e63e2b8ff70c9a068ac0a4936665dc03c17420192f32c1"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E04",
+      "sha256": "265cedb16ab33fb1bcefbb93f882a6d318f0accebc671c395282360681baebf9"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E05",
+      "sha256": "b2071543135810d0afb248a0a4ae5a05580a1cdcf8cf6826d3ea6d644479f176"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E06",
+      "sha256": "027e5fca84f29add7e283aeab0b4dedc6b199bcb717eee8d0d8e5305a7c25903"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E07",
+      "sha256": "03f34642a87dc274e599a0c1c002b1fb27ce8eb992f65f77179f8f7e05c07634"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E09",
+      "sha256": "4b63628a1f74debbce8086d2ca13a5f0342cddb77fbfe520c8e41c1dc36cf94a"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E10",
+      "sha256": "81d7db0fc9ea6bb7749546b50bc722a8f8e9ce7b0a37a757532a3b1905876538"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E11",
+      "sha256": "a119bc3e4e66018285c54f408d83be2d495b41aac22313a76fe6834224807367"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E12",
+      "sha256": "38053be3bf0aae875e118e579f5f255d4a80437a6dfea1d0458b52cb850c3746"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E13",
+      "sha256": "626c7911651adcad34ae9866925a764808f2bfd9a18e0455b1daabb9ada313e4"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "E14",
+      "sha256": "3de46d572428d3cead8a0cd8f76c050cbd24f29271faad01efb6bc4fc703386f"
+    }
+  ],
+  "default_source_limit": "Manifest and static receipt checks do not rehash original documents or validate their claims. Original rehashing requires --originals-root.",
+  "original_packet_unchanged": true,
+  "independent_market_trial_increment": 0,
+  "independent_validation_evidence_increment": 0,
+  "live_capital_allowed": false
+}

@@ -1,0 +1,67 @@
+{
+  "executed_at_utc": "2026-12-03T15:29:18.218904+00:00",
+  "runtime": "CPython 3.12.14",
+  "runtime_path": "/home/agent/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12",
+  "command": "python3.12 calculate_veralto.py",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 24854,
+      "sha256": "02f01a32a6b5c9cfcf9e9415869603d3ff1b8f13acafdf347c6b414e5b956d70"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 16421,
+      "sha256": "1695ddd05fd3e788cb502a94a51ea726b8e3d32853432da12ef76c582b612756"
+    },
+    {
+      "path": "decision.json",
+      "bytes": 2587,
+      "sha256": "8431e0f7a8f6813c06308fd6d0792cd0296411fa672b9e6172b2c4aca264fd49"
+    },
+    {
+      "path": "inputs.json",
+      "bytes": 12405,
+      "sha256": "d484d57e639320eda7b949fa0dd65c64810179c92c719d1162e41555e18e168e"
+    },
+    {
+      "path": "calculate_veralto.py",
+      "bytes": 18204,
+      "sha256": "c9c334346c2ed0efb86cc58f2c1dd9b7b350f603b6ba4d9d46d2ee04332fd2e0"
+    },
+    {
+      "path": "results.json",
+      "bytes": 66207,
+      "sha256": "dfe446d64d3a91f0758eb18162b283089b1dc6b6e90afcc3b2f9f5a90542d1b6"
+    },
+    {
+      "path": "annual-cash-ledger.csv",
+      "bytes": 11433,
+      "sha256": "e082bd5d443b9c9413a281359442566a946a5534ca3e18c266528cbf2f944604"
+    }
+  ],
+  "checks": {
+    "annual_cash_rows": 30,
+    "outstanding_bridge_within_facility": true,
+    "early_january_maturity_prefunded": true,
+    "cash_rollforwards_balanced": true,
+    "debt_rollforwards_balanced": true,
+    "stock_compensation_not_added_back": true,
+    "future_acquisition_growth_or_free_acquisition_cash_included": false,
+    "operating_lease_cost_remains_in_margins": true,
+    "debt_subtracted_once_at_exit": true,
+    "terminal_growth_requires_capex_nwc_and_operating_cash": true
+  },
+  "core_max_outstanding_bridge_debt": {
+    "adverse": 0.0,
+    "working": 0.0,
+    "success": 0.0
+  },
+  "meaningful_executed_drafts_preserved": [
+    "drafts/initial-executed",
+    "drafts/one-year-maturity-prefunding"
+  ],
+  "investment_validation_increment": 0,
+  "repository_modified": false,
+  "review_status": "Ready for parent independent challenge"
+}

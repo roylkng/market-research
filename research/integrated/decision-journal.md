@@ -489,3 +489,24 @@ No existing portfolio policy, frozen H/PF/HG/AE protocol, historical decision, s
 **Continuity:** Published conclusions remain through 2 December. Rational and Veralto are explicitly research in progress until a separately reviewed research packet supersedes their bounded discovery notes. Existing cases, original sources, results, frozen protocols, registries, workflows, schedules and other open PRs remain intact. No tracked file was deleted. This is in-session maintenance, with no new recurring job or capital authority.
 
 [Maintenance scope, historical hashes and review](repository-maintenance-2026-12-03/README.md).
+
+
+## 2026-12-03 | Human needs, funded cash and continued exploration
+
+**Trigger:** Continue deeper global and everyday-needs research, convert priority discoveries into full cases and maintain the repository when useful.
+
+**Decisions:** Rational and Veralto remain WAIT_FOR_PRICE_OR_EVIDENCE at completed 2 December closes of EUR 630.50 and USD 120.05. Primary working five / ten-year quote-currency IRRs are 1.72% / 5.45% and 6.30% / 7.12%. Retaining current analytical valuation produces 9.33% / 9.02% and 9.73% / 8.64%. These are conditional operating and valuation paths before personal tax, after modeled dealing costs. They are not expected-return rankings, validated forecasts or an all-market cash decision.
+
+**Rational:** The final cash model funds the opening working-capital step, maintenance and growth investment, operating liquidity and separately identified claims. Customer evidence mixes equipment and workflow changes, while the efficiency-compliance study is not whole-equipment payback. ConnectedCooking use does not establish software monetization. The November notice's attributed voting pool is distinct from economic ownership and cannot be added across overlapping holders. An independent rebuild verifies 30 annual rows and both terminal conventions. High incremental capital productivity and terminal-value dependence remain material. The superseded v1 inputs/results are retained. Its reconstructed calculator is not claimed as exact prior script custody.
+
+**Veralto:** The opening bridge uses the 2 October balance sheet and subsequent acquisition, distribution, commercial-paper and reserve assumptions. Customer records support replacement demand and qualification friction while preserving recommendation-versus-payment and negotiation limits. The initial and one-year maturity-prefunding drafts are retained. The final model prefunds the January 2032 maturity across two years and requires no incremental borrowing in its three core paths. An independent rebuild verifies 30 annual rows. A joint operational, cash-reserve and terminal-multiple stress gives approximately -0.66% / 3.77%.
+
+**Exploration:** Housing, food and functional independence deepen the outlook of greater capability with uneven access and outcomes. Measured jobs include usable food, reliable sanitation, desired tasks completed and time after verification. Geberit and Novonesis are new bounded leads, with no current purchase valuation. Geberit's headline operating cashflow is EBITDA. Novonesis's pre-acquisition cash headline excludes transaction payments. The four qualitative expectations retain counterforces and do not change HF01-HF12, which remain prospective and unresolved.
+
+**Opportunity cost:** The market note records the official 30 November MSCI ACWI profile and the verified 1 December US ten-year nominal yield observation of 5.06%, released 2 December. It does not convert index earnings yield into expected return, compare dividend yield with bond total return, or infer a risk-free INR cash alternative.
+
+**Verification and scope:** Seven declared numerical entrypoints reproduce seven result JSON files and four annual CSVs in temporary copies under Python 3.12.14. Both current models contain 30 annual rows. Seven dependent RTA records bring explicit records to 140 and accounted objects to 217, preserving 133 prior rows and existing FDR families. All 198 result artifacts are accounted for. Numerical reproduction adds zero independent market trials or validation evidence. Original-source checks, review limitations and visual-brief receipts are documented in the packet.
+
+The existing Indian and global queue, portfolio policy, frozen H/PF/HG/AE protocols, historical judgments and schedules remain intact. The current handoff now points to these completed cases. The separately merged cleanup establishes bounded maintenance during substantive research, without a new recurring task or trade authority.
+
+[Complete cases, exploration, source custody and reviews](funded-needs-and-exploration-2026-12-03/README.md).
