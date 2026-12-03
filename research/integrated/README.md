@@ -1,5 +1,10 @@
 # Investment research: persistent handoff
 
+## 3 December evening: Panama Petrochem profit regime and buyback
+
+[New bounded priced case](priced-specialty-oil-2026-12-03.md): WATCH_NORMALIZED_CASH_AND_PRICE / PASS_BUYBACK_ARBITRAGE at ₹463.85 secondary time-labelled quote. Original buyback ₹105cr open market, ₹570 ceiling, no tender entitlement. Signed H1 and annual cash pages support provisional TTM ₹132.20cr after PPE, leases, interest, and ₹70.77cr on current-tax diagnostic; latest H1 PBT margin 19.58% vs 8.00% prior. At 5% residual growth, 12x exit, illustrative 10% return needs ₹202.34cr sustainable starting residual. No official quote/complete funding, volume/spread attribution or full disclosure reconciliation. No fresh seven-name marks, supplemental forecast, or promotion. Prior decisions and frozen records intact; main's newer research is not superseded. PR620 merged, successor PR624 open before writes.
+
+
 ## 30 November evening: PI index transition and cash recovery
 
 [PI Industries bounded decision](priced-index-dislocation-2026-11-30.md): WATCH_RECOVERY_AND_CASH at ₹1,629 secondary reference. TTM selected cash −₹265.3cr; H1 CFO recovery partly WC release. A 10% illustrative return with 8% cash growth/15x exit/₹2500cr terminal treasury requires ₹1260cr starting residual cash. Index event is not a valuation floor. Official Nov30 original price archive reported by newer main but not available to this run; seven fixed forward marks remain null pending original rows/actions, no change of entry date. Main separately contains newer Control Print/Garware cases, not superseded by this branch. No promotion or frozen edits.
