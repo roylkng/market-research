@@ -83,6 +83,13 @@ def evaluation(cohort: str) -> dict:
     identities = {r["symbol"]: r["isin"] for r in universe["members"]
                   if r["symbol"] in comparison["primary_top_decile_symbols"]}
     require(len(universe["members"]) == 100, "U001 count changed")
+    universe_path = ROOT / "research/prospective/universes/FY27-Q2-2026-09-06.json"
+    require(subprocess.check_output(["git", "hash-object", str(universe_path)],
+                                    cwd=ROOT, text=True).strip() == FROZEN_UNIVERSE,
+            "actual U001 blob drift")
+    require(calendar["sha256"] ==
+            "d3de65ceb2038f8ea96d455afb272a9d72f4a411af7d76d6b5bf1941c2bb5266",
+            "frozen effective calendar identity drift")
     for path in (comparison_path, manifest_path):
         original = subprocess.check_output(
             ["git", "show", f"{ANCHOR}:{path.relative_to(ROOT).as_posix()}"], cwd=ROOT
@@ -128,9 +135,9 @@ def evaluation(cohort: str) -> dict:
             if (candidate["source_version"] == FROZEN_SOURCE and
                     candidate["universe_git_blob_sha"] == FROZEN_UNIVERSE):
                 eligible_prior_dates.append(prior_date)
-    require(sorted(eligible_prior_dates, key=lambda d: (
+    require(min(eligible_prior_dates, key=lambda d: (
         abs((date.fromisoformat(cohort) - date.fromisoformat(d)).days - 30), d
-    ))[0] == comparison["prior_capture_date_ist"], "closest-to-30 prior changed")
+    )) == comparison["prior_capture_date_ist"], "closest-to-30 prior changed")
     entry_candidates = [x for x in calendar["sessions"]
                         if datetime.fromisoformat(x["open_timestamp_utc"]) >
                         datetime.fromisoformat(ANCHOR_TIME)]
