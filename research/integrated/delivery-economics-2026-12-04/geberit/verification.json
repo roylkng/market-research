@@ -1,0 +1,71 @@
+{
+  "status": "PASS_TECHNICAL_REPRODUCTION_AND_PAYLOAD_CHECKS_ONLY",
+  "started_at_utc": "2026-12-04T13:12:34.998470+00:00",
+  "completed_at_utc": "2026-12-04T13:12:42.152366+00:00",
+  "python_version": "3.12.14",
+  "command_template": "python3.12 calculate.py --inputs inputs.json --output-dir TEMP_DIRECTORY",
+  "outputs": [
+    {
+      "path": "results.json",
+      "sha256": "70b520f7bfe4190640c15c7d4e5c30c3b5b0d2d4519dd8a0efb16727f0f0655a",
+      "size_bytes": 81486,
+      "byte_identical": true
+    },
+    {
+      "path": "annual-cash-paths.csv",
+      "sha256": "38a040e35767f15c09e9f1bd2cbc5547f871c791c6257c44afea90d68083936f",
+      "size_bytes": 13574,
+      "byte_identical": true
+    }
+  ],
+  "source_payloads_checked": 16,
+  "source_payload_bytes_checked": 16968201,
+  "all_source_hashes_and_lengths_match": true,
+  "preserved_author_drafts": [
+    {
+      "receipt": "drafts/v1-before-reverse-bracket-fix/archive-receipt.json",
+      "status": "RECORDED_FILE_HASHES_MATCH"
+    },
+    {
+      "receipt": "drafts/v2-before-strategic-capex-floor/archive-receipt.json",
+      "status": "RECORDED_FILE_HASHES_MATCH"
+    },
+    {
+      "receipt": "drafts/v3-before-maturity-risk-disclosure/archive-receipt.json",
+      "status": "RECORDED_FILE_HASHES_MATCH"
+    }
+  ],
+  "core_csv_rows": 30,
+  "csv_line_endings": "LF",
+  "readme_local_links_exist": [
+    "annual-cash-paths.csv",
+    "calculate.py",
+    "customer-evidence/customer-evidence.md",
+    "customer-evidence/sources.json",
+    "decision.json",
+    "inputs.json",
+    "original-source-manifest.json",
+    "results.json",
+    "review/README.md",
+    "revisions.md",
+    "sources.json",
+    "verification.json"
+  ],
+  "readme_no_em_dash_or_semicolon": true,
+  "independent_review_path": "review/README.md",
+  "independent_review_result_sha256": "0c9efc9908857cb760ee9aaa301320f0ab34ec97180d0493f56ac9263ae2b10a",
+  "limitations": [
+    "This receipt is author technical verification, not an independent economic review.",
+    "Independent arithmetic reconstruction is separately scoped in review/README.md.",
+    "Funding and investigation gates remain open.",
+    "No market outcome or investment return has been validated."
+  ],
+  "final_document_check_at_utc": "2026-12-04T13:13:22.379839+00:00",
+  "final_document_sha256": {
+    "README.md": "827de53221455ebd0bceff6a189aeba958bea227a479d5a976c39696a29b07bf",
+    "decision.json": "0a8e3ceb15ec6334a018e584566da012e17d1e344783ff52afe96d8fb5b28331",
+    "sources.json": "c10bf43d1c7228e74ad9cbeb6f6d4677ea6c37579a1b7a2e82877a8f1dd888db",
+    "original-source-manifest.json": "4e75d08836f815dd72482c294fcfe6a94ca82f42fb75be051287f02153002a26",
+    "revisions.md": "1a412f5b03e7eda2cfd6f22be6f6678217d10e352c109e3d1e928af0e5c0ab6d"
+  }
+}

@@ -510,3 +510,26 @@ No existing portfolio policy, frozen H/PF/HG/AE protocol, historical decision, s
 The existing Indian and global queue, portfolio policy, frozen H/PF/HG/AE protocols, historical judgments and schedules remain intact. The current handoff now points to these completed cases. The separately merged cleanup establishes bounded maintenance during substantive research, without a new recurring task or trade authority.
 
 [Complete cases, exploration, source custody and reviews](funded-needs-and-exploration-2026-12-03/README.md).
+
+
+## 2026-12-04 | Delivered outcomes, funded growth and owner cash
+
+**Trigger:** Continue deeper global and everyday-needs exploration, complete priority company cases and perform useful bounded repository maintenance.
+
+**Decisions:** Geberit and Novonesis B remain WAIT_FOR_PRICE_OR_EVIDENCE at completed secondary 3 December reference closes of CHF 586.20 and DKK 454.70. Primary working five / ten-year quote-currency returns are -4.21% / 1.68% and 0.09% / 4.55%. Retaining current analytical valuation produces 7.43% / 6.98% and 11.67% / 9.77%. These are conditional paths with different valuation denominators, not expected-return rankings or an all-market cash decision.
+
+**Geberit:** The final case funds the CHF 230m annual strategic PPE floor through 2029 as an explicit timing assumption, as well as growth, working capital, operating liquidity and claims. Thirty core annual rows fund under stated assumptions. Accelerating the synthetic residual maturity to 2027 creates a CHF 68.17m adverse reserve gap. Current debt timing and the disclosed pending competition-law investigation remain separate open gates. Installer and repair evidence includes meaningful competitors and scope limitations.
+
+**Novonesis:** The full case includes R&D, capacity, working capital, acquisition claims, exact A/B rights and an explicit analytical payout policy. Maximum remaining Feed deferred consideration of EUR 37m is reserved, with possible prior-payment and overlap limitations stated. Working and success paths fund. The adverse path stops in 2028 with EUR 172.15m additional cash required under accelerated assumed repayments. Its IRRs remain null. There are 21 completed annual rows plus the partial failure calculation, not 30 funded rows. The initial failure and material author/reviewer revisions remain preserved.
+
+**Customer follow-up:** NHS Bath's historical own-account kitchen evidence strengthens Rational's customer mechanism without establishing current whole-life payback. Polk County's approved Hach contract supports repeat demand while preserving execution, price concession, cancellation and scope limits. Rational and Veralto retain prior models, price dates and decisions. A scoped Veralto metric-definition ambiguity is documented without a misconduct inference.
+
+**Exploration:** Affordable cooling connects UNEP scenarios, everyday comfort, maintenance and full lifetime cost. A Singapore office experiment supports a context-specific combined fan/temperature-setting result. Blue Star and Daikin remain bounded leads. Growth coincides with margin pressure, using different margin bases. Blue Star's cash-flow and balance-sheet cash reconciliation remains open. Daikin's 60 MW IT-load reference architecture and targeted H2 2027 components do not establish paid deployment. No current purchase valuation is assigned to either.
+
+**Outlook:** Greater technical capability with uneven delivery and access remains the central qualitative 2035 scenario. Affordability, implementation, repairability, funded capacity and evidence of savings are explicit hypotheses with counterforces. Human welfare and shareholder returns remain separate. HF01-HF12 are unchanged, prospective and unresolved.
+
+**Verification and scope:** Independent reconstructions verify both current models. Portable Python 3.12.14 verification reproduces 11 numerical executions, one initial failure signature and explicitly preserves one original-dependent reviewer without default replay. The local original-source mode adds that replay and payload hash checks. Seventy-two source records include one prior record and 61 captured payloads, of which two are non-supporting context/shell bytes. Thirteen dependent RTA rows raise explicit records to 153 and accounted objects to 230, with zero independent market-trial or validation increments. Historical results, 77 source-feasibility references and existing FDR families remain intact.
+
+Current navigation and the journal are updated, and the new verifier joins existing CI. Historical handoff snapshots and anchors are preserved. No portfolio, frozen-protocol, source-state or schedule changes follow from this research.
+
+[Complete cases, cooling exploration, source custody and reviews](delivery-economics-2026-12-04/README.md).

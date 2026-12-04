@@ -1,6 +1,6 @@
 # Investment research: persistent handoff
 
-**Published conclusions through 3 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
+**Published conclusions through 4 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
 
 ## Resume here
 
@@ -10,9 +10,9 @@
 
 ## Work in progress
 
-**Rational and Veralto now have full cases and both remain WAIT_FOR_PRICE_OR_EVIDENCE at 2 December closing prices.** Their primary working five / ten-year quote-currency IRRs are 1.72% / 5.45% and 6.30% / 7.12%, respectively. Retaining current analytical valuation multiples produces materially higher returns. These are conditional cash paths, not probability-weighted expected returns or a cross-company risk ranking. See the [3 December decisions and model conventions](funded-needs-and-exploration-2026-12-03/README.md).
+**Geberit and Novonesis now have full cases and both remain WAIT_FOR_PRICE_OR_EVIDENCE at 3 December reference closes.** Their primary working five / ten-year quote-currency IRRs are -4.21% / 1.68% and 0.09% / 4.55%. Retaining current analytical valuation produces 7.43% / 6.98% and 11.67% / 9.77%. Funding assumptions, different terminal denominators and unresolved evidence materially affect those outcomes. See the [4 December cases and convention comparison](delivery-economics-2026-12-04/README.md).
 
-**Next evidence:** Rational customer payback and growth-capital productivity, Veralto acquisition returns and funded maturity resilience. Geberit and Novonesis are new bounded leads for installation economics and process productivity. Belimo, ResMed and the earlier Indian and global queue remain available. Existing HF01-HF12 forecasts remain prospective and unresolved.
+**Next evidence:** Geberit's investigation status, actual debt timing and installer economics. Novonesis's named customer savings, capacity/acquisition returns and contractual maturities. Rational and Veralto retain their prior WAIT decisions, with new customer follow-up. Blue Star and Daikin join as bounded cooling leads. Belimo, ResMed, Wärtsilä and the earlier Indian and global queue remain available. Existing HF01-HF12 forecasts remain prospective and unresolved.
 
 The ongoing research connects global forces and small recurring needs to affordable customer outcomes, supplier economics and human welfare. More adoption or supplier revenue does not by itself establish better lives or attractive shareholder returns. Existing Indian and global cases retain their dated status until new evidence supports a dated change.
 
@@ -20,6 +20,7 @@ The ongoing research connects global forces and small recurring needs to afforda
 
 | Dated packet | What it establishes | Decisive continuation |
 |---|---|---|
+| [4 December: delivered outcomes and owner cash](delivery-economics-2026-12-04/README.md) | Full Geberit and Novonesis cases remain WAIT. Customer follow-up strengthens mechanisms while preserving payback limits. Cooling connects global needs with small routines. | Actual funding detail, investment and acquisition returns, paid customer outcomes and price. Blue Star and Daikin require full cases. |
 | [3 December: human needs and funded cash](funded-needs-and-exploration-2026-12-03/README.md) | Full Rational and Veralto cases both remain WAIT. Housing, food and functional independence extend the outlook. Geberit and Novonesis are bounded leads. | Independent customer outcomes, incremental capital returns, acquisition economics, maturity funding and price. Preserve alternative valuation conventions and failed drafts. |
 | [2 December: humanity, everyday needs and testable predictions](humanity-needs-and-predictions-2026-12-02/README.md) | A central 2035 scenario of greater capability, electrification and ageing with uneven access. Twelve exploratory 2027–2030 observations remain separate from market-return experiments. | Test affordability, delivered customer value, retained human competence and full owner economics. Keep forecasts and welfare outcomes distinct. |
 | [2 December: global outlook and Pricol / Rishabh cases](global-outlook-and-discovery-2026-12-02/README.md) | Pricol advances to active underwriting with purchase evidence incomplete. Rishabh remains under focused watch. Named overseas businesses remain bounded discovery. | Pricol funding, utilization and dilution. Rishabh cash quality and control remediation. Full customer and funded-cash cases for overseas leads. |

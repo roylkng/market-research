@@ -1,0 +1,400 @@
+{
+  "annual_numeric_cells_checked": 960,
+  "annual_rows_rebuilt": 30,
+  "author_calculator_sha256": "a9f8a3598a3ae2b60b718341181a7ab1522b405c63c368eb348fca75d0e66661",
+  "author_result_sha256": "70b520f7bfe4190640c15c7d4e5c30c3b5b0d2d4519dd8a0efb16727f0f0655a",
+  "cash_bridges_after_gross_spend": {
+    "fy2025": 653.0,
+    "h12025": 246.09999999999997,
+    "h12026": 214.29999999999998
+  },
+  "independent_challenges": {
+    "q4_net_debt_plus_150m": {
+      "adverse": {
+        "first_gap_year": 2029,
+        "maximum_reserve_gap": 147.46695832202738,
+        "primary_10y_irr": null,
+        "primary_5y_irr": null
+      },
+      "success": {
+        "first_gap_year": null,
+        "maximum_reserve_gap": 5.684341886080802e-14,
+        "primary_10y_irr": 0.06171533084262537,
+        "primary_5y_irr": 0.030913205049662218
+      },
+      "working": {
+        "first_gap_year": null,
+        "maximum_reserve_gap": 1.1368683772161603e-13,
+        "primary_10y_irr": 0.015858181209251643,
+        "primary_5y_irr": -0.044063611426460036
+      }
+    },
+    "residual_maturity_2027": {
+      "adverse": {
+        "first_gap_year": 2027,
+        "maximum_reserve_gap": 68.17291860332432,
+        "primary_10y_irr": null,
+        "primary_5y_irr": null
+      },
+      "success": {
+        "first_gap_year": null,
+        "maximum_reserve_gap": 5.684341886080802e-14,
+        "primary_10y_irr": 0.06254248458090228,
+        "primary_5y_irr": 0.0326845378076156
+      },
+      "working": {
+        "first_gap_year": null,
+        "maximum_reserve_gap": 1.1368683772161603e-13,
+        "primary_10y_irr": 0.016864685866050944,
+        "primary_5y_irr": -0.041688214724248496
+      }
+    },
+    "strategic_capex_floor_through_2032": {
+      "adverse": {
+        "first_gap_year": null,
+        "maximum_reserve_gap": 0,
+        "primary_10y_irr": -0.0706566725262116,
+        "primary_5y_irr": -0.19842041653410541
+      },
+      "success": {
+        "first_gap_year": null,
+        "maximum_reserve_gap": 5.684341886080802e-14,
+        "primary_10y_irr": 0.06257064870744344,
+        "primary_5y_irr": 0.03262958861274423
+      },
+      "working": {
+        "first_gap_year": null,
+        "maximum_reserve_gap": 1.1368683772161603e-13,
+        "primary_10y_irr": 0.016767340715752144,
+        "primary_5y_irr": -0.0421084072610311
+      }
+    }
+  },
+  "independent_market_trial_increment": 0,
+  "independent_validation_evidence_increment": 0,
+  "input_sha256": "a5123774db1c25dd8db137af8aa4778f872cf196a5257689072833b82dbee316",
+  "limitations": [
+    "No author helpers imported. Inputs are shared, so this is dependent model review, not independent market evidence.",
+    "Cash, residual-debt composition, maturity proxy and actual facility access are unresolved assumptions. Annual arithmetic does not verify intra-year financing.",
+    "Pending investigation outcome and materiality are not modeled. No misconduct finding is inferred.",
+    "Alternative terminal conventions and all scenarios remain conditional, not probabilities or promised returns."
+  ],
+  "live_capital_allowed": false,
+  "retained_current_multiple": 33.12784277131613,
+  "reverse_growth_checks": [
+    {
+      "horizon": 10,
+      "hurdle": 0.1,
+      "required_constant_growth": 0.13508387495397145,
+      "verified_irr": 0.09999999999999998
+    },
+    {
+      "horizon": 10,
+      "hurdle": 0.12,
+      "required_constant_growth": 0.1580623373763249,
+      "verified_irr": 0.11999999999999977
+    },
+    {
+      "horizon": 10,
+      "hurdle": 0.08,
+      "required_constant_growth": 0.11215585719251286,
+      "verified_irr": 0.08000000000000018
+    },
+    {
+      "horizon": 5,
+      "hurdle": 0.1,
+      "required_constant_growth": 0.2128913573654755,
+      "verified_irr": 0.09999999999999998
+    },
+    {
+      "horizon": 5,
+      "hurdle": 0.12,
+      "required_constant_growth": 0.2369621956344169,
+      "verified_irr": 0.11999999999999977
+    },
+    {
+      "horizon": 5,
+      "hurdle": 0.08,
+      "required_constant_growth": 0.18888208011366625,
+      "verified_irr": 0.08000000000000018
+    }
+  ],
+  "review_calculator_sha256": "c35d79d867ebca12e3faa257a279f6151359047e9805c07593df67adaf64fe76",
+  "runtime": "3.12.14",
+  "scenarios": {
+    "adverse": {
+      "conventions": {
+        "primary": {
+          "10": {
+            "flows": [
+              -589.131,
+              3.3426321099838177,
+              4.635560266644309,
+              0.22818029870285553,
+              8.33673599452756,
+              7.300435362214672,
+              8.191499649434629,
+              14.879110799058317,
+              15.018329489481731,
+              15.312256518409372,
+              226.37422693733703
+            ],
+            "irr": -0.06947111929110422,
+            "price_for_hurdle": {
+              "10": 129.65639178602547,
+              "12": 111.08201675986686,
+              "8": 152.0592167004174
+            },
+            "terminal_enterprise_value": 6862.336883768168,
+            "terminal_equity_value": 6862.336883768168
+          },
+          "5": {
+            "flows": [
+              -589.131,
+              3.3426321099838177,
+              4.635560266644309,
+              0.22818029870285553,
+              8.33673599452756,
+              187.48692607211606
+            ],
+            "irr": -0.19581606451274686,
+            "price_for_hurdle": {
+              "10": 128.50742914733672,
+              "12": 117.93593118143681,
+              "8": 140.27722762073356
+            },
+            "terminal_enterprise_value": 6172.329194975683,
+            "terminal_equity_value": 5867.379194975683
+          }
+        },
+        "retained_current": {
+          "10": {
+            "flows": [
+              -589.131,
+              3.3426321099838177,
+              4.635560266644309,
+              0.22818029870285553,
+              8.33673599452756,
+              7.300435362214672,
+              8.191499649434629,
+              14.879110799058317,
+              15.018329489481731,
+              15.312256518409372,
+              574.1456596552689
+            ],
+            "irr": 0.01056093452724649,
+            "price_for_hurdle": {
+              "10": 263.07026456183877,
+              "12": 222.49803047725587,
+              "8": 312.3432594634293
+            },
+            "terminal_enterprise_value": 18186.753386342032,
+            "terminal_equity_value": 18186.753386342032
+          },
+          "5": {
+            "flows": [
+              -589.131,
+              3.3426321099838177,
+              4.635560266644309,
+              0.22818029870285553,
+              8.33673599452756,
+              500.2899556670021
+            ],
+            "irr": -0.026193546620692787,
+            "price_for_hurdle": {
+              "10": 321.76720127964387,
+              "12": 294.5457217707683,
+              "8": 352.1065668481278
+            },
+            "terminal_enterprise_value": 16358.076088316697,
+            "terminal_equity_value": 16053.126088316696
+          }
+        }
+      },
+      "maximum_annual_funding_gap": 0
+    },
+    "success": {
+      "conventions": {
+        "primary": {
+          "10": {
+            "flows": [
+              -589.131,
+              7.021193261527019,
+              10.360942232687524,
+              7.485369036412455,
+              14.752119886728735,
+              15.129210161933877,
+              19.944880701845815,
+              27.732366617299196,
+              29.34682795409014,
+              30.999972164404603,
+              874.0079944130734
+            ],
+            "irr": 0.06257064870744344,
+            "price_for_hurdle": {
+              "10": 427.19838493799034,
+              "12": 363.08923959224984,
+              "8": 504.8894786699009
+            },
+            "terminal_enterprise_value": 27393.921754231054,
+            "terminal_equity_value": 27393.921754231054
+          },
+          "5": {
+            "flows": [
+              -589.131,
+              7.021193261527019,
+              10.360942232687524,
+              7.485369036412455,
+              14.752119886728735,
+              649.1196147354947
+            ],
+            "irr": 0.03262958861274423,
+            "price_for_hurdle": {
+              "10": 431.53994036922705,
+              "12": 395.58177209318154,
+              "8": 471.5912649777002
+            },
+            "terminal_enterprise_value": 20949.46166651595,
+            "terminal_equity_value": 20644.511666515948
+          }
+        },
+        "retained_current": {
+          "10": {
+            "flows": [
+              -589.131,
+              7.021193261527019,
+              10.360942232687524,
+              7.485369036412455,
+              14.752119886728735,
+              15.129210161933877,
+              19.944880701845815,
+              27.732366617299196,
+              29.34682795409014,
+              30.999972164404603,
+              1286.8607408341802
+            ],
+            "irr": 0.09987491019395811,
+            "price_for_hurdle": {
+              "10": 585.5790873312338,
+              "12": 495.35544357290814,
+              "8": 695.1687858143129
+            },
+            "terminal_enterprise_value": 40837.56897437564,
+            "terminal_equity_value": 40837.56897437564
+          },
+          "5": {
+            "flows": [
+              -589.131,
+              7.021193261527019,
+              10.360942232687524,
+              7.485369036412455,
+              14.752119886728735,
+              964.8481497974357
+            ],
+            "irr": 0.11512063122190963,
+            "price_for_hurdle": {
+              "10": 626.6071838699128,
+              "12": 573.843314293019,
+              "8": 685.4017483480875
+            },
+            "terminal_enterprise_value": 31230.471250442468,
+            "terminal_equity_value": 30925.521250442467
+          }
+        }
+      },
+      "maximum_annual_funding_gap": 5.684341886080802e-14
+    },
+    "working": {
+      "conventions": {
+        "primary": {
+          "10": {
+            "flows": [
+              -589.131,
+              8.374953816233814,
+              11.059984039495005,
+              7.40083891858072,
+              14.408579577110189,
+              14.024513246540574,
+              16.389531182811854,
+              23.512481170815214,
+              24.409442394509796,
+              25.288634761033702,
+              540.912399040056
+            ],
+            "irr": 0.01680245201288899,
+            "price_for_hurdle": {
+              "10": 291.3811681656828,
+              "12": 249.50614180666096,
+              "8": 341.97036561469616
+            },
+            "terminal_enterprise_value": 16760.529774694784,
+            "terminal_equity_value": 16760.529774694784
+          },
+          "5": {
+            "flows": [
+              -589.131,
+              8.374953816233814,
+              11.059984039495005,
+              7.40083891858072,
+              14.408579577110189,
+              437.85606669073326
+            ],
+            "irr": -0.042062025427262284,
+            "price_for_hurdle": {
+              "10": 302.51727247485917,
+              "12": 277.78165556471566,
+              "8": 330.0497342433823
+            },
+            "terminal_enterprise_value": 14106.098071951603,
+            "terminal_equity_value": 13801.148071951602
+          }
+        },
+        "retained_current": {
+          "10": {
+            "flows": [
+              -589.131,
+              8.374953816233814,
+              11.059984039495005,
+              7.40083891858072,
+              14.408579577110189,
+              14.024513246540574,
+              16.389531182811854,
+              23.512481170815214,
+              24.409442394509796,
+              25.288634761033702,
+              964.0232803122163
+            ],
+            "irr": 0.06979877616494401,
+            "price_for_hurdle": {
+              "10": 453.6971492195103,
+              "12": 385.0587586026203,
+              "8": 536.9775347122451
+            },
+            "terminal_enterprise_value": 30538.21073270282,
+            "terminal_equity_value": 30538.21073270282
+          },
+          "5": {
+            "flows": [
+              -589.131,
+              8.374953816233814,
+              11.059984039495005,
+              7.40083891858072,
+              14.408579577110189,
+              793.9571963546763
+            ],
+            "irr": 0.074253450321211,
+            "price_for_hurdle": {
+              "10": 522.5280033940584,
+              "12": 478.83771956775286,
+              "8": 571.2004260782254
+            },
+            "terminal_enterprise_value": 25701.752947440804,
+            "terminal_equity_value": 25396.802947440803
+          }
+        }
+      },
+      "maximum_annual_funding_gap": 1.1368683772161603e-13
+    }
+  },
+  "status": "PASS_INDEPENDENT_NUMERICAL_RECONSTRUCTION"
+}

@@ -1,0 +1,2169 @@
+{
+  "calculator_sha256": "a9f8a3598a3ae2b60b718341181a7ab1522b405c63c368eb348fca75d0e66661",
+  "cash_bridges": {
+    "fy2025": {
+      "asset_disposals": 1.7,
+      "cash_after_gross_spend": 653.0,
+      "cfo": 866.9,
+      "government_grants": 3.9,
+      "gross_cash_capex": 164.9,
+      "income_tax_expense": 136.8,
+      "income_taxes_paid": 111.2,
+      "interest_paid": 28.4,
+      "issuer_fcf_reconciled": 658.6,
+      "lease_principal": 18.2,
+      "other_financing_paid": 2.4
+    },
+    "h12025": {
+      "asset_disposals": 1.1,
+      "cash_after_gross_spend": 246.09999999999997,
+      "cfo": 323.4,
+      "government_grants": 0.0,
+      "gross_cash_capex": 62.8,
+      "income_tax_expense": 75.7,
+      "income_taxes_paid": 41.2,
+      "interest_paid": 4.9,
+      "issuer_fcf_reconciled": 247.19999999999996,
+      "lease_principal": 8.7,
+      "other_financing_paid": 0.9
+    },
+    "h12026": {
+      "asset_disposals": 1.0,
+      "cash_after_gross_spend": 214.3,
+      "cfo": 308.3,
+      "government_grants": 1.9,
+      "gross_cash_capex": 78.6,
+      "income_tax_expense": 78.8,
+      "income_taxes_paid": 58.2,
+      "interest_paid": 5.3,
+      "issuer_fcf_reconciled": 217.20000000000002,
+      "lease_principal": 8.8,
+      "other_financing_paid": 1.3
+    },
+    "ttm_to_june2026": {
+      "asset_disposals": 1.6,
+      "cash_after_gross_spend": 621.2,
+      "cfo": 851.8000000000001,
+      "government_grants": 5.8,
+      "gross_cash_capex": 180.7,
+      "income_tax_expense": 139.90000000000003,
+      "income_taxes_paid": 128.2,
+      "interest_paid": 28.799999999999997,
+      "issuer_fcf_reconciled": 628.6,
+      "lease_principal": 18.3,
+      "other_financing_paid": 2.8000000000000003
+    }
+  },
+  "early_residual_debt_maturity_all_scenarios": {
+    "adverse": {
+      "funded_all_years": false,
+      "funding_shortfalls": [
+        {
+          "cash_remaining": 301.21956139667566,
+          "gap_to_required_cash": 68.17291860332432,
+          "principal_paid": 326.47419896680003,
+          "required_closing_cash": 369.39248,
+          "year": 2027
+        }
+      ],
+      "horizons": {
+        "10": {
+          "primary_irr": null,
+          "retained_irr": null
+        },
+        "5": {
+          "primary_irr": null,
+          "retained_irr": null
+        }
+      },
+      "maximum_funding_gap": 68.17291860332432
+    },
+    "success": {
+      "funded_all_years": true,
+      "funding_shortfalls": [],
+      "horizons": {
+        "10": {
+          "primary_irr": 0.06254248458090228,
+          "retained_irr": 0.0997830526704323
+        },
+        "5": {
+          "primary_irr": 0.0326845378076156,
+          "retained_irr": 0.11489909262699827
+        }
+      },
+      "maximum_funding_gap": 5.684341886080802e-14
+    },
+    "working": {
+      "funded_all_years": true,
+      "funding_shortfalls": [],
+      "horizons": {
+        "10": {
+          "primary_irr": 0.016864685866050944,
+          "retained_irr": 0.06975774684638425
+        },
+        "5": {
+          "primary_irr": -0.041688214724248496,
+          "retained_irr": 0.07416038067576813
+        }
+      },
+      "maximum_funding_gap": 0.0
+    }
+  },
+  "funding_gate": {
+    "current_available_capacity": null,
+    "disclosed_facility_chf_m": 500.0,
+    "disclosed_facility_expiry": "2030-11",
+    "limits": "Residual debt is synthetic. Facility expiry is a modeling proxy, not proof of residual-debt maturity. Early-2027 acceleration fails the adverse required-cash reserve. Old undrawn facility capacity is not credited as new borrowing or verified current liquidity.",
+    "source": "G01 consolidated note 14, read with G02 balance sheet and G03 net debt",
+    "status": "OPEN_CONDITIONAL_ON_CURRENT_BALANCE_AND_MATURITIES",
+    "unused_capacity_observation_date": "2025-12-31"
+  },
+  "inputs_sha256": "a5123774db1c25dd8db137af8aa4778f872cf196a5257689072833b82dbee316",
+  "limitations": [
+    "Opening balance is synthetic, not a verified December balance sheet.",
+    "Annual funding does not prove intra-year liquidity or credit availability. Funding gate stays open because residual-debt identity and maturity are unverified.",
+    "No quantified competition-law remedy is included. Review gate remains open.",
+    "Terminal discount and growth assumptions compound the operating scenarios.",
+    "Reverse-growth calculations are dependent sensitivities, not additional evidence or probabilities.",
+    "Personal tax excluded, transaction costs are analytical assumptions."
+  ],
+  "model_version": "1.2",
+  "opening": {
+    "bonds": [
+      {
+        "coupon": 0.0075,
+        "due_year": 2027,
+        "principal": 150.0
+      },
+      {
+        "coupon": 0.006,
+        "due_year": 2028,
+        "principal": 125.0
+      },
+      {
+        "coupon": 0.0175,
+        "due_year": 2029,
+        "principal": 200.0
+      },
+      {
+        "coupon": 0.00875,
+        "due_year": 2030,
+        "principal": 180.0
+      },
+      {
+        "coupon": 0.01125,
+        "due_year": 2031,
+        "principal": 175.0
+      },
+      {
+        "coupon": 0.023,
+        "due_year": 2032,
+        "principal": 225.0
+      },
+      {
+        "coupon": 0.0095,
+        "due_year": 2033,
+        "principal": 200.0
+      }
+    ],
+    "cash": 300.0,
+    "gross_financial_debt": 1431.4741989668,
+    "net_financial_debt": 1131.4741989668,
+    "other_financial_debt": 176.47419896680003
+  },
+  "price": {
+    "date": "2026-12-03",
+    "limits": "Full StockAnalysis historical row and Yahoo closing banner agree. SIX retrieved intraday snapshot is not the close. Not an executable fill.",
+    "source_ids": [
+      "G08",
+      "G15"
+    ],
+    "status": "SECONDARY_COMPLETED_CLOSE_CHECKED",
+    "value": 586.2
+  },
+  "python_version": "3.12.14",
+  "retained_current_calibration": {
+    "cash_needed_for_operations": 259.992,
+    "enterprise_value_proxy": 20611.146198966802,
+    "equity_value_proxy": 18992.88,
+    "multiple": 33.12784277131613,
+    "normalized_cash": {
+      "cash_leases": 21.652458749999997,
+      "ebit": 811.1344162499997,
+      "ebitda": 982.6885124999998,
+      "funded_unlevered_cash": 622.1698871625001,
+      "growth_capex": 36.56137499999977,
+      "maintenance": 129.9147525,
+      "next_year_sales": 3331.1474999999996,
+      "nonlease_da_for_tax": 149.90163749999996,
+      "nwc_investment": 9.749699999999939,
+      "operating_cash_investment": 6.49979999999996,
+      "other_financing_admin": 2.5,
+      "tax": 153.64053908749995
+    }
+  },
+  "reverse_constant_chf_sales_growth_for_hurdle": {
+    "10": {
+      "10": 0.13508387495397145,
+      "12": 0.1580623373763249,
+      "8": 0.11215585719251286
+    },
+    "5": {
+      "10": 0.2128913573654755,
+      "12": 0.2369621956344169,
+      "8": 0.18888208011366625
+    }
+  },
+  "reverse_search_domain": {
+    "10": {
+      "grid_step": 0.001,
+      "maximum_funded_grid_growth": 0.25,
+      "maximum_funded_grid_irr": 0.19966816465822979,
+      "searched_growth_range": [
+        0.0,
+        0.25
+      ]
+    },
+    "5": {
+      "grid_step": 0.001,
+      "maximum_funded_grid_growth": 0.25,
+      "maximum_funded_grid_irr": 0.1308131852077571,
+      "searched_growth_range": [
+        0.0,
+        0.25
+      ]
+    }
+  },
+  "scenarios": {
+    "adverse": {
+      "annual": [
+        {
+          "cash_leases": 19.856889,
+          "closing_cash": 369.39248,
+          "closing_financial_debt": 1281.4741989668,
+          "closing_nwc": 391.5,
+          "closure_payment": 16.9,
+          "corporate_cash_tax": 107.4586026778523,
+          "distribution": 108.30128036347571,
+          "distribution_per_share": 3.3426321099838185,
+          "ebit": 591.1243109999999,
+          "ebitda": 748.45197,
+          "ebitda_margin": 0.245,
+          "funded_operating_cash_before_principal": 327.6937603634757,
+          "funding_gap": 0.0,
+          "growth": -0.06,
+          "growth_capex": 0.0,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 23.052717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 188.91,
+          "maintenance_capex": 146.2455,
+          "next_year_principal_reserved": 125.0,
+          "nonlease_da_for_tax": 137.47077,
+          "nwc_investment": 0.0,
+          "opening_cash": 300.0,
+          "opening_financial_debt": 1431.4741989668,
+          "opening_sales": 3249.9,
+          "operating_cash_required": 244.39248,
+          "other_financing_admin": 2.5,
+          "period": 1,
+          "principal_paid": 150.0,
+          "required_closing_cash": 369.39248,
+          "sales": 3054.906,
+          "scenario": "adverse",
+          "strategic_capex_topup": 83.75450000000001,
+          "year": 2027
+        },
+        {
+          "cash_leases": 19.459751219999998,
+          "closing_cash": 439.5046304,
+          "closing_financial_debt": 1156.4741989668,
+          "closing_nwc": 391.5,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 108.27019778205232,
+          "distribution": 150.1921526392755,
+          "distribution_per_share": 4.635560266644306,
+          "ebit": 594.27086418,
+          "ebitda": 748.45197,
+          "ebitda_margin": 0.25,
+          "funded_operating_cash_before_principal": 345.3043030392755,
+          "funding_gap": 0.0,
+          "growth": -0.02,
+          "growth_capex": 0.0,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 21.927717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 167.92,
+          "maintenance_capex": 146.2455,
+          "next_year_principal_reserved": 200.0,
+          "nonlease_da_for_tax": 134.72135459999998,
+          "nwc_investment": 0.0,
+          "opening_cash": 369.39248,
+          "opening_financial_debt": 1281.4741989668,
+          "opening_sales": 3054.906,
+          "operating_cash_required": 239.5046304,
+          "other_financing_admin": 2.5,
+          "period": 2,
+          "principal_paid": 125.0,
+          "required_closing_cash": 439.5046304,
+          "sales": 2993.80788,
+          "scenario": "adverse",
+          "strategic_capex_topup": 83.75450000000001,
+          "year": 2028
+        },
+        {
+          "cash_leases": 19.751647488299998,
+          "closing_cash": 599.5713988228,
+          "closing_financial_debt": 956.4741989668,
+          "closing_nwc": 391.5,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 112.99314899325529,
+          "distribution": 7.393041677972519,
+          "distribution_per_share": 0.22818029870285553,
+          "ebit": 618.3785021336998,
+          "ebitda": 774.8723245409999,
+          "ebitda_margin": 0.255,
+          "funded_operating_cash_before_principal": 367.45981010077253,
+          "funding_gap": 0.0,
+          "growth": 0.015,
+          "growth_capex": 26.94427091999987,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 21.177717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 146.92999999999998,
+          "maintenance_capex": 146.2455,
+          "next_year_principal_reserved": 356.47419896680003,
+          "nonlease_da_for_tax": 136.74217491899998,
+          "nwc_investment": 0.0,
+          "opening_cash": 439.5046304,
+          "opening_financial_debt": 1156.4741989668,
+          "opening_sales": 2993.80788,
+          "operating_cash_required": 243.09719985599997,
+          "other_financing_admin": 2.5,
+          "period": 3,
+          "principal_paid": 200.0,
+          "required_closing_cash": 599.5713988228,
+          "sales": 3038.7149981999996,
+          "scenario": "adverse",
+          "strategic_capex_topup": 56.81022908000014,
+          "year": 2029
+        },
+        {
+          "cash_leases": 20.047922200624495,
+          "closing_cash": 421.74365785384,
+          "closing_financial_debt": 600.0,
+          "closing_nwc": 391.5,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 118.35060866135068,
+          "distribution": 270.1102462226929,
+          "distribution_per_share": 8.33673599452756,
+          "ebit": 643.0756582815703,
+          "ebitda": 801.9168880249798,
+          "ebitda_margin": 0.26,
+          "funded_operating_cash_before_principal": 448.75670422053287,
+          "funding_gap": 0.0,
+          "growth": 0.015,
+          "growth_capex": 27.34843498379978,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 17.677717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 125.93999999999997,
+          "maintenance_capex": 146.2455,
+          "next_year_principal_reserved": 175.0,
+          "nonlease_da_for_tax": 138.79330754278496,
+          "nwc_investment": 0.0,
+          "opening_cash": 599.5713988228,
+          "opening_financial_debt": 956.4741989668,
+          "opening_sales": 3038.7149981999996,
+          "operating_cash_required": 246.74365785383995,
+          "other_financing_admin": 2.5,
+          "period": 4,
+          "principal_paid": 356.47419896680003,
+          "required_closing_cash": 421.74365785384,
+          "sales": 3084.2957231729993,
+          "scenario": "adverse",
+          "strategic_capex_topup": 0.0,
+          "year": 2030
+        },
+        {
+          "cash_leases": 20.348641033633857,
+          "closing_cash": 475.4448127216475,
+          "closing_financial_debt": 425.0,
+          "closing_nwc": 391.5,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 121.82382819960083,
+          "distribution": 236.53410573575536,
+          "distribution_per_share": 7.300435362214672,
+          "ebit": 652.7217931557939,
+          "ebitda": 813.9456413453544,
+          "ebitda_margin": 0.26,
+          "funded_operating_cash_before_principal": 465.23526060356295,
+          "funding_gap": 0.0,
+          "growth": 0.015,
+          "growth_capex": 27.758661508556724,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 9.04375,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 104.94999999999996,
+          "maintenance_capex": 146.2455,
+          "next_year_principal_reserved": 225.0,
+          "nonlease_da_for_tax": 140.87520715592672,
+          "nwc_investment": 0.0,
+          "opening_cash": 421.74365785384,
+          "opening_financial_debt": 600.0,
+          "opening_sales": 3084.2957231729993,
+          "operating_cash_required": 250.4448127216475,
+          "other_financing_admin": 2.5,
+          "period": 5,
+          "principal_paid": 175.0,
+          "required_closing_cash": 475.4448127216475,
+          "sales": 3130.560159020594,
+          "scenario": "adverse",
+          "strategic_capex_topup": 0.0,
+          "year": 2031
+        },
+        {
+          "cash_leases": 20.755613854306535,
+          "closing_cash": 455.45370897608046,
+          "closing_financial_debt": 200.0,
+          "closing_nwc": 391.5,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 124.67823351359286,
+          "distribution": 265.404588641682,
+          "distribution_per_share": 8.191499649434629,
+          "ebit": 665.7762290189098,
+          "ebitda": 830.2245541722615,
+          "ebitda_margin": 0.26,
+          "funded_operating_cash_before_principal": 470.41348489611494,
+          "funding_gap": 0.0,
+          "growth": 0.02,
+          "growth_capex": 37.56672190824711,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 7.074999999999999,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 83.95999999999995,
+          "maintenance_capex": 146.2455,
+          "next_year_principal_reserved": 200.0,
+          "nonlease_da_for_tax": 143.69271129904524,
+          "nwc_investment": 0.0,
+          "opening_cash": 475.4448127216475,
+          "opening_financial_debt": 425.0,
+          "opening_sales": 3130.560159020594,
+          "operating_cash_required": 255.45370897608046,
+          "other_financing_admin": 2.5,
+          "period": 6,
+          "principal_paid": 225.0,
+          "required_closing_cash": 455.45370897608046,
+          "sales": 3193.1713622010056,
+          "scenario": "adverse",
+          "strategic_capex_topup": 0.0,
+          "year": 2032
+        },
+        {
+          "cash_leases": 21.17072613139267,
+          "closing_cash": 260.56278315560206,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 391.5,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 128.19143318386472,
+          "distribution": 482.08318988948946,
+          "distribution_per_share": 14.879110799058317,
+          "ebit": 679.0917535992879,
+          "ebitda": 846.8290452557068,
+          "ebitda_margin": 0.26,
+          "funded_operating_cash_before_principal": 487.19226406901106,
+          "funding_gap": 0.0,
+          "growth": 0.02,
+          "growth_capex": 38.31805634641223,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 1.9,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 62.96999999999995,
+          "maintenance_capex": 146.56656552502616,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 146.56656552502616,
+          "nwc_investment": 0.0,
+          "opening_cash": 455.45370897608046,
+          "opening_financial_debt": 200.0,
+          "opening_sales": 3193.1713622010056,
+          "operating_cash_required": 260.56278315560206,
+          "other_financing_admin": 2.5,
+          "period": 7,
+          "principal_paid": 200.0,
+          "required_closing_cash": 260.56278315560206,
+          "sales": 3257.034789445026,
+          "scenario": "adverse",
+          "strategic_capex_topup": 0.0,
+          "year": 2033
+        },
+        {
+          "cash_leases": 21.594140654020524,
+          "closing_cash": 265.77403881871413,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 398.6610582280712,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 131.132981847542,
+          "distribution": 486.59387545920805,
+          "distribution_per_share": 15.018329489481731,
+          "ebit": 692.6735886712737,
+          "ebitda": 863.765626160821,
+          "ebitda_margin": 0.26,
+          "funded_operating_cash_before_principal": 491.80513112232006,
+          "funding_gap": 0.0,
+          "growth": 0.02,
+          "growth_capex": 39.08441747334045,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 41.97999999999995,
+          "maintenance_capex": 149.4978968355267,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 149.4978968355267,
+          "nwc_investment": 7.1610582280712265,
+          "opening_cash": 260.56278315560206,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 3257.034789445026,
+          "operating_cash_required": 265.77403881871413,
+          "other_financing_admin": 2.5,
+          "period": 8,
+          "principal_paid": 0,
+          "required_closing_cash": 265.77403881871413,
+          "sales": 3322.175485233927,
+          "scenario": "adverse",
+          "strategic_capex_topup": 0.0,
+          "year": 2034
+        },
+        {
+          "cash_leases": 22.026023467100934,
+          "closing_cash": 271.0895195950884,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 406.6342793926326,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 133.76514148449286,
+          "distribution": 496.1171111964636,
+          "distribution_per_share": 15.312256518409372,
+          "ebit": 706.5270604446993,
+          "ebitda": 881.0409386840374,
+          "ebitda_margin": 0.26,
+          "funded_operating_cash_before_principal": 501.4325919728378,
+          "funding_gap": 0.0,
+          "growth": 0.02,
+          "growth_capex": 39.86610582280709,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 20.989999999999945,
+          "maintenance_capex": 152.48785477223723,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 152.48785477223723,
+          "nwc_investment": 7.97322116456138,
+          "opening_cash": 265.77403881871413,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 3322.175485233927,
+          "operating_cash_required": 271.0895195950884,
+          "other_financing_admin": 2.5,
+          "period": 9,
+          "principal_paid": 0,
+          "required_closing_cash": 271.0895195950884,
+          "sales": 3388.6189949386053,
+          "scenario": "adverse",
+          "strategic_capex_topup": 0.0,
+          "year": 2035
+        },
+        {
+          "cash_leases": 22.466543936442953,
+          "closing_cash": 276.5113099869902,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 414.7669649804853,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 136.44994431418272,
+          "distribution": 506.4997534203926,
+          "distribution_per_share": 15.632708438901007,
+          "ebit": 720.6576016535932,
+          "ebitda": 898.6617574577182,
+          "ebitda_margin": 0.26,
+          "funded_operating_cash_before_principal": 511.9215438122945,
+          "funding_gap": 0.0,
+          "growth": 0.02,
+          "growth_capex": 40.66342793926333,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.989999999999945,
+          "legacy_pension_remaining": 0.0,
+          "maintenance_capex": 155.537611867682,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 155.537611867682,
+          "nwc_investment": 8.132685587852677,
+          "opening_cash": 271.0895195950884,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 3388.6189949386053,
+          "operating_cash_required": 276.5113099869902,
+          "other_financing_admin": 2.5,
+          "period": 10,
+          "principal_paid": 0,
+          "required_closing_cash": 276.5113099869902,
+          "sales": 3456.3913748373775,
+          "scenario": "adverse",
+          "strategic_capex_topup": 0.0,
+          "year": 2036
+        }
+      ],
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "conventions": {
+            "primary": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                3.3426321099838185,
+                4.635560266644306,
+                0.22818029870285553,
+                8.33673599452756,
+                7.300435362214672,
+                8.191499649434629,
+                14.879110799058317,
+                15.018329489481731,
+                15.312256518409372,
+                226.37422693733703
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": -0.08808169690528217,
+                "0.0": -0.06947111929110422,
+                "0.02": -0.050860541676926274
+              },
+              "irr_chf": -0.06947111929110422,
+              "price_for_hurdle": {
+                "10": 129.65639178602547,
+                "12": 111.08201675986685,
+                "8": 152.0592167004174
+              },
+              "terminal_enterprise_value": 6862.336883768168,
+              "terminal_equity_value": 6862.336883768168,
+              "terminal_exit_per_share_after_cost": 210.74151849843602,
+              "terminal_forward_cash_multiple": 12.5,
+              "terminal_share_of_undiscounted_receipts": 0.6940986601897396
+            },
+            "retained_current": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                3.3426321099838185,
+                4.635560266644306,
+                0.22818029870285553,
+                8.33673599452756,
+                7.300435362214672,
+                8.191499649434629,
+                14.879110799058317,
+                15.018329489481731,
+                15.312256518409372,
+                574.1456596552689
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": -0.00965028416329855,
+                "0.0": 0.01056093452724649,
+                "0.02": 0.030772153217791254
+              },
+              "irr_chf": 0.01056093452724649,
+              "price_for_hurdle": {
+                "10": 263.07026456183877,
+                "12": 222.49803047725587,
+                "8": 312.3432594634293
+              },
+              "terminal_enterprise_value": 18186.753386342032,
+              "terminal_equity_value": 18186.753386342032,
+              "terminal_exit_per_share_after_cost": 558.5129512163679,
+              "terminal_forward_cash_multiple": 33.12784277131613,
+              "terminal_share_of_undiscounted_receipts": 0.8574166138971877
+            }
+          },
+          "cumulative_distribution_per_share": 92.87744892735827,
+          "cumulative_growth_capex": 277.55009690242656,
+          "cumulative_maintenance": 1481.562929000472,
+          "cumulative_principal_paid": 1431.4741989668,
+          "cumulative_strategic_capex_topup": 224.31922908000016,
+          "maximum_funding_gap": 0.0,
+          "terminal_cash_bridge": {
+            "cash_leases": 22.803542095489593,
+            "ebit": 731.467465678397,
+            "ebitda": 912.1416838195838,
+            "funded_unlevered_cash": 548.9869507014535,
+            "growth_capex": 31.107522373536085,
+            "maintenance": 157.8706760456972,
+            "next_year_sales": 3508.2372454599376,
+            "nonlease_da_for_tax": 157.8706760456972,
+            "nwc_investment": 6.221504474707217,
+            "operating_cash_investment": 4.147669649804811,
+            "other_financing_admin": 2.5,
+            "tax": 138.50381847889545
+          }
+        },
+        "5": {
+          "conventions": {
+            "primary": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                3.3426321099838185,
+                4.635560266644306,
+                0.22818029870285553,
+                8.33673599452756,
+                187.486926072116
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": -0.211899743222492,
+                "0.0": -0.19581606451274697,
+                "0.02": -0.17973238580300183
+              },
+              "irr_chf": -0.19581606451274697,
+              "price_for_hurdle": {
+                "10": 128.5074291473367,
+                "12": 117.93593118143677,
+                "8": 140.27722762073353
+              },
+              "terminal_enterprise_value": 6172.329194975681,
+              "terminal_equity_value": 5867.3791949756815,
+              "terminal_exit_per_share_after_cost": 180.18649070990134,
+              "terminal_forward_cash_multiple": 12.5,
+              "terminal_share_of_undiscounted_receipts": 0.8831370878202967
+            },
+            "retained_current": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                3.3426321099838185,
+                4.635560266644306,
+                0.22818029870285553,
+                8.33673599452756,
+                500.289955667002
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": -0.04566967568827901,
+                "0.0": -0.026193546620692898,
+                "0.02": -0.006717417553106675
+              },
+              "irr_chf": -0.026193546620692898,
+              "price_for_hurdle": {
+                "10": 321.7672012796438,
+                "12": 294.54572177076824,
+                "8": 352.1065668481277
+              },
+              "terminal_enterprise_value": 16358.076088316691,
+              "terminal_equity_value": 16053.126088316692,
+              "terminal_exit_per_share_after_cost": 492.98952030478733,
+              "terminal_forward_cash_multiple": 33.12784277131613,
+              "terminal_share_of_undiscounted_receipts": 0.9538660629952799
+            }
+          },
+          "cumulative_distribution_per_share": 23.84354403207321,
+          "cumulative_growth_capex": 82.05136741235637,
+          "cumulative_maintenance": 731.2275,
+          "cumulative_principal_paid": 1006.4741989668,
+          "cumulative_strategic_capex_topup": 224.31922908000016,
+          "maximum_funding_gap": 0.0,
+          "terminal_cash_bridge": {
+            "cash_leases": 20.653870649138366,
+            "ebit": 662.5126200531306,
+            "ebitda": 826.1548259655347,
+            "funded_unlevered_cash": 493.7863355980545,
+            "growth_capex": 28.175041431185125,
+            "maintenance": 146.2455,
+            "next_year_sales": 3177.5185614059023,
+            "nonlease_da_for_tax": 142.9883352632656,
+            "nwc_investment": 5.635008286237025,
+            "operating_cash_investment": 3.7566721908246836,
+            "other_financing_admin": 2.5,
+            "tax": 125.40239781009481
+          }
+        }
+      },
+      "opening": {
+        "bonds": [
+          {
+            "coupon": 0.0075,
+            "due_year": 2027,
+            "principal": 150.0
+          },
+          {
+            "coupon": 0.006,
+            "due_year": 2028,
+            "principal": 125.0
+          },
+          {
+            "coupon": 0.0175,
+            "due_year": 2029,
+            "principal": 200.0
+          },
+          {
+            "coupon": 0.00875,
+            "due_year": 2030,
+            "principal": 180.0
+          },
+          {
+            "coupon": 0.01125,
+            "due_year": 2031,
+            "principal": 175.0
+          },
+          {
+            "coupon": 0.023,
+            "due_year": 2032,
+            "principal": 225.0
+          },
+          {
+            "coupon": 0.0095,
+            "due_year": 2033,
+            "principal": 200.0
+          }
+        ],
+        "cash": 300.0,
+        "gross_financial_debt": 1431.4741989668,
+        "net_financial_debt": 1131.4741989668,
+        "other_financial_debt": 176.47419896680003
+      }
+    },
+    "success": {
+      "annual": [
+        {
+          "cash_leases": 22.814298,
+          "closing_cash": 405.79136000000005,
+          "closing_financial_debt": 1281.4741989668,
+          "closing_nwc": 421.18704,
+          "closure_payment": 16.9,
+          "corporate_cash_tax": 160.8645343678523,
+          "distribution": 227.4866616734755,
+          "distribution_per_share": 7.0211932615270225,
+          "ebit": 872.2081619999999,
+          "ebitda": 1052.9676,
+          "ebitda_margin": 0.3,
+          "funded_operating_cash_before_principal": 483.27802167347556,
+          "funding_gap": 0.0,
+          "growth": 0.08,
+          "growth_capex": 155.9952000000001,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 23.052717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 188.91,
+          "maintenance_capex": 136.88578800000002,
+          "next_year_principal_reserved": 125.0,
+          "nonlease_da_for_tax": 157.94514,
+          "nwc_investment": 29.687040000000025,
+          "opening_cash": 300.0,
+          "opening_financial_debt": 1431.4741989668,
+          "opening_sales": 3249.9,
+          "operating_cash_required": 280.79136000000005,
+          "other_financing_admin": 2.5,
+          "period": 1,
+          "principal_paid": 150.0,
+          "required_closing_cash": 405.79136000000005,
+          "sales": 3509.8920000000003,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2027
+        },
+        {
+          "cash_leases": 24.639441840000003,
+          "closing_cash": 503.25466880000005,
+          "closing_financial_debt": 1156.4741989668,
+          "closing_nwc": 454.88200320000004,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 177.93699762225233,
+          "distribution": 335.6945283390756,
+          "distribution_per_share": 10.360942232687519,
+          "ebit": 960.9382317600001,
+          "ebitda": 1156.1584248000001,
+          "ebitda_margin": 0.305,
+          "funded_operating_cash_before_principal": 558.1578371390756,
+          "funding_gap": 0.0,
+          "growth": 0.08,
+          "growth_capex": 168.4748160000001,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 21.927717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 167.92,
+          "maintenance_capex": 147.83665104000002,
+          "next_year_principal_reserved": 200.0,
+          "nonlease_da_for_tax": 170.5807512,
+          "nwc_investment": 33.69496320000002,
+          "opening_cash": 405.79136000000005,
+          "opening_financial_debt": 1281.4741989668,
+          "opening_sales": 3509.8920000000003,
+          "operating_cash_required": 303.25466880000005,
+          "other_financing_admin": 2.5,
+          "period": 2,
+          "principal_paid": 125.0,
+          "required_closing_cash": 503.25466880000005,
+          "sales": 3790.6833600000004,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2028
+        },
+        {
+          "cash_leases": 26.610597187200003,
+          "closing_cash": 683.9892412708001,
+          "closing_financial_debt": 956.4741989668,
+          "closing_nwc": 491.27256345600006,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 196.57499987236434,
+          "distribution": 242.52595677976353,
+          "distribution_per_share": 7.485369036412455,
+          "ebit": 1058.2829804448002,
+          "ebitda": 1269.1207889280001,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 623.2605292505636,
+          "funding_gap": 0.0,
+          "growth": 0.08,
+          "growth_capex": 181.95280128000013,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 21.177717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 146.92999999999998,
+          "maintenance_capex": 159.66358312320003,
+          "next_year_principal_reserved": 356.47419896680003,
+          "nonlease_da_for_tax": 184.22721129600004,
+          "nwc_investment": 36.390560256000015,
+          "opening_cash": 503.25466880000005,
+          "opening_financial_debt": 1156.4741989668,
+          "opening_sales": 3790.6833600000004,
+          "operating_cash_required": 327.5150423040001,
+          "other_financing_admin": 2.5,
+          "period": 3,
+          "principal_paid": 200.0,
+          "required_closing_cash": 683.9892412708001,
+          "sales": 4093.9380288000007,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2029
+        },
+        {
+          "cash_leases": 28.739444962176,
+          "closing_cash": 528.71624568832,
+          "closing_financial_debt": 600.0,
+          "closing_nwc": 530.5743685324801,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 213.3259011751253,
+          "distribution": 477.9686843300108,
+          "distribution_per_share": 14.752119886728728,
+          "ebit": 1142.945618880384,
+          "ebitda": 1370.6504520422402,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 679.1698877143307,
+          "funding_gap": 0.0,
+          "growth": 0.08,
+          "growth_capex": 196.50902538239998,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 17.677717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 125.93999999999997,
+          "maintenance_capex": 172.43666977305602,
+          "next_year_principal_reserved": 175.0,
+          "nonlease_da_for_tax": 198.96538819968004,
+          "nwc_investment": 39.301805076480036,
+          "opening_cash": 683.9892412708001,
+          "opening_financial_debt": 956.4741989668,
+          "opening_sales": 4093.9380288000007,
+          "operating_cash_required": 353.71624568832004,
+          "other_financing_admin": 2.5,
+          "period": 4,
+          "principal_paid": 356.47419896680003,
+          "required_closing_cash": 528.71624568832,
+          "sales": 4421.453071104001,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2030
+        },
+        {
+          "cash_leases": 31.038600559150087,
+          "closing_cash": 607.0135453433857,
+          "closing_financial_debt": 425.0,
+          "closing_nwc": 573.0203180150785,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 232.33912849425485,
+          "distribution": 490.1864092466574,
+          "distribution_per_share": 15.12921016193387,
+          "ebit": 1234.381268390815,
+          "ebitda": 1480.3024882056195,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 743.483708901723,
+          "funding_gap": 0.0,
+          "growth": 0.08,
+          "growth_capex": 212.2297474129924,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 9.04375,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 104.94999999999996,
+          "maintenance_capex": 186.23160335490053,
+          "next_year_principal_reserved": 225.0,
+          "nonlease_da_for_tax": 214.88261925565445,
+          "nwc_investment": 42.445949482598394,
+          "opening_cash": 528.71624568832,
+          "opening_financial_debt": 600.0,
+          "opening_sales": 4421.453071104001,
+          "operating_cash_required": 382.0135453433857,
+          "other_financing_admin": 2.5,
+          "period": 5,
+          "principal_paid": 175.0,
+          "required_closing_cash": 607.0135453433857,
+          "sales": 4775.169316792321,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2031
+        },
+        {
+          "cash_leases": 32.74572358990334,
+          "closing_cash": 603.0242903372719,
+          "closing_financial_debt": 200.0,
+          "closing_nwc": 604.5364355059078,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 245.61247524893886,
+          "distribution": 646.2141347398046,
+          "distribution_per_share": 19.944880701845822,
+          "ebit": 1302.27223815231,
+          "ebitda": 1561.7191250569285,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 867.2248797336907,
+          "funding_gap": 0.0,
+          "growth": 0.055,
+          "growth_capex": 157.58058745414635,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 7.074999999999999,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 83.95999999999995,
+          "maintenance_capex": 196.47434153942004,
+          "next_year_principal_reserved": 200.0,
+          "nonlease_da_for_tax": 226.70116331471542,
+          "nwc_investment": 31.516117490829288,
+          "opening_cash": 607.0135453433857,
+          "opening_financial_debt": 425.0,
+          "opening_sales": 4775.169316792321,
+          "operating_cash_required": 403.0242903372719,
+          "other_financing_admin": 2.5,
+          "period": 6,
+          "principal_paid": 225.0,
+          "required_closing_cash": 603.0242903372719,
+          "sales": 5037.803629215899,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2032
+        },
+        {
+          "cash_leases": 34.54673838734802,
+          "closing_cash": 425.19062630582175,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 637.7859394587326,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 260.20447013763044,
+          "distribution": 898.5286784004936,
+          "distribution_per_share": 27.73236661729919,
+          "ebit": 1373.8972112506865,
+          "ebitda": 1647.6136769350594,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 920.6950143690435,
+          "funding_gap": 5.684341886080802e-14,
+          "growth": 0.055,
+          "growth_capex": 166.24751976412426,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 1.9,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 62.96999999999995,
+          "maintenance_capex": 207.28043032408812,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 239.16972729702474,
+          "nwc_investment": 33.24950395282485,
+          "opening_cash": 603.0242903372719,
+          "opening_financial_debt": 200.0,
+          "opening_sales": 5037.803629215899,
+          "operating_cash_required": 425.1906263058218,
+          "other_financing_admin": 2.5,
+          "period": 7,
+          "principal_paid": 200.0,
+          "required_closing_cash": 425.1906263058218,
+          "sales": 5314.882828822772,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2033
+        },
+        {
+          "cash_leases": 36.44680899865216,
+          "closing_cash": 448.57611075264197,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 672.8641661289629,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 274.9226959952002,
+          "distribution": 950.8372257125205,
+          "distribution_per_share": 29.34682795409014,
+          "ebit": 1449.4615578694745,
+          "ebitda": 1738.2324291664877,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 974.2227101593406,
+          "funding_gap": 0.0,
+          "growth": 0.055,
+          "growth_capex": 175.39113335115144,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 41.97999999999995,
+          "maintenance_capex": 218.68085399191295,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 252.3240622983611,
+          "nwc_investment": 35.078226670230265,
+          "opening_cash": 425.19062630582175,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 5314.882828822772,
+          "operating_cash_required": 448.57611075264197,
+          "other_financing_admin": 2.5,
+          "period": 8,
+          "principal_paid": 0,
+          "required_closing_cash": 448.57611075264197,
+          "sales": 5607.201384408025,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2034
+        },
+        {
+          "cash_leases": 38.45138349357803,
+          "closing_cash": 473.24779684403734,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 709.8716952660559,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 290.06956927493616,
+          "distribution": 1004.3990981267091,
+          "distribution_per_share": 30.999972164404603,
+          "ebit": 1529.1819435522955,
+          "ebitda": 1833.8352127706446,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 1029.0707842181043,
+          "funding_gap": 0.0,
+          "growth": 0.055,
+          "growth_capex": 185.03764568546484,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 20.989999999999945,
+          "maintenance_capex": 230.70830096146818,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 266.201885724771,
+          "nwc_investment": 37.007529137093,
+          "opening_cash": 448.57611075264197,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 5607.201384408025,
+          "operating_cash_required": 473.2477968440373,
+          "other_financing_admin": 2.5,
+          "period": 9,
+          "principal_paid": 0,
+          "required_closing_cash": 473.2477968440373,
+          "sales": 5915.597460550466,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2035
+        },
+        {
+          "cash_leases": 40.56620958572481,
+          "closing_cash": 499.2764256704593,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 748.9146385056889,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 306.04952058505756,
+          "distribution": 1060.9068735236785,
+          "distribution_per_share": 32.744039306286375,
+          "ebit": 1613.2869504476714,
+          "ebitda": 1934.6961494730297,
+          "ebitda_margin": 0.31,
+          "funded_operating_cash_before_principal": 1086.9355023501005,
+          "funding_gap": 0.0,
+          "growth": 0.055,
+          "growth_capex": 195.21471619816492,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.989999999999945,
+          "legacy_pension_remaining": 0.0,
+          "maintenance_capex": 243.3972575143489,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 280.84298943963336,
+          "nwc_investment": 39.04294323963302,
+          "opening_cash": 473.24779684403734,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 5915.597460550466,
+          "operating_cash_required": 499.2764256704593,
+          "other_financing_admin": 2.5,
+          "period": 10,
+          "principal_paid": 0,
+          "required_closing_cash": 499.2764256704593,
+          "sales": 6240.955320880741,
+          "scenario": "success",
+          "strategic_capex_topup": 0.0,
+          "year": 2036
+        }
+      ],
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "conventions": {
+            "primary": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                7.0211932615270225,
+                10.360942232687519,
+                7.485369036412455,
+                14.752119886728728,
+                15.12921016193387,
+                19.944880701845822,
+                27.73236661729919,
+                29.34682795409014,
+                30.999972164404603,
+                874.0079944130737
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": 0.04131923573329466,
+                "0.0": 0.06257064870744344,
+                "0.02": 0.08382206168159223
+              },
+              "irr_chf": 0.06257064870744344,
+              "price_for_hurdle": {
+                "10": 427.19838493799045,
+                "12": 363.0892395922499,
+                "8": 504.889478669901
+              },
+              "terminal_enterprise_value": 27393.92175423106,
+              "terminal_equity_value": 27393.92175423106,
+              "terminal_exit_per_share_after_cost": 841.2639551067873,
+              "terminal_forward_cash_multiple": 22.22222222222222,
+              "terminal_share_of_undiscounted_receipts": 0.8114192441546102
+            },
+            "retained_current": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                7.0211932615270225,
+                10.360942232687519,
+                7.485369036412455,
+                14.752119886728728,
+                15.12921016193387,
+                19.944880701845822,
+                27.73236661729919,
+                29.34682795409014,
+                30.999972164404603,
+                1286.8607408341804
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": 0.07787741199007903,
+                "0.0": 0.09987491019395811,
+                "0.02": 0.12187240839783742
+              },
+              "irr_chf": 0.09987491019395811,
+              "price_for_hurdle": {
+                "10": 585.579087331234,
+                "12": 495.3554435729082,
+                "8": 695.168785814313
+              },
+              "terminal_enterprise_value": 40837.568974375645,
+              "terminal_equity_value": 40837.568974375645,
+              "terminal_exit_per_share_after_cost": 1254.116701527894,
+              "terminal_forward_cash_multiple": 33.12784277131613,
+              "terminal_share_of_undiscounted_receipts": 0.8651266649440174
+            }
+          },
+          "cumulative_distribution_per_share": 195.5169213232157,
+          "cumulative_growth_capex": 1794.6331925284444,
+          "cumulative_maintenance": 1899.5954796223948,
+          "cumulative_principal_paid": 1431.4741989668,
+          "cumulative_strategic_capex_topup": 0.0,
+          "maximum_funding_gap": 5.684341886080802e-14,
+          "terminal_cash_bridge": {
+            "cash_leases": 41.783195873296556,
+            "ebit": 1661.6855589611016,
+            "ebitda": 1992.7370339572205,
+            "funded_unlevered_cash": 1232.7264789403978,
+            "growth_capex": 112.33719577585325,
+            "maintenance": 250.69917523977935,
+            "next_year_sales": 6428.183980507163,
+            "nonlease_da_for_tax": 289.2682791228223,
+            "nwc_investment": 22.46743915517065,
+            "operating_cash_investment": 14.978292770113768,
+            "other_financing_admin": 2.5,
+            "tax": 315.2452562026093
+          }
+        },
+        "5": {
+          "conventions": {
+            "primary": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                7.0211932615270225,
+                10.360942232687519,
+                7.485369036412455,
+                14.752119886728728,
+                649.1196147354947
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": 0.01197699684048914,
+                "0.0": 0.03262958861274423,
+                "0.02": 0.0532821803849991
+              },
+              "irr_chf": 0.03262958861274423,
+              "price_for_hurdle": {
+                "10": 431.53994036922705,
+                "12": 395.58177209318154,
+                "8": 471.5912649777002
+              },
+              "terminal_enterprise_value": 20949.46166651595,
+              "terminal_equity_value": 20644.511666515948,
+              "terminal_exit_per_share_after_cost": 633.9904045735608,
+              "terminal_forward_cash_multiple": 22.22222222222222,
+              "terminal_share_of_undiscounted_receipts": 0.9205086170977703
+            },
+            "retained_current": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                7.0211932615270225,
+                10.360942232687519,
+                7.485369036412455,
+                14.752119886728728,
+                964.8481497974357
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": 0.09281821859747164,
+                "0.0": 0.11512063122190963,
+                "0.02": 0.13742304384634785
+              },
+              "irr_chf": 0.11512063122190963,
+              "price_for_hurdle": {
+                "10": 626.6071838699128,
+                "12": 573.843314293019,
+                "8": 685.4017483480875
+              },
+              "terminal_enterprise_value": 31230.471250442468,
+              "terminal_equity_value": 30925.521250442467,
+              "terminal_exit_per_share_after_cost": 949.7189396355018,
+              "terminal_forward_cash_multiple": 33.12784277131613,
+              "terminal_share_of_undiscounted_receipts": 0.9454946828711478
+            }
+          },
+          "cumulative_distribution_per_share": 54.74883457928959,
+          "cumulative_growth_capex": 915.1615900753927,
+          "cumulative_maintenance": 803.0542952911567,
+          "cumulative_principal_paid": 1006.4741989668,
+          "cumulative_strategic_capex_topup": 0.0,
+          "maximum_funding_gap": 0.0,
+          "terminal_cash_bridge": {
+            "cash_leases": 31.96975857592459,
+            "ebit": 1271.4127064425395,
+            "ebitda": 1524.7115628517881,
+            "funded_unlevered_cash": 942.7257749932178,
+            "growth_capex": 85.95304770226176,
+            "maintenance": 191.81855145554755,
+            "next_year_sales": 4918.424396296091,
+            "nonlease_da_for_tax": 221.32909783332408,
+            "nwc_investment": 17.19060954045235,
+            "operating_cash_investment": 11.460406360301567,
+            "other_financing_admin": 2.5,
+            "tax": 241.0934142240825
+          }
+        }
+      },
+      "opening": {
+        "bonds": [
+          {
+            "coupon": 0.0075,
+            "due_year": 2027,
+            "principal": 150.0
+          },
+          {
+            "coupon": 0.006,
+            "due_year": 2028,
+            "principal": 125.0
+          },
+          {
+            "coupon": 0.0175,
+            "due_year": 2029,
+            "principal": 200.0
+          },
+          {
+            "coupon": 0.00875,
+            "due_year": 2030,
+            "principal": 180.0
+          },
+          {
+            "coupon": 0.01125,
+            "due_year": 2031,
+            "principal": 175.0
+          },
+          {
+            "coupon": 0.023,
+            "due_year": 2032,
+            "principal": 225.0
+          },
+          {
+            "coupon": 0.0095,
+            "due_year": 2033,
+            "principal": 200.0
+          }
+        ],
+        "cash": 300.0,
+        "gross_financial_debt": 1431.4741989668,
+        "net_financial_debt": 1131.4741989668,
+        "other_financial_debt": 176.47419896680003
+      }
+    },
+    "working": {
+      "annual": [
+        {
+          "cash_leases": 22.07494575,
+          "closing_cash": 396.69164,
+          "closing_financial_debt": 1281.4741989668,
+          "closing_nwc": 407.53746,
+          "closure_payment": 16.9,
+          "corporate_cash_tax": 152.26765514535234,
+          "distribution": 271.3485036459756,
+          "distribution_per_share": 8.374953816233814,
+          "ebit": 826.96142925,
+          "ebitda": 1001.8629225,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 518.0401436459756,
+          "funding_gap": 0.0,
+          "growth": 0.045,
+          "growth_capex": 65.810475,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 23.052717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 188.91,
+          "maintenance_capex": 132.44967450000001,
+          "next_year_principal_reserved": 125.0,
+          "nonlease_da_for_tax": 152.8265475,
+          "nwc_investment": 16.03746000000001,
+          "opening_cash": 300.0,
+          "opening_financial_debt": 1431.4741989668,
+          "opening_sales": 3249.9,
+          "operating_cash_required": 271.69164,
+          "other_financing_admin": 2.5,
+          "period": 1,
+          "principal_paid": 150.0,
+          "required_closing_cash": 396.69164,
+          "sales": 3396.1455,
+          "scenario": "working",
+          "strategic_capex_topup": 31.73985049999999,
+          "year": 2027
+        },
+        {
+          "cash_leases": 23.068318308749998,
+          "closing_cash": 483.9177638,
+          "closing_financial_debt": 1156.4741989668,
+          "closing_nwc": 425.8766457,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 159.5519253654398,
+          "distribution": 358.3434828796379,
+          "distribution_per_share": 11.059984039494998,
+          "ebit": 864.17469356625,
+          "ebitda": 1046.9467540125,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 570.5696066796379,
+          "funding_gap": 0.0,
+          "growth": 0.045,
+          "growth_capex": 68.77194637499993,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 21.927717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 167.92,
+          "maintenance_capex": 138.4099098525,
+          "next_year_principal_reserved": 200.0,
+          "nonlease_da_for_tax": 159.7037421375,
+          "nwc_investment": 18.339185699999973,
+          "opening_cash": 396.69164,
+          "opening_financial_debt": 1281.4741989668,
+          "opening_sales": 3396.1455,
+          "operating_cash_required": 283.9177638,
+          "other_financing_admin": 2.5,
+          "period": 2,
+          "principal_paid": 125.0,
+          "required_closing_cash": 483.9177638,
+          "sales": 3548.9720475,
+          "scenario": "working",
+          "strategic_capex_topup": 22.81814377250008,
+          "year": 2028
+        },
+        {
+          "cash_leases": 24.106392632643747,
+          "closing_cash": 653.1682621378,
+          "closing_financial_debt": 956.4741989668,
+          "closing_nwc": 445.04109475649994,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 167.08311899543125,
+          "distribution": 239.78718096201555,
+          "distribution_per_share": 7.400838918580727,
+          "ebit": 903.0625547767312,
+          "ebitda": 1094.0593579430624,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 609.0376792998154,
+          "funding_gap": 0.0,
+          "growth": 0.045,
+          "growth_capex": 71.86668396187493,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 21.177717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 146.92999999999998,
+          "maintenance_capex": 144.63835579586248,
+          "next_year_principal_reserved": 356.47419896680003,
+          "nonlease_da_for_tax": 166.8904105336875,
+          "nwc_investment": 19.16444905649996,
+          "opening_cash": 483.9177638,
+          "opening_financial_debt": 1156.4741989668,
+          "opening_sales": 3548.9720475,
+          "operating_cash_required": 296.694063171,
+          "other_financing_admin": 2.5,
+          "period": 3,
+          "principal_paid": 200.0,
+          "required_closing_cash": 653.1682621378,
+          "sales": 3708.6757896374997,
+          "scenario": "working",
+          "strategic_capex_topup": 13.494960242262593,
+          "year": 2029
+        },
+        {
+          "cash_leases": 25.191180301112716,
+          "closing_cash": 485.04529601369495,
+          "closing_financial_debt": 600.0,
+          "closing_nwc": 465.0679440205424,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 175.46930383877225,
+          "distribution": 466.83797829837,
+          "distribution_per_share": 14.408579577110185,
+          "ebit": 943.7003697416839,
+          "ebitda": 1143.2920290505,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 655.189211141065,
+          "funding_gap": 0.0,
+          "growth": 0.045,
+          "growth_capex": 75.10068474015932,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 17.677717958672,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 125.93999999999997,
+          "maintenance_capex": 151.1470818066763,
+          "next_year_principal_reserved": 175.0,
+          "nonlease_da_for_tax": 174.4004790077034,
+          "nwc_investment": 20.026849264042482,
+          "opening_cash": 653.1682621378,
+          "opening_financial_debt": 956.4741989668,
+          "opening_sales": 3708.6757896374997,
+          "operating_cash_required": 310.04529601369495,
+          "other_financing_admin": 2.5,
+          "period": 4,
+          "principal_paid": 356.47419896680003,
+          "required_closing_cash": 485.04529601369495,
+          "sales": 3875.566200171187,
+          "scenario": "working",
+          "strategic_capex_topup": 0.0,
+          "year": 2030
+        },
+        {
+          "cash_leases": 26.324783414662786,
+          "closing_cash": 548.9973343343113,
+          "closing_financial_debt": 425.0,
+          "closing_nwc": 485.9960015014668,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 185.17839591221133,
+          "distribution": 454.39422918791433,
+          "distribution_per_share": 14.024513246540566,
+          "ebit": 986.1668863800596,
+          "ebitda": 1194.7401703577725,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 693.3462675085308,
+          "funding_gap": 0.0,
+          "growth": 0.045,
+          "growth_capex": 78.4802155534665,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 9.04375,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 104.94999999999996,
+          "maintenance_capex": 157.94870048797674,
+          "next_year_principal_reserved": 225.0,
+          "nonlease_da_for_tax": 182.24850056305007,
+          "nwc_investment": 20.928057480924394,
+          "opening_cash": 485.04529601369495,
+          "opening_financial_debt": 600.0,
+          "opening_sales": 3875.566200171187,
+          "operating_cash_required": 323.99733433431123,
+          "other_financing_admin": 2.5,
+          "period": 5,
+          "principal_paid": 175.0,
+          "required_closing_cash": 548.9973343343113,
+          "sales": 4049.9666791788904,
+          "scenario": "working",
+          "strategic_capex_topup": 0.0,
+          "year": 2031
+        },
+        {
+          "cash_leases": 27.246150834175985,
+          "closing_cash": 535.3372410360121,
+          "closing_financial_debt": 200.0,
+          "closing_nwc": 503.00586155401817,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 192.11046820663873,
+          "distribution": 531.0208103231041,
+          "distribution_per_share": 16.389531182811854,
+          "ebit": 1020.6827274033617,
+          "ebitda": 1236.5560763202946,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 742.3607170248049,
+          "funding_gap": 0.0,
+          "growth": 0.035,
+          "growth_capex": 63.78697519706753,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 7.074999999999999,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 83.95999999999995,
+          "maintenance_capex": 163.47690500505593,
+          "next_year_principal_reserved": 200.0,
+          "nonlease_da_for_tax": 188.62719808275682,
+          "nwc_investment": 17.009860052551346,
+          "opening_cash": 548.9973343343113,
+          "opening_financial_debt": 425.0,
+          "opening_sales": 4049.9666791788904,
+          "operating_cash_required": 335.33724103601213,
+          "other_financing_admin": 2.5,
+          "period": 6,
+          "principal_paid": 225.0,
+          "required_closing_cash": 535.3372410360121,
+          "sales": 4191.715512950152,
+          "scenario": "working",
+          "strategic_capex_topup": 0.0,
+          "year": 2032
+        },
+        {
+          "cash_leases": 28.19976611337214,
+          "closing_cash": 347.0740444722726,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 520.6110667084088,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 199.88125834387108,
+          "distribution": 761.8043899344127,
+          "distribution_per_share": 23.512481170815207,
+          "ebit": 1056.4066228624795,
+          "ebitda": 1279.8355389915048,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 773.5411933706732,
+          "funding_gap": 0.0,
+          "growth": 0.035,
+          "growth_capex": 66.01951932896463,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 1.9,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 62.96999999999995,
+          "maintenance_capex": 169.19859668023284,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 195.2291500156533,
+          "nwc_investment": 17.605205154390603,
+          "opening_cash": 535.3372410360121,
+          "opening_financial_debt": 200.0,
+          "opening_sales": 4191.715512950152,
+          "operating_cash_required": 347.07404447227253,
+          "other_financing_admin": 2.5,
+          "period": 7,
+          "principal_paid": 200.0,
+          "required_closing_cash": 347.07404447227253,
+          "sales": 4338.425555903406,
+          "scenario": "working",
+          "strategic_capex_topup": 0.0,
+          "year": 2033
+        },
+        {
+          "cash_leases": 29.186757927340164,
+          "closing_cash": 359.2216360288021,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 538.832454043203,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 207.26736238590658,
+          "distribution": 790.8659335821176,
+          "distribution_per_share": 24.409442394509803,
+          "ebit": 1093.3808546626663,
+          "ebitda": 1324.6297828562074,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 803.013525138647,
+          "funding_gap": 0.0,
+          "growth": 0.035,
+          "growth_capex": 68.33020250547852,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 41.97999999999995,
+          "maintenance_capex": 175.12054756404098,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 202.06217026620112,
+          "nwc_investment": 18.221387334794258,
+          "opening_cash": 347.0740444722726,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 4338.425555903406,
+          "operating_cash_required": 359.22163602880204,
+          "other_financing_admin": 2.5,
+          "period": 8,
+          "principal_paid": 0,
+          "required_closing_cash": 359.22163602880204,
+          "sales": 4490.270450360025,
+          "scenario": "working",
+          "strategic_capex_topup": 0.0,
+          "year": 2034
+        },
+        {
+          "cash_leases": 30.208294454797063,
+          "closing_cash": 371.79439328981005,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 557.691589934715,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 214.53834506941325,
+          "distribution": 819.3517662574917,
+          "distribution_per_share": 25.288634761033695,
+          "ebit": 1131.6491845758592,
+          "ebitda": 1370.9918252561745,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 831.9245235184997,
+          "funding_gap": 0.0,
+          "growth": 0.035,
+          "growth_capex": 70.72175959317006,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.990000000000002,
+          "legacy_pension_remaining": 20.989999999999945,
+          "maintenance_capex": 181.2497667287824,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 209.13434622551813,
+          "nwc_investment": 18.859135891511983,
+          "opening_cash": 359.2216360288021,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 4490.270450360025,
+          "operating_cash_required": 371.79439328981005,
+          "other_financing_admin": 2.5,
+          "period": 9,
+          "principal_paid": 0,
+          "required_closing_cash": 371.79439328981005,
+          "sales": 4647.429916122625,
+          "scenario": "working",
+          "strategic_capex_topup": 0.0,
+          "year": 2035
+        },
+        {
+          "cash_leases": 31.265584760714958,
+          "closing_cash": 384.80719705495335,
+          "closing_financial_debt": 0.0,
+          "closing_nwc": 577.21079558243,
+          "closure_payment": 0.0,
+          "corporate_cash_tax": 222.0638121468427,
+          "distribution": 848.8346030765035,
+          "distribution_per_share": 26.198598860385914,
+          "ebit": 1171.2569060360142,
+          "ebitda": 1418.9765391401404,
+          "ebitda_margin": 0.295,
+          "funded_operating_cash_before_principal": 861.8474068416467,
+          "funding_gap": 0.0,
+          "growth": 0.035,
+          "growth_capex": 73.19702117893121,
+          "illustrative_unanticipated_cash_call": 0.0,
+          "interest": 0.0,
+          "legacy_pension_payment": 20.989999999999945,
+          "legacy_pension_remaining": 0.0,
+          "maintenance_capex": 187.59350856428975,
+          "next_year_principal_reserved": 0.0,
+          "nonlease_da_for_tax": 216.45404834341124,
+          "nwc_investment": 19.51920564771501,
+          "opening_cash": 371.79439328981005,
+          "opening_financial_debt": 0.0,
+          "opening_sales": 4647.429916122625,
+          "operating_cash_required": 384.80719705495335,
+          "other_financing_admin": 2.5,
+          "period": 10,
+          "principal_paid": 0,
+          "required_closing_cash": 384.80719705495335,
+          "sales": 4810.089963186917,
+          "scenario": "working",
+          "strategic_capex_topup": 0.0,
+          "year": 2036
+        }
+      ],
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "conventions": {
+            "primary": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                8.374953816233814,
+                11.059984039494998,
+                7.400838918580727,
+                14.408579577110185,
+                14.024513246540566,
+                16.389531182811854,
+                23.512481170815207,
+                24.409442394509803,
+                25.288634761033695,
+                540.912399040056
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": -0.003533597027368829,
+                "0.0": 0.01680245201288899,
+                "0.02": 0.037138501053146755
+              },
+              "irr_chf": 0.01680245201288899,
+              "price_for_hurdle": {
+                "10": 291.3811681656828,
+                "12": 249.50614180666096,
+                "8": 341.97036561469616
+              },
+              "terminal_enterprise_value": 16760.529774694784,
+              "terminal_equity_value": 16760.529774694784,
+              "terminal_exit_per_share_after_cost": 514.7138001796701,
+              "terminal_forward_cash_multiple": 18.181818181818183,
+              "terminal_share_of_undiscounted_receipts": 0.7505508775716806
+            },
+            "retained_current": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                8.374953816233814,
+                11.059984039494998,
+                7.400838918580727,
+                14.408579577110185,
+                14.024513246540566,
+                16.389531182811854,
+                23.512481170815207,
+                24.409442394509803,
+                25.288634761033695,
+                964.0232803122165
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": 0.04840280064164515,
+                "0.0": 0.06979877616494401,
+                "0.02": 0.09119475168824309
+              },
+              "irr_chf": 0.06979877616494401,
+              "price_for_hurdle": {
+                "10": 453.6971492195104,
+                "12": 385.05875860262034,
+                "8": 536.9775347122451
+              },
+              "terminal_enterprise_value": 30538.210732702824,
+              "terminal_equity_value": 30538.210732702824,
+              "terminal_exit_per_share_after_cost": 937.8246814518305,
+              "terminal_forward_cash_multiple": 33.12784277131613,
+              "terminal_share_of_undiscounted_receipts": 0.8457311252740902
+            }
+          },
+          "cumulative_distribution_per_share": 171.06755796751676,
+          "cumulative_growth_capex": 702.0854834341126,
+          "cumulative_maintenance": 1601.2330469854173,
+          "cumulative_principal_paid": 1431.4741989668,
+          "cumulative_strategic_capex_topup": 68.05295451476266,
+          "maximum_funding_gap": 0.0,
+          "terminal_cash_bridge": {
+            "cash_leases": 32.04722437973283,
+            "ebit": 1200.5383286869146,
+            "ebitda": 1454.450952618644,
+            "funded_unlevered_cash": 921.829137608213,
+            "growth_capex": 54.11351208585275,
+            "maintenance": 192.283346278397,
+            "next_year_sales": 4930.34221226659,
+            "nonlease_da_for_tax": 221.86539955199652,
+            "nwc_investment": 14.430269889560732,
+            "operating_cash_investment": 9.62017992637382,
+            "other_financing_admin": 2.5,
+            "tax": 227.62728245051377
+          }
+        },
+        "5": {
+          "conventions": {
+            "primary": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                8.374953816233814,
+                11.059984039494998,
+                7.400838918580727,
+                14.408579577110185,
+                437.85606669073326
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": -0.06122078491871713,
+                "0.0": -0.042062025427262284,
+                "0.02": -0.02290326593580755
+              },
+              "irr_chf": -0.042062025427262284,
+              "price_for_hurdle": {
+                "10": 302.51727247485917,
+                "12": 277.78165556471566,
+                "8": 330.0497342433823
+              },
+              "terminal_enterprise_value": 14106.098071951603,
+              "terminal_equity_value": 13801.148071951602,
+              "terminal_exit_per_share_after_cost": 423.8315534441927,
+              "terminal_forward_cash_multiple": 18.181818181818183,
+              "terminal_share_of_undiscounted_receipts": 0.8846403239491661
+            },
+            "retained_current": {
+              "cashflows_chf_per_share": [
+                -589.131,
+                8.374953816233814,
+                11.059984039494998,
+                7.400838918580727,
+                14.408579577110185,
+                793.9571963546763
+              ],
+              "funded_to_horizon": true,
+              "fx_translation_irr": {
+                "-0.02": 0.05276838131478667,
+                "0.0": 0.074253450321211,
+                "0.02": 0.09573851932763511
+              },
+              "irr_chf": 0.074253450321211,
+              "price_for_hurdle": {
+                "10": 522.5280033940584,
+                "12": 478.83771956775286,
+                "8": 571.2004260782254
+              },
+              "terminal_enterprise_value": 25701.752947440804,
+              "terminal_equity_value": 25396.802947440803,
+              "terminal_exit_per_share_after_cost": 779.9326831081357,
+              "terminal_forward_cash_multiple": 33.12784277131613,
+              "terminal_share_of_undiscounted_receipts": 0.9338257101906884
+            }
+          },
+          "cumulative_distribution_per_share": 55.26886959796029,
+          "cumulative_growth_capex": 360.0300056305007,
+          "cumulative_maintenance": 724.5937224430155,
+          "cumulative_principal_paid": 1006.4741989668,
+          "cumulative_strategic_capex_topup": 68.05295451476266,
+          "maximum_funding_gap": 0.0,
+          "terminal_cash_bridge": {
+            "cash_leases": 26.982903000029353,
+            "ebit": 1010.8210585395611,
+            "ebitda": 1224.6086746167168,
+            "funded_unlevered_cash": 775.835393957338,
+            "growth_capex": 45.562125140762284,
+            "maintenance": 161.89741800017612,
+            "next_year_sales": 4151.215846158362,
+            "nonlease_da_for_tax": 186.80471307712628,
+            "nwc_investment": 12.149900037536607,
+            "operating_cash_investment": 8.09993335835774,
+            "other_financing_admin": 2.5,
+            "tax": 191.58100112251662
+          }
+        }
+      },
+      "opening": {
+        "bonds": [
+          {
+            "coupon": 0.0075,
+            "due_year": 2027,
+            "principal": 150.0
+          },
+          {
+            "coupon": 0.006,
+            "due_year": 2028,
+            "principal": 125.0
+          },
+          {
+            "coupon": 0.0175,
+            "due_year": 2029,
+            "principal": 200.0
+          },
+          {
+            "coupon": 0.00875,
+            "due_year": 2030,
+            "principal": 180.0
+          },
+          {
+            "coupon": 0.01125,
+            "due_year": 2031,
+            "principal": 175.0
+          },
+          {
+            "coupon": 0.023,
+            "due_year": 2032,
+            "principal": 225.0
+          },
+          {
+            "coupon": 0.0095,
+            "due_year": 2033,
+            "principal": 200.0
+          }
+        ],
+        "cash": 300.0,
+        "gross_financial_debt": 1431.4741989668,
+        "net_financial_debt": 1131.4741989668,
+        "other_financial_debt": 176.47419896680003
+      }
+    }
+  },
+  "sensitivity": {
+    "gross_split_cash_150m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.016883365274961704,
+          "retained_irr": 0.06979134192233138
+        },
+        "5": {
+          "primary_irr": -0.041691435597368154,
+          "retained_irr": 0.07422653486516884
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "gross_split_cash_450m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.01672130142525552,
+          "retained_irr": 0.06980623346559411
+        },
+        "5": {
+          "primary_irr": -0.042435079047581314,
+          "retained_irr": 0.07428052268033813
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "illustrative_cash_call_100m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.016226984173073444,
+          "retained_irr": 0.06923429750750143
+        },
+        "5": {
+          "primary_irr": -0.04314616157586387,
+          "retained_irr": 0.0731775263016109
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "illustrative_cash_call_300m": {
+      "funded_all_years": false,
+      "horizons": {
+        "10": {
+          "primary_irr": null,
+          "retained_irr": null
+        },
+        "5": {
+          "primary_irr": null,
+          "retained_irr": null
+        }
+      },
+      "maximum_funding_gap": 28.651496354024403
+    },
+    "joint_lower_margin_costlier_capital_and_terminal": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": -0.022401526443835584,
+          "retained_irr": 0.05010872013674483
+        },
+        "5": {
+          "primary_irr": -0.11832254473334808,
+          "retained_irr": 0.037759890919476624
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "lease_liability_40m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.016676311569201796,
+          "retained_irr": 0.0696866426899928
+        },
+        "5": {
+          "primary_irr": -0.042328909676771775,
+          "retained_irr": 0.07404144081205055
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "lease_liability_80m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.01692866568742779,
+          "retained_irr": 0.06991096621074389
+        },
+        "5": {
+          "primary_irr": -0.04179513962109044,
+          "retained_irr": 0.07446546323557868
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "nwc_16_percent": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.015287855900660952,
+          "retained_irr": 0.06831068057761891
+        },
+        "5": {
+          "primary_irr": -0.04479879494400579,
+          "retained_irr": 0.07147425627193627
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "q4_net_debt_higher_150m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.015858181209251643,
+          "retained_irr": 0.06895915223621951
+        },
+        "5": {
+          "primary_irr": -0.04406361142646015,
+          "retained_irr": 0.07266346517352151
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "q4_net_debt_lower_150m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.01775084203877808,
+          "retained_irr": 0.07064158219762262
+        },
+        "5": {
+          "primary_irr": -0.04006035183248052,
+          "retained_irr": 0.07584362702011715
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "residual_debt_due_2027": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.016864685866050944,
+          "retained_irr": 0.06975774684638425
+        },
+        "5": {
+          "primary_irr": -0.041688214724248496,
+          "retained_irr": 0.07416038067576813
+        }
+      },
+      "maximum_funding_gap": 0.0
+    },
+    "share_denominator_33m": {
+      "funded_all_years": true,
+      "horizons": {
+        "10": {
+          "primary_irr": 0.014751116455242852,
+          "retained_irr": 0.06768182994040284
+        },
+        "5": {
+          "primary_irr": -0.04569992848830956,
+          "retained_irr": 0.07020552309162464
+        }
+      },
+      "maximum_funding_gap": 0.0
+    }
+  },
+  "status": "CONDITIONAL_RESEARCH_MODEL_NOT_FORECAST_OR_CAPITAL_AUTHORITY",
+  "units": "CHF million except per-share CHF, ratios and explicit share counts"
+}

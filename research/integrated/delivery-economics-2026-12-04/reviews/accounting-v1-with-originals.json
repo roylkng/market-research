@@ -1,0 +1,284 @@
+{
+  "accounting": {
+    "base_commit": "01d9fed53ece7a8820837421d003d6688ff8b498",
+    "existing_rows_preserved_in_order": 140,
+    "fdr_and_existing_evidence_classifications_unchanged": true,
+    "frozen_registry_protocol_files_unchanged": 350,
+    "independent_market_trials_added": 0,
+    "independent_validation_evidence_added": 0,
+    "manifest_trial_count": 153,
+    "new_git_blob_and_sha256_values_match": true,
+    "new_result_records": 13,
+    "repository_result_artifacts": 211,
+    "scope": "The repository's separate RTA validator remains the canonical full summary/schema check.",
+    "source_feasibility_paths_preserved": 77,
+    "total_accounted_research_objects": 230
+  },
+  "archive_preservation": {
+    "archived_file_declarations_checked": 29,
+    "current_novonesis_freeze_checked": true,
+    "receipts_checked": 9
+  },
+  "artifact_count": 13,
+  "limitations": [
+    "Arithmetic and declared byte identity do not validate customer economics, governance, assumptions or returns.",
+    "Default mode does not rehash original publisher payloads.",
+    "The historical failure receipt is preserved and its failure signature is reproduced, not converted into a successful valuation.",
+    "Reviewer paths are restored in temporary copies. No author, reviewer or archived bytes are modified."
+  ],
+  "live_capital_allowed": false,
+  "mode": "WITH_ACTUAL_ORIGINALS",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "artifact": "geberit/results.json",
+      "outputs": {
+        "annual-cash-paths.csv": {
+          "byte_identical": true,
+          "bytes": 13574,
+          "sha256": "38a040e35767f15c09e9f1bd2cbc5547f871c791c6257c44afea90d68083936f"
+        },
+        "results.json": {
+          "byte_identical": true,
+          "bytes": 81486,
+          "sha256": "70b520f7bfe4190640c15c7d4e5c30c3b5b0d2d4519dd8a0efb16727f0f0655a"
+        }
+      },
+      "preserved_result_sha256": "70b520f7bfe4190640c15c7d4e5c30c3b5b0d2d4519dd8a0efb16727f0f0655a",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "geberit/drafts/v1-before-reverse-bracket-fix/results.json",
+      "outputs": {
+        "annual-cash-paths.csv": {
+          "byte_identical": true,
+          "bytes": 13075,
+          "sha256": "61009fa96ecb4873dadf906685b56302ad9115bf3d66ec7becbc5a9ac045df2f"
+        },
+        "results.json": {
+          "byte_identical": true,
+          "bytes": 76418,
+          "sha256": "b847f8d27634920cc99b1cc104a2a54cd632fa651846d024cbc0abd9d50079db"
+        }
+      },
+      "preserved_result_sha256": "b847f8d27634920cc99b1cc104a2a54cd632fa651846d024cbc0abd9d50079db",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "geberit/drafts/v2-before-strategic-capex-floor/results.json",
+      "outputs": {
+        "annual-cash-paths.csv": {
+          "byte_identical": true,
+          "bytes": 13075,
+          "sha256": "61009fa96ecb4873dadf906685b56302ad9115bf3d66ec7becbc5a9ac045df2f"
+        },
+        "results.json": {
+          "byte_identical": true,
+          "bytes": 76883,
+          "sha256": "5c5fa72fb82771edb34cea3ae709e7bf28d5ff6748cfb12f8f4f44da8c08900e"
+        }
+      },
+      "preserved_result_sha256": "5c5fa72fb82771edb34cea3ae709e7bf28d5ff6748cfb12f8f4f44da8c08900e",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "geberit/drafts/v3-before-maturity-risk-disclosure/results.json",
+      "outputs": {
+        "annual-cash-paths.csv": {
+          "byte_identical": true,
+          "bytes": 13574,
+          "sha256": "38a040e35767f15c09e9f1bd2cbc5547f871c791c6257c44afea90d68083936f"
+        },
+        "results.json": {
+          "byte_identical": true,
+          "bytes": 79336,
+          "sha256": "f3bbd785b511d0a8bfbe966e1b51092a37f9b6f8acf3af31932f30b28a578211"
+        }
+      },
+      "preserved_result_sha256": "f3bbd785b511d0a8bfbe966e1b51092a37f9b6f8acf3af31932f30b28a578211",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "novonesis/results.json",
+      "outputs": {
+        "annual-cash-paths.csv": {
+          "byte_identical": true,
+          "bytes": 9103,
+          "sha256": "8f26f5191ed9e06a7c0a8d3bba7d625bb5a35ea0100c1ca3003569dc30957ac5"
+        },
+        "results.json": {
+          "byte_identical": true,
+          "bytes": 71664,
+          "sha256": "53bd4a2ae213a70e8ab8e15b1559bbce5216884ddd528cd7668e7014e5111ebd"
+        }
+      },
+      "preserved_result_sha256": "53bd4a2ae213a70e8ab8e15b1559bbce5216884ddd528cd7668e7014e5111ebd",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "novonesis/drafts/01-initial-funding-failure/failure-results.json",
+      "exit_code": 1,
+      "failure_signature": "FundingError: 2028: funding shortfall after facility expiry policy",
+      "no_numeric_output": true,
+      "preserved_result_sha256": "bea43e56ed999c15edf3ae97dca3e2c43a1daa1f4ee2b0947a7bbd7aad2a869c",
+      "scope": "Reproduced failure behavior. The historical receipt is preserved, not regenerated.",
+      "status": "EXPECTED_FAILURE_REPRODUCED"
+    },
+    {
+      "artifact": "novonesis/drafts/02-first-complete-results/results.json",
+      "outputs": {
+        "annual-cash-paths.csv": {
+          "byte_identical": true,
+          "bytes": 9175,
+          "sha256": "71ab4ee44c50c75b763d34670f3700550a7e178d9974dd4e7b122b903469e378"
+        },
+        "results.json": {
+          "byte_identical": true,
+          "bytes": 64177,
+          "sha256": "1f0836b4c54d3c00440a0d52458daa448cdd15ade30ed05e51f2a18a0a9d2e6a"
+        }
+      },
+      "preserved_result_sha256": "1f0836b4c54d3c00440a0d52458daa448cdd15ade30ed05e51f2a18a0a9d2e6a",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "novonesis/drafts/03-before-feed-deferred-reserve/results.json",
+      "outputs": {
+        "annual-cash-paths.csv": {
+          "byte_identical": true,
+          "bytes": 9175,
+          "sha256": "71ab4ee44c50c75b763d34670f3700550a7e178d9974dd4e7b122b903469e378"
+        },
+        "results.json": {
+          "byte_identical": true,
+          "bytes": 71743,
+          "sha256": "074d58004a310884613c6d0674822f185df836b43427c2ad3cfb8b0a75acff9a"
+        }
+      },
+      "preserved_result_sha256": "074d58004a310884613c6d0674822f185df836b43427c2ad3cfb8b0a75acff9a",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "geberit/review/review-results.json",
+      "author_stage": "geberit",
+      "outputs": {
+        "review-results.json": {
+          "byte_identical": true,
+          "bytes": 12800,
+          "sha256": "0c9efc9908857cb760ee9aaa301320f0ab34ec97180d0493f56ac9263ae2b10a"
+        }
+      },
+      "preserved_result_sha256": "0c9efc9908857cb760ee9aaa301320f0ab34ec97180d0493f56ac9263ae2b10a",
+      "reviewer_script_restored_at": "model/review/independent_review.py",
+      "source_originals_provided": [],
+      "source_originals_rehashed_for_this_replay": false,
+      "source_scope": "Stored source-hash declarations do not imply a new HTTP acquisition.",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "geberit/review/drafts/v1-capex-horizon-diagnostic/review-results.json",
+      "author_stage": "geberit",
+      "outputs": {
+        "review-results.json": {
+          "byte_identical": true,
+          "bytes": 12799,
+          "sha256": "cbee4dfc894e70c819b066db44cd7a604c506bb57445798f5d0d1a9afc0b307c"
+        }
+      },
+      "preserved_result_sha256": "cbee4dfc894e70c819b066db44cd7a604c506bb57445798f5d0d1a9afc0b307c",
+      "reviewer_script_restored_at": "model/review/independent_review.py",
+      "source_originals_provided": [],
+      "source_originals_rehashed_for_this_replay": false,
+      "source_scope": "Stored source-hash declarations do not imply a new HTTP acquisition.",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "novonesis/review/review-results.json",
+      "author_stage": "novonesis",
+      "outputs": {
+        "review-results.json": {
+          "byte_identical": true,
+          "bytes": 66154,
+          "sha256": "f0e62eb1be33d41065a7eaaab93d03c0be9c01718b1f41ed6a08dec2969608c4"
+        }
+      },
+      "preserved_result_sha256": "f0e62eb1be33d41065a7eaaab93d03c0be9c01718b1f41ed6a08dec2969608c4",
+      "reviewer_script_restored_at": "model/review/independent_review.py",
+      "source_originals_provided": [],
+      "source_originals_rehashed_for_this_replay": false,
+      "source_scope": "Stored source-hash declarations do not imply a new HTTP acquisition.",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "novonesis/review/drafts/01-before-feed-deferred-reserve/review-results.json",
+      "author_stage": "novonesis/drafts/03-before-feed-deferred-reserve",
+      "outputs": {
+        "review-results.json": {
+          "byte_identical": true,
+          "bytes": 66211,
+          "sha256": "4c7984248eaf566b249ed305ffcc3cf8bfdf6aa743a82902be879491b323ccaa"
+        }
+      },
+      "preserved_result_sha256": "4c7984248eaf566b249ed305ffcc3cf8bfdf6aa743a82902be879491b323ccaa",
+      "reviewer_script_restored_at": "model/review/independent_review.py",
+      "source_originals_provided": [
+        "nine-months-2026.pdf",
+        "annual-2025.pdf",
+        "articles-2026.pdf",
+        "buyback-20261130.pdf"
+      ],
+      "source_originals_rehashed_for_this_replay": true,
+      "source_scope": "Stored source-hash declarations do not imply a new HTTP acquisition.",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    },
+    {
+      "artifact": "novonesis/review/drafts/02-optional-source-hash-guard/review-results.json",
+      "author_stage": "novonesis",
+      "outputs": {
+        "review-results.json": {
+          "byte_identical": true,
+          "bytes": 65976,
+          "sha256": "3d29e6f7cb70ed54cc723b5f56df71b3a618e17d33aff8bab29731ad8f7cc9bb"
+        }
+      },
+      "preserved_result_sha256": "3d29e6f7cb70ed54cc723b5f56df71b3a618e17d33aff8bab29731ad8f7cc9bb",
+      "reviewer_script_restored_at": "model/review/independent_review.py",
+      "source_originals_provided": [
+        "nine-months-2026.pdf",
+        "annual-2025.pdf",
+        "articles-2026.pdf",
+        "buyback-20261130.pdf"
+      ],
+      "source_originals_rehashed_for_this_replay": true,
+      "source_scope": "Stored source-hash declarations do not imply a new HTTP acquisition.",
+      "status": "BYTE_IDENTICAL_NUMERICAL_REPLAY"
+    }
+  ],
+  "source_scope": {
+    "all_source_records": 72,
+    "captured_original_payloads": 61,
+    "customer_evidence_already_in_geberit_count": true,
+    "declared_original_bytes": 140288995,
+    "novonesis_non_supporting_originals": {
+      "application_shell": 1,
+      "context_only": 1
+    },
+    "original_bytes_rehashed_this_execution": true,
+    "original_payloads_by_lane": {
+      "cooling": 11,
+      "customer-followup": 9,
+      "geberit": 16,
+      "novonesis": 25
+    },
+    "prior_research_records": 1,
+    "public_source_records": 71,
+    "scope": "Captured payload counts do not measure independent evidence or verified business outcomes.",
+    "source_check_status": "ACTUAL_ORIGINAL_BYTES_REHASHED"
+  },
+  "status": "PASS_WITH_EXPLICIT_REPRODUCTION_SCOPE",
+  "status_counts": {
+    "BYTE_IDENTICAL_NUMERICAL_REPLAY": 12,
+    "EXPECTED_FAILURE_REPRODUCED": 1
+  },
+  "verifier_sha256": "aebaf7116973422c544f44dcc857be135f42d540c6c6d08e71dc0664724ccfdb"
+}

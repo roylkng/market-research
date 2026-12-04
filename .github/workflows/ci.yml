@@ -120,6 +120,11 @@ jobs:
               [sys.executable, str(funded_needs / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          delivery = repo / "research/integrated/delivery-economics-2026-12-04"
+          subprocess.run(
+              [sys.executable, str(delivery / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test

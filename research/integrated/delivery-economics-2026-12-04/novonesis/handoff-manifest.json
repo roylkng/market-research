@@ -1,0 +1,100 @@
+{
+  "status": "FINAL HANDOFF, independent arithmetic PASS",
+  "analysis_date": "2026-12-04",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "full case",
+      "bytes": 36147,
+      "sha256": "4ffff499681cd0dcdf2c20150beb7847a9b1f526d439acc6242d1f3093501ce3"
+    },
+    {
+      "path": "decision.json",
+      "role": "disposition and gates",
+      "bytes": 5566,
+      "sha256": "f19bcc67a35fea685c311ccc13fade8703c0e1cae784117b936fe3d75d0c5b54"
+    },
+    {
+      "path": "inputs.json",
+      "role": "frozen model inputs",
+      "bytes": 13765,
+      "sha256": "c155168f3f4d02b4d3e00bd9af88ed0bf86e68c558a5298adeaeb40b58a9cfbe"
+    },
+    {
+      "path": "calculator.py",
+      "role": "frozen executable model",
+      "bytes": 27089,
+      "sha256": "0277f772571f46b6a1f9c731e908256665b2f0ae54a4ccf254a9b0a1bfc4bc0e"
+    },
+    {
+      "path": "results.json",
+      "role": "frozen model results",
+      "bytes": 71664,
+      "sha256": "53bd4a2ae213a70e8ab8e15b1559bbce5216884ddd528cd7668e7014e5111ebd"
+    },
+    {
+      "path": "annual-cash-paths.csv",
+      "role": "21 completed annual rows",
+      "bytes": 9103,
+      "sha256": "8f26f5191ed9e06a7c0a8d3bba7d625bb5a35ea0100c1ca3003569dc30957ac5"
+    },
+    {
+      "path": "model-freeze.json",
+      "role": "core hash binding",
+      "bytes": 999,
+      "sha256": "31d463172b37682da4c29308c8305b09049910881b60b1075596107517760e0c"
+    },
+    {
+      "path": "model-drafts.json",
+      "role": "executed numerical history",
+      "bytes": 1557,
+      "sha256": "376186946f570db726eee0bb06010dcb12c63f4083751f25958c9b7ba58de0e4"
+    },
+    {
+      "path": "sources.json",
+      "role": "source IDs and limits",
+      "bytes": 26466,
+      "sha256": "fe9195ab56ba86df0a707f258cbc905ac6bb1fd1c21d28a555df0caf470539b1"
+    },
+    {
+      "path": "source-custody.json",
+      "role": "fresh original custody",
+      "bytes": 15344,
+      "sha256": "b17ea23565d87fff30795483ce8981231c87413040b1ab3ad9c51eb1f9a78f51"
+    },
+    {
+      "path": "review/README.md",
+      "role": "independent review",
+      "bytes": 8425,
+      "sha256": "4a5b7b6f166480f1b729fce90873a2dbf962068401d721938c452791248a6a07"
+    },
+    {
+      "path": "review/independent_review.py",
+      "role": "independent executable rebuild",
+      "bytes": 25858,
+      "sha256": "0dd5dc8efb66ffca1160304274e881e505c0fe9ef971f7a82c49aa33bd44bb5f"
+    },
+    {
+      "path": "review/review-results.json",
+      "role": "independent verification receipt",
+      "bytes": 66154,
+      "sha256": "f0e62eb1be33d41065a7eaaab93d03c0be9c01718b1f41ed6a08dec2969608c4"
+    }
+  ],
+  "source_records": 26,
+  "captured_original_files": 25,
+  "usable_support_originals": 23,
+  "context_only_originals": 1,
+  "application_shell_non_support_originals": 1,
+  "tool_only_core_sources": 1,
+  "required_dependencies": [
+    "Sources and custody refer to originals/ and retrievals/ using relative paths. Preserve directory names in evidence archive.",
+    "Capture receipts are retrievals/capture-batch1.json, capture-batch2.json and capture-batch3.json.",
+    "Inspection images are derivative evidence, separate from originals.",
+    "Keep all drafts/ files and all review/drafts/ exact version files. They are meaningful executed histories, not independent market evidence.",
+    "Current numerical reproduction uses inputs, calculator, results, annualCSV and model-freeze. Independent reviewer is in review/ and expects its parent to be the model root.",
+    "No build_source_ledger.py or capture_sources.py is required for numerical reproduction. They are work-only provenance helpers."
+  ],
+  "execution_note": "No financial model execution after corrected freeze. Handoff creation passively checked the existing frozen hashes and LF CSV.",
+  "funding_note": "21 completed annual rows. Adverse2028 partial funding failure has null return, no shadow payouts."
+}
