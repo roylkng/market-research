@@ -1,0 +1,314 @@
+{
+  "review": "Final bounded publication, navigation and evidence-status review",
+  "issued": "2026-12-04",
+  "completed_at_utc": "2026-12-04T13:35:06.766194+00:00",
+  "reviewer": "customer_followup",
+  "status": "PASS_BOUNDED_PUBLICATION_REVIEW",
+  "git_base_checked": "01d9fed53ece7a8820837421d003d6688ff8b498",
+  "scope": [
+    "Root packet README",
+    "Current integrated handoff edits",
+    "Appended 4 December decision-journal entry",
+    "New CI hook and final verifier interface",
+    "Root source-custody aggregate",
+    "Current full-case and supporting-note navigation",
+    "Recorded reproduction and visual-delivery scope"
+  ],
+  "material_unresolved_publication_defects": [],
+  "resolved_findings": [
+    {
+      "id": "PUB01",
+      "issue": "Packet README initially linked Geberit customer evidence to an absent README.md.",
+      "resolution": "Root corrected the destination to geberit/customer-evidence/customer-evidence.md. The current target exists.",
+      "resolved": true
+    },
+    {
+      "id": "PUB02",
+      "issue": "The initial verifier applied a dated global preservation snapshot in routine CI, which could reject later legitimate research additions.",
+      "resolution": "The final wrapper checks its own result group and current coverage by default. The dated global preservation gate requires --check-publication-baseline. The CI hook omits that flag and the README explains the distinction. Old wrapper and receipts remain archived.",
+      "resolved": true,
+      "identified_and_corrected_by": "Root and accounting reviewer, independently inspected in this publication review"
+    }
+  ],
+  "navigation": {
+    "scope_files": [
+      "research/integrated/delivery-economics-2026-12-04/README.md",
+      "research/integrated/delivery-economics-2026-12-04/geberit/README.md",
+      "research/integrated/delivery-economics-2026-12-04/geberit/customer-evidence/customer-evidence.md",
+      "research/integrated/delivery-economics-2026-12-04/geberit/review/README.md",
+      "research/integrated/delivery-economics-2026-12-04/novonesis/README.md",
+      "research/integrated/delivery-economics-2026-12-04/novonesis/review/README.md",
+      "research/integrated/delivery-economics-2026-12-04/cooling/README.md",
+      "research/integrated/delivery-economics-2026-12-04/customer-followup/README.md",
+      "research/integrated/README.md"
+    ],
+    "local_file_destination_checks": 102,
+    "broken_file_destinations": [],
+    "new_journal_link_checks": [
+      "delivery-economics-2026-12-04/README.md"
+    ],
+    "historical_handoff_anchor_ids_unchanged": true,
+    "historical_handoff_anchor_id_count": 43,
+    "scope_limit": "File destinations and preserved anchor IDs were checked. This review did not browse external links or independently recompute every Markdown heading fragment."
+  },
+  "history": {
+    "journal_old_bytes_preserved_as_exact_prefix": true,
+    "journal_appended_bytes": 4272,
+    "historical_handoff_snapshot_matches_base": true,
+    "historical_handoff_sha256": "d425fdd2646eda3eec3f118303825b713349628f763c7bff6f00b0134caff3de",
+    "existing_rta_prefix_140_rows_unchanged": true,
+    "existing_77_source_feasibility_paths_unchanged": true
+  },
+  "source_custody": {
+    "aggregate": {
+      "source_records": 72,
+      "public_records": 71,
+      "captured_payloads": 61,
+      "supporting_payloads": 59,
+      "original_bytes": 140288995
+    },
+    "lane_sums_match": true,
+    "payload_rows_unique": true,
+    "ledger_hash_checks": [
+      {
+        "lane": "geberit",
+        "sha256": "c10bf43d1c7228e74ad9cbeb6f6d4677ea6c37579a1b7a2e82877a8f1dd888db",
+        "matches_aggregate": true
+      },
+      {
+        "lane": "novonesis",
+        "sha256": "fe9195ab56ba86df0a707f258cbc905ac6bb1fd1c21d28a555df0caf470539b1",
+        "matches_aggregate": true
+      },
+      {
+        "lane": "cooling",
+        "sha256": "d4a6cc361193a510b74627573479dd0a246a2a48b198040d65e76b84eb7c5004",
+        "matches_aggregate": true
+      },
+      {
+        "lane": "customer-followup",
+        "sha256": "5bd1a6c337a7d600578dbbe54eaed3d6807863ccc17725d8463a6e95aaa4db73",
+        "matches_aggregate": true
+      }
+    ],
+    "publisher_originals_rehashed_in_this_publication_review": false,
+    "fresh_61_payload_check_supported_by": "reviews/accounting-with-originals.json",
+    "not_independent_evidence_units": true,
+    "context_and_application_shell_payloads": 2,
+    "source_original_archive_delivered": false
+  },
+  "returns_and_conventions": {
+    "rounded_saved_values": {
+      "geberit": {
+        "annual_csv_rows": 30,
+        "primary_5y": -4.21,
+        "retained_current_5y": 7.43,
+        "primary_10y": 1.68,
+        "retained_current_10y": 6.98
+      },
+      "novonesis": {
+        "annual_csv_rows": 21,
+        "primary_funded_cash_20x_5y": 0.09,
+        "retained_current_cash_ebitda_multiple_5y": 11.67,
+        "primary_funded_cash_20x_10y": 4.55,
+        "retained_current_cash_ebitda_multiple_10y": 9.77
+      }
+    },
+    "root_values_match": true,
+    "reference_close_dates_preserved": "3 December 2026 for new cases and 2 December 2026 for retained Rational/Veralto references",
+    "geberit_convention": "Primary working 18.18x funded forward enterprise cash and retained current 33.13x funded cash, with 0.5% entry and exit costs.",
+    "novonesis_convention": "Primary 20x funded forward cash and retained current approximately 19.54x EBITDA after rent and special costs, equivalent to approximately 35.2x terminal funded cash. Core dealing costs are excluded and sensitivities separate.",
+    "adverse_novonesis_failure": "21 completed annual rows plus the 2028 partial failure calculation. No adverse equity IRR. Accelerated repayment assumptions are not described as a contractual default.",
+    "dispositions": "Two new full cases remain WAIT. Cooling companies remain bounded discovery leads. No all-market cash recommendation is inferred."
+  },
+  "ci_and_reproduction": {
+    "pinned_runtime": "Python 3.12.14",
+    "ci_invokes_portable_default": true,
+    "ci_requires_source_originals": false,
+    "ci_invokes_dated_baseline_check": false,
+    "final_verifier_sha256": "2d6d93d1ff471a07ea55eb5ea5dfaa1bbf31c8e2a0b9accf6e41f712a567a292",
+    "portable_counts": {
+      "ARCHIVE_HASHES_CHECKED_NOT_NUMERICALLY_REPLAYED": 1,
+      "BYTE_IDENTICAL_NUMERICAL_REPLAY": 11,
+      "EXPECTED_FAILURE_REPRODUCED": 1
+    },
+    "local_original_counts": {
+      "BYTE_IDENTICAL_NUMERICAL_REPLAY": 12,
+      "EXPECTED_FAILURE_REPRODUCED": 1
+    },
+    "final_receipts_bind_current_verifier": true,
+    "portable_source_rehash_claim": false,
+    "local_source_rehash_claim": true,
+    "publication_baseline_claim_in_portable": "NOT_REQUESTED",
+    "publication_baseline_claim_in_local": "CHECKED",
+    "reexecution_performed_in_this_publication_review": false,
+    "review_method": "Read final code and current execution receipts. Separate accounting reviewer performed the recorded executions.",
+    "remote_full_ci_verified_here": false
+  },
+  "accounting": {
+    "packet_result_artifacts": 13,
+    "explicit_rta_records_before": 140,
+    "explicit_rta_records_after": 153,
+    "source_feasibility_paths": 77,
+    "total_objects_before": 217,
+    "total_objects_after": 230,
+    "independent_market_trial_increment": 0,
+    "independent_validation_evidence_increment": 0
+  },
+  "evidence_status": {
+    "factual_claims_and_qualitative_inferences_separated": true,
+    "conditional_return_scenarios_not_expected_return_ranking": true,
+    "historical_customer_evidence_not_relabelled_current_payback": true,
+    "partial_cooling_cash_bridges_not_owner_cash": true,
+    "no_new_scored_forecast_or_frozen_HF_change_claimed": true,
+    "original_payload_availability_limits_disclosed": true,
+    "delivery_and_render_receipts_do_not_claim_a_delivered_source_archive": true
+  },
+  "limits": [
+    "No new public research or new company return model was performed.",
+    "Publication checks do not establish the economic assumptions, current funding availability or investment performance.",
+    "Original source rehash and numerical replay claims were assessed against the final separate execution receipts. They were not repeated here.",
+    "Final staged diff, remote CI, commit, PR and merge status remain outside this read-only review."
+  ],
+  "reviewed_file_hashes": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 6227,
+      "sha256": "d18b1de0a1601f95f1b66440692687fe5290c32d7fcb01bf89745ba049da2ab3"
+    },
+    {
+      "path": "research/integrated/README.md",
+      "bytes": 17712,
+      "sha256": "13eb8d7a6fa3466e5a44c1c8bfe110c30b5ece125603e521d6c2f02c109cf64e"
+    },
+    {
+      "path": "research/integrated/decision-journal.md",
+      "bytes": 113907,
+      "sha256": "3c082f932fdb098df609e2945b39f38fe77f9932c48fce2c3e4e56aa6b446c1b"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/README.md",
+      "bytes": 14732,
+      "sha256": "e604890ed9e76f8850c8b8bd0714b47f34a31f8dbbff4b64dc82f5645c90e3da"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/cooling/README.md",
+      "bytes": 14076,
+      "sha256": "4af4d35c7e83bf41c9c7917e793baa47e8b6bf90dc7622cd2922fa0a1d5382a8"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/customer-followup/README.md",
+      "bytes": 8384,
+      "sha256": "59d5505306dd4db304119b14c9e6a96a8e7287c6a973e7c2ebdcd67eb2e5de3f"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/geberit/README.md",
+      "bytes": 33716,
+      "sha256": "827de53221455ebd0bceff6a189aeba958bea227a479d5a976c39696a29b07bf"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/geberit/customer-evidence/customer-evidence.md",
+      "bytes": 9692,
+      "sha256": "ba5fc82a1f25a85bd44466e342f1b2869c39714517acbd0a25e4b19b77736a33"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/geberit/decision.json",
+      "bytes": 10473,
+      "sha256": "0a8e3ceb15ec6334a018e584566da012e17d1e344783ff52afe96d8fb5b28331"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/geberit/results.json",
+      "bytes": 81486,
+      "sha256": "70b520f7bfe4190640c15c7d4e5c30c3b5b0d2d4519dd8a0efb16727f0f0655a"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/geberit/review/README.md",
+      "bytes": 5878,
+      "sha256": "8fa72973562c202443af7b1981213d3c2b2ca75d4d52adaecc45e30bd535e784"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/novonesis/README.md",
+      "bytes": 36147,
+      "sha256": "4ffff499681cd0dcdf2c20150beb7847a9b1f526d439acc6242d1f3093501ce3"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/novonesis/decision.json",
+      "bytes": 5566,
+      "sha256": "f19bcc67a35fea685c311ccc13fade8703c0e1cae784117b936fe3d75d0c5b54"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/novonesis/results.json",
+      "bytes": 71664,
+      "sha256": "53bd4a2ae213a70e8ab8e15b1559bbce5216884ddd528cd7668e7014e5111ebd"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/novonesis/review/README.md",
+      "bytes": 8425,
+      "sha256": "4a5b7b6f166480f1b729fce90873a2dbf962068401d721938c452791248a6a07"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-portable.json",
+      "bytes": 11379,
+      "sha256": "f09a7286316ca659fc2ed007300d6eccc6990b53871d831af275e7fd0ed12f87"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-review.json",
+      "bytes": 29319,
+      "sha256": "fe85a144b63114641c9d44b6b92c557455ad53e560c1ef5b825fbcb19a48745d"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-review.md",
+      "bytes": 9071,
+      "sha256": "74f242a670628dbe82a173505ba4b68e0063d0bc54573c17e498a4c102db836e"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-verifier-revisions.json",
+      "bytes": 1298,
+      "sha256": "d4a3a1accf43c23647d520f06b73d73135d59ebe98db446f5a9d23b158a2e0f6"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-with-originals.json",
+      "bytes": 11774,
+      "sha256": "4f45aaf0de8e3cf791db30730209514e7d401ce89f91903df3667c5bacdbc2ef"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/delivery-receipt.json",
+      "bytes": 794,
+      "sha256": "eb59fc5ca77be7a7eae2e388df363662200e4b4f5e6cda7ff06da42d2f1189d2"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/visual-brief-review.json",
+      "bytes": 2187,
+      "sha256": "ab9fd02fbaa50bd6b2835a7fdd8d64e6bd60c34ffee4237ff0c994b3a1a45946"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/source-custody.json",
+      "bytes": 19995,
+      "sha256": "30e839b61b060ec6e023598950776da1dafd7231878a36dccd85fadea61939b6"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/verify_packet.py",
+      "bytes": 22155,
+      "sha256": "2d6d93d1ff471a07ea55eb5ea5dfaa1bbf31c8e2a0b9accf6e41f712a567a292"
+    },
+    {
+      "path": "research/integrated/handoff-history-through-2026-12-02.md",
+      "bytes": 92436,
+      "sha256": "d425fdd2646eda3eec3f118303825b713349628f763c7bff6f00b0134caff3de"
+    },
+    {
+      "path": "research/rta001-summary-v1.json",
+      "bytes": 15226,
+      "sha256": "25767e5ee217de95e4b1b145b1df2be871cb24a3fede4dbcd5a57cc3ea60516f"
+    },
+    {
+      "path": "research/rta001-trials-v1.json",
+      "bytes": 202234,
+      "sha256": "a3573d741c75d0a232f5540b5f5a3fbf5a14599cd4edf9698ca6a09e307cbb60"
+    }
+  ],
+  "repo_files_modified_by_reviewer": false,
+  "new_return_models": 0,
+  "new_scored_forecast_trials": 0,
+  "live_capital_used": 0
+}

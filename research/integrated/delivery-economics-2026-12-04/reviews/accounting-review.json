@@ -1,0 +1,579 @@
+{
+  "status": "PASS_BOUNDED_PACKET_REPRODUCTION_AND_ACCOUNTING",
+  "reviewed_at_utc": "2026-12-04T13:32:25.728299+00:00",
+  "scope": "Packet reproduction, preservation and accounting. Reviewer authored Geberit, so this is not an independent Geberit economic review.",
+  "base_commit": "01d9fed53ece7a8820837421d003d6688ff8b498",
+  "accounting_runtime": {
+    "python": "3.11.14",
+    "pyyaml": "6.0.4"
+  },
+  "research_runtime": "3.12.14",
+  "portable_status_counts": {
+    "ARCHIVE_HASHES_CHECKED_NOT_NUMERICALLY_REPLAYED": 1,
+    "BYTE_IDENTICAL_NUMERICAL_REPLAY": 11,
+    "EXPECTED_FAILURE_REPRODUCED": 1
+  },
+  "with_originals_status_counts": {
+    "BYTE_IDENTICAL_NUMERICAL_REPLAY": 12,
+    "EXPECTED_FAILURE_REPRODUCED": 1
+  },
+  "source_scope": {
+    "all_source_records": 72,
+    "captured_original_payloads": 61,
+    "customer_evidence_already_in_geberit_count": true,
+    "declared_original_bytes": 140288995,
+    "novonesis_non_supporting_originals": {
+      "application_shell": 1,
+      "context_only": 1
+    },
+    "original_bytes_rehashed_this_execution": true,
+    "original_payloads_by_lane": {
+      "cooling": 11,
+      "customer-followup": 9,
+      "geberit": 16,
+      "novonesis": 25
+    },
+    "prior_research_records": 1,
+    "public_source_records": 71,
+    "scope": "Captured payload counts do not measure independent evidence or verified business outcomes.",
+    "source_check_status": "ACTUAL_ORIGINAL_BYTES_REHASHED"
+  },
+  "canonical_repository_coverage": {
+    "accounted_result_artifact_count": 211,
+    "accounting_id": "RTA001-v1",
+    "ae001_registered_trial_count": 12,
+    "canonical_hypothesis_count": 4,
+    "coverage_complete": true,
+    "live_capital_allowed": false,
+    "manifest_trial_count": 153,
+    "research_result_artifact_count": 211,
+    "summary_sha256": "bbd971308c1d980adf11d6450e0e1facc875418de46cf9c556be455bd4f9f967"
+  },
+  "preservation": {
+    "existing_trial_rows_unchanged_in_order": 140,
+    "existing_source_feasibility_paths_unchanged": 77,
+    "existing_manifest_other_fields_unchanged_except_as_of_date": true,
+    "historical_result_files_unchanged_against_base": 198,
+    "existing_declared_git_blob_checks": 68,
+    "new_declared_git_blob_checks": 13,
+    "registry_protocol_files_unchanged": 350,
+    "fdr_summary_unchanged": true
+  },
+  "new_accounting": {
+    "records": 13,
+    "trial_total": 153,
+    "source_feasibility_total": 77,
+    "object_total": 230,
+    "independent_market_trial_increment": 0,
+    "independent_validation_evidence_increment": 0,
+    "new_fdr_memberships": 0
+  },
+  "summary_semantic_hash": "bbd971308c1d980adf11d6450e0e1facc875418de46cf9c556be455bd4f9f967",
+  "file_hashes": [
+    {
+      "path": "research/rta001-trials-v1.json",
+      "sha256": "a3573d741c75d0a232f5540b5f5a3fbf5a14599cd4edf9698ca6a09e307cbb60",
+      "bytes": 202234,
+      "git_blob_sha": "050c90f5840791bfff8c8e9968e57ba403eaae88"
+    },
+    {
+      "path": "research/rta001-summary-v1.json",
+      "sha256": "25767e5ee217de95e4b1b145b1df2be871cb24a3fede4dbcd5a57cc3ea60516f",
+      "bytes": 15226,
+      "git_blob_sha": "3a205db56b3a31488fb8187591c9893acfe064e4"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/verify_packet.py",
+      "sha256": "2d6d93d1ff471a07ea55eb5ea5dfaa1bbf31c8e2a0b9accf6e41f712a567a292",
+      "bytes": 22155,
+      "git_blob_sha": "3c8502e1d1c0ba305842f461fff14aa3b0db622b"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-baseline.json",
+      "sha256": "f4f28a521df3ea9ef5c53bb8c419aad3539b4e00546b7a57b5b611aec2d8d26f",
+      "bytes": 84403,
+      "git_blob_sha": "73d706bf90609c08a9c921471b04108768190a27"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-portable.json",
+      "sha256": "f09a7286316ca659fc2ed007300d6eccc6990b53871d831af275e7fd0ed12f87",
+      "bytes": 11379,
+      "git_blob_sha": "eacae76c545532d00d19a213f7bf69f60abd0189"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-with-originals.json",
+      "sha256": "4f45aaf0de8e3cf791db30730209514e7d401ce89f91903df3667c5bacdbc2ef",
+      "bytes": 11774,
+      "git_blob_sha": "00c73e04c8080c730a4cc13619f61f7df7a78830"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-review.md",
+      "sha256": "74f242a670628dbe82a173505ba4b68e0063d0bc54573c17e498a4c102db836e",
+      "bytes": 9071,
+      "git_blob_sha": "91c2bf5124a4d24c72b1431c5b50d54548ee120a"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-verifier-revisions.json",
+      "sha256": "d4a3a1accf43c23647d520f06b73d73135d59ebe98db446f5a9d23b158a2e0f6",
+      "bytes": 1298,
+      "git_blob_sha": "114b9d0bd5cbccdf8b3e4edb2cd5b565dc97bc09"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-v1-verify_packet.py",
+      "sha256": "aebaf7116973422c544f44dcc857be135f42d540c6c6d08e71dc0664724ccfdb",
+      "bytes": 20579,
+      "git_blob_sha": "7ecbfae8f742af28a09a1d16d8cf74f033da2628"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-v1-portable.json",
+      "sha256": "ab4ff84a16497264d93b9cd952e7956eeabd248924d0cda8698bae5f9518577b",
+      "bytes": 11039,
+      "git_blob_sha": "1d203ba5bc26f9c6a0df311f0ffd218efd872a0f"
+    },
+    {
+      "path": "research/integrated/delivery-economics-2026-12-04/reviews/accounting-v1-with-originals.json",
+      "sha256": "bd39eff6e7485e732b04a80abb9c86f2e46ae06022e5b5156ff974ec478beb18",
+      "bytes": 11444,
+      "git_blob_sha": "86eaa89e85c2ca08097b70f1c974e0590b4b1812"
+    }
+  ],
+  "result_git_blob_checks": [
+    {
+      "trial_id": "INTEGRATED-RSYSTEMS-20261120-CALC",
+      "result_path": "research/integrated/discovery-continuation-2026-11-20/fresh/rsystems_model_results.json",
+      "git_blob_sha": "30704b8e2bbb3bc67190574c5180bf4696789b35"
+    },
+    {
+      "trial_id": "INTEGRATED-ACCELYA-20261120-ORIGINAL-SNAPSHOT",
+      "result_path": "research/integrated/discovery-continuation-2026-11-20/independent/accelya/author_results_snapshot.json",
+      "git_blob_sha": "376790bfeda76346ad87ecdcee12f246bd5e96c1"
+    },
+    {
+      "trial_id": "INTEGRATED-ACCELYA-20261120-REVISED-SNAPSHOT",
+      "result_path": "research/integrated/discovery-continuation-2026-11-20/independent/accelya/revised_author_results_snapshot.json",
+      "git_blob_sha": "8480e9da898b1ac7098e3c5cf4213269d5667c62"
+    },
+    {
+      "trial_id": "INTEGRATED-RSYSTEMS-20261120-REVIEW-SNAPSHOT",
+      "result_path": "research/integrated/discovery-continuation-2026-11-20/independent/rsystems/author_results_snapshot.json",
+      "git_blob_sha": "30704b8e2bbb3bc67190574c5180bf4696789b35"
+    },
+    {
+      "trial_id": "INTEGRATED-HG009-H20-20261118-AUDIT",
+      "result_path": "research/integrated/discovery-upgrade-2026-11-18/replay/hg009_h20_audit_result.json",
+      "git_blob_sha": "ad47189d1cd18461d6b0089717a4760f83eaeb69"
+    },
+    {
+      "trial_id": "INTEGRATED-REPRICING-20261123-CALC",
+      "result_path": "research/integrated/market-review-2026-11-23/repricing/results.json",
+      "git_blob_sha": "44acf4a9fad7b94970a26d2dd3c95c60e9d96930"
+    },
+    {
+      "trial_id": "INTEGRATED-TCI-20261129-CALC",
+      "result_path": "research/integrated/capital-cycle-discovery-2026-11-29/tci_results.json",
+      "git_blob_sha": "a15c1022e44f60d66dc8dcd6f9edb8ed05dccc9d"
+    },
+    {
+      "trial_id": "INTEGRATED-FUTURE-20261130-INDUSTRIAL-CALC",
+      "result_path": "research/integrated/future-thesis-underwriting-2026-11-30/industrial/scenario_results.json",
+      "git_blob_sha": "aacd65a125820f136c6cac171cea460ca1712a1c"
+    },
+    {
+      "trial_id": "INTEGRATED-FUTURE-20261130-SPECIALIST-CALC",
+      "result_path": "research/integrated/future-thesis-underwriting-2026-11-30/specialist/scenario_results.json",
+      "git_blob_sha": "b2469b92d4f68fc3ca50fd996b61f1f2d25248d1"
+    },
+    {
+      "trial_id": "INTEGRATED-FUTURE-20261130-TECHNOLOGY-CALC",
+      "result_path": "research/integrated/future-thesis-underwriting-2026-11-30/technology/netweb_scenario_results.json",
+      "git_blob_sha": "32b8442b16566e596eadd9b0ea6117ac5285cb74"
+    },
+    {
+      "trial_id": "INTEGRATED-FUTURE-20261130-SPECIALIST-DRAFT-CALC",
+      "result_path": "research/integrated/future-thesis-underwriting-2026-11-30/specialist/review_history/superseded_pre_review_results.json",
+      "git_blob_sha": "df4096c783cf2e43b0d4956bd4de932bde0ba584"
+    },
+    {
+      "trial_id": "INTEGRATED-COHORT-20261130-PRUDENT-CALC",
+      "result_path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/prudent/results.json",
+      "git_blob_sha": "4929d45691f3f39a158b8d770f06bac1b443f52e"
+    },
+    {
+      "trial_id": "INTEGRATED-COHORT-20261130-RAINBOW-CALC",
+      "result_path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/rainbow/results.json",
+      "git_blob_sha": "9da5bbfed7c498f539a65824968957fb500b613b"
+    },
+    {
+      "trial_id": "INTEGRATED-COHORT-20261130-CONTROLPRINT-CALC",
+      "result_path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/discovery/control_print/results.json",
+      "git_blob_sha": "7712192cd4c1d89082edc9cb242db9dbd5b95dba"
+    },
+    {
+      "trial_id": "INTEGRATED-COHORT-20261130-GARWARE-REPRICE-CALC",
+      "result_path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/garware/price_results.json",
+      "git_blob_sha": "bc5a3d09fdc510ba01b46e8bdd34bc93539ebb70"
+    },
+    {
+      "trial_id": "INTEGRATED-COHORT-20261130-CONTROLPRINT-DRAFT-V1_1_BEFORE_LEASE_GRATUITY_REVIEW-CALC",
+      "result_path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/discovery/control_print/revision_history/v1_1_before_lease_gratuity_review/results.json",
+      "git_blob_sha": "44ba6011bde20259c2472b134141a8f9840fbcea"
+    },
+    {
+      "trial_id": "INTEGRATED-COHORT-20261130-CONTROLPRINT-DRAFT-V1_BEFORE_AWARD_TAX_REVIEW-CALC",
+      "result_path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/discovery/control_print/revision_history/v1_before_award_tax_review/results.json",
+      "git_blob_sha": "820e2e011f538498dafa95a4bedb4502b720badb"
+    },
+    {
+      "trial_id": "INTEGRATED-COHORT-20261130-RAINBOW-DRAFT-V1_0-CALC",
+      "result_path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/rainbow/revision_history/v1.0/results.json",
+      "git_blob_sha": "82afafdde547fcea4667881de0190032bdf4efc3"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-01-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/control_print/results.json",
+      "git_blob_sha": "0754d6f6ea119ddee20bbf4aa68d8675940921b3"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-02-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/results.json",
+      "git_blob_sha": "ba74ead87d4b9f27de86bcef1b78c37b5c21bc0a"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-03-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_0_project_reserve_release/results.json",
+      "git_blob_sha": "47b3ef2c06b7f59678e6bc600e6384e9138d2559"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-04-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_1_terminal_compensation/results.json",
+      "git_blob_sha": "61c15903416b60706283778de793cbbf870f6d45"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-05-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_2_pre_september_option_bridge/results.json",
+      "git_blob_sha": "71ccdfaced9c4e13fad4823145d99a5a563c35a1"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-06-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/revision_history/v1_3_terminal_cash_buffer/results.json",
+      "git_blob_sha": "21335bf06a687fdb8a3bd7aaf378431595e71b87"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-07-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/fiem/results.json",
+      "git_blob_sha": "3351c6b6fdd3943b9bee64c35494629fea559ecf"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-08-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/results.json",
+      "git_blob_sha": "40a3310332fa537b0a15c07ee90ddd15bfb68921"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-09-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T175445645389Z_results.json",
+      "git_blob_sha": "e4dad6cdac8c6dbab2bfa09543f1e9643f638ec1"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-10-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T175817858802Z_results.json",
+      "git_blob_sha": "dd7653085cd9f40c26a8b2112e32b4b9f13d6ac5"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-11-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T180020076081Z_results.json",
+      "git_blob_sha": "5f32aa3de1c89b95816e8e6a5332cee0c0f100eb"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-12-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T180350938637Z_results.json",
+      "git_blob_sha": "39dcb178a6cbc74092528a630a65548d4564fdcf"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-13-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/20261130T181253099263Z_results.json",
+      "git_blob_sha": "0cac73f44bc8e24dc337055d926fb367db0af1d5"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-14-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/v1_2_complete_snapshot_before_control_review/results.json",
+      "git_blob_sha": "39dcb178a6cbc74092528a630a65548d4564fdcf"
+    },
+    {
+      "trial_id": "INTEGRATED-FRANCHISE-20261130-15-CALC",
+      "result_path": "research/integrated/franchise-options-underwriting-2026-11-30/sjs/review/archive/v1_3_complete_before_deterministic_output/results.json",
+      "git_blob_sha": "0cac73f44bc8e24dc337055d926fb367db0af1d5"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-01-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/fresh/ccl-results.json",
+      "git_blob_sha": "fa443a1f42c6e01dd49e86fd90b84aaf4e2d667b"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-02-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/garware/results.json",
+      "git_blob_sha": "b8f96240c375ce685daa97c75a4ae8e9af98fa7c"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-03-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/kfintech/results.json",
+      "git_blob_sha": "0f739fa7d3e9c7f0e4721f5b9edef422adc6ffca"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-04-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/kfintech/revision_history/v1_option_reserve_unit_error/results.json",
+      "git_blob_sha": "62c1b7cebaa2d5503aaf98a9869717cac647defb"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-05-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/kfintech/revision_history/v2_before_minority_and_buffer_review/results.json",
+      "git_blob_sha": "6b385909935beeb59147723b6e45a110577e1993"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-06-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/rategain/model-results.json",
+      "git_blob_sha": "725a42c1cb2bb67d8c3dd1fb111a9fff97ded91f"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-07-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/rategain/review/review-results.json",
+      "git_blob_sha": "4654e02d5194c42bec386250419556f3dde30267"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-08-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/rategain/revision_history/v1_before_terminal_buffer_review/model-results.json",
+      "git_blob_sha": "605e95502f36ab0c420a3dff2997aa43391dd88c"
+    },
+    {
+      "trial_id": "INTEGRATED-OPTION-20261201-09-CALC",
+      "result_path": "research/integrated/option-economics-2026-12-01/rategain/revision_history/v1_before_terminal_buffer_review/review/review-results.json",
+      "git_blob_sha": "137178875bd1218f4e489c4b33f535fb1204d625"
+    },
+    {
+      "trial_id": "INTEGRATED-CUSTOMER-20261201-01-CALC",
+      "result_path": "research/integrated/customer-returns-and-discovery-2026-12-01/rategain/refresh-results.json",
+      "git_blob_sha": "2eed7d98863c6574abfc02340658b4ca2d6c4355"
+    },
+    {
+      "trial_id": "INTEGRATED-CUSTOMER-20261201-02-CALC",
+      "result_path": "research/integrated/customer-returns-and-discovery-2026-12-01/tipsmusic/results.json",
+      "git_blob_sha": "e5d563ff5b3c15bf496b8db26762c9a0ffec9bb1"
+    },
+    {
+      "trial_id": "INTEGRATED-CUSTOMER-20261201-03-CALC",
+      "result_path": "research/integrated/customer-returns-and-discovery-2026-12-01/polymedicure/results.json",
+      "git_blob_sha": "01fe5264b19dcab946d2203d9371a6c071f205b1"
+    },
+    {
+      "trial_id": "INTEGRATED-CUSTOMER-20261201-04-CALC",
+      "result_path": "research/integrated/customer-returns-and-discovery-2026-12-01/indiamart/results.json",
+      "git_blob_sha": "0ed6655c81fa6122d4fc5fcb216d4a8fbbe0d36e"
+    },
+    {
+      "trial_id": "INTEGRATED-CAPABILITY-20261202-01-CALC",
+      "result_path": "research/integrated/capability-economics-2026-12-02/shaily/results.json",
+      "git_blob_sha": "5140921f3560297b1be36747f4388f2c5d666e8b"
+    },
+    {
+      "trial_id": "INTEGRATED-CAPABILITY-20261202-02-CALC",
+      "result_path": "research/integrated/capability-economics-2026-12-02/cartrade/results.json",
+      "git_blob_sha": "4bccc3cf66315702ca592a00d098f81bece4dd97"
+    },
+    {
+      "trial_id": "INTEGRATED-CAPABILITY-20261202-03-CALC",
+      "result_path": "research/integrated/capability-economics-2026-12-02/rategain/results.json",
+      "git_blob_sha": "ad871bccfb4948d4a04c463f8a0f0051d1de3116"
+    },
+    {
+      "trial_id": "INTEGRATED-CAPABILITY-20261202-04-CALC",
+      "result_path": "research/integrated/capability-economics-2026-12-02/discovery/results.json",
+      "git_blob_sha": "2491b58a786c369d43e67600fdb73638bcb5bf66"
+    },
+    {
+      "trial_id": "INTEGRATED-CAPABILITY-20261202-05-CALC",
+      "result_path": "research/integrated/capability-economics-2026-12-02/shaily/superseded-draft-results-reconstructed.json",
+      "git_blob_sha": "491fa0b501b45777d36a23e4e523b5dea8d22753"
+    },
+    {
+      "trial_id": "INTEGRATED-CAPABILITY-20261202-06-CALC",
+      "result_path": "research/integrated/capability-economics-2026-12-02/cartrade/superseded-draft/results.json",
+      "git_blob_sha": "4052724ce8a959e42639c22bf76e15960e723515"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-01-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/outlook/results.json",
+      "git_blob_sha": "38b04dea4b73b75fcf926733c60c7e4e3ad4c889"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-02-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/results.json",
+      "git_blob_sha": "5c794b53644445d61dc37210d42ca42b8a7625c0"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-03-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/rishabh/results.json",
+      "git_blob_sha": "125cbf8146d02cd440534aa503990ade0f20a8e1"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-04-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/global-discovery/results.json",
+      "git_blob_sha": "ec7f282a8bf975a1761a8964eaa8166786d876b6"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-05-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/rishabh/superseded-draft-v1/results.json",
+      "git_blob_sha": "da310dadd83ee1f7adf4ebf5140cef02b21d7904"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-06-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/rishabh/superseded-draft-v1.1/results.json",
+      "git_blob_sha": "ea1e164f8950551d9a9e270cae1e5b992b35bf59"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-07-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/rishabh/superseded-draft-v1.2/results.json",
+      "git_blob_sha": "6370f8fcab5a511d2ff3f26063cbabea386188cf"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-08-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/reviews/review-results.json",
+      "git_blob_sha": "efd56694da25f086f1c700b169eca1cbe630f011"
+    },
+    {
+      "trial_id": "INTEGRATED-GLOBAL-20261202-09-CALC",
+      "result_path": "research/integrated/global-outlook-and-discovery-2026-12-02/reviews/rishabh-review-results.json",
+      "git_blob_sha": "671894b7e6006f28b7071653ce6a01048222f6a5"
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-01-RATIONAL-AUTHOR",
+      "result_path": "research/integrated/funded-needs-and-exploration-2026-12-03/rational/results.json",
+      "git_blob_sha": "937396b4c9ba98b9f21817f7ab4e04bcbcd37960"
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-02-VERALTO-AUTHOR",
+      "result_path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/results.json",
+      "git_blob_sha": "0b4b3a59eb8085ecb99b3e1dcadb6aff16441d00"
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-03-RATIONAL-REVIEW",
+      "result_path": "research/integrated/funded-needs-and-exploration-2026-12-03/rational/review/review-results.json",
+      "git_blob_sha": "b7591857b2c525f1a2230161b98a5ca3ac9c6687"
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-04-VERALTO-REVIEW",
+      "result_path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/review/review-results.json",
+      "git_blob_sha": "1b2b4c55de9869d3068b877229c4dfd6a4dc8570"
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-05-RATIONAL-V1",
+      "result_path": "research/integrated/funded-needs-and-exploration-2026-12-03/rational/revisions/v1/model-results.json",
+      "git_blob_sha": "aa3cd5494bbae93da043a9de2def60cf015d2ea9"
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-06-VERALTO-INITIAL",
+      "result_path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/drafts/initial-executed/model-results.json",
+      "git_blob_sha": "775b8bda628448a741d4adfd53748cbe3c9198b7"
+    },
+    {
+      "trial_id": "INTEGRATED-FUNDED-NEEDS-20261203-07-VERALTO-PREFUNDING",
+      "result_path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/drafts/one-year-maturity-prefunding/results.json",
+      "git_blob_sha": "272cc68a23fc126487f08bba06c4386ae94fdffd"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-01-GEBERIT-AUTHOR-V1",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/geberit/drafts/v1-before-reverse-bracket-fix/results.json",
+      "git_blob_sha": "47bb36d111f08bc142f053de93cfd32459dfb6b2"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-02-GEBERIT-AUTHOR-V2",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/geberit/drafts/v2-before-strategic-capex-floor/results.json",
+      "git_blob_sha": "10b50ee941df4cc2d293401e210bc83548e9e23a"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-03-GEBERIT-AUTHOR-V3",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/geberit/drafts/v3-before-maturity-risk-disclosure/results.json",
+      "git_blob_sha": "948618f6ed5f89f9f70782b6d6d2edbb765dd7a8"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-04-GEBERIT-AUTHOR",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/geberit/results.json",
+      "git_blob_sha": "b1fe1668b81adef42caf6fcd6e29f8acba072563"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-05-GEBERIT-REVIEW-V1",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/geberit/review/drafts/v1-capex-horizon-diagnostic/review-results.json",
+      "git_blob_sha": "42f73f22643ef5694e20a81493ce2b9d4d0b7272"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-06-GEBERIT-REVIEW",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/geberit/review/review-results.json",
+      "git_blob_sha": "8d3b69267e5c848b2ede1f574a47cbb39e398028"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-07-NOVONESIS-INITIAL-FAILURE",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/novonesis/drafts/01-initial-funding-failure/failure-results.json",
+      "git_blob_sha": "9d773632b80fef1009a133902ea4d9d41a4eb71a"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-08-NOVONESIS-AUTHOR-02",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/novonesis/drafts/02-first-complete-results/results.json",
+      "git_blob_sha": "e9f00b60fd5c911764b5b5852f18c3aaa65066fa"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-09-NOVONESIS-AUTHOR-03",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/novonesis/drafts/03-before-feed-deferred-reserve/results.json",
+      "git_blob_sha": "08adf019e4961b3b4c8d76813fe4a4ad0095ad71"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-10-NOVONESIS-AUTHOR",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/novonesis/results.json",
+      "git_blob_sha": "5c3222727a1a0c1122fefa8ad6d6baabc046bdd9"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-11-NOVONESIS-REVIEW-01",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/novonesis/review/drafts/01-before-feed-deferred-reserve/review-results.json",
+      "git_blob_sha": "5ab56df539b163ed4ea7733e18b2c86d18becc70"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-12-NOVONESIS-REVIEW-02",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/novonesis/review/drafts/02-optional-source-hash-guard/review-results.json",
+      "git_blob_sha": "14865e4e2866e15c8ad3874d70bf4410c18d0ce5"
+    },
+    {
+      "trial_id": "INTEGRATED-DELIVERY-ECONOMICS-20261204-13-NOVONESIS-REVIEW",
+      "result_path": "research/integrated/delivery-economics-2026-12-04/novonesis/review/review-results.json",
+      "git_blob_sha": "d1fd6a7ca4a68a7f4a5645e3fee05e1245bb1e62"
+    }
+  ],
+  "diff_check": {
+    "scope": "Only the two modified tracked RTA files, unstaged git diff --check",
+    "status": "PASS",
+    "not_claimed": "No full staged packet whitespace check was performed by this reviewer."
+  },
+  "not_performed": [
+    "Trade or allocation",
+    "Staging or commit",
+    "Final publication/navigation/visual check",
+    "Remote full CI"
+  ],
+  "limitations": [
+    "Portable default preserves one original-dependent archived reviewer without claiming numerical replay.",
+    "Local mode replays that reviewer using actual verified original PDFs.",
+    "Original bytes prove custody and identity, not the truth or independence of economic claims.",
+    "All returns and research conclusions remain conditional."
+  ],
+  "publication_baseline_switch": {
+    "portable_receipt": "NOT_REQUESTED",
+    "with_originals_receipt": "CHECKED",
+    "future_ci_instruction": "Omit --check-publication-baseline. The default permits legitimate future RTA, source-feasibility, FDR and registry changes while checking this packet and current result coverage."
+  },
+  "wrapper_revision": {
+    "manifest": "reviews/accounting-verifier-revisions.json",
+    "exact_previous_files_preserved": 3,
+    "economic_assumption_changes": false,
+    "new_model_results": false
+  },
+  "executed_commands": [
+    "/home/agent/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12 research/integrated/delivery-economics-2026-12-04/verify_packet.py --receipt research/integrated/delivery-economics-2026-12-04/reviews/accounting-portable.json",
+    "/home/agent/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12 research/integrated/delivery-economics-2026-12-04/verify_packet.py --originals-root /workspace/scratch/7b209a17c4b0/work/delivery-economics-2026-12-04 --check-publication-baseline --receipt research/integrated/delivery-economics-2026-12-04/reviews/accounting-with-originals.json"
+  ]
+}

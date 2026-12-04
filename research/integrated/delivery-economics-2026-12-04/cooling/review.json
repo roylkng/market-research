@@ -1,0 +1,275 @@
+{
+  "review": "Independent bounded cooling evidence and visual-content review",
+  "reviewer": "customer_followup",
+  "issued": "2026-12-04",
+  "completed_at_utc": "2026-12-04T13:26:04.951613+00:00",
+  "status": "PASS_BOUNDED_SCOPE_AFTER_CLARIFICATIONS",
+  "scope": [
+    "Cooling README source-derived factual comparisons and limitations",
+    "Visual brief generator content, especially cooling and customer-evidence labels"
+  ],
+  "reviewed_files": [
+    {
+      "path": "cooling/README.md",
+      "bytes": 14076,
+      "sha256": "4af4d35c7e83bf41c9c7917e793baa47e8b6bf90dc7622cd2922fa0a1d5382a8"
+    },
+    {
+      "path": "build_visual_brief.py",
+      "bytes": 18935,
+      "sha256": "19ca15150df6976bef0ae79504a690932f6145c9b7f8d2819b81eb20eb696be9"
+    },
+    {
+      "path": "cooling/sources.json",
+      "bytes": 13205,
+      "sha256": "d4a6cc361193a510b74627573479dd0a246a2a48b198040d65e76b84eb7c5004"
+    }
+  ],
+  "initial_reviewed_hashes": {
+    "cooling/README.md": "fc40d1e741835f42ff498fb2dbf144d2bd7d3c72f69755f5fc339e27c78fc2e4",
+    "build_visual_brief.py": "9c15a295e872670b22ad01637902863e981f9d2c037da5df4be86462e80845ad"
+  },
+  "clarification_checks": {
+    "margin_basis_labeled": true,
+    "architecture_it_load_labeled": true,
+    "capex_model_and_guidance_labeled": true,
+    "customer_spend_estimate_labeled": true,
+    "cash_statement_and_balance_sheet_distinguished": true
+  },
+  "findings": [
+    {
+      "id": "CR01",
+      "severity": "material_presentation_ambiguity",
+      "location": "Visual brief page 6",
+      "initial_issue": "A generic operating margin column mixed Blue Star EBITDA margin and Daikin operating profit margin.",
+      "resolution": "Both margin bases are now explicit. Periods remain separately labeled as quarter and half year.",
+      "resolved": true
+    },
+    {
+      "id": "CR02",
+      "severity": "denominator_clarification",
+      "location": "Visual brief page 6",
+      "initial_issue": "The abbreviated architecture label could imply 60 MW of cooling capacity or a deployment.",
+      "resolution": "The card identifies a reference architecture serving a 60 MW IT load and keeps availability and paid deployment conditional.",
+      "resolved": true
+    },
+    {
+      "id": "CR03",
+      "severity": "fact_state_clarification",
+      "location": "Visual brief page 4",
+      "initial_issue": "The capex heading could be mistaken for completed FY2026 actuals.",
+      "resolution": "The heading identifies modeled 2026 capex at 14% of sales and the body identifies the upper end of guidance. The source reports nine-month actual capex at 10.2% and expects the higher end of a 12% to 14% full-year range.",
+      "resolved": true
+    },
+    {
+      "id": "CR04",
+      "severity": "fact_state_clarification",
+      "location": "Visual brief page 5",
+      "initial_issue": "Annual budget was more definite than the customer agenda estimate.",
+      "resolution": "The heading now says estimated annual expense. Approval remains distinct from execution, payment and supplier margin.",
+      "resolved": true
+    },
+    {
+      "id": "CR05",
+      "severity": "cash_definition_clarification",
+      "location": "Cooling README Blue Star cash section",
+      "initial_issue": "Cash-flow closing cash of INR 169.43 crore was not distinguished from balance-sheet cash and equivalents of INR 181.20 crore.",
+      "resolution": "Both amounts and the unresolved INR 11.77 crore difference are explicit. The issuer net-cash measure of INR 289.43 crore remains separate. No overdraft or other cause is invented.",
+      "resolved": true,
+      "remaining_source_gap": "The captured exchange extract does not explain the INR 11.77 crore reconciliation."
+    }
+  ],
+  "source_checks": [
+    {
+      "source_ids": [
+        "C01",
+        "C02"
+      ],
+      "result": "UNEP 22 TW in 2022 and 68 TW versus 40 TW in 2050 are installed-capacity scenario measures. Physical pages 10 and 41 support the capacity and annual-emissions claims. The 2.6 Gt CO2e figure is remaining emissions."
+    },
+    {
+      "source_ids": [
+        "C03",
+        "C04",
+        "C09"
+      ],
+      "result": "Blue Star Q2 revenue and EBITDA claims, exceptional gain, unitary-product margin decline and management cost attribution match the inspected filings. The same update separates broad INR 7229.22 crore carried-forward orders from the INR 5141.78 crore electro-mechanical-projects book. No source conflict or customer deployment is inferred from that scope difference."
+    },
+    {
+      "source_ids": [
+        "C05"
+      ],
+      "result": "Lakhs to crore conversion and the partial cash bridge match. Cash-flow and balance-sheet closing cash are now distinguished, with their difference unresolved."
+    },
+    {
+      "source_ids": [
+        "C06",
+        "C07",
+        "C08"
+      ],
+      "result": "Daikin FY2026 covers April 2026 to March 2027. H1 ends September 2026. Profit margin, CFO, cash interest and tax classification, lease principal, buybacks, dividends, treasury shares and stale March stock-page denominator match the inspected reports."
+    },
+    {
+      "source_ids": [
+        "C11"
+      ],
+      "result": "The 60 MW denominator is IT load. CDU and data-center dry cooler development targets H2 2027 availability. The architecture does not establish an order, operating deployment or customer payback."
+    },
+    {
+      "source_ids": [
+        "C12",
+        "C13"
+      ],
+      "result": "The original publisher abstract confirms one 675 square meter office, 35 occupants, 11 weeks and the combined fan and temperature-setting intervention. The author presentation includes fan energy in its cooling-energy comparison and discloses public and industry support. The 32% result is not all building energy, a fan-only effect or a universal household saving."
+    },
+    {
+      "source_ids": [],
+      "result": "The note and visual outlook identify qualitative inference and conditional expectations. They add no calibrated probability, scored forecast trial or change to HF01-HF12."
+    }
+  ],
+  "arithmetic_checks": {
+    "blue_star_partial_cash_inr_crore": {
+      "cfo": 414.44,
+      "ppe_purchases": 135.83,
+      "lease_payments": 45.5,
+      "cash_interest": 13.53,
+      "residual": 219.58,
+      "status": "matches",
+      "not_owner_cash": true
+    },
+    "blue_star_closing_cash_difference_inr_crore": {
+      "balance_sheet": 181.2,
+      "cash_flow_statement": 169.43,
+      "difference": 11.77,
+      "cause_verified": false
+    },
+    "daikin_partial_cash_jpy_billion": {
+      "cfo": 341.019,
+      "ppe_purchases": 123.494,
+      "lease_principal": 36.818,
+      "residual": 180.707,
+      "interest_already_inside_cfo": 23.172,
+      "cash_tax_already_inside_cfo": 66.986,
+      "status": "matches",
+      "not_owner_cash": true
+    }
+  },
+  "source_custody": {
+    "captured_originals_rehashed": 11,
+    "all_rehashed_bytes_match_ledger": true,
+    "originals": [
+      {
+        "source_id": "C01",
+        "path": "originals/unep-cooling-watch-2025.pdf",
+        "bytes": 8637681,
+        "sha256": "c61b18d8f5b0ad83cc6de73628d24e5f84f5cc2e05a92060488efb62f079e07c",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C02",
+        "path": "originals/unep-cooling-press-2025.html",
+        "bytes": 89431,
+        "sha256": "67350f44c4b4bbcadba518cbe0e64ac766d39a3a36a4f88d534b14525949aa9f",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C03",
+        "path": "originals/blue-star-q2fy27-press.pdf",
+        "bytes": 366152,
+        "sha256": "6ea3a56fe5abd320ffa63742a23409e2faabb3bfd76407073594914cbc927516",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C04",
+        "path": "originals/blue-star-q2fy27-update.pdf",
+        "bytes": 649542,
+        "sha256": "6cac4b7fac868ae836df666af2bb3ff67aae0e181c1e6f4ed15656790f7ac223",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C05",
+        "path": "originals/blue-star-q2fy27-ixbrl.html",
+        "bytes": 84101,
+        "sha256": "022919aff7fd6b8f1ba528492f6cb16cdb600209943e550ecfdee7d201a46c47",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C06",
+        "path": "originals/daikin-h1fy26-report.pdf",
+        "bytes": 245985,
+        "sha256": "82b5c5e18b58f1bdc195b1c7272b7bf7db3eaa7ed7424f7f826ed1b0e69af855",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C07",
+        "path": "originals/daikin-h1fy26-presentation.pdf",
+        "bytes": 1146974,
+        "sha256": "7d041373cc6cfaaa282249f57a2349c3591955d01a2e483fd70cbc121ad49f26",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C08",
+        "path": "originals/daikin-stock-information.html",
+        "bytes": 81456,
+        "sha256": "39d78df363ad50de085baee57cb180e886958df64268871d1f758aab101eda64",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C09",
+        "path": "originals/blue-star-q2fy27-transcript.pdf",
+        "bytes": 775753,
+        "sha256": "bbae18e1f72afd400f14872f7c4fe329f9e0c724164ae762d5960ee9e7dd54ac",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C11",
+        "path": "originals/daikin-d60w-announcement.html",
+        "bytes": 87676,
+        "sha256": "d2f9fbacf718f0a59ba9bebdde921852e4d3d542960e1c856eb2720d49f18b77",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      },
+      {
+        "source_id": "C12",
+        "path": "originals/schiavon-2023-office-fans-presentation.pdf",
+        "bytes": 2499553,
+        "sha256": "117115016e6868bc835814ba4b9585360495b77147cb1302bf956a102905b406",
+        "matches_ledger": true,
+        "rehash_performed_in_this_review": true
+      }
+    ],
+    "C10": "Article PDF acquisition failed before this review. No full-paper custody or full-paper review claimed.",
+    "C13": {
+      "custody": "web_extraction_only",
+      "independent_same_primary_source_lookup_performed": true,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0360132323007011",
+      "doi": "10.1016/j.buildenv.2023.110674",
+      "source_date": "2023-09-01",
+      "review_search_date": "2026-12-04",
+      "web_source_ref": "turn238535528search0",
+      "original_bytes_captured_in_review": false
+    }
+  },
+  "limits": [
+    "This is a bounded semantic and source-definition review, not an issuer audit or full company case.",
+    "Final PDF rendering, page overflow and layout are outside this review. The corrected generator content was inspected.",
+    "The partial cash bridges omit unresolved investing and sustainable working-capital classification.",
+    "Original-byte hash matches establish custody consistency, not the truth of issuer statements.",
+    "Re-reading and re-querying an existing publication does not create another independent economic evidence unit."
+  ],
+  "new_return_models": 0,
+  "new_scored_forecast_trials": 0,
+  "frozen_forecasts_modified": false,
+  "independent_evidence_units_added": 0,
+  "live_capital_used": 0,
+  "repo_files_modified_by_reviewer": false
+}
