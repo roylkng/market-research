@@ -1,0 +1,90 @@
+{
+  "classification": "DATED_SUPPLEMENT_NOT_ALPHA",
+  "cutoff_ist": "2026-12-06T19:22:16+05:30",
+  "symbol": "MARICO",
+  "isin": "INE196A01026",
+  "scope": "CONSOLIDATED",
+  "target": "PAT_ATTRIBUTABLE_TO_OWNERS",
+  "target_period_end": "2026-12-31",
+  "unit": "INR_CRORE",
+  "frozen_register_blob": "baaf66ffe9a07933cfc46d51a0918dff535741a8",
+  "scale_cr": 630,
+  "history": {
+    "q1_2026": {
+      "owner_pat": 630,
+      "pbt": 790,
+      "current_tax": 200,
+      "deferred_tax_credit": 62,
+      "nci": 22
+    },
+    "q2_2026": {
+      "owner_pat": 550,
+      "pbt": 674,
+      "current_tax": 211,
+      "deferred_tax_credit": 95,
+      "nci": 8,
+      "revenue": 3897
+    },
+    "q2_2025": {
+      "owner_pat": 420,
+      "pbt": 550,
+      "current_tax": 148,
+      "deferred_tax_credit": 30,
+      "nci": 12,
+      "revenue_original": 3482,
+      "revenue_restated": 3450
+    },
+    "q3_2025": {
+      "owner_pat": 447,
+      "pbt": 567,
+      "current_tax": 126,
+      "deferred_tax_credit": 19,
+      "nci": 13,
+      "revenue_original": 3537
+    }
+  },
+  "sources": [
+    "https://nsearchives.nseindia.com/corporate/marico_02112026153942_Outcome.pdf",
+    "https://marico.com/investorspdf/Board_Meeting_Update_January_27_2026.pdf",
+    "https://marico.com/investorspdf/Information_Update_November_2%2C%202026_02112026.pdf",
+    "https://nsearchives.nseindia.com/corporate/marico_06112026171755_SEIntimation.pdf",
+    "https://nsearchives.nseindia.com/corporate/marico_06112026171442_SEIntimationn.pdf"
+  ],
+  "drivers": {
+    "sales": 3958.555140723722,
+    "margin": 0.19455054749172396,
+    "pbt": 735.1390699039786,
+    "depreciation": 64,
+    "finance": 24,
+    "other_income": 53,
+    "current_tax_rate": 0.31305637982195844,
+    "current_tax": 230.13997588982122,
+    "deferred_tax_credit": 62,
+    "nci": 13
+  },
+  "forecasts": {
+    "latest_quarter": 550,
+    "two_quarter_mean": 590,
+    "damped_sequential": 530,
+    "accounting_driver": 568.9873052030389,
+    "seasonal_naive": 447,
+    "seasonal_additive": 577,
+    "identified_one_off_adjusted_additive": 577,
+    "seasonal_ratio": 585.3571428571429,
+    "normalized_tax_additive": 551.5996472663139,
+    "normalized_tax_ratio": 554.6811808477797,
+    "assisted_driver": 553.9990940141573
+  },
+  "actual_pat_cr": null,
+  "errors": null,
+  "source_status": "Current and historical original P&L pages visually inspected. No raw bytes archived. Frozen extraction status unchanged.",
+  "normalization": "No quantified discrete exceptional item identified; raw and identified-item-adjusted additive equal 577. Separate tax-normalized diagnostics apply prior December effective tax 107/567 to all three PBTs with historical NCI. Prior sales ratio 3537/3482 uses same first-reported vintage, as growth proxy on restated current base.",
+  "assumptions": "Analyst drivers use prior seasonal growth proxy, H1 EBITDA margin 1528/7854, Q2 D&A/finance/other income and current tax rate, Q1 deferred credit and prior December NCI. Copra relief balanced against ad spend and other input inflation. No new Bonorizon earnings or double count of already consolidated Cosmix/Plix. NCI effects not independently quantified. No new exceptional charge assumed.",
+  "sensitivity": {
+    "deferred_credit_19": 510.9990940141573,
+    "deferred_credit_0": 491.9990940141573,
+    "deferred_credit_95": 586.9990940141573
+  },
+  "coverage": "One new common-subset row with all listed predictions, 16/100 assisted across dated packets; 84 lack assisted coverage. No observed results.",
+  "evaluation": "Compare all forecasts against independently reviewed first matching original owner PAT; same row, scale 630, signed/absolute scaled errors and wins/ties/losses. No pooling with four-company pilot. Missing results null; corrections separate."
+}
