@@ -374,3 +374,7 @@ The case separates finite newbuild payments, fleet renewal, routine maintenance,
 **Competitive:** [Dated scan](forecast-pilot-2026-11-27/competitive-watch-2026-12-05.md) identifies EarningsCanvas source-health/metadata-only markers, InvestSights QC abstention and Equity Atlas filings-linked research. No reproduced forecast skill, new subscription or data license. Qlib release hardening is not new weekly alpha evidence.
 
 **Limits:** Official closing archive and comprehensive official announcement reconciliation not obtained. No raw bytes archived, new assisted forecasts, seven-name marks or observed quarter results. Existing outcomes and protocols unchanged. PR #620 previously merged; successor #624 remains the publication branch. Main not merged here.
+
+
+## 6 December | KRYSTAL and MARICO prospective supplement
+[New assessment](priced-services-and-forecast-2026-12-06.md): KRYSTAL WATCH_COLLECTIONS_AND_FUNDING at secondary 4 Dec ₹582.10, H1 selected cash −₹23.078cr, WC-neutral ₹27.617cr, original two orders verified. Financial page screenshots failed, lease sign unresolved. MARICO new December owner PAT forecast ₹554.00cr, [dated supplement](forecast-scale-2026-11-27/supplement-2026-12-06-marico.json), 16/100 assisted; no actuals. FDC original completion inaccessible. Partial coverage only; no new buy, funded model, main merge, frozen packet or capital/schedule changes.
