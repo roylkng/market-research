@@ -1,0 +1,76 @@
+{
+  "classification": "DATED_SUPPLEMENT_NOT_ALPHA",
+  "cutoff_ist": "2026-12-07T19:37:14+05:30",
+  "symbol": "AIAENG",
+  "isin": "INE212H01026",
+  "scope": "CONSOLIDATED",
+  "target": "PAT_ATTRIBUTABLE_TO_OWNERS",
+  "target_period_end": "2026-12-31",
+  "unit": "INR_CRORE",
+  "frozen_register_blob": "baaf66ffe9a07933cfc46d51a0918dff535741a8",
+  "scale_cr": 301.1119,
+  "history": {
+    "q1_2026": {
+      "owner_pat": 301.1119
+    },
+    "q2_2026": {
+      "owner_pat": 249.7301,
+      "revenue": 1112.7709,
+      "other_income": 71.6991,
+      "pbt_excluding_after_tax_jv": 322.6053,
+      "tax": 80.0729,
+      "jv_after_tax": 6.9004,
+      "nci": -0.2973
+    },
+    "q2_2025": {
+      "owner_pat": 277.4405
+    },
+    "q3_2025": {
+      "owner_pat": 294.4207,
+      "pretax_closure_charge": 3.2819,
+      "pretax_labour_charge": 5.9,
+      "pbt_excluding_after_tax_jv": 378.0595,
+      "tax": 84.9109,
+      "nci": -1.468
+    }
+  },
+  "sources": [
+    "https://nsearchives.nseindia.com/corporate/AIAENG_03112026130540_Results.pdf",
+    "https://nsearchives.nseindia.com/corporate/AIAENG_30012026132841_Results.pdf",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_139393_30012026194625_iXBRL_WEB.html",
+    "https://nsearchives.nseindia.com/corporate/AIAENG_06112026095123_SubmissionofTranscript.pdf"
+  ],
+  "source_status": "Current signed P&L, notes, balance sheet and cash pages visually inspected; prior signed PDF text plus original exchange iXBRL cross-check; prior PDF screenshot failed. No original-byte archive. Not exhaustive disclosure scan.",
+  "normalization": "Historical group closure and labour charge added back at prior effective tax excluding already-taxed JV; 100% owner attribution is an explicit proxy, not known allocation. Later annual gratuity revision is not retrofitted to first-reported prior Q3. No prior Sep identified charge. No new exceptional charge assumed.",
+  "drivers": {
+    "q2_volume_mt": 61500,
+    "forecast_volume_mt": 63000,
+    "revenue": 1139.9116536585366,
+    "core_pretax_margin_ex_other_and_jv": 0.2354787575771437,
+    "incremental_net_freight_margin": 0.01,
+    "other_income": 71.6991,
+    "tax_rate": 0.24820701953749677,
+    "jv_after_tax": 6.9004,
+    "nci": -0.2973
+  },
+  "assumptions": "Management reports resumed mine dispatches and some freight relief, no firm H2 growth guidance. 63k MT is scenario near H1 average 63k, versus Q2 61.5k. Keep Q2 operating realization per ton including export benefits; recover only 1pp net margin from freight/mix, not full gross freight decline because pass-through can lower sales. Hold Q2 other income and after-tax JV/NCI unchanged, apply Q2 tax to pre-JV PBT. No trial conversion upside assumed.",
+  "forecasts": {
+    "latest_quarter": 249.7301,
+    "two_quarter_mean": 275.421,
+    "damped_sequential": 236.88465,
+    "accounting_driver": null,
+    "seasonal_naive": 294.4207,
+    "seasonal_additive": 266.7103,
+    "adjusted_seasonal_additive": 273.82997595137806,
+    "raw_yoy_trend": 265.0143394820511,
+    "adjusted_yoy_trend": 271.4229113643294,
+    "assisted_driver": 262.9005957935941
+  },
+  "sensitivity": {
+    "zero_net_freight_margin_recovery": 254.3308199979151,
+    "two_point_recovery": 271.47037158927293
+  },
+  "actual_pat_cr": null,
+  "errors": null,
+  "coverage": "17/100 assisted across 3+12+1+1 packets on this branch; 83 without assisted. One new matched row; accounting driver missing by frozen rule. No observed actuals, all common-subset scores null. Compare all available methods at frozen scale 301.1119; never pool four-name pilot."
+}
