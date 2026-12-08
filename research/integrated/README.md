@@ -10,6 +10,8 @@
 
 ## Work in progress
 
+**8 December intraday follow-up:** [RateGain operating evidence and price compatibility](rategain-operating-evidence-2026-12-08.md) adds a customer's own historical Sojern deployment confirmation and makes the next H2 operating premise observable. The secondary INR 674.65 quote at 14:53 IST exceeds the existing five- and ten-year working entry references for an illustrative 12% return. The business remains an active conditional candidate, with no new margin uplift, universal hurdle or valuation rerun. This later price observation must not be confused with the earlier completed INR 619.30 close below.
+
 **RateGain remains an active conditional compounder with financing execution and original-loan repayment now evidenced.** At the completed 7 December INR 619.30 reference close, the unchanged working operation gives five / ten-year CAGRs of 13.31% / 12.55% under the 18x convention and 11.26% / 11.68% retaining current analytical valuation. The decisive repayment notice arrived after the close. No refinancing saving or new consolidated balance is invented. See the [8 December convergence and cooling cases](delivery-and-convergence-2026-12-08/README.md).
 
 **Blue Star and Daikin now have full cases and remain WAIT for price or demonstrated economics.** Working primary five / ten-year returns are 5.67% / 8.73% and -0.15% / 3.99%, respectively, in their own quote currencies. Alternative valuation conventions give substantially higher returns. Funding flexibility, paid customer outcomes, investment returns and share claims remain material.
