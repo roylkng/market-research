@@ -1,0 +1,218 @@
+{
+  "review_date_ist": "2026-12-08",
+  "reviewed_at_utc": "2026-12-08T17:33:03.854664+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "review_scope": "Independent review of another agent's exact price-only sensitivities. Original CCL source capture was performed by this reviewer, so that source collection is not claimed as independent duplicate evidence.",
+  "execution_classification": {
+    "dependent_review_calculation_artifacts": 1,
+    "new_return_scenarios": 0,
+    "independent_market_trials": 0,
+    "validation_evidence_increment": 0
+  },
+  "author_result_sha256": "a238e812bed4b1e824e147f1387444140cbaa2dfdfc62013bfe74a947176d113",
+  "author_input_sha256": "8a5cd0838bd25038ff4de21f366301b6d587893333eb749351c76278f46adf34",
+  "author_calculator_sha256": "7c66a60f6d292b07493ce04f0c926d763d296791e71843351b4dd88469ee9162",
+  "legacy_sha256_verified": {
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/inputs.json": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/results.json": "4a88322cdf0da9362fe3f53acfb98ac935aa2c7e8081cae03d4ee8c3d6a52191",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/calculate.py": "14483a94611e4bb93e282ffc3a4e4aa6fc428826467e9259c001b4e01191ea5e",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/annual_ledger.csv": "00814432fc41c53dee7a5fd193da6987fedd27cd267acac44dcb6f089a95d023",
+    "research/integrated/option-economics-2026-12-01/fresh/ccl-results.json": "725b4b9309095309cb49e07e7ef299ba50235798ed5defdc99b2b520fd034b99",
+    "research/integrated/option-economics-2026-12-01/fresh/calculate.py": "9a183cd130991726d3d24b3fb57d1a142c9f157d7e6612861339069cd253b808",
+    "research/integrated/option-economics-2026-12-01/fresh/README.md": "2ed7d5a872a6aa0f6f57e6f4cdaa79937cb9e09f4baba5040c178539a93fb285"
+  },
+  "checks": [
+    {
+      "check": "Original NSE archive custody",
+      "passed": true,
+      "detail": "Directly captured original archive hash and byte count match the repricing copy."
+    },
+    {
+      "check": "CCL completed close",
+      "passed": true,
+      "detail": "Checked raw CSV row, completed-session date, ISIN, EQ series and ClsPric rather than LastPric."
+    },
+    {
+      "check": "PRICOLLTD completed close",
+      "passed": true,
+      "detail": "Checked raw CSV row, completed-session date, ISIN, EQ series and ClsPric rather than LastPric."
+    },
+    {
+      "check": "Seven frozen legacy files unchanged",
+      "passed": true,
+      "detail": "Current bytes independently hashed against recorded pre-authoring and post-authoring values."
+    },
+    {
+      "check": "Current author input and calculator identity",
+      "passed": true,
+      "detail": "Review refers to exact input and code bytes that generated results."
+    },
+    {
+      "check": "Pricol adverse 5 year receipts and assumptions preserved",
+      "passed": true,
+      "detail": "Only t=0 payment and solved IRR differ. All later dividends and terminal receipts, dilution, costs and funding assumptions remain inherited."
+    },
+    {
+      "check": "Pricol adverse 5 year IRR identity",
+      "passed": true,
+      "detail": "Direct discounted NPV checked at both reported rates. The sign pattern establishes uniqueness. More expensive entry lowers the return."
+    },
+    {
+      "check": "Pricol adverse 10 year receipts and assumptions preserved",
+      "passed": true,
+      "detail": "Only t=0 payment and solved IRR differ. All later dividends and terminal receipts, dilution, costs and funding assumptions remain inherited."
+    },
+    {
+      "check": "Pricol adverse 10 year IRR identity",
+      "passed": true,
+      "detail": "Direct discounted NPV checked at both reported rates. The sign pattern establishes uniqueness. More expensive entry lowers the return."
+    },
+    {
+      "check": "Pricol working 5 year receipts and assumptions preserved",
+      "passed": true,
+      "detail": "Only t=0 payment and solved IRR differ. All later dividends and terminal receipts, dilution, costs and funding assumptions remain inherited."
+    },
+    {
+      "check": "Pricol working 5 year IRR identity",
+      "passed": true,
+      "detail": "Direct discounted NPV checked at both reported rates. The sign pattern establishes uniqueness. More expensive entry lowers the return."
+    },
+    {
+      "check": "Pricol working 10 year receipts and assumptions preserved",
+      "passed": true,
+      "detail": "Only t=0 payment and solved IRR differ. All later dividends and terminal receipts, dilution, costs and funding assumptions remain inherited."
+    },
+    {
+      "check": "Pricol working 10 year IRR identity",
+      "passed": true,
+      "detail": "Direct discounted NPV checked at both reported rates. The sign pattern establishes uniqueness. More expensive entry lowers the return."
+    },
+    {
+      "check": "Pricol success 5 year receipts and assumptions preserved",
+      "passed": true,
+      "detail": "Only t=0 payment and solved IRR differ. All later dividends and terminal receipts, dilution, costs and funding assumptions remain inherited."
+    },
+    {
+      "check": "Pricol success 5 year IRR identity",
+      "passed": true,
+      "detail": "Direct discounted NPV checked at both reported rates. The sign pattern establishes uniqueness. More expensive entry lowers the return."
+    },
+    {
+      "check": "Pricol success 10 year receipts and assumptions preserved",
+      "passed": true,
+      "detail": "Only t=0 payment and solved IRR differ. All later dividends and terminal receipts, dilution, costs and funding assumptions remain inherited."
+    },
+    {
+      "check": "Pricol success 10 year IRR identity",
+      "passed": true,
+      "detail": "Direct discounted NPV checked at both reported rates. The sign pattern establishes uniqueness. More expensive entry lowers the return."
+    },
+    {
+      "check": "Funding failure retained without invented terminal value",
+      "passed": true,
+      "detail": "The exhausted funding path remains unvalued. A higher entry price does not make the funding plan feasible."
+    },
+    {
+      "check": "CCL reverse requirement at 5% growth",
+      "passed": true,
+      "detail": "Reconstructed equity PV from explicit year-end cash plus year-ten terminal cash. F0 precedes year-one growth. Exact proportionality to entry price also holds."
+    },
+    {
+      "check": "CCL reverse requirement at 10% growth",
+      "passed": true,
+      "detail": "Reconstructed equity PV from explicit year-end cash plus year-ten terminal cash. F0 precedes year-one growth. Exact proportionality to entry price also holds."
+    },
+    {
+      "check": "CCL reverse requirement at 15% growth",
+      "passed": true,
+      "detail": "Reconstructed equity PV from explicit year-end cash plus year-ten terminal cash. F0 precedes year-one growth. Exact proportionality to entry price also holds."
+    },
+    {
+      "check": "CCL historical diagnostic not reinterpreted",
+      "passed": true,
+      "detail": "The pre-growth, pre-principal diagnostic is unchanged and explicitly not equivalent to funded owner cash."
+    },
+    {
+      "check": "No independent evidence increment",
+      "passed": true,
+      "detail": "This review is a dependent numerical check, not a new market test or company forecast."
+    }
+  ],
+  "pricol_numerical_checks": [
+    {
+      "case": "adverse",
+      "horizon_years": 5,
+      "prior_irr": 0.03686608931956947,
+      "reviewed_price_only_irr": 0.029972967604588452,
+      "npv_at_reviewed_irr": 4.547473508864641e-13
+    },
+    {
+      "case": "adverse",
+      "horizon_years": 10,
+      "prior_irr": 0.05472356751311691,
+      "reviewed_price_only_irr": 0.051210231554674635,
+      "npv_at_reviewed_irr": -4.834362077321686e-13
+    },
+    {
+      "case": "working",
+      "horizon_years": 5,
+      "prior_irr": 0.19112401833727144,
+      "reviewed_price_only_irr": 0.18320538456130875,
+      "npv_at_reviewed_irr": 4.547473508864641e-13
+    },
+    {
+      "case": "working",
+      "horizon_years": 10,
+      "prior_irr": 0.14451408878665062,
+      "reviewed_price_only_irr": 0.14068832878152138,
+      "npv_at_reviewed_irr": -9.936496070395151e-14
+    },
+    {
+      "case": "success",
+      "horizon_years": 5,
+      "prior_irr": 0.2823269720817808,
+      "reviewed_price_only_irr": 0.2738020179068753,
+      "npv_at_reviewed_irr": 0.0
+    },
+    {
+      "case": "success",
+      "horizon_years": 10,
+      "prior_irr": 0.19827441160022474,
+      "reviewed_price_only_irr": 0.19426031608682603,
+      "npv_at_reviewed_irr": 6.913388442950478e-13
+    }
+  ],
+  "ccl_numerical_checks": [
+    {
+      "growth": 0.05,
+      "reviewed_required_f0_cr": 646.5672364672023,
+      "reviewed_year1_cash_cr": 678.8955982905625,
+      "reconstructed_equity_cr": 13171.861668400004,
+      "pv_residual_cr": 3.637978807091713e-12
+    },
+    {
+      "growth": 0.1,
+      "reviewed_required_f0_cr": 439.06205561333337,
+      "reviewed_year1_cash_cr": 482.96826117466674,
+      "reconstructed_equity_cr": 13171.8616684,
+      "pv_residual_cr": 0.0
+    },
+    {
+      "growth": 0.15,
+      "reviewed_required_f0_cr": 298.8936858001627,
+      "reviewed_year1_cash_cr": 343.7277386701871,
+      "reconstructed_equity_cr": 13171.86166840001,
+      "pv_residual_cr": 9.094947017729282e-12
+    }
+  ],
+  "material_arithmetic_errors_found": [],
+  "scope_limitations": [
+    "Entry price alone changes. Annual periods retain their original integer indices, with no December1-to8 calendar aging or XIRR.",
+    "Pricol funding assumptions remain hypothetical. The funding-exhausted path remains failed.",
+    "CCL issued shares are carried from the original case. Fresh Sep28 primary capture confirms133,527,920, and the scoped Nov30-Dec8 NSE announcement check contains no subsequent capital change, but this is not a complete new capitalization audit.",
+    "CCL F0 is fully funded owner cash after reinvestment and financing needs. The408.729cr operating diagnostic is before growth, incremental working capital, principal and distributions.",
+    "The old60/kg outsourcing illustration is not an inspected contract and cannot be treated as a permanent alternative. Management described temporary contract manufacturing.",
+    "Neither price repricing nor this review increases the probability that the inherited operating assumptions will occur."
+  ],
+  "readme_review_status": "PENDING_ROOT_README_CREATION"
+}

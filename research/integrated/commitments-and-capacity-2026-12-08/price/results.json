@@ -1,0 +1,906 @@
+{
+  "schema_version": 1,
+  "scope": "ENTRY_PRICE_ONLY_COUNTERFACTUAL_AND_SELECTED_REVERSE_CASH_GRID",
+  "status": "AUTHOR_PRICE_SENSITIVITY_PENDING_INDEPENDENT_REVIEW",
+  "research_date_ist": "2026-12-08",
+  "currency": "INR per share for Pricol receipts and entry prices, INR crore for CCL owner cash and equity value",
+  "input_sha256": "8a5cd0838bd25038ff4de21f366301b6d587893333eb749351c76278f46adf34",
+  "calculator_sha256": "7c66a60f6d292b07493ce04f0c926d763d296791e71843351b4dd88469ee9162",
+  "execution_scope": {
+    "dependent_result_artifacts": 1,
+    "independent_market_trials": 0,
+    "validation_evidence_increment": 0,
+    "full_company_model_reruns": 0
+  },
+  "source_verification": {
+    "archive_sha256": "0211a00fc7d9f50dd6a9c48647a25d99082b2da96e84637361d9877dd8a5a201",
+    "archive_bytes": 209760,
+    "csv_sha256": "571fef973963128448d20d87dcef752dbbd3f733323c54973739f2130f2f10ce",
+    "official_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
+    "fetched_utc": "2026-12-08T17:22:36.397667+00:00",
+    "verified_rows": {
+      "CCL": {
+        "isin": "INE421D01022",
+        "close_inr": 986.45,
+        "trade_date": "2026-12-08",
+        "series": "EQ",
+        "copied_row_sha256": "a192b1d791e0779006fe57a283583fb6d2dfb64a6431587c9cfc2bf836a5f636",
+        "exact_match_to_original_csv": true
+      },
+      "PRICOLLTD": {
+        "isin": "INE726V01018",
+        "close_inr": 632.6,
+        "trade_date": "2026-12-08",
+        "series": "EQ",
+        "copied_row_sha256": "d7bd60a55b8398bfd5262cfa0d786b6b095e04acdaffa959d1c10f7e19a5ee92",
+        "exact_match_to_original_csv": true
+      }
+    }
+  },
+  "legacy_sha256_before": {
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/inputs.json": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/results.json": "4a88322cdf0da9362fe3f53acfb98ac935aa2c7e8081cae03d4ee8c3d6a52191",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/calculate.py": "14483a94611e4bb93e282ffc3a4e4aa6fc428826467e9259c001b4e01191ea5e",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/annual_ledger.csv": "00814432fc41c53dee7a5fd193da6987fedd27cd267acac44dcb6f089a95d023",
+    "research/integrated/option-economics-2026-12-01/fresh/ccl-results.json": "725b4b9309095309cb49e07e7ef299ba50235798ed5defdc99b2b520fd034b99",
+    "research/integrated/option-economics-2026-12-01/fresh/calculate.py": "9a183cd130991726d3d24b3fb57d1a142c9f157d7e6612861339069cd253b808",
+    "research/integrated/option-economics-2026-12-01/fresh/README.md": "2ed7d5a872a6aa0f6f57e6f4cdaa79937cb9e09f4baba5040c178539a93fb285"
+  },
+  "legacy_sha256_after": {
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/inputs.json": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/results.json": "4a88322cdf0da9362fe3f53acfb98ac935aa2c7e8081cae03d4ee8c3d6a52191",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/calculate.py": "14483a94611e4bb93e282ffc3a4e4aa6fc428826467e9259c001b4e01191ea5e",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/annual_ledger.csv": "00814432fc41c53dee7a5fd193da6987fedd27cd267acac44dcb6f089a95d023",
+    "research/integrated/option-economics-2026-12-01/fresh/ccl-results.json": "725b4b9309095309cb49e07e7ef299ba50235798ed5defdc99b2b520fd034b99",
+    "research/integrated/option-economics-2026-12-01/fresh/calculate.py": "9a183cd130991726d3d24b3fb57d1a142c9f157d7e6612861339069cd253b808",
+    "research/integrated/option-economics-2026-12-01/fresh/README.md": "2ed7d5a872a6aa0f6f57e6f4cdaa79937cb9e09f4baba5040c178539a93fb285"
+  },
+  "legacy_files_unchanged": true,
+  "pricol": {
+    "scope": "ONLY_T0_PAYMENT_REPLACED_NO_CALENDAR_AGING_OR_OPERATING_MODEL_RERUN",
+    "prior_entry_price_inr": 611.85,
+    "replacement_entry_price_inr": 632.6,
+    "original_model_start_date": "2026-12-01",
+    "annual_index_policy": "Retain original integer indices t=0..H. Change only the t=0 payment. No calendar aging from 1 December to 8 December and no XIRR.",
+    "original_cost_policy_verbatim": "Returns before shareholder personal tax and dealing costs. Issuer cash taxes, lease cash, interest, capex and primary issuance fees are charged.",
+    "inherited_cost_basis": "Before shareholder personal tax and dealing costs. Issuer cash taxes, leases, interest, capex and primary issuance fees remain embedded in inherited receipts. No new fee assumption.",
+    "hypothetical_funding_is_not_confirmed_financing": true,
+    "legacy_funding_summaries_unchanged": {
+      "adverse": {
+        "autotech": {
+          "last_model_year": 10,
+          "funding_plan_feasible": true,
+          "peak_closing_debt": 700.0,
+          "gross_equity_raised": 967.5224518099434,
+          "additional_technology_cash": 1639.5200000000002,
+          "total_capex": 3316.8557142857144,
+          "funding_policy_shortfall": 1.4210854715202004e-14
+        },
+        "retained": {
+          "last_model_year": 10,
+          "funding_plan_feasible": true,
+          "peak_closing_debt": 500.0,
+          "gross_equity_raised": 226.21939795918377,
+          "additional_technology_cash": 0,
+          "total_capex": 1957.6207692307692,
+          "funding_policy_shortfall": 0
+        }
+      },
+      "working": {
+        "autotech": {
+          "last_model_year": 10,
+          "funding_plan_feasible": true,
+          "peak_closing_debt": 800.0,
+          "gross_equity_raised": 430.3851400219837,
+          "additional_technology_cash": 1297.7150000000001,
+          "total_capex": 4066.5185714285717,
+          "funding_policy_shortfall": 0
+        },
+        "retained": {
+          "last_model_year": 10,
+          "funding_plan_feasible": true,
+          "peak_closing_debt": 500.0,
+          "gross_equity_raised": 145.543142857143,
+          "additional_technology_cash": 0,
+          "total_capex": 2949.0461538461536,
+          "funding_policy_shortfall": 0
+        }
+      },
+      "success": {
+        "autotech": {
+          "last_model_year": 10,
+          "funding_plan_feasible": true,
+          "peak_closing_debt": 900.0,
+          "gross_equity_raised": 788.0449364576967,
+          "additional_technology_cash": 1772.0500000000002,
+          "total_capex": 5916.810714285714,
+          "funding_policy_shortfall": 0
+        },
+        "retained": {
+          "last_model_year": 10,
+          "funding_plan_feasible": true,
+          "peak_closing_debt": 600.0,
+          "gross_equity_raised": 202.0998838304555,
+          "additional_technology_cash": 0,
+          "total_capex": 4193.449230769231,
+          "funding_policy_shortfall": 0
+        }
+      }
+    },
+    "rows": [
+      {
+        "case": "adverse",
+        "horizon_years": 5,
+        "annual_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prior_annual_irr": 0.03686608931956947,
+        "price_only_annual_irr": 0.029972967604588452,
+        "change_in_percentage_points": -0.6893121714981021,
+        "later_receipts_sha256_before": "b2303ee39a7471171d9da09d57fd44965b0149f6449902556eac946158356a82",
+        "later_receipts_sha256_after": "b2303ee39a7471171d9da09d57fd44965b0149f6449902556eac946158356a82",
+        "original": {
+          "years": 5,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 733.2605495483848,
+          "cumulative_dividends_per_original_share": 0.0,
+          "annual_irr": 0.03686608931956947,
+          "cashflows": [
+            -611.85,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            733.2605495483848
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 6765.4385,
+              "equity_value": 6201.776984707837,
+              "per_original_share": 373.9168449110809,
+              "fully_diluted_shares_crore": 16.585979126408834,
+              "legacy_ownership_fraction": 0.7348465657112494,
+              "gross_equity_raised_cumulative": 967.5224518099433,
+              "closing_net_debt": 563.6615152921634,
+              "revenue": 4103,
+              "ebitda_after_cash_lease": 422.83990625
+            },
+            "retained": {
+              "enterprise_value": 5123.579125,
+              "equity_value": 4887.800630078125,
+              "per_original_share": 359.3437046373039,
+              "fully_diluted_shares_crore": 13.6020210372449,
+              "legacy_ownership_fraction": 0.8960543265318107,
+              "gross_equity_raised_cumulative": 226.21939795918374,
+              "closing_net_debt": 235.77849492187494,
+              "revenue": 3750,
+              "ebitda_after_cash_lease": 365.9699375
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 1.0
+        },
+        "price_only_counterfactual": {
+          "years": 5,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 733.2605495483848,
+          "cumulative_dividends_per_original_share": 0.0,
+          "annual_irr": 0.029972967604588452,
+          "cashflows": [
+            -632.6,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            733.2605495483848
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 6765.4385,
+              "equity_value": 6201.776984707837,
+              "per_original_share": 373.9168449110809,
+              "fully_diluted_shares_crore": 16.585979126408834,
+              "legacy_ownership_fraction": 0.7348465657112494,
+              "gross_equity_raised_cumulative": 967.5224518099433,
+              "closing_net_debt": 563.6615152921634,
+              "revenue": 4103,
+              "ebitda_after_cash_lease": 422.83990625
+            },
+            "retained": {
+              "enterprise_value": 5123.579125,
+              "equity_value": 4887.800630078125,
+              "per_original_share": 359.3437046373039,
+              "fully_diluted_shares_crore": 13.6020210372449,
+              "legacy_ownership_fraction": 0.8960543265318107,
+              "gross_equity_raised_cumulative": 226.21939795918374,
+              "closing_net_debt": 235.77849492187494,
+              "revenue": 3750,
+              "ebitda_after_cash_lease": 365.9699375
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 1.0
+        }
+      },
+      {
+        "case": "adverse",
+        "horizon_years": 10,
+        "annual_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prior_annual_irr": 0.05472356751311691,
+        "price_only_annual_irr": 0.051210231554674635,
+        "change_in_percentage_points": -0.35133359584422763,
+        "later_receipts_sha256_before": "fa9f80737fbc04d5505d473271a5a7bb8c91bc1c47503bb3a277d53fb6d1a5b2",
+        "later_receipts_sha256_after": "fa9f80737fbc04d5505d473271a5a7bb8c91bc1c47503bb3a277d53fb6d1a5b2",
+        "original": {
+          "years": 10,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 1031.0090449616891,
+          "cumulative_dividends_per_original_share": 11.141491988413463,
+          "annual_irr": 0.05472356751311691,
+          "cashflows": [
+            -611.85,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03738900331981213,
+            4.353039347669657,
+            1037.7601085991132
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 8631.881228165157,
+              "equity_value": 8667.914835598585,
+              "per_original_share": 522.6049526251481,
+              "fully_diluted_shares_crore": 16.585979126408834,
+              "legacy_ownership_fraction": 0.7348465657112494,
+              "gross_equity_raised_cumulative": 967.5224518099433,
+              "closing_net_debt": -36.033607433427704,
+              "revenue": 5235,
+              "ebitda_after_cash_lease": 539.4925767603223
+            },
+            "retained": {
+              "enterprise_value": 6724.875049763008,
+              "equity_value": 6915.323159383029,
+              "per_original_share": 508.404092336541,
+              "fully_diluted_shares_crore": 13.6020210372449,
+              "legacy_ownership_fraction": 0.8960543265318107,
+              "gross_equity_raised_cumulative": 226.21939795918374,
+              "closing_net_debt": -190.44810962002086,
+              "revenue": 4931,
+              "ebitda_after_cash_lease": 480.34821784021483
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 0.9893091337638998
+        },
+        "price_only_counterfactual": {
+          "years": 10,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 1031.0090449616891,
+          "cumulative_dividends_per_original_share": 11.141491988413463,
+          "annual_irr": 0.051210231554674635,
+          "cashflows": [
+            -632.6,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03738900331981213,
+            4.353039347669657,
+            1037.7601085991132
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 8631.881228165157,
+              "equity_value": 8667.914835598585,
+              "per_original_share": 522.6049526251481,
+              "fully_diluted_shares_crore": 16.585979126408834,
+              "legacy_ownership_fraction": 0.7348465657112494,
+              "gross_equity_raised_cumulative": 967.5224518099433,
+              "closing_net_debt": -36.033607433427704,
+              "revenue": 5235,
+              "ebitda_after_cash_lease": 539.4925767603223
+            },
+            "retained": {
+              "enterprise_value": 6724.875049763008,
+              "equity_value": 6915.323159383029,
+              "per_original_share": 508.404092336541,
+              "fully_diluted_shares_crore": 13.6020210372449,
+              "legacy_ownership_fraction": 0.8960543265318107,
+              "gross_equity_raised_cumulative": 226.21939795918374,
+              "closing_net_debt": -190.44810962002086,
+              "revenue": 4931,
+              "ebitda_after_cash_lease": 480.34821784021483
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 0.9893091337638998
+        }
+      },
+      {
+        "case": "working",
+        "horizon_years": 5,
+        "annual_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prior_annual_irr": 0.19112401833727144,
+        "price_only_annual_irr": 0.18320538456130875,
+        "change_in_percentage_points": -0.7918633775962691,
+        "later_receipts_sha256_before": "6946a187c893393850ad47a810f15da23f04a82b24f304db5cdef239a3ada6b0",
+        "later_receipts_sha256_after": "6946a187c893393850ad47a810f15da23f04a82b24f304db5cdef239a3ada6b0",
+        "original": {
+          "years": 5,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 1466.9991916544923,
+          "cumulative_dividends_per_original_share": 0.0,
+          "annual_irr": 0.19112401833727144,
+          "cashflows": [
+            -611.85,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1466.9991916544923
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 12031.678499999998,
+              "equity_value": 11517.848608258928,
+              "per_original_share": 839.1728637058711,
+              "fully_diluted_shares_crore": 13.7252395857928,
+              "legacy_ownership_fraction": 0.8880099850946235,
+              "gross_equity_raised_cumulative": 430.3851400219837,
+              "closing_net_debt": 513.8298917410715,
+              "revenue": 5405,
+              "ebitda_after_cash_lease": 751.9799062499999
+            },
+            "retained": {
+              "enterprise_value": 8319.058125000001,
+              "equity_value": 8159.68476085562,
+              "per_original_share": 627.8263279486213,
+              "fully_diluted_shares_crore": 12.996722815873015,
+              "legacy_ownership_fraction": 0.93778639220608,
+              "gross_equity_raised_cumulative": 145.543142857143,
+              "closing_net_debt": 159.37336414438096,
+              "revenue": 4899,
+              "ebitda_after_cash_lease": 594.2184375
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 1.0
+        },
+        "price_only_counterfactual": {
+          "years": 5,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 1466.9991916544923,
+          "cumulative_dividends_per_original_share": 0.0,
+          "annual_irr": 0.18320538456130875,
+          "cashflows": [
+            -632.6,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1466.9991916544923
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 12031.678499999998,
+              "equity_value": 11517.848608258928,
+              "per_original_share": 839.1728637058711,
+              "fully_diluted_shares_crore": 13.7252395857928,
+              "legacy_ownership_fraction": 0.8880099850946235,
+              "gross_equity_raised_cumulative": 430.3851400219837,
+              "closing_net_debt": 513.8298917410715,
+              "revenue": 5405,
+              "ebitda_after_cash_lease": 751.9799062499999
+            },
+            "retained": {
+              "enterprise_value": 8319.058125000001,
+              "equity_value": 8159.68476085562,
+              "per_original_share": 627.8263279486213,
+              "fully_diluted_shares_crore": 12.996722815873015,
+              "legacy_ownership_fraction": 0.93778639220608,
+              "gross_equity_raised_cumulative": 145.543142857143,
+              "closing_net_debt": 159.37336414438096,
+              "revenue": 4899,
+              "ebitda_after_cash_lease": 594.2184375
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 1.0
+        }
+      },
+      {
+        "case": "working",
+        "horizon_years": 10,
+        "annual_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prior_annual_irr": 0.14451408878665062,
+        "price_only_annual_irr": 0.14068832878152138,
+        "change_in_percentage_points": -0.3825760005129242,
+        "later_receipts_sha256_before": "c6adb202530e795eadfe9a641b6210b8ca1145c9f692e109203ffed3421ec127",
+        "later_receipts_sha256_after": "c6adb202530e795eadfe9a641b6210b8ca1145c9f692e109203ffed3421ec127",
+        "original": {
+          "years": 10,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 2255.8555061555962,
+          "cumulative_dividends_per_original_share": 92.61250107916112,
+          "annual_irr": 0.14451408878665062,
+          "cashflows": [
+            -611.85,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.3791400357270787,
+            17.514394786814528,
+            31.929127255201884,
+            2296.6453451570137
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 17398.001228165154,
+              "equity_value": 17874.190041966598,
+              "per_original_share": 1302.2861954605469,
+              "fully_diluted_shares_crore": 13.7252395857928,
+              "legacy_ownership_fraction": 0.8880099850946235,
+              "gross_equity_raised_cumulative": 430.3851400219837,
+              "closing_net_debt": -476.1888138014435,
+              "revenue": 7794,
+              "ebitda_after_cash_lease": 1087.3750767603221
+            },
+            "retained": {
+              "enterprise_value": 12025.14904976301,
+              "equity_value": 12393.276016826652,
+              "per_original_share": 953.5693106950494,
+              "fully_diluted_shares_crore": 12.996722815873015,
+              "legacy_ownership_fraction": 0.93778639220608,
+              "gross_equity_raised_cumulative": 145.543142857143,
+              "closing_net_debt": -368.1269670636434,
+              "revenue": 7065,
+              "ebitda_after_cash_lease": 858.939217840215
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 0.9605647167456162
+        },
+        "price_only_counterfactual": {
+          "years": 10,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 2255.8555061555962,
+          "cumulative_dividends_per_original_share": 92.61250107916112,
+          "annual_irr": 0.14068832878152138,
+          "cashflows": [
+            -632.6,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.3791400357270787,
+            17.514394786814528,
+            31.929127255201884,
+            2296.6453451570137
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 17398.001228165154,
+              "equity_value": 17874.190041966598,
+              "per_original_share": 1302.2861954605469,
+              "fully_diluted_shares_crore": 13.7252395857928,
+              "legacy_ownership_fraction": 0.8880099850946235,
+              "gross_equity_raised_cumulative": 430.3851400219837,
+              "closing_net_debt": -476.1888138014435,
+              "revenue": 7794,
+              "ebitda_after_cash_lease": 1087.3750767603221
+            },
+            "retained": {
+              "enterprise_value": 12025.14904976301,
+              "equity_value": 12393.276016826652,
+              "per_original_share": 953.5693106950494,
+              "fully_diluted_shares_crore": 12.996722815873015,
+              "legacy_ownership_fraction": 0.93778639220608,
+              "gross_equity_raised_cumulative": 145.543142857143,
+              "closing_net_debt": -368.1269670636434,
+              "revenue": 7065,
+              "ebitda_after_cash_lease": 858.939217840215
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 0.9605647167456162
+        }
+      },
+      {
+        "case": "success",
+        "horizon_years": 5,
+        "annual_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prior_annual_irr": 0.2823269720817808,
+        "price_only_annual_irr": 0.2738020179068753,
+        "change_in_percentage_points": -0.8524954174905508,
+        "later_receipts_sha256_before": "f29c3028c855bfccd270e8c34a0dd85e86e8a1b27336d16ea54895c26be3b1c1",
+        "later_receipts_sha256_after": "f29c3028c855bfccd270e8c34a0dd85e86e8a1b27336d16ea54895c26be3b1c1",
+        "original": {
+          "years": 5,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 2121.479552686339,
+          "cumulative_dividends_per_original_share": 0.0,
+          "annual_irr": 0.2823269720817808,
+          "cashflows": [
+            -611.85,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2121.479552686339
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 18615.6785,
+              "equity_value": 18112.880393973213,
+              "per_original_share": 1242.6369139958995,
+              "fully_diluted_shares_crore": 14.576164758962715,
+              "legacy_ownership_fraction": 0.8361698705762535,
+              "gross_equity_raised_cumulative": 788.0449364576967,
+              "closing_net_debt": 502.7981060267856,
+              "revenue": 7055,
+              "ebitda_after_cash_lease": 1163.47990625
+            },
+            "retained": {
+              "enterprise_value": 11766.334125,
+              "equity_value": 11483.70049265848,
+              "per_original_share": 878.8426386904398,
+              "fully_diluted_shares_crore": 13.066844947088935,
+              "legacy_ownership_fraction": 0.9327538399172102,
+              "gross_equity_raised_cumulative": 202.0998838304555,
+              "closing_net_debt": 282.6336323415195,
+              "revenue": 6055,
+              "ebitda_after_cash_lease": 840.4524375
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 1.0
+        },
+        "price_only_counterfactual": {
+          "years": 5,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 2121.479552686339,
+          "cumulative_dividends_per_original_share": 0.0,
+          "annual_irr": 0.2738020179068753,
+          "cashflows": [
+            -632.6,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2121.479552686339
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 18615.6785,
+              "equity_value": 18112.880393973213,
+              "per_original_share": 1242.6369139958995,
+              "fully_diluted_shares_crore": 14.576164758962715,
+              "legacy_ownership_fraction": 0.8361698705762535,
+              "gross_equity_raised_cumulative": 788.0449364576967,
+              "closing_net_debt": 502.7981060267856,
+              "revenue": 7055,
+              "ebitda_after_cash_lease": 1163.47990625
+            },
+            "retained": {
+              "enterprise_value": 11766.334125,
+              "equity_value": 11483.70049265848,
+              "per_original_share": 878.8426386904398,
+              "fully_diluted_shares_crore": 13.066844947088935,
+              "legacy_ownership_fraction": 0.9327538399172102,
+              "gross_equity_raised_cumulative": 202.0998838304555,
+              "closing_net_debt": 282.6336323415195,
+              "revenue": 6055,
+              "ebitda_after_cash_lease": 840.4524375
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 1.0
+        }
+      },
+      {
+        "case": "success",
+        "horizon_years": 10,
+        "annual_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prior_annual_irr": 0.19827441160022474,
+        "price_only_annual_irr": 0.19426031608682603,
+        "change_in_percentage_points": -0.4014095513398708,
+        "later_receipts_sha256_before": "5606a94977fd4059aa6ef18660ad49bc6724c8a0e8d914661dcfbc017f8c2ba2",
+        "later_receipts_sha256_after": "5606a94977fd4059aa6ef18660ad49bc6724c8a0e8d914661dcfbc017f8c2ba2",
+        "original": {
+          "years": 10,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 3522.0829828225988,
+          "cumulative_dividends_per_original_share": 177.26173927532,
+          "annual_irr": 0.19827441160022474,
+          "cashflows": [
+            -611.85,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.749378488922413e-16,
+            9.295743790558921,
+            38.29509580413787,
+            58.27219895033175,
+            3593.48168355289
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 29247.041228165155,
+              "equity_value": 30098.356008803676,
+              "per_original_share": 2064.9022912763485,
+              "fully_diluted_shares_crore": 14.576164758962715,
+              "legacy_ownership_fraction": 0.8361698705762535,
+              "gross_equity_raised_cumulative": 788.0449364576967,
+              "closing_net_debt": -851.3147806385198,
+              "revenue": 11052,
+              "ebitda_after_cash_lease": 1827.9400767603222
+            },
+            "retained": {
+              "enterprise_value": 18483.090049763006,
+              "equity_value": 19040.75415632668,
+              "per_original_share": 1457.18069154625,
+              "fully_diluted_shares_crore": 13.066844947088935,
+              "legacy_ownership_fraction": 0.9327538399172102,
+              "gross_equity_raised_cumulative": 202.0998838304555,
+              "closing_net_debt": -557.6641065636717,
+              "revenue": 9486,
+              "ebitda_after_cash_lease": 1320.2207178402148
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 0.95208293560304
+        },
+        "price_only_counterfactual": {
+          "years": 10,
+          "status": "CONDITIONALLY_FEASIBLE",
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "terminal_per_original_share": 3522.0829828225988,
+          "cumulative_dividends_per_original_share": 177.26173927532,
+          "annual_irr": 0.19426031608682603,
+          "cashflows": [
+            -632.6,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.749378488922413e-16,
+            9.295743790558921,
+            38.29509580413787,
+            58.27219895033175,
+            3593.48168355289
+          ],
+          "entities": {
+            "autotech": {
+              "enterprise_value": 29247.041228165155,
+              "equity_value": 30098.356008803676,
+              "per_original_share": 2064.9022912763485,
+              "fully_diluted_shares_crore": 14.576164758962715,
+              "legacy_ownership_fraction": 0.8361698705762535,
+              "gross_equity_raised_cumulative": 788.0449364576967,
+              "closing_net_debt": -851.3147806385198,
+              "revenue": 11052,
+              "ebitda_after_cash_lease": 1827.9400767603222
+            },
+            "retained": {
+              "enterprise_value": 18483.090049763006,
+              "equity_value": 19040.75415632668,
+              "per_original_share": 1457.18069154625,
+              "fully_diluted_shares_crore": 13.066844947088935,
+              "legacy_ownership_fraction": 0.9327538399172102,
+              "gross_equity_raised_cumulative": 202.0998838304555,
+              "closing_net_debt": -557.6641065636717,
+              "revenue": 9486,
+              "ebitda_after_cash_lease": 1320.2207178402148
+            }
+          },
+          "terminal_share_of_undiscounted_receipts": 0.95208293560304
+        }
+      }
+    ],
+    "funding_shock_unchanged": {
+      "funding": {
+        "autotech": {
+          "last_model_year": 1,
+          "funding_plan_feasible": false,
+          "peak_closing_debt": 700.0,
+          "gross_equity_raised": 400.0,
+          "additional_technology_cash": 800,
+          "total_capex": 1016.0714285714286,
+          "funding_policy_shortfall": 96.80324857142864
+        },
+        "retained": {
+          "last_model_year": 10,
+          "funding_plan_feasible": true,
+          "peak_closing_debt": 500.0,
+          "gross_equity_raised": 145.543142857143,
+          "additional_technology_cash": 0,
+          "total_capex": 2949.0461538461536,
+          "funding_policy_shortfall": 0
+        }
+      },
+      "horizons": {
+        "5": {
+          "years": 5,
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "status": "FUNDING_PLAN_EXHAUSTED",
+          "annual_irr": null,
+          "terminal_per_original_share": null
+        },
+        "10": {
+          "years": 10,
+          "multiples": {
+            "autotech": 16,
+            "retained": 14
+          },
+          "status": "FUNDING_PLAN_EXHAUSTED",
+          "annual_irr": null,
+          "terminal_per_original_share": null
+        }
+      }
+    }
+  },
+  "ccl": {
+    "scope": "SELECTED_PRICE_ONLY_REVERSE_GRID_NOT_A_FUNDED_COMPANY_FORECAST",
+    "prior_entry_price_inr": 918.9,
+    "replacement_entry_price_inr": 986.45,
+    "carried_forward_issued_shares": 133527920,
+    "share_count_status": "PRIOR_CASE_SHARE_COUNT_CARRIED_FORWARD_NOT_A_NEW_CURRENT_CAP_TABLE",
+    "equity_value_at_carried_forward_share_count_cr": 13171.8616684,
+    "owner_cash_definition": "F0 is the starting annual owner cash already after all necessary replacement and growth capital, working capital, leases, issuer cash tax, debt servicing and employee claims. All such cash is distributed at each year end. No separate credit for gross cash. The terminal multiple applies to year-H owner cash.",
+    "inherited_cost_basis": "The original reverse formula has no shareholder personal-tax or dealing-cost adjustment. This calculation inherits that basis and adds no new fee assumption.",
+    "grid": [
+      {
+        "horizon_years": 10,
+        "illustrative_annual_return": 0.1,
+        "annual_owner_cash_growth": 0.05,
+        "terminal_owner_cash_multiple": 20,
+        "discounted_cash_factor": 20.371990607458123,
+        "prior_required_starting_funded_owner_cash_cr": 602.2916859341195,
+        "price_only_required_starting_funded_owner_cash_cr": 646.5672364672023,
+        "price_only_required_year1_funded_owner_cash_cr": 678.8955982905625,
+        "change_in_required_starting_funded_owner_cash_cr": 44.275550533082765,
+        "reconstructed_equity_value_cr": 13171.8616684
+      },
+      {
+        "horizon_years": 10,
+        "illustrative_annual_return": 0.1,
+        "annual_owner_cash_growth": 0.1,
+        "terminal_owner_cash_multiple": 20,
+        "discounted_cash_factor": 30.0,
+        "prior_required_starting_funded_owner_cash_cr": 408.99601896,
+        "price_only_required_starting_funded_owner_cash_cr": 439.06205561333337,
+        "price_only_required_year1_funded_owner_cash_cr": 482.96826117466674,
+        "change_in_required_starting_funded_owner_cash_cr": 30.066036653333356,
+        "reconstructed_equity_value_cr": 13171.8616684
+      },
+      {
+        "horizon_years": 10,
+        "illustrative_annual_return": 0.1,
+        "annual_owner_cash_growth": 0.15,
+        "terminal_owner_cash_multiple": 20,
+        "discounted_cash_factor": 44.068718391082285,
+        "prior_required_starting_funded_owner_cash_cr": 278.4260812831563,
+        "price_only_required_starting_funded_owner_cash_cr": 298.8936858001627,
+        "price_only_required_year1_funded_owner_cash_cr": 343.7277386701871,
+        "change_in_required_starting_funded_owner_cash_cr": 20.467604517006407,
+        "reconstructed_equity_value_cr": 13171.8616684
+      }
+    ],
+    "separate_prior_cash_diagnostic": {
+      "annual_inr_cr": 408.7289999999999,
+      "status": "CARRIED_FORWARD_UNCHANGED_NOT_RECALCULATED",
+      "definition": "Carry the original maintenance-and-tax-normalized annual diagnostic unchanged. It is before growth investment, incremental working capital, debt principal and distributions and is not comparable to the fully funded reverse requirement.",
+      "comparable_to_fully_funded_reverse_requirement": false
+    }
+  }
+}

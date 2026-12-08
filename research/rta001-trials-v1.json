@@ -3850,6 +3850,63 @@
       "lineage": {
         "same_content_as": "daikin/drafts/v4-explicit-commitment-fee/results.json"
       }
+    },
+    {
+      "trial_id": "INTEGRATED-COMMITMENTS-AND-CAPACITY-20261208-01-PRICE-ONLY",
+      "category": "SOLVER_STABILITY",
+      "registration_mode": "CONTEMPORANEOUS_VALUATION_CALCULATION_ACCOUNTING",
+      "accounted_on": "2026-12-08",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "reported_primary_supported": null,
+      "primary_endpoint": "VALUATION_CALCULATION_REPRODUCTION_OR_ARCHIVAL_PRESERVATION_ONLY",
+      "p_value_status": "NO_REALIZED_RETURN_OUTCOME",
+      "nominal_primary_p_value": null,
+      "fdr_accounting_p_value": null,
+      "fdr_family": null,
+      "scientifically_preregistered_before_outcomes": false,
+      "return_outcomes_opened": false,
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0,
+      "accounting_unit": "DEPENDENT_EXECUTED_RESULT_OR_EXACT_ARCHIVAL_COPY_ARTIFACT",
+      "parent_accounting_group": "INTEGRATED-COMMITMENTS-AND-CAPACITY-20261208",
+      "new_numerical_execution_increment": 1,
+      "source": "research/integrated/commitments-and-capacity-2026-12-08/price/methodology.md",
+      "result_path": "research/integrated/commitments-and-capacity-2026-12-08/price/results.json",
+      "artifact_relation": "EXECUTED_ENTRY_PRICE_ONLY_COUNTERFACTUAL_AND_SELECTED_REVERSE_CASH_GRID",
+      "result_git_blob_sha": "64dca13048e09e2d77e4af03c839a060d4c484f2",
+      "result_sha256": "a238e812bed4b1e824e147f1387444140cbaa2dfdfc62013bfe74a947176d113",
+      "notes": "Dependent numerical accounting only. No realized return outcome, calibrated probability, independent market trial, independent validation evidence, alpha test or FDR membership. Numerical agreement does not validate business assumptions or future returns. One author execution changes only the initial Pricol payment in six stored central five-year and ten-year receipt paths and recomputes three selected CCL reverse-cash rows. Later Pricol receipts, annual indices, funding assumptions and multiples remain unchanged, and the exhausted funding shock retains null IRRs. CCL uses the prior share count and requires owner cash after growth capital and financing uses. The separate pre-growth cash diagnostic is unchanged. Prices and security identities were checked against retained original NSE ZIP bytes. No calendar aging, full operating-model rerun or new fee assumption."
+    },
+    {
+      "trial_id": "INTEGRATED-COMMITMENTS-AND-CAPACITY-20261208-02-INDEPENDENT-PRICE-REVIEW",
+      "category": "SOLVER_STABILITY",
+      "registration_mode": "CONTEMPORANEOUS_VALUATION_CALCULATION_ACCOUNTING",
+      "accounted_on": "2026-12-08",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "reported_primary_supported": null,
+      "primary_endpoint": "VALUATION_CALCULATION_REPRODUCTION_OR_ARCHIVAL_PRESERVATION_ONLY",
+      "p_value_status": "NO_REALIZED_RETURN_OUTCOME",
+      "nominal_primary_p_value": null,
+      "fdr_accounting_p_value": null,
+      "fdr_family": null,
+      "scientifically_preregistered_before_outcomes": false,
+      "return_outcomes_opened": false,
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0,
+      "accounting_unit": "DEPENDENT_EXECUTED_RESULT_OR_EXACT_ARCHIVAL_COPY_ARTIFACT",
+      "parent_accounting_group": "INTEGRATED-COMMITMENTS-AND-CAPACITY-20261208",
+      "new_numerical_execution_increment": 1,
+      "source": "research/integrated/commitments-and-capacity-2026-12-08/README.md",
+      "result_path": "research/integrated/commitments-and-capacity-2026-12-08/reviews/price-review-results.json",
+      "artifact_relation": "EXECUTED_DEPENDENT_INDEPENDENT_ARITHMETIC_REVIEW",
+      "result_git_blob_sha": "9f9113a71d9e0fdc1c781a686559e0244ea7c501",
+      "result_sha256": "adc6c8d22e148dbed2c87d3a8712caf542ed32efb7ed63e9194585f9408aa917",
+      "notes": "Dependent numerical accounting only. No realized return outcome, calibrated probability, independent market trial, independent validation evidence, alpha test or FDR membership. Numerical agreement does not validate business assumptions or future returns. One reviewer execution checks six Pricol IRR identities by direct discounted NPV, all later receipts, the unvalued funding failure, three CCL annual-cash-plus-terminal PV identities, and seven legacy-file hashes. It did not execute the author calculator or create an author replay artifact. This is an independent arithmetic review of shared inherited inputs, not independent economic or market validation. The reviewer performed the original price capture, so source acquisition is not counted as duplicate independent evidence.",
+      "lineage": {
+        "reviewed_result_path": "research/integrated/commitments-and-capacity-2026-12-08/price/results.json",
+        "reviewed_result_sha256": "a238e812bed4b1e824e147f1387444140cbaa2dfdfc62013bfe74a947176d113",
+        "author_replay_execution_count": 0
+      }
     }
   ],
   "source_feasibility_results": [

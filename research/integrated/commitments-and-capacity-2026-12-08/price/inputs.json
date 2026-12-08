@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "research_date_ist": "2026-12-08",
+  "scope": "ENTRY_PRICE_ONLY_COUNTERFACTUAL_AND_SELECTED_REVERSE_CASH_GRID",
+  "source": {
+    "archive_file": "nse-bhavcopy-20261208.csv.zip",
+    "archive_receipt_file": "nse-bhavcopy-20261208.csv.zip.receipt.json",
+    "archive_member": "BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv",
+    "archive_sha256": "0211a00fc7d9f50dd6a9c48647a25d99082b2da96e84637361d9877dd8a5a201",
+    "archive_bytes": 209760,
+    "official_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
+    "fetched_utc": "2026-12-08T17:22:36.397667+00:00",
+    "trade_date": "2026-12-08",
+    "market": "NSE CM EQ completed close",
+    "row_files": {
+      "CCL": "CCL-price-row-20261208.json",
+      "PRICOLLTD": "PRICOLLTD-price-row-20261208.json"
+    },
+    "identities": {
+      "CCL": {
+        "isin": "INE421D01022",
+        "close_inr": 986.45
+      },
+      "PRICOLLTD": {
+        "isin": "INE726V01018",
+        "close_inr": 632.6
+      }
+    }
+  },
+  "pricol": {
+    "legacy_inputs": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/inputs.json",
+    "legacy_results": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/results.json",
+    "prior_entry_price_inr": 611.85,
+    "replacement_entry_price_inr": 632.6,
+    "selected_cases": [
+      "adverse",
+      "working",
+      "success"
+    ],
+    "horizons_years": [
+      5,
+      10
+    ],
+    "selected_valuation": "central_illustration",
+    "funding_failure_case": "technology_funding_shock",
+    "annual_index_policy": "Retain original integer indices t=0..H. Change only the t=0 payment. No calendar aging from 1 December to 8 December and no XIRR.",
+    "inherited_cost_basis": "Before shareholder personal tax and dealing costs. Issuer cash taxes, leases, interest, capex and primary issuance fees remain embedded in inherited receipts. No new fee assumption."
+  },
+  "ccl": {
+    "legacy_results": "research/integrated/option-economics-2026-12-01/fresh/ccl-results.json",
+    "prior_entry_price_inr": 918.9,
+    "prior_price_date": "2026-11-30",
+    "replacement_entry_price_inr": 986.45,
+    "carried_forward_issued_shares": 133527920,
+    "share_count_status": "PRIOR_CASE_SHARE_COUNT_CARRIED_FORWARD_NOT_A_NEW_CURRENT_CAP_TABLE",
+    "horizon_years": 10,
+    "illustrative_annual_return": 0.1,
+    "terminal_owner_cash_multiple": 20,
+    "annual_owner_cash_growth_rates": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "owner_cash_definition": "F0 is the starting annual owner cash already after all necessary replacement and growth capital, working capital, leases, issuer cash tax, debt servicing and employee claims. All such cash is distributed at each year end. No separate credit for gross cash. The terminal multiple applies to year-H owner cash.",
+    "inherited_cost_basis": "The original reverse formula has no shareholder personal-tax or dealing-cost adjustment. This calculation inherits that basis and adds no new fee assumption.",
+    "historical_diagnostic_policy": "Carry the original maintenance-and-tax-normalized annual diagnostic unchanged. It is before growth investment, incremental working capital, debt principal and distributions and is not comparable to the fully funded reverse requirement."
+  },
+  "legacy_sha256_before_authoring": {
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/inputs.json": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/results.json": "4a88322cdf0da9362fe3f53acfb98ac935aa2c7e8081cae03d4ee8c3d6a52191",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/calculate.py": "14483a94611e4bb93e282ffc3a4e4aa6fc428826467e9259c001b4e01191ea5e",
+    "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/annual_ledger.csv": "00814432fc41c53dee7a5fd193da6987fedd27cd267acac44dcb6f089a95d023",
+    "research/integrated/option-economics-2026-12-01/fresh/ccl-results.json": "725b4b9309095309cb49e07e7ef299ba50235798ed5defdc99b2b520fd034b99",
+    "research/integrated/option-economics-2026-12-01/fresh/calculate.py": "9a183cd130991726d3d24b3fb57d1a142c9f157d7e6612861339069cd253b808",
+    "research/integrated/option-economics-2026-12-01/fresh/README.md": "2ed7d5a872a6aa0f6f57e6f4cdaa79937cb9e09f4baba5040c178539a93fb285"
+  },
+  "execution_scope": {
+    "dependent_result_artifacts": 1,
+    "independent_market_trials": 0,
+    "validation_evidence_increment": 0,
+    "full_company_model_reruns": 0
+  }
+}
