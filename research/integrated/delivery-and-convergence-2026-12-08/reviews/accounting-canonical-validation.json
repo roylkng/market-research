@@ -1,0 +1,32 @@
+{
+  "runtime": "3.11.14",
+  "receipts": [
+    {
+      "command": [
+        "/workspace/scratch/7b209a17c4b0/work/accounting-runtime/bin/python",
+        "scripts/build_rta001_summary.py",
+        "--repo-root",
+        "/workspace/scratch/7b209a17c4b0/market-research"
+      ],
+      "started_utc": "2026-12-08T07:05:45.100551+00:00",
+      "finished_utc": "2026-12-08T07:05:45.617709+00:00",
+      "exit_code": 0,
+      "stdout": "accounting-summary-build-stdout.txt",
+      "stderr": "accounting-summary-build-stderr.txt"
+    },
+    {
+      "command": [
+        "/workspace/scratch/7b209a17c4b0/work/accounting-runtime/bin/python",
+        "scripts/validate_rta001_coverage.py",
+        "--repo-root",
+        "/workspace/scratch/7b209a17c4b0/market-research"
+      ],
+      "started_utc": "2026-12-08T07:05:45.617854+00:00",
+      "finished_utc": "2026-12-08T07:05:45.819896+00:00",
+      "exit_code": 0,
+      "stdout": "accounting-coverage-stdout.txt",
+      "stderr": "accounting-coverage-stderr.txt"
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,1949 @@
+{
+  "schema_version": 1,
+  "assessment_date_ist": "2026-12-08",
+  "status": "FINAL_FROZEN",
+  "result_artifacts": [
+    {
+      "path": "convergence/results.json",
+      "sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+      "id_suffix": "RATEGAIN-CURRENT",
+      "source": "convergence/README.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "DEPENDENT_REPRICE_OF_REVIEWED_FUNDED_PATHS",
+      "new_numerical_execution_increment": 1,
+      "note": "One new executed RateGain reprice and explicit sensitivity set, preserved in execution/v1. No new December balance-sheet or financing-savings assumption."
+    },
+    {
+      "path": "convergence/execution/v1/results.json",
+      "sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+      "id_suffix": "RATEGAIN-EXECUTION-V1-COPY",
+      "source": "convergence/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "SAME_EXECUTION_EXACT_ARCHIVE_COPY",
+      "new_numerical_execution_increment": 0,
+      "note": "Exact retained output of the same execution published as convergence/results.json. It adds an artifact record, not another numerical execution.",
+      "lineage": {
+        "same_execution_as": "convergence/results.json"
+      }
+    },
+    {
+      "path": "convergence/inherited/model-results.json",
+      "sha256": "1fabe9660b28b5388d2165f47a774db69eb8e67495e9e30967e032bfadca613c",
+      "id_suffix": "RATEGAIN-INHERITED-REVIEWED",
+      "source": "convergence/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "EXACT_INHERITED_PRIOR_RESEARCH_COPY",
+      "new_numerical_execution_increment": 0,
+      "note": "Exact historical result copy. Existing source remains unchanged at the lineage path and retains its original RTA record. No new historical execution or independent evidence.",
+      "lineage": {
+        "prior_repo_path": "research/integrated/option-economics-2026-12-01/rategain/model-results.json",
+        "sha256": "1fabe9660b28b5388d2165f47a774db69eb8e67495e9e30967e032bfadca613c"
+      }
+    },
+    {
+      "path": "convergence/inherited/prior-capability-results.json",
+      "sha256": "cf487cd18df7ca13f3c29221f4ed49df4f58889e19524e3b4d318c124c358c49",
+      "id_suffix": "RATEGAIN-INHERITED-DEC2",
+      "source": "convergence/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "EXACT_INHERITED_PRIOR_RESEARCH_COPY",
+      "new_numerical_execution_increment": 0,
+      "note": "Exact historical result copy. Existing source remains unchanged at the lineage path and retains its original RTA record. No new historical execution or independent evidence.",
+      "lineage": {
+        "prior_repo_path": "research/integrated/capability-economics-2026-12-02/rategain/results.json",
+        "sha256": "cf487cd18df7ca13f3c29221f4ed49df4f58889e19524e3b4d318c124c358c49"
+      }
+    },
+    {
+      "path": "convergence/inherited/superseded-v1-model-results.json",
+      "sha256": "542797214e34f5279b3edcc809130fa8e5618fe0401cb77a6e5d9c1d699bb22f",
+      "id_suffix": "RATEGAIN-INHERITED-SUPERSEDED",
+      "source": "convergence/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "EXACT_INHERITED_PRIOR_RESEARCH_COPY",
+      "new_numerical_execution_increment": 0,
+      "note": "Exact historical result copy. Existing source remains unchanged at the lineage path and retains its original RTA record. No new historical execution or independent evidence.",
+      "lineage": {
+        "prior_repo_path": "research/integrated/option-economics-2026-12-01/rategain/revision_history/v1_before_terminal_buffer_review/model-results.json",
+        "sha256": "542797214e34f5279b3edcc809130fa8e5618fe0401cb77a6e5d9c1d699bb22f"
+      }
+    },
+    {
+      "path": "reviews/convergence/review-results.json",
+      "sha256": "1e64b8cc354d1729549aff5918a513d001ba634adf4964e40e66cae7a6f0c341",
+      "id_suffix": "RATEGAIN-REVIEW",
+      "source": "reviews/convergence/README.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "DEPENDENT_INDEPENDENT_ALGEBRA_RECONSTRUCTION",
+      "new_numerical_execution_increment": 1,
+      "note": "Separate implementation reconstructs 12 author paths with 1692 comparisons using shared author inputs. Independent code is not independent investment validation."
+    },
+    {
+      "path": "bluestar/drafts/v001/results.json",
+      "sha256": "d24552c2d61d803e8bb9c900db76bc21b37674b5080bbd215b29d3a82bc846de",
+      "id_suffix": "BLUESTAR-V001",
+      "source": "bluestar/README.md",
+      "result_state": "SUPERSEDED_PRE_REVIEW_DRAFT",
+      "artifact_relation": "PRESERVED_MATERIALLY_EXECUTED_AUTHOR_MODEL",
+      "new_numerical_execution_increment": 1,
+      "note": "Blue Star v001 exact executed output. v001 preserved an unfunded working path and null investor returns. v002 makes discretionary capital deferral, catch-up and next-year revenue penalty explicit."
+    },
+    {
+      "path": "bluestar/drafts/v002/results.json",
+      "sha256": "4612537bc7856192f111f6c8a2d10569b092d3bb5dba16fc04d698a8dbfb2ebb",
+      "id_suffix": "BLUESTAR-V002",
+      "source": "bluestar/README.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "PRESERVED_MATERIALLY_EXECUTED_AUTHOR_MODEL",
+      "new_numerical_execution_increment": 1,
+      "note": "Blue Star v002 exact executed output. v001 preserved an unfunded working path and null investor returns. v002 makes discretionary capital deferral, catch-up and next-year revenue penalty explicit."
+    },
+    {
+      "path": "bluestar/results.json",
+      "sha256": "4612537bc7856192f111f6c8a2d10569b092d3bb5dba16fc04d698a8dbfb2ebb",
+      "id_suffix": "BLUESTAR-CURRENT-COPY",
+      "source": "bluestar/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "PUBLICATION_COPY_OF_PRESERVED_AUTHOR_EXECUTION",
+      "new_numerical_execution_increment": 0,
+      "note": "Current publication output is byte-identical to preserved v002. It is an additional accounting artifact, not a third Blue Star core model execution.",
+      "lineage": {
+        "same_execution_as": "bluestar/drafts/v002/results.json"
+      }
+    },
+    {
+      "path": "reviews/bluestar/review-results.json",
+      "sha256": "eb8b70abeb5462100a474b2738a29f42f23f065fdc45f90c5808fd4cc416d709",
+      "id_suffix": "BLUESTAR-REVIEW",
+      "source": "reviews/bluestar/README.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "DEPENDENT_INDEPENDENT_ALGEBRA_RECONSTRUCTION",
+      "new_numerical_execution_increment": 1,
+      "note": "Separate algebra uses shared author inputs. Checks 786 comparisons, 31 annual rows and six reverse-growth grids. No independent investment validation."
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/results.json",
+      "sha256": "f1799cca87a122f908f136d89bee85f893834bebee698311737506b8817a8b34",
+      "id_suffix": "DAIKIN-V1",
+      "source": "daikin/README.md",
+      "result_state": "SUPERSEDED_PRE_REVIEW_DRAFT",
+      "artifact_relation": "PRESERVED_MATERIALLY_EXECUTED_AUTHOR_MODEL",
+      "new_numerical_execution_increment": 1,
+      "note": "Exact Daikin v1-initial-funded-case execution. All cash paths, funding failures, reverse-growth evaluations and share/terminal sensitivities remain dependent scenarios within this result artifact."
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/results.json",
+      "sha256": "71986e82d33d73c9c23b4d7b276472be9fa2119ec3b289a852cdc819b2b33285",
+      "id_suffix": "DAIKIN-V2",
+      "source": "daikin/README.md",
+      "result_state": "SUPERSEDED_PRE_REVIEW_DRAFT",
+      "artifact_relation": "PRESERVED_MATERIALLY_EXECUTED_AUTHOR_MODEL",
+      "new_numerical_execution_increment": 1,
+      "note": "Exact Daikin v2-adaptive-paid-acquisitions execution. All cash paths, funding failures, reverse-growth evaluations and share/terminal sensitivities remain dependent scenarios within this result artifact."
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/results.json",
+      "sha256": "8658d594b38fd148703993da35c805e8c996b8682c97b6d02a8537f9ad78e5ab",
+      "id_suffix": "DAIKIN-V3",
+      "source": "daikin/README.md",
+      "result_state": "SUPERSEDED_PRE_REVIEW_DRAFT",
+      "artifact_relation": "PRESERVED_MATERIALLY_EXECUTED_AUTHOR_MODEL",
+      "new_numerical_execution_increment": 1,
+      "note": "Exact Daikin v3-terminal-and-fcsr-scope execution. All cash paths, funding failures, reverse-growth evaluations and share/terminal sensitivities remain dependent scenarios within this result artifact. Superseded by v4 explicit commitment-fee completeness correction."
+    },
+    {
+      "path": "daikin/results.json",
+      "sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d",
+      "id_suffix": "DAIKIN-CURRENT-COPY",
+      "source": "daikin/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "PUBLICATION_COPY_OF_PRESERVED_AUTHOR_EXECUTION",
+      "new_numerical_execution_increment": 0,
+      "note": "Current publication output is byte-identical to preserved v4. It is an additional accounting artifact, not a fifth Daikin core model execution.",
+      "lineage": {
+        "same_execution_as": "daikin/drafts/v4-explicit-commitment-fee/results.json"
+      }
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/supporting-results.json",
+      "sha256": "e91f622b30c4e9a3498d1073cb416df3ba963573cc4950d14b368d6b9c445537",
+      "id_suffix": "BLUESTAR-SUPPORT-V001",
+      "source": "bluestar/README.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "PRESERVED_MATERIALLY_EXECUTED_SUPPORTING_DIAGNOSTIC",
+      "new_numerical_execution_increment": 1,
+      "note": "Customer cooling/payback illustrations, revenue-CAGR diagnostics and a cash normalization sensitivity. Illustrative inputs and shared core output are not observed incremental customer returns."
+    },
+    {
+      "path": "bluestar/supporting-results.json",
+      "sha256": "e91f622b30c4e9a3498d1073cb416df3ba963573cc4950d14b368d6b9c445537",
+      "id_suffix": "BLUESTAR-SUPPORT-CURRENT-COPY",
+      "source": "bluestar/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "PUBLICATION_COPY_OF_PRESERVED_SUPPORTING_EXECUTION",
+      "new_numerical_execution_increment": 0,
+      "note": "Exact publication copy of supporting-v001. No additional execution.",
+      "lineage": {
+        "same_execution_as": "bluestar/drafts/supporting-v001/supporting-results.json"
+      }
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/results.json",
+      "sha256": "4612537bc7856192f111f6c8a2d10569b092d3bb5dba16fc04d698a8dbfb2ebb",
+      "id_suffix": "BLUESTAR-SUPPORT-CORE-SNAPSHOT",
+      "source": "bluestar/README.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "EXACT_DEPENDENCY_SNAPSHOT_NOT_NEW_EXECUTION",
+      "new_numerical_execution_increment": 0,
+      "note": "Exact v002 core result copied as input to the supporting calculator. It is not another Blue Star core execution.",
+      "lineage": {
+        "same_content_as": "bluestar/drafts/v002/results.json"
+      }
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/results.json",
+      "sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d",
+      "id_suffix": "DAIKIN-V4",
+      "source": "daikin/README.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "PRESERVED_MATERIALLY_EXECUTED_AUTHOR_MODEL",
+      "new_numerical_execution_increment": 1,
+      "note": "Exact v4 execution explicitly funds the commitment fee. The fee continuation duration is a synthetic-plan assumption, not a claim of an independently verified ten-year bank contract. Prior three model drafts remain exact."
+    },
+    {
+      "path": "reviews/daikin/review-v001/review-results.json",
+      "sha256": "ebca7b187eaa4b6a77f2a60eaee924fcda5b21fc55d2335a6b0bfe674a29b7ec",
+      "id_suffix": "DAIKIN-INDEPENDENT-REVIEW",
+      "source": "reviews/daikin/independent-review.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "CANONICAL_COPY_OF_EXECUTED_INDEPENDENT_REVIEW_SUMMARY",
+      "new_numerical_execution_increment": 1,
+      "note": "Exact canonical publication copy of independent-summary.json. One separate algebra execution produced that summary and auxiliary independent-checks.json with 3079 comparisons, zero failures and70annual rows. Acquisition choices are checked against budgets, cash algebra and binding affordability. Reverse-growth grid is not independently re-solved.",
+      "lineage": {
+        "canonical_copy_of": "reviews/daikin/review-v001/independent-summary.json"
+      }
+    },
+    {
+      "path": "reviews/daikin/review-v001/results.json",
+      "sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d",
+      "id_suffix": "DAIKIN-REVIEW-AUTHOR-SNAPSHOT",
+      "source": "reviews/daikin/independent-review.md",
+      "result_state": "ARCHIVAL_COPY_NO_NEW_EXECUTION",
+      "artifact_relation": "EXACT_DEPENDENCY_SNAPSHOT_NOT_NEW_EXECUTION",
+      "new_numerical_execution_increment": 0,
+      "note": "Exact v4 author result snapshot consumed by independent algebra. No extra author execution or market evidence.",
+      "lineage": {
+        "same_content_as": "daikin/drafts/v4-explicit-commitment-fee/results.json"
+      }
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/results.json",
+      "sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d",
+      "id_suffix": "DAIKIN-REVIEW-AUTHOR-REPLAY",
+      "source": "reviews/daikin/independent-review.md",
+      "result_state": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY",
+      "artifact_relation": "EXACT_AUTHOR_REPLAY_NOT_NEW_MODEL_VARIANT",
+      "new_numerical_execution_increment": 1,
+      "note": "Reviewer reran frozen author v4 code once and obtained all four identical outputs. This is an actual recorded replay execution, not a new model assumption set or independent market validation.",
+      "lineage": {
+        "same_content_as": "daikin/drafts/v4-explicit-commitment-fee/results.json"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "id": "rategain-current",
+      "command": [
+        "{python}",
+        "{stage}/convergence/calculate.py",
+        "--output-dir",
+        "{output}/rategain"
+      ],
+      "outputs": [
+        {
+          "preserved": "convergence/results.json",
+          "generated": "{output}/rategain/results.json"
+        },
+        {
+          "preserved": "convergence/annual.csv",
+          "generated": "{output}/rategain/annual.csv"
+        }
+      ],
+      "scope": "Replay of one dependent reprice. Its execution/v1 files are checked as exact same-execution archival copies."
+    },
+    {
+      "id": "rategain-independent-review",
+      "command": [
+        "{python}",
+        "{stage}/reviews/convergence/independent_review.py",
+        "--case-dir",
+        "{stage}/convergence",
+        "--output",
+        "{output}/rategain-review.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "reviews/convergence/review-results.json",
+          "generated": "{output}/rategain-review.json"
+        }
+      ],
+      "scope": "Separate algebra uses author inputs. Reproduction is not independent market validation."
+    },
+    {
+      "id": "bluestar-v001",
+      "command": [
+        "{python}",
+        "{stage}/bluestar/drafts/v001/calculator.py",
+        "{stage}/bluestar/drafts/v001/input.json",
+        "{output}/v001"
+      ],
+      "outputs": [
+        {
+          "preserved": "bluestar/drafts/v001/results.json",
+          "generated": "{output}/v001/results.json"
+        },
+        {
+          "preserved": "bluestar/drafts/v001/annual-cash-paths.csv",
+          "generated": "{output}/v001/annual-cash-paths.csv"
+        }
+      ],
+      "scope": "Exact preserved author execution, including null IRRs when cash cannot fund the path. No financing or growth is added during replay."
+    },
+    {
+      "id": "bluestar-v002",
+      "command": [
+        "{python}",
+        "{stage}/bluestar/drafts/v002/calculator.py",
+        "{stage}/bluestar/drafts/v002/input.json",
+        "{output}/v002"
+      ],
+      "outputs": [
+        {
+          "preserved": "bluestar/drafts/v002/results.json",
+          "generated": "{output}/v002/results.json"
+        },
+        {
+          "preserved": "bluestar/drafts/v002/annual-cash-paths.csv",
+          "generated": "{output}/v002/annual-cash-paths.csv"
+        }
+      ],
+      "scope": "Exact preserved author execution, including null IRRs when cash cannot fund the path. No financing or growth is added during replay."
+    },
+    {
+      "id": "bluestar-independent-review",
+      "command": [
+        "{python}",
+        "{stage}/reviews/bluestar/independent_review.py",
+        "--case-dir",
+        "{stage}/bluestar",
+        "--output",
+        "{output}/bluestar-review.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "reviews/bluestar/review-results.json",
+          "generated": "{output}/bluestar-review.json"
+        }
+      ],
+      "scope": "Independent implementation of author inputs, not independent economic evidence."
+    },
+    {
+      "id": "daikin-v1-initial-funded-case",
+      "command": [
+        "{python}",
+        "{stage}/daikin/drafts/v1-initial-funded-case/calculate.py"
+      ],
+      "remove_before_replay": [
+        "daikin/drafts/v1-initial-funded-case/results.json",
+        "daikin/drafts/v1-initial-funded-case/annual.csv",
+        "daikin/drafts/v1-initial-funded-case/stress_annual.csv",
+        "daikin/drafts/v1-initial-funded-case/reverse_growth_trials.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "daikin/drafts/v1-initial-funded-case/results.json",
+          "generated": "{stage}/daikin/drafts/v1-initial-funded-case/results.json",
+          "allow_runtime_build_metadata_only": true
+        },
+        {
+          "preserved": "daikin/drafts/v1-initial-funded-case/annual.csv",
+          "generated": "{stage}/daikin/drafts/v1-initial-funded-case/annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v1-initial-funded-case/stress_annual.csv",
+          "generated": "{stage}/daikin/drafts/v1-initial-funded-case/stress_annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v1-initial-funded-case/reverse_growth_trials.json",
+          "generated": "{stage}/daikin/drafts/v1-initial-funded-case/reverse_growth_trials.json"
+        }
+      ],
+      "scope": "Exact author draft. Legacy full sys.version build text may differ across exact3.12.14 builds, with every other JSON value required identical and any non-byte comparison explicitly reported."
+    },
+    {
+      "id": "daikin-v2-adaptive-paid-acquisitions",
+      "command": [
+        "{python}",
+        "{stage}/daikin/drafts/v2-adaptive-paid-acquisitions/calculate.py"
+      ],
+      "remove_before_replay": [
+        "daikin/drafts/v2-adaptive-paid-acquisitions/results.json",
+        "daikin/drafts/v2-adaptive-paid-acquisitions/annual.csv",
+        "daikin/drafts/v2-adaptive-paid-acquisitions/stress_annual.csv",
+        "daikin/drafts/v2-adaptive-paid-acquisitions/reverse_growth_trials.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "daikin/drafts/v2-adaptive-paid-acquisitions/results.json",
+          "generated": "{stage}/daikin/drafts/v2-adaptive-paid-acquisitions/results.json",
+          "allow_runtime_build_metadata_only": true
+        },
+        {
+          "preserved": "daikin/drafts/v2-adaptive-paid-acquisitions/annual.csv",
+          "generated": "{stage}/daikin/drafts/v2-adaptive-paid-acquisitions/annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v2-adaptive-paid-acquisitions/stress_annual.csv",
+          "generated": "{stage}/daikin/drafts/v2-adaptive-paid-acquisitions/stress_annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v2-adaptive-paid-acquisitions/reverse_growth_trials.json",
+          "generated": "{stage}/daikin/drafts/v2-adaptive-paid-acquisitions/reverse_growth_trials.json"
+        }
+      ],
+      "scope": "Exact author draft. Legacy full sys.version build text may differ across exact3.12.14 builds, with every other JSON value required identical and any non-byte comparison explicitly reported."
+    },
+    {
+      "id": "daikin-v3-terminal-and-fcsr-scope",
+      "command": [
+        "{python}",
+        "{stage}/daikin/drafts/v3-terminal-and-fcsr-scope/calculate.py"
+      ],
+      "remove_before_replay": [
+        "daikin/drafts/v3-terminal-and-fcsr-scope/results.json",
+        "daikin/drafts/v3-terminal-and-fcsr-scope/annual.csv",
+        "daikin/drafts/v3-terminal-and-fcsr-scope/stress_annual.csv",
+        "daikin/drafts/v3-terminal-and-fcsr-scope/reverse_growth_trials.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "daikin/drafts/v3-terminal-and-fcsr-scope/results.json",
+          "generated": "{stage}/daikin/drafts/v3-terminal-and-fcsr-scope/results.json"
+        },
+        {
+          "preserved": "daikin/drafts/v3-terminal-and-fcsr-scope/annual.csv",
+          "generated": "{stage}/daikin/drafts/v3-terminal-and-fcsr-scope/annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v3-terminal-and-fcsr-scope/stress_annual.csv",
+          "generated": "{stage}/daikin/drafts/v3-terminal-and-fcsr-scope/stress_annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v3-terminal-and-fcsr-scope/reverse_growth_trials.json",
+          "generated": "{stage}/daikin/drafts/v3-terminal-and-fcsr-scope/reverse_growth_trials.json"
+        }
+      ],
+      "scope": "Exact author draft. Legacy full sys.version build text may differ across exact3.12.14 builds, with every other JSON value required identical and any non-byte comparison explicitly reported."
+    },
+    {
+      "id": "bluestar-supporting-v001",
+      "command": [
+        "{python}",
+        "{stage}/bluestar/drafts/supporting-v001/supporting-calculator.py",
+        "{stage}/bluestar/drafts/supporting-v001",
+        "{output}/bluestar-support"
+      ],
+      "outputs": [
+        {
+          "preserved": "bluestar/drafts/supporting-v001/supporting-results.json",
+          "generated": "{output}/bluestar-support/supporting-results.json"
+        }
+      ],
+      "scope": "Dependent illustrative economics and CAGR diagnostics. Core result is an exact dependency snapshot."
+    },
+    {
+      "id": "daikin-v4-explicit-commitment-fee",
+      "command": [
+        "{python}",
+        "{stage}/daikin/drafts/v4-explicit-commitment-fee/calculate.py"
+      ],
+      "remove_before_replay": [
+        "daikin/drafts/v4-explicit-commitment-fee/results.json",
+        "daikin/drafts/v4-explicit-commitment-fee/annual.csv",
+        "daikin/drafts/v4-explicit-commitment-fee/stress_annual.csv",
+        "daikin/drafts/v4-explicit-commitment-fee/reverse_growth_trials.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "daikin/drafts/v4-explicit-commitment-fee/results.json",
+          "generated": "{stage}/daikin/drafts/v4-explicit-commitment-fee/results.json"
+        },
+        {
+          "preserved": "daikin/drafts/v4-explicit-commitment-fee/annual.csv",
+          "generated": "{stage}/daikin/drafts/v4-explicit-commitment-fee/annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v4-explicit-commitment-fee/stress_annual.csv",
+          "generated": "{stage}/daikin/drafts/v4-explicit-commitment-fee/stress_annual.csv"
+        },
+        {
+          "preserved": "daikin/drafts/v4-explicit-commitment-fee/reverse_growth_trials.json",
+          "generated": "{stage}/daikin/drafts/v4-explicit-commitment-fee/reverse_growth_trials.json"
+        }
+      ],
+      "scope": "Source-driven fee completeness correction with explicitly assumed continuation in the synthetic plan. Reproduction does not validate the assumed contract duration."
+    },
+    {
+      "id": "daikin-independent-review",
+      "command": [
+        "{python}",
+        "{stage}/reviews/daikin/review-v001/independent_review.py"
+      ],
+      "remove_before_replay": [
+        "reviews/daikin/review-v001/independent-checks.json",
+        "reviews/daikin/review-v001/independent-summary.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "reviews/daikin/review-v001/independent-checks.json",
+          "generated": "{stage}/reviews/daikin/review-v001/independent-checks.json"
+        },
+        {
+          "preserved": "reviews/daikin/review-v001/independent-summary.json",
+          "generated": "{stage}/reviews/daikin/review-v001/independent-summary.json"
+        }
+      ],
+      "scope": "Separate cash, affordability and terminal algebra using author inputs and observed acquisition choices. Reverse-growth solver is not independently re-solved."
+    },
+    {
+      "id": "daikin-review-author-replay",
+      "command": [
+        "{python}",
+        "{stage}/reviews/daikin/review-v001/author-replay/calculate.py"
+      ],
+      "remove_before_replay": [
+        "reviews/daikin/review-v001/author-replay/results.json",
+        "reviews/daikin/review-v001/author-replay/annual.csv",
+        "reviews/daikin/review-v001/author-replay/stress_annual.csv",
+        "reviews/daikin/review-v001/author-replay/reverse_growth_trials.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "reviews/daikin/review-v001/author-replay/results.json",
+          "generated": "{stage}/reviews/daikin/review-v001/author-replay/results.json"
+        },
+        {
+          "preserved": "reviews/daikin/review-v001/author-replay/annual.csv",
+          "generated": "{stage}/reviews/daikin/review-v001/author-replay/annual.csv"
+        },
+        {
+          "preserved": "reviews/daikin/review-v001/author-replay/stress_annual.csv",
+          "generated": "{stage}/reviews/daikin/review-v001/author-replay/stress_annual.csv"
+        },
+        {
+          "preserved": "reviews/daikin/review-v001/author-replay/reverse_growth_trials.json",
+          "generated": "{stage}/reviews/daikin/review-v001/author-replay/reverse_growth_trials.json"
+        }
+      ],
+      "scope": "Recorded exact author replay using identical inputs. No new model variant or independent market validation."
+    }
+  ],
+  "archival_relations": [
+    {
+      "path": "convergence/inherited/model.py",
+      "source_root": "repository",
+      "source_path": "research/integrated/option-economics-2026-12-01/rategain/model.py"
+    },
+    {
+      "path": "convergence/inherited/model-inputs.json",
+      "source_root": "repository",
+      "source_path": "research/integrated/option-economics-2026-12-01/rategain/model-inputs.json"
+    },
+    {
+      "path": "convergence/inherited/model-results.json",
+      "source_root": "repository",
+      "source_path": "research/integrated/option-economics-2026-12-01/rategain/model-results.json"
+    },
+    {
+      "path": "convergence/inherited/prior-capability-calculate.py",
+      "source_root": "repository",
+      "source_path": "research/integrated/capability-economics-2026-12-02/rategain/calculate.py"
+    },
+    {
+      "path": "convergence/inherited/prior-capability-inputs.json",
+      "source_root": "repository",
+      "source_path": "research/integrated/capability-economics-2026-12-02/rategain/inputs.json"
+    },
+    {
+      "path": "convergence/inherited/prior-capability-results.json",
+      "source_root": "repository",
+      "source_path": "research/integrated/capability-economics-2026-12-02/rategain/results.json"
+    },
+    {
+      "path": "convergence/inherited/superseded-v1-model.py",
+      "source_root": "repository",
+      "source_path": "research/integrated/option-economics-2026-12-01/rategain/revision_history/v1_before_terminal_buffer_review/model.py"
+    },
+    {
+      "path": "convergence/inherited/superseded-v1-model-results.json",
+      "source_root": "repository",
+      "source_path": "research/integrated/option-economics-2026-12-01/rategain/revision_history/v1_before_terminal_buffer_review/model-results.json"
+    },
+    {
+      "path": "convergence/execution/v1/calculate.py",
+      "source_root": "packet",
+      "source_path": "convergence/calculate.py"
+    },
+    {
+      "path": "convergence/execution/v1/inputs.json",
+      "source_root": "packet",
+      "source_path": "convergence/inputs.json"
+    },
+    {
+      "path": "convergence/execution/v1/results.json",
+      "source_root": "packet",
+      "source_path": "convergence/results.json"
+    },
+    {
+      "path": "convergence/execution/v1/annual.csv",
+      "source_root": "packet",
+      "source_path": "convergence/annual.csv"
+    },
+    {
+      "path": "bluestar/calculator.py",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/v002/calculator.py"
+    },
+    {
+      "path": "bluestar/input.json",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/v002/input.json"
+    },
+    {
+      "path": "bluestar/results.json",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/v002/results.json"
+    },
+    {
+      "path": "bluestar/annual-cash-paths.csv",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/v002/annual-cash-paths.csv"
+    },
+    {
+      "path": "daikin/calculate.py",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/calculate.py"
+    },
+    {
+      "path": "daikin/inputs.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/inputs.json"
+    },
+    {
+      "path": "daikin/results.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/results.json"
+    },
+    {
+      "path": "daikin/annual.csv",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/annual.csv"
+    },
+    {
+      "path": "daikin/stress_annual.csv",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/stress_annual.csv"
+    },
+    {
+      "path": "daikin/reverse_growth_trials.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/reverse_growth_trials.json"
+    },
+    {
+      "path": "bluestar/supporting-calculator.py",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/supporting-v001/supporting-calculator.py"
+    },
+    {
+      "path": "bluestar/supporting-input.json",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/supporting-v001/supporting-input.json"
+    },
+    {
+      "path": "bluestar/supporting-results.json",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/supporting-v001/supporting-results.json"
+    },
+    {
+      "path": "bluestar/freeze_supporting.py",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/supporting-v001/freeze_supporting.py"
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/results.json",
+      "source_root": "packet",
+      "source_path": "bluestar/drafts/v002/results.json"
+    },
+    {
+      "path": "reviews/daikin/review-v001/inputs.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/inputs.json"
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/inputs.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/inputs.json"
+    },
+    {
+      "path": "reviews/daikin/review-v001/calculate.py",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/calculate.py"
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/calculate.py",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/calculate.py"
+    },
+    {
+      "path": "reviews/daikin/review-v001/results.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/results.json"
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/results.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/results.json"
+    },
+    {
+      "path": "reviews/daikin/review-v001/annual.csv",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/annual.csv"
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/annual.csv",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/annual.csv"
+    },
+    {
+      "path": "reviews/daikin/review-v001/stress_annual.csv",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/stress_annual.csv"
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/stress_annual.csv",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/stress_annual.csv"
+    },
+    {
+      "path": "reviews/daikin/review-v001/reverse_growth_trials.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/reverse_growth_trials.json"
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/reverse_growth_trials.json",
+      "source_root": "packet",
+      "source_path": "daikin/drafts/v4-explicit-commitment-fee/reverse_growth_trials.json"
+    },
+    {
+      "path": "reviews/daikin/review-v001/review-results.json",
+      "source_root": "packet",
+      "source_path": "reviews/daikin/review-v001/independent-summary.json"
+    }
+  ],
+  "pinned_files": [
+    {
+      "path": "convergence/annual.csv",
+      "sha256": "9aa3fa60df44fda90a22c1552eeb5f7d7376ed0ff4410da5704596f99b857a01",
+      "bytes": 40872
+    },
+    {
+      "path": "convergence/calculate.py",
+      "sha256": "358f0fb439e651beb610b0ed9f7c73dd5345b45e65dde2ca03f19980947f817a",
+      "bytes": 6923
+    },
+    {
+      "path": "convergence/execution/v1/annual.csv",
+      "sha256": "9aa3fa60df44fda90a22c1552eeb5f7d7376ed0ff4410da5704596f99b857a01",
+      "bytes": 40872
+    },
+    {
+      "path": "convergence/execution/v1/calculate.py",
+      "sha256": "358f0fb439e651beb610b0ed9f7c73dd5345b45e65dde2ca03f19980947f817a",
+      "bytes": 6923
+    },
+    {
+      "path": "convergence/execution/v1/inputs.json",
+      "sha256": "f1b0cc7e2926b47a306f7d20284d5b111be093fa39a84c744df92dfa897f0de1",
+      "bytes": 4510
+    },
+    {
+      "path": "convergence/execution/v1/results.json",
+      "sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+      "bytes": 169933
+    },
+    {
+      "path": "convergence/inherited/model-inputs.json",
+      "sha256": "285c6f063e65b009b45cc2b1bc9336eef5cc659b82e1ed4628e9826eab0e936a",
+      "bytes": 2639
+    },
+    {
+      "path": "convergence/inherited/model-results.json",
+      "sha256": "1fabe9660b28b5388d2165f47a774db69eb8e67495e9e30967e032bfadca613c",
+      "bytes": 82573
+    },
+    {
+      "path": "convergence/inherited/model.py",
+      "sha256": "0eed18507819fdf57d6553ad1a7dce52b04c261bb4961573060ab7f07388f739",
+      "bytes": 11767
+    },
+    {
+      "path": "convergence/inherited/prior-capability-calculate.py",
+      "sha256": "4c1407b78554ed44c14b76b98b01e6fbfebae067fb882d981bad19054726a52f",
+      "bytes": 6921
+    },
+    {
+      "path": "convergence/inherited/prior-capability-inputs.json",
+      "sha256": "3b0d78b144ab0046018064f625e76628a89ec435a29d4b6b78b3733b35023789",
+      "bytes": 1192
+    },
+    {
+      "path": "convergence/inherited/prior-capability-results.json",
+      "sha256": "cf487cd18df7ca13f3c29221f4ed49df4f58889e19524e3b4d318c124c358c49",
+      "bytes": 235505
+    },
+    {
+      "path": "convergence/inherited/superseded-v1-model-results.json",
+      "sha256": "542797214e34f5279b3edcc809130fa8e5618fe0401cb77a6e5d9c1d699bb22f",
+      "bytes": 73395
+    },
+    {
+      "path": "convergence/inherited/superseded-v1-model.py",
+      "sha256": "6c22e7a086bdbdf79d413f7d90cb3722e4aa4d9bddc1f87a589c36ac94485e88",
+      "bytes": 10507
+    },
+    {
+      "path": "convergence/inputs.json",
+      "sha256": "f1b0cc7e2926b47a306f7d20284d5b111be093fa39a84c744df92dfa897f0de1",
+      "bytes": 4510
+    },
+    {
+      "path": "convergence/results.json",
+      "sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+      "bytes": 169933
+    },
+    {
+      "path": "reviews/convergence/independent_review.py",
+      "sha256": "0d9e9cc083ef8c464fcbda56e71378df54bc376afe2091033f3968b641b818c0",
+      "bytes": 5941
+    },
+    {
+      "path": "reviews/convergence/review-results.json",
+      "sha256": "1e64b8cc354d1729549aff5918a513d001ba634adf4964e40e66cae7a6f0c341",
+      "bytes": 5409
+    },
+    {
+      "path": "bluestar/drafts/v001/annual-cash-paths.csv",
+      "sha256": "1fd67ab449b4740e549baa30fbb491d893069ca7cfdae8a970bb76ab57048113",
+      "bytes": 10413
+    },
+    {
+      "path": "bluestar/drafts/v001/calculator.py",
+      "sha256": "1a1983cc3975b7ab3a8141a23bcefaf79bc634bd71b0fe681491e5515afa87e5",
+      "bytes": 15269
+    },
+    {
+      "path": "bluestar/drafts/v001/input.json",
+      "sha256": "aa033e6e27f5c96b053cc53cb74ce745e97097a8d27b36441dff81a334f2ac31",
+      "bytes": 7639
+    },
+    {
+      "path": "bluestar/drafts/v001/results.json",
+      "sha256": "d24552c2d61d803e8bb9c900db76bc21b37674b5080bbd215b29d3a82bc846de",
+      "bytes": 26737
+    },
+    {
+      "path": "bluestar/drafts/v001/run_preserved.py",
+      "sha256": "ce079a84022dd77051f76a8960755d200914cf7c80965381bb9a48b15ab7d421",
+      "bytes": 1555
+    },
+    {
+      "path": "bluestar/drafts/v001/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "bluestar/drafts/v001/stdout.txt",
+      "sha256": "b326e48f7c8b0f3d353bb1d2348735d09420c3fbfaeffbf51ed89743e7ef6080",
+      "bytes": 560
+    },
+    {
+      "path": "bluestar/drafts/v001/run-receipt.json",
+      "sha256": "494b3de6b5ebd1ad53e042e6ac62182093d6330b57cc531c4f4e8461f3a5139b",
+      "bytes": 1704
+    },
+    {
+      "path": "bluestar/drafts/v002/annual-cash-paths.csv",
+      "sha256": "3f635924fb30e05edbc949aecd4f7c996370908da5932516106a946c7679909f",
+      "bytes": 15865
+    },
+    {
+      "path": "bluestar/drafts/v002/calculator.py",
+      "sha256": "b020ec2dd9f52a0262d6cee049a8a65fbb2da5c3fa4a932e8197ee4c2d0788bb",
+      "bytes": 18165
+    },
+    {
+      "path": "bluestar/drafts/v002/input.json",
+      "sha256": "9b0fd9cf490f69d6db6537a3eb9f978f7ca39587b634a48073d1f9d2b4a53cb4",
+      "bytes": 8443
+    },
+    {
+      "path": "bluestar/drafts/v002/results.json",
+      "sha256": "4612537bc7856192f111f6c8a2d10569b092d3bb5dba16fc04d698a8dbfb2ebb",
+      "bytes": 40783
+    },
+    {
+      "path": "bluestar/drafts/v002/run_preserved.py",
+      "sha256": "ce079a84022dd77051f76a8960755d200914cf7c80965381bb9a48b15ab7d421",
+      "bytes": 1555
+    },
+    {
+      "path": "bluestar/drafts/v002/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "bluestar/drafts/v002/stdout.txt",
+      "sha256": "49eefad2aac3f435b591000abea5ee1c570b8b524e158b8e164576966d3b7183",
+      "bytes": 573
+    },
+    {
+      "path": "bluestar/drafts/v002/run-receipt.json",
+      "sha256": "a4c76387d92da558a2eb075d4372b2bfc871e1b6b48259bab3ba8c9c3d01010e",
+      "bytes": 1704
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/annual.csv",
+      "bytes": 17526,
+      "sha256": "0a345615d2ce9cc4854046b444df3f0c6eb43eeaa35a326597d8bdb28d3abbf3"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/calculate.py",
+      "bytes": 19111,
+      "sha256": "2a9fef9f68ee6936d843b85bdecafbdff7978d7a8b0bfd7e9409dc5d0e2a802b"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/inputs.json",
+      "bytes": 8093,
+      "sha256": "bb6ebc72623057e6f95d46a5c30abbb46f5e361b264210fbc41d3f2399533e39"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/results.json",
+      "bytes": 143198,
+      "sha256": "f1799cca87a122f908f136d89bee85f893834bebee698311737506b8817a8b34"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/reverse_growth_trials.json",
+      "bytes": 24405,
+      "sha256": "6d716435523b9b6e0fae230fd33c228bd92a3162c1471cac2854522c3986fd04"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/stdout.txt",
+      "bytes": 1029,
+      "sha256": "2e8f110dd7f84351a4505ce32b5f1bbfa2ab46e2132b819b3468394341f9a4f7"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/stress_annual.csv",
+      "bytes": 11825,
+      "sha256": "e5a3aa5faf00f96514f583e459ffa949329d40a67913f29b802e800bbb1dea99"
+    },
+    {
+      "path": "daikin/drafts/v1-initial-funded-case/execution_receipt.json",
+      "sha256": "c481cc58ed2dc8c86d3529fdfacac9676f8a9459e287f64af79c2d06ed334903",
+      "bytes": 1664
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/annual.csv",
+      "bytes": 21499,
+      "sha256": "62c004eb477fe83731c5e3b61ec91024c82c14138645cfb9f54762f790f0604b"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/calculate.py",
+      "bytes": 23250,
+      "sha256": "5dad56d7d5259132377fcf1bc3711230c782a699b9735b7b10e535badd89ea69"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/inputs.json",
+      "bytes": 12274,
+      "sha256": "99b48f3211301f662c023dbb299b1bb27b7a2cc87bce2695025b1e985471da5e"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/results.json",
+      "bytes": 325828,
+      "sha256": "71986e82d33d73c9c23b4d7b276472be9fa2119ec3b289a852cdc819b2b33285"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/reverse_growth_trials.json",
+      "bytes": 67292,
+      "sha256": "7960359112b003d91bf29b6b940b3289eecaa26e9b6148faaf81dd5143f781be"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/stdout.txt",
+      "bytes": 1159,
+      "sha256": "f9692b0bdd01bf7e59fddfb2088c6318df92492b557e6f8a9d8d3415217315ce"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/stress_annual.csv",
+      "bytes": 13330,
+      "sha256": "3d0b158c14f63caa412e173822369b7ad0eaf346a421d8693804c855a31088a6"
+    },
+    {
+      "path": "daikin/drafts/v2-adaptive-paid-acquisitions/execution_receipt.json",
+      "sha256": "c7be97dbcd6b55bf5e4ddff7cee91f8e2000e07d711ed5034d673914a26359c2",
+      "bytes": 1854
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/annual.csv",
+      "bytes": 22065,
+      "sha256": "a2af578fa72488254e1ae2551ce83e0b482ecbe06b05eb5f1800362dbdbcbd79"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/calculate.py",
+      "bytes": 25684,
+      "sha256": "f115f233b9d9570233471ade94f884eb4de2430129df840b80d185aa14084e9f"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/inputs.json",
+      "bytes": 13659,
+      "sha256": "674b9a2202677a8ea492159cb10b6459cafae85377ceb671d46d415a6bee3043"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/results.json",
+      "bytes": 476623,
+      "sha256": "8658d594b38fd148703993da35c805e8c996b8682c97b6d02a8537f9ad78e5ab"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/reverse_growth_trials.json",
+      "bytes": 58686,
+      "sha256": "3ede898979860f78665bcf037d6b3f4c6ff5abfe37d80beac61403da34189ef5"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/stdout.txt",
+      "bytes": 1215,
+      "sha256": "3d67a5d464ae8a020068d31e540709ea6db99d8d29e0fb6e9fc988e2cad0fc4c"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/stress_annual.csv",
+      "bytes": 20548,
+      "sha256": "33a8aebe8dc4a4aefedfeeda598d69af87a487031dc5b514221a6e7c4dd43d61"
+    },
+    {
+      "path": "daikin/drafts/v3-terminal-and-fcsr-scope/execution_receipt.json",
+      "sha256": "ea1cca9f05c7cf166e169774fac2c6037f0af17b546b3c8ff01dcd4960a3c6c0",
+      "bytes": 1830
+    },
+    {
+      "path": "reviews/bluestar/independent_review.py",
+      "sha256": "2bdf9250cce1342f0df64a4094ce26f6ddc28bbf0f9bbc08e79a412de9eb9d44",
+      "bytes": 9119
+    },
+    {
+      "path": "reviews/bluestar/review-results.json",
+      "sha256": "eb8b70abeb5462100a474b2738a29f42f23f065fdc45f90c5808fd4cc416d709",
+      "bytes": 1893
+    },
+    {
+      "path": "bluestar/frozen-core-v002-manifest.json",
+      "sha256": "d4228e233fdc9ca36ecbaebd7837c15d4b1fac1ba54b76e145101c64cc1e9db7",
+      "bytes": 582
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/stdout.txt",
+      "sha256": "e91f622b30c4e9a3498d1073cb416df3ba963573cc4950d14b368d6b9c445537",
+      "bytes": 2587
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/supporting-results.json",
+      "sha256": "e91f622b30c4e9a3498d1073cb416df3ba963573cc4950d14b368d6b9c445537",
+      "bytes": 2587
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/freeze_supporting.py",
+      "sha256": "4d40fcba07f76614897382ac01522cd896c87d2fbbe081290e7d558223bad30e",
+      "bytes": 1231
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/results.json",
+      "sha256": "4612537bc7856192f111f6c8a2d10569b092d3bb5dba16fc04d698a8dbfb2ebb",
+      "bytes": 40783
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/supporting-calculator.py",
+      "sha256": "ebedbd5b19f3ee35f0c4dd051617aebeec29acead7c6660f10bdd76818e15e26",
+      "bytes": 1799
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/supporting-input.json",
+      "sha256": "44f89899a7714d422a5049ce85b2e0034819a10b956330bbb9be050889c88cea",
+      "bytes": 1041
+    },
+    {
+      "path": "bluestar/drafts/supporting-v001/run-receipt.json",
+      "sha256": "c88574db0c1b02c0a24c069f8107abcd6232bfbf3fa9f973758486ef746e20e1",
+      "bytes": 1702
+    },
+    {
+      "path": "bluestar/original-byte-manifest.json",
+      "sha256": "6eda8b11789186aaa7492975b40ad38f0f37fe17215a32c82b8814b2ece8b6be",
+      "bytes": 2856
+    },
+    {
+      "path": "exploration/capture-receipts.json",
+      "sha256": "3779a1214bdaa3d5c874668a1ee768e964af2779ca6825dc23173e38e4be8c1d",
+      "bytes": 3719
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/annual.csv",
+      "bytes": 22503,
+      "sha256": "d73415ac2fdc429c8733680062cd91e53dea8e25e63296336b2fa65c1f33b48c"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/calculate.py",
+      "bytes": 26022,
+      "sha256": "fa9fc481cce6c66d3bd1ab82ef311a38e5bcec96125257585a276446129b46d7"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/inputs.json",
+      "bytes": 14115,
+      "sha256": "d4c09942c86bbdd3743eeb8ee438dba2bf92103b3ceb949972a701bf9a6c7134"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/results.json",
+      "bytes": 480050,
+      "sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/reverse_growth_trials.json",
+      "bytes": 58664,
+      "sha256": "6b9051ef830601e5d0b954ba6b8ad766b00c826d70b9026bead9ddf472cf69f1"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/stdout.txt",
+      "bytes": 1217,
+      "sha256": "b0317940d7b109293878509d3d1993428e105c8a4685c4b315ccc5f8c527877f"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/stress_annual.csv",
+      "bytes": 21174,
+      "sha256": "fa0e12ed8b1d845e8b6b80171df3c925533ce3fba0ec52ae8d9f6f382afce9bd"
+    },
+    {
+      "path": "daikin/drafts/v4-explicit-commitment-fee/execution_receipt.json",
+      "sha256": "0c19c5ef4ea379ef61e579d602f9f96a2784019b7f55e9f898d7af76fef4573a",
+      "bytes": 1810
+    },
+    {
+      "path": "reviews/daikin/independent-review.md",
+      "sha256": "488e3dd2ef47517c80f0a7baeb3d12f682fcad023f4463893640672603c3b5fb",
+      "bytes": 13983
+    },
+    {
+      "path": "reviews/daikin/review-v001/annual.csv",
+      "sha256": "d73415ac2fdc429c8733680062cd91e53dea8e25e63296336b2fa65c1f33b48c",
+      "bytes": 22503
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/annual.csv",
+      "sha256": "d73415ac2fdc429c8733680062cd91e53dea8e25e63296336b2fa65c1f33b48c",
+      "bytes": 22503
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/calculate.py",
+      "sha256": "fa9fc481cce6c66d3bd1ab82ef311a38e5bcec96125257585a276446129b46d7",
+      "bytes": 26022
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/inputs.json",
+      "sha256": "d4c09942c86bbdd3743eeb8ee438dba2bf92103b3ceb949972a701bf9a6c7134",
+      "bytes": 14115
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/results.json",
+      "sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d",
+      "bytes": 480050
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/reverse_growth_trials.json",
+      "sha256": "6b9051ef830601e5d0b954ba6b8ad766b00c826d70b9026bead9ddf472cf69f1",
+      "bytes": 58664
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/run-receipt.json",
+      "sha256": "3ab526d2d097e9a87ce90b37912fce327deee5d2b3883b6f91f7c1a63c0e0102",
+      "bytes": 1363
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/stdout.txt",
+      "sha256": "b0317940d7b109293878509d3d1993428e105c8a4685c4b315ccc5f8c527877f",
+      "bytes": 1217
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-replay/stress_annual.csv",
+      "sha256": "fa0e12ed8b1d845e8b6b80171df3c925533ce3fba0ec52ae8d9f6f382afce9bd",
+      "bytes": 21174
+    },
+    {
+      "path": "reviews/daikin/review-v001/author-snapshot-manifest.json",
+      "sha256": "2362707d6427c646aeabc1eb7d6a7dbd015e78d9dbb6269f697d6d59a8b56c8b",
+      "bytes": 1042
+    },
+    {
+      "path": "reviews/daikin/review-v001/calculate.py",
+      "sha256": "fa9fc481cce6c66d3bd1ab82ef311a38e5bcec96125257585a276446129b46d7",
+      "bytes": 26022
+    },
+    {
+      "path": "reviews/daikin/review-v001/independent-checks.json",
+      "sha256": "b49065ee0c68a455844790993b25f5c749384dc521a9c1c5b02cc4a57de60441",
+      "bytes": 579588
+    },
+    {
+      "path": "reviews/daikin/review-v001/independent-run-receipt.json",
+      "sha256": "7d4333cce7244585a2c05c5a70854b2074286584db01e859330efcd4d3c5d5b3",
+      "bytes": 1639
+    },
+    {
+      "path": "reviews/daikin/review-v001/independent-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "reviews/daikin/review-v001/independent-stdout.txt",
+      "sha256": "ebca7b187eaa4b6a77f2a60eaee924fcda5b21fc55d2335a6b0bfe674a29b7ec",
+      "bytes": 946
+    },
+    {
+      "path": "reviews/daikin/review-v001/independent-summary.json",
+      "sha256": "ebca7b187eaa4b6a77f2a60eaee924fcda5b21fc55d2335a6b0bfe674a29b7ec",
+      "bytes": 946
+    },
+    {
+      "path": "reviews/daikin/review-v001/independent_review.py",
+      "sha256": "b75db912f9131d4c00bd74f98fff8df7182bb3f39eb639f1aa5d16203f401798",
+      "bytes": 14387
+    },
+    {
+      "path": "reviews/daikin/review-v001/inputs.json",
+      "sha256": "d4c09942c86bbdd3743eeb8ee438dba2bf92103b3ceb949972a701bf9a6c7134",
+      "bytes": 14115
+    },
+    {
+      "path": "reviews/daikin/review-v001/results.json",
+      "sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d",
+      "bytes": 480050
+    },
+    {
+      "path": "reviews/daikin/review-v001/reverse_growth_trials.json",
+      "sha256": "6b9051ef830601e5d0b954ba6b8ad766b00c826d70b9026bead9ddf472cf69f1",
+      "bytes": 58664
+    },
+    {
+      "path": "reviews/daikin/review-v001/stress_annual.csv",
+      "sha256": "fa0e12ed8b1d845e8b6b80171df3c925533ce3fba0ec52ae8d9f6f382afce9bd",
+      "bytes": 21174
+    },
+    {
+      "path": "reviews/daikin/review.json",
+      "sha256": "2d64508d328e5589a43cd22be1a59c2765748eab236f47ffbf31ea57b0da91f7",
+      "bytes": 2440
+    },
+    {
+      "path": "reviews/daikin/review-manifest.json",
+      "sha256": "2a1bd0935e865f9c774502d62d5e0b128247f8124ecd11bff7e79c5faeca36ee",
+      "bytes": 4253
+    },
+    {
+      "path": "reviews/daikin/review-v001/review-results.json",
+      "sha256": "ebca7b187eaa4b6a77f2a60eaee924fcda5b21fc55d2335a6b0bfe674a29b7ec",
+      "bytes": 946
+    },
+    {
+      "path": "source-custody.json",
+      "sha256": "8348cec47a921aabfc0dac88bdeada233156b78bd62cd62cd8a6e729ec51c7e3",
+      "bytes": 40386
+    },
+    {
+      "path": "daikin/custody.json",
+      "sha256": "0839a46efde2a4fee8e7bda88353b978f361adc099f79447865a9cf8907d8dce",
+      "bytes": 20570
+    },
+    {
+      "path": "daikin/source-ledger.json",
+      "sha256": "fd48f7f13f593e9e9f2d778e258051cf2092892e05ffa4336546d063a32e4bb3",
+      "bytes": 42342
+    }
+  ],
+  "original_payloads": [
+    {
+      "path": "bluestar/originals/annual-2024-index.html",
+      "sha256": "0c13adbdba5ecc914b29ad6803dbc3492ff15f843422cef5b0723bd75249e02c",
+      "bytes": 73559,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B12"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/annual-2026.pdf",
+      "sha256": "6f9fdfa71cadd53e336b76a7e580cff2b77c4bab4973d229024b1b8f2a5f6fea",
+      "bytes": 16432255,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B01"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/esop-grant-2026.pdf",
+      "sha256": "cd1db1cabebf4c31efea25a4e27fd21f43f1769e1068021bd9cc807d74e2b54d",
+      "bytes": 230884,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B10"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/fy22-update.pdf",
+      "sha256": "4ca87510df7db7a5dab9a8dd3becf45226cf9f37d4b6fa8757d2bb9ae999e245",
+      "bytes": 611603,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B22"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/h1-2027-ixbrl.html",
+      "sha256": "022919aff7fd6b8f1ba528492f6cb16cdb600209943e550ecfdee7d201a46c47",
+      "bytes": 84101,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B02"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/h1-2027-results.pdf",
+      "sha256": "dbe34f0f1bf0a9848db0c89ca3560c893112e75b96d719354b0d0b5a01920f5e",
+      "bytes": 3904217,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B09"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/investor-update-2022-08-05-recovered.pdf",
+      "sha256": "743e388396a6644a1b6b00bbe05923d790a25ed167e66c854b889a4e808da2a2",
+      "bytes": 585180,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B21"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/nse-close-20261207.csv.zip",
+      "sha256": "22eea73533f3a26eed104781781deada03ac7bbf9dda8b48606767b5589fd869",
+      "bytes": 210240,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B20"
+      ],
+      "declared_payload_status": "captured_original_bytes_via_shared_agent"
+    },
+    {
+      "path": "bluestar/originals/other-updates.html",
+      "sha256": "7d7e9a66c5073214a7b82d8972bf2dd00578856add8cdb2751fd7a25f2a3b713",
+      "bytes": 2398382,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B17"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/presentation-2026-10-30.pdf",
+      "sha256": "88e5de893151a800f9679f980c43ef110158f032a48300250c118367f3e449e7",
+      "bytes": 1366544,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B16"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/price-upstox.html",
+      "sha256": "49270d154fd1404d836423f4b6de9ded06f52909a4c6af510ca52c9fc927e578",
+      "bytes": 933282,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B18"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/q2-2027-press.pdf",
+      "sha256": "6ea3a56fe5abd320ffa63742a23409e2faabb3bfd76407073594914cbc927516",
+      "bytes": 366152,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B03"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/q2-2027-transcript.pdf",
+      "sha256": "bbae18e1f72afd400f14872f7c4fe329f9e0c724164ae762d5960ee9e7dd54ac",
+      "bytes": 775753,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B05"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/q2-2027-update.pdf",
+      "sha256": "6cac4b7fac868ae836df666af2bb3ff67aae0e181c1e6f4ed15656790f7ac223",
+      "bytes": 649542,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B04"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/qatar-acquisition.pdf",
+      "sha256": "79bf485fb9a140ad8e8088b3647ac75c33c7b7bcf723ee66202c71ff8c1acd36",
+      "bytes": 356268,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B15"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/rating-2026-09-23.html",
+      "sha256": "69bde3479a51d55979f5b88938f52c5dcb8b9825804482fc90a629701fdc3118",
+      "bytes": 143363,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B11"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/service-solutions.html",
+      "sha256": "3406e73b31437532bbe19db720d8841242d732caf0fd1a4ff1536e445cbe9d50",
+      "bytes": 330810,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B07"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "bluestar/originals/shareholding-secondary.html",
+      "sha256": "4321571b1dc205e84093d348e571f3999189ac8825cf6dd856d42c8530a9a119",
+      "bytes": 70268,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "B19"
+      ],
+      "declared_payload_status": "captured_original_bytes"
+    },
+    {
+      "path": "convergence/originals/announcements-december.json",
+      "sha256": "19e85d7e8bb313a14c203b5faaaf8452c54d6c6b320f9186c4b02561f085df03",
+      "bytes": 7513,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R01"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/facility-rectification-20261204.pdf",
+      "sha256": "dea342eebe4f550f6f9884ab4d52b6e39e744834480c5160c663aacc6ca6d280",
+      "bytes": 766594,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R02"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/subsidiary-guarantees-20261205.pdf",
+      "sha256": "e1d3a0c2984270f95bda539409964b791a36e41252144a21c31aef84344a21fd",
+      "bytes": 935449,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R03"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/nse-close-20261207.csv.zip",
+      "sha256": "22eea73533f3a26eed104781781deada03ac7bbf9dda8b48606767b5589fd869",
+      "bytes": 210240,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R04"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/board-approval-20261130.pdf",
+      "sha256": "fe6bdd85e278e9466b68201e17eea7f6dfd65fdaf9c5a8f9d035fdceb842fade",
+      "bytes": 878139,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R05"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/update-20261207.pdf",
+      "sha256": "57f395fdf27083c6bec510f96486d27f4cd86ef2d09941fb05088bf65acbd3be",
+      "bytes": 376743,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R06"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/facility-initial-20261204.pdf",
+      "sha256": "dc4b8cdd762331d55bd08bec8f60c91688b22124901a150baf1c887318d5d519",
+      "bytes": 766462,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R07"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/prepayment-20261105.pdf",
+      "sha256": "70ec53d306e87444a63061bd581f7f2340ff6e2de8b0da639347a83eb7eff6f6",
+      "bytes": 381721,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R08"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/transcript-q2fy27.pdf",
+      "sha256": "d697a0e18be8fdc099e5573ddf821433e738e6505bbd2cc7954085645166d441",
+      "bytes": 521692,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R09"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/presentation-q2fy27.pdf",
+      "sha256": "9c4658de2c4aa467ef7eaa1fe7ba9ae254936be80ab557646899cdd3bbf4fa32",
+      "bytes": 10175315,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R10"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/leadership-20261201.pdf",
+      "sha256": "e85046eb323b1bd20fdafe472bdbbad70743696830aa86594c771c24b5cef14e",
+      "bytes": 849067,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R11"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/esop-20261201.pdf",
+      "sha256": "3fd9412c6fc224827b8f3688634ef63b23dfdfd13d473be142586c780ad7f989",
+      "bytes": 554616,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R12"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/sojern-jpmorgan-20260820.pdf",
+      "sha256": "e4f8bd9621f6d3abe57dfb947324408661e9959a094bb80339714831e1062fa8",
+      "bytes": 647444,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R13"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED"
+    },
+    {
+      "path": "convergence/originals/cloudbeds-live-integration.html",
+      "sha256": "45b312f0955529907a14f6694d6f8c28dc8a61ae3989d82e5848644016480dcc",
+      "bytes": 99128,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "R14"
+      ],
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED_EXTRACTION_RECOVERED"
+    },
+    {
+      "path": "daikin/originals/D01_h1_report_2026.pdf",
+      "sha256": "82b5c5e18b58f1bdc195b1c7272b7bf7db3eaa7ed7424f7f826ed1b0e69af855",
+      "bytes": 245985,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D01"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D02_h1_presentation_2026.pdf",
+      "sha256": "7d041373cc6cfaaa282249f57a2349c3591955d01a2e483fd70cbc121ad49f26",
+      "bytes": 1146974,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D02"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D03_integrated_report_2026.pdf",
+      "sha256": "22dafd043d321f5f5075b01e40d2747da70bac66e26873b56d1b6446b0ba7059",
+      "bytes": 16326169,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D03"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D04_financial_data_2026.pdf",
+      "sha256": "73f680cbe125682109b2cee523aa70dc0e90f271958fcf77a5a904454986ad80",
+      "bytes": 932183,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D04"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D05_fusion30_transcript.pdf",
+      "sha256": "de0ca8793a2039eeb1332f594a2ae8f84fa915e5ed9c673ee13a3b7ae4e241e2",
+      "bytes": 9438073,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D05"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D06_legal_notice_20260514.html",
+      "sha256": "88a27975be1710ac6a6fc00a8466f668026d72d48a25fff8ef85946443a2c667",
+      "bytes": 85730,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D06"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D07_buyback_completion_20260907.html",
+      "sha256": "9b127a0f857409aacd4c3c920b87e90aea26674a7a39c6e37208a1f18c3e8e08",
+      "bytes": 79110,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D07"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D08_ai_architecture_20261111.html",
+      "sha256": "5e171c3dab08f14501e28569db41c28279f5c429ddf01880208ed42a6cb454c5",
+      "bytes": 87676,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D08"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D09_stock_information.html",
+      "sha256": "069c0298a4a2a8962ec658e5902421e63d943ca3824ed6d7cc09f9bb600d00d0",
+      "bytes": 81456,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D09"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D10_reference_quote_stockanalysis.html",
+      "sha256": "c005068a33eeae68694cb913a95b5f8ede98ba853d874d44eadb41b6ee2590bb",
+      "bytes": 116623,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D10"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D11_reference_quote_ft.html",
+      "sha256": "3911f2dbaf033bcdc571bd105ff3e2a270aafdccafef17470d0c7b8865832b7c",
+      "bytes": 105939,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D11"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D12_strategy.html",
+      "sha256": "473635cedbf03d4e3961439dc426879bf564ba8dc3d0857d35d1a6132277181b",
+      "bytes": 82814,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D12"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D13_financial_history.html",
+      "sha256": "8cb86889e794247a3b576356892903696c7aecf1167cfc0c7177947370a4c02a",
+      "bytes": 87302,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D13"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D14_cee_rtu_study_summary.html",
+      "sha256": "deeaab20473452feb3e2a0d8a0d044d1cb6ac94ce01fa64dd073f460a9482a3a",
+      "bytes": 28944,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D14"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D15_cee_rtu_report_page.html",
+      "sha256": "a6fa81593669431d156f84b7aed667051fa988d3f9a8c8a146b4ecf9bc6573e5",
+      "bytes": 57710,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D15"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D16_tokyu_customer_trial_20260317.pdf",
+      "sha256": "0a29836cc7ba59a91f05cc2432550ea25ae4f913e978dfedb337eebc322e2485",
+      "bytes": 497186,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D16"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D17_octopus_service_terms.html",
+      "sha256": "b4845a48a958dd92daa2006d32f754c38674092539bc6c6f8fb7f3eae53ec97d",
+      "bytes": 295069,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D17"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D18_lennox_20260930_10q.html",
+      "sha256": "04f98ecf7713deeeff9c239657b20f7ab872c5394aa5c091159a62c0ccf170a8",
+      "bytes": 1439656,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D18"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D19_buyback_adjustment_20260907.pdf",
+      "sha256": "341cf56667b30081413d0075ffccf4959a71c48d5d871f447280c40aa3e8a88a",
+      "bytes": 137245,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D19"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D20_issuer_news_2026.html",
+      "sha256": "a95506aa0724c40f48f20dd71162c50144bf68d26ea351d3d7b87e5e89f103ab",
+      "bytes": 110699,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D20"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D21_doe_efficiency_substitutes.html",
+      "sha256": "6fa245150c140e4816b251509a18cab27020cfd46c4a6c1b61f592fa9d23bcb5",
+      "bytes": 117468,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D21"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D22_q1_report_2026.pdf",
+      "sha256": "5c43edf3454b085b1d0231d2fc9974a92a8de64f1917a9740b2aff5ee3f80dbc",
+      "bytes": 239766,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D22"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D23_h1_transcript_2026.pdf",
+      "sha256": "e1c13052662ab83fe42c68c6c356372a9ac0f52204eb70fdc7b7cb5a5a7e6b9d",
+      "bytes": 3261280,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D23"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D24_cee_rtu_full_report.pdf",
+      "sha256": "9fc25c885947afb84c12e23dd10606ae4a05589d2e48f7d854cd47e447a05af6",
+      "bytes": 7046172,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D24"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D25_h1_securities_japanese.pdf",
+      "sha256": "210484dcc419c17a7feeaced6bb9e31f37542029c1ad3d094db3099387056e5d",
+      "bytes": 753354,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D25"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "daikin/originals/D26_fy2025_securities_japanese.pdf",
+      "sha256": "2a801ae4c791c5ee05f4942ea51bbc9e48993c6b9a60540f80d9246cec028011",
+      "bytes": 2867051,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "D26"
+      ],
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION"
+    },
+    {
+      "path": "exploration/originals/EX02.pdf",
+      "sha256": "51b0b6d3d9246aa780895a807048d09aa40e0a25c4e726e09a9e920b220f2434",
+      "bytes": 9086910,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "EX02"
+      ],
+      "declared_payload_status": "captured"
+    },
+    {
+      "path": "exploration/originals/EX03.pdf",
+      "sha256": "a5789305cc33066395d29e22994d75cb4a4008fbbf156f4b6147a90d12beca67",
+      "bytes": 2431794,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "EX03"
+      ],
+      "declared_payload_status": "captured"
+    },
+    {
+      "path": "exploration/originals/EX04.html",
+      "sha256": "772a6979e5677b1db5ea9906ccbc51284f8342b0b29b22fde182394c21b4c110",
+      "bytes": 94862,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "EX04"
+      ],
+      "declared_payload_status": "captured"
+    },
+    {
+      "path": "exploration/originals/EX07.html",
+      "sha256": "4d3e6dc32aaeb94a7c2ef6d1bb5e8dba979c9e1a5d67dce05c1f24314cde102b",
+      "bytes": 69584,
+      "source_declaration": "source-custody.json",
+      "source_ids": [
+        "EX07"
+      ],
+      "declared_payload_status": "captured"
+    }
+  ],
+  "independent_market_trial_increment": 0,
+  "independent_validation_evidence_increment": 0,
+  "original_source_scope": {
+    "physical_payload_files": 62,
+    "unique_sha256_payloads": 61,
+    "physical_bytes": 104043310,
+    "source_records": 73,
+    "source_records_without_payload": 11,
+    "not_all_payloads_support_claims": true,
+    "originals_outside_git": true
+  },
+  "pending_work": []
+}

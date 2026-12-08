@@ -1,0 +1,52 @@
+{
+  "status": "PASS_READY_FOR_PUBLICATION",
+  "runtime_replay": "3.12.14",
+  "runtime_canonical_accounting": "3.11.14",
+  "pyyaml_version": "6.0.4",
+  "dependent_result_records_added": 21,
+  "recorded_numeric_executions_including_review_and_replay": 12,
+  "exact_copy_artifacts_without_new_execution": 9,
+  "by_lane": {
+    "convergence": {
+      "artifact_records": 6,
+      "recorded_executions": 2,
+      "copies_without_new_execution": 4
+    },
+    "bluestar": {
+      "artifact_records": 7,
+      "recorded_executions": 4,
+      "copies_without_new_execution": 3
+    },
+    "daikin": {
+      "artifact_records": 8,
+      "recorded_executions": 6,
+      "copies_without_new_execution": 2
+    }
+  },
+  "deterministic_outputs_byte_identical": 31,
+  "pins_checked": 112,
+  "archival_relations_checked": 40,
+  "canonical_rta_coverage_complete": true,
+  "explicit_trial_count": 174,
+  "source_feasibility_paths": 77,
+  "total_accounted_objects": 251,
+  "actual_result_files": 232,
+  "prior_rta_rows_preserved_in_order": 153,
+  "frozen_registry_protocol_files_unchanged": 350,
+  "original_payload_files_rehashed": 62,
+  "distinct_payload_sha256": 61,
+  "payload_bytes": 104043310,
+  "source_records_without_payload": 11,
+  "independent_market_trial_increment": 0,
+  "independent_validation_evidence_increment": 0,
+  "summary_sha256": "188fb535049c4d78e48e7717ff2a35b1902176ddd4efa86bea60d8a281ada4bb",
+  "new_manifest_byte_sha256": "0764d270c06c4a3beb2905f75730157ec18582a1e32618b57e430f26f51ea700",
+  "publication_upstream_commit": "5cc4addd46bd10cdd7a41321d99669a87429eccd",
+  "limitations": [
+    "All calculations and reviews use scenario assumptions. Arithmetic is not independent investment validation.",
+    "The copied inherited RateGain models and input snapshots are archival artifacts, not new historical trials.",
+    "The Daikin independent review checks affordability choices and algebra, but does not independently re-solve its reverse-growth grid.",
+    "Exact local outputs were byte-identical. Portable cross-build handling allows only the declared legacy full-sys.version metadata field to differ under exact3.12.14.",
+    "Original payload bytes are session files outside Git. Portable CI verifies their declarations and does not claim new custody."
+  ]
+}

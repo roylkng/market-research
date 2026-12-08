@@ -1,0 +1,186 @@
+{
+  "status": "PASS_CONDITIONAL_ARITHMETIC",
+  "runtime": "3.12.14",
+  "reviewed_result_sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+  "comparisons": 1692,
+  "paths": {
+    "cases.stress": {
+      "annual_rows": 10,
+      "funding_cash_cr": 53.27532794666672,
+      "horizons": {
+        "5": {
+          "cagr": -0.05751012326807681,
+          "terminal_equity": 5864.798199136665
+        },
+        "10": {
+          "cagr": 0.0012504640447594806,
+          "terminal_equity": 8392.740111547697
+        }
+      }
+    },
+    "cases.working": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.13309569244414154,
+          "terminal_equity": 14200.621691641101
+        },
+        "10": {
+          "cagr": 0.1255442545620351,
+          "terminal_equity": 25434.925982408808
+        }
+      }
+    },
+    "cases.success": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.2404891510125975,
+          "terminal_equity": 22332.59896177487
+        },
+        "10": {
+          "cagr": 0.19485774008210188,
+          "terminal_equity": 46234.560747941185
+        }
+      }
+    },
+    "cases.funding_failure_stress": {
+      "annual_rows": 10,
+      "funding_cash_cr": 431.5719999999999,
+      "horizons": {
+        "5": {
+          "cagr": -0.17723777644556138,
+          "terminal_equity": 3220.8800000000006
+        },
+        "10": {
+          "cagr": -0.07745588957807137,
+          "terminal_equity": 4009.415859106997
+        }
+      }
+    },
+    "sensitivities.reinvestment_20pct_margin_12pct_growth": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.09205608416107403,
+          "terminal_equity": 11808.619503740223
+        },
+        "10": {
+          "cagr": 0.10648627936522814,
+          "terminal_equity": 21441.98824396764
+        }
+      }
+    },
+    "sensitivities.reinvestment_20pct_margin_15pct_growth": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.10582108432630433,
+          "terminal_equity": 12571.837137528511
+        },
+        "10": {
+          "cagr": 0.11778168551241408,
+          "terminal_equity": 23734.201195354875
+        }
+      }
+    },
+    "sensitivities.slower_8pct_growth_23pct_margin": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.11189204486354876,
+          "terminal_equity": 12920.744252690696
+        },
+        "10": {
+          "cagr": 0.1099965139687833,
+          "terminal_equity": 22132.010747891327
+        }
+      }
+    },
+    "sensitivities.working_10pct_interest": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.1327182050448137,
+          "terminal_equity": 14176.982976611102
+        },
+        "10": {
+          "cagr": 0.1254396049403892,
+          "terminal_equity": 25411.287267378808
+        }
+      }
+    },
+    "sensitivities.working_15x_exit": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.09826362894415275,
+          "terminal_equity": 12148.07380977998
+        },
+        "10": {
+          "cagr": 0.11072081422654745,
+          "terminal_equity": 22276.852406514434
+        }
+      }
+    },
+    "sensitivities.reinvestment_20pct_margin_15x_exit": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.058047892941996304,
+          "terminal_equity": 10080.940428944703
+        },
+        "10": {
+          "cagr": 0.09180659380423695,
+          "terminal_equity": 18761.253527571276
+        }
+      }
+    },
+    "sensitivities.working_retained_current_multiple": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.1126207566717714,
+          "terminal_equity": 12963.139773469244
+        },
+        "10": {
+          "cagr": 0.11682061640192165,
+          "terminal_equity": 23530.92219230865
+        }
+      }
+    },
+    "sensitivities.reinvestment_20pct_margin_retained_current_multiple": {
+      "annual_rows": 10,
+      "funding_cash_cr": 0.0,
+      "horizons": {
+        "5": {
+          "cagr": 0.07207228431809809,
+          "terminal_equity": 10767.00111600022
+        },
+        "10": {
+          "cagr": 0.09784881860736494,
+          "terminal_equity": 19825.772238352176
+        }
+      }
+    }
+  },
+  "independent_market_trial_increment": 0,
+  "independent_validation_increment": 0,
+  "scope": "Independent algebra using author inputs, no author model import. Tests cash, debt, reserve, claims, dilution, terminal capital and reverse prices.",
+  "limits": [
+    "Input quality, future growth and margins are not validated by reproduction.",
+    "Stress returns require hypothetical rescue equity. They are not funded without that capital.",
+    "September synthetic balances are unchanged. December financing is not modeled as free cash or proven net debt reduction.",
+    "All residual cash accumulates for terminal value at par. Returns are CAGR, not a cash-distribution policy or executable trade.",
+    "7 December close precedes the after-close repayment disclosure. No tradability at that information set is claimed."
+  ]
+}
