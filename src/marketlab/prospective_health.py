@@ -10,7 +10,9 @@ from marketlab.alpha_preopen_successor import preopen_successor_readiness
 from marketlab.alpha_prospective_futures_sources import validate_futures_source_ledger
 from marketlab.alpha_prospective_sources import validate_source_ledger
 from marketlab.alpha_sc003_preopen import preopen_readiness_summary, validate_sc003_ledger
+from marketlab.alpha_t004_outcomes import T004_HORIZONS
 from marketlab.alpha_t004_readiness import validate_t004_readiness
+from marketlab.alpha_t006_outcomes import T006_HORIZONS
 from marketlab.alpha_t012_decisions import validate_t012_decision_ledger
 from marketlab.alpha_t012_outcomes import validate_t012_outcome_ledger
 from marketlab.alpha_t012_preopen import (
@@ -427,15 +429,38 @@ def _trial_state(
     *,
     decision_ledger: dict[str, Any],
     outcome_ledger: dict[str, Any],
+    horizons: tuple[int, ...],
     blocked_reason: str | None = None,
     warning_if_empty: str | None = None,
 ) -> dict[str, Any]:
+    """Count outcome artifacts by their frozen decision/horizon identity.
+
+    One decision can have several recorded horizons. Maturity here means a
+    recorded outcome, not a valid paired IC or a completed primary assessment.
+    """
     decisions = _count_records(decision_ledger)
     outcomes = _count_records(outcome_ledger)
-    if outcomes > decisions:
-        raise AlphaContractError(
-            "prospective trial has more outcomes than decisions"
-        )
+    decision_sessions: set[str] = set()
+    for row in decision_ledger["decisions"]:
+        session = row.get("session_date")
+        if not isinstance(session, str) or not session or session in decision_sessions:
+            raise AlphaContractError("prospective trial decision identity is invalid or duplicated")
+        decision_sessions.add(session)
+    seen: set[tuple[str, int]] = set()
+    by_horizon = {horizon: 0 for horizon in horizons}
+    for row in outcome_ledger["outcomes"]:
+        session = row.get("decision_session")
+        horizon = row.get("horizon_sessions")
+        if not isinstance(session, str) or session not in decision_sessions:
+            raise AlphaContractError("prospective trial outcome has no matching decision")
+        if type(horizon) is not int or horizon not in by_horizon:
+            raise AlphaContractError("prospective trial outcome horizon is not registered")
+        key = (session, horizon)
+        if key in seen:
+            raise AlphaContractError("prospective trial outcome identity is duplicated")
+        seen.add(key)
+        by_horizon[horizon] += 1
+    decisions_with_outcomes = len({session for session, _ in seen})
     if decisions:
         state = "ACTIVE"
     elif blocked_reason:
@@ -448,9 +473,19 @@ def _trial_state(
         "state": state,
         "decision_count": decisions,
         "outcome_count": outcomes,
+        "outcome_count_unit": "decision_session_horizon_pairs",
+        "decisions_with_outcomes": decisions_with_outcomes,
+        "outcome_count_by_horizon": {
+            str(horizon): count for horizon, count in by_horizon.items()
+        },
         "mature_outcome_fraction": (
-            None if decisions == 0 else outcomes / decisions
+            None if decisions == 0 else decisions_with_outcomes / decisions
         ),
+        "mature_outcome_fraction_basis": "decisions_with_any_recorded_horizon / decision_count",
+        "mature_outcome_fraction_by_horizon": {
+            str(horizon): None if decisions == 0 else count / decisions
+            for horizon, count in by_horizon.items()
+        },
         "decision_ledger_sha256": decision_ledger.get("ledger_sha256"),
         "outcome_ledger_sha256": outcome_ledger.get("ledger_sha256"),
     }
@@ -632,6 +667,7 @@ def build_prospective_health_summary(
         t004 = _trial_state(
             decision_ledger=t004_decision_ledger,
             outcome_ledger=t004_outcome_ledger,
+            horizons=T004_HORIZONS,
         )
     else:
         readiness_state = str(t004_readiness["state"])
@@ -639,12 +675,14 @@ def build_prospective_health_summary(
             t004 = _trial_state(
                 decision_ledger=t004_decision_ledger,
                 outcome_ledger=t004_outcome_ledger,
+                horizons=T004_HORIZONS,
                 blocked_reason="DELIVERY_SOURCE_WARMUP_BLOCKED",
             )
         elif readiness_state == "SESSION_EXCLUDED":
             t004 = _trial_state(
                 decision_ledger=t004_decision_ledger,
                 outcome_ledger=t004_outcome_ledger,
+                horizons=T004_HORIZONS,
                 warning_if_empty="LATEST_ELIGIBLE_SESSION_EXCLUDED",
             )
         elif readiness_state in {"SEALED", "ALREADY_SEALED"}:
@@ -655,6 +693,7 @@ def build_prospective_health_summary(
             t004 = _trial_state(
                 decision_ledger=t004_decision_ledger,
                 outcome_ledger=t004_outcome_ledger,
+                horizons=T004_HORIZONS,
                 warning_if_empty="WAITING_FOR_FIRST_DECISION",
             )
     t004["readiness_sha256"] = t004_readiness["readiness_sha256"]
@@ -688,6 +727,7 @@ def build_prospective_health_summary(
     t006 = _trial_state(
         decision_ledger=t006_decision_ledger,
         outcome_ledger=t006_outcome_ledger,
+        horizons=T006_HORIZONS,
         blocked_reason=t006_block,
     )
     t006["source_timing_feasibility"] = t006_feasibility
