@@ -1,0 +1,71 @@
+{
+  "status": "PASS_CONDITIONAL_ARITHMETIC",
+  "runtime": "3.12.14",
+  "reviewed_result_sha256": "4612537bc7856192f111f6c8a2d10569b092d3bb5dba16fc04d698a8dbfb2ebb",
+  "comparisons": 786,
+  "annual_rows": 31,
+  "paths": {
+    "adverse": {
+      "rows": 10,
+      "first_reserve_gap": 0,
+      "last_deferred": 0.0
+    },
+    "working": {
+      "rows": 10,
+      "first_reserve_gap": 0,
+      "last_deferred": 0.0
+    },
+    "success": {
+      "rows": 10,
+      "first_reserve_gap": 0,
+      "last_deferred": 0.0
+    },
+    "joint_stress": {
+      "rows": 1,
+      "first_reserve_gap": 736.0707390988406,
+      "last_deferred": 0.0
+    }
+  },
+  "reverse_growth_checks": [
+    {
+      "horizon": 5,
+      "comparison_rate": 0.08,
+      "minimum_funded_growth": null
+    },
+    {
+      "horizon": 5,
+      "comparison_rate": 0.12,
+      "minimum_funded_growth": null
+    },
+    {
+      "horizon": 5,
+      "comparison_rate": 0.16,
+      "minimum_funded_growth": null
+    },
+    {
+      "horizon": 10,
+      "comparison_rate": 0.08,
+      "minimum_funded_growth": 0.103
+    },
+    {
+      "horizon": 10,
+      "comparison_rate": 0.12,
+      "minimum_funded_growth": 0.147
+    },
+    {
+      "horizon": 10,
+      "comparison_rate": 0.16,
+      "minimum_funded_growth": null
+    }
+  ],
+  "errors": [],
+  "independent_market_trial_increment": 0,
+  "independent_validation_increment": 0,
+  "limits": [
+    "Shared inputs and analytical operating responses are not validated by arithmetic.",
+    "Working funding depends on optional strategic deferral with full catch-up and a separately assumed revenue penalty.",
+    "The 13crore warranty normalization is an assumption, not a confirmed audited quantum.",
+    "Terminal EBITDA-after-leases multiples differ from funded-cash multiples used elsewhere.",
+    "The joint-stress liquidity gap is a conditional scenario, not a prediction of default."
+  ]
+}

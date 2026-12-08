@@ -125,6 +125,11 @@ jobs:
               [sys.executable, str(delivery / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          convergence = repo / "research/integrated/delivery-and-convergence-2026-12-08"
+          subprocess.run(
+              [sys.executable, str(convergence / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test

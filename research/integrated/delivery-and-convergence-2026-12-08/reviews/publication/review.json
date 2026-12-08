@@ -1,0 +1,63 @@
+{
+  "review_date": "2026-12-08",
+  "reviewed_utc": "2026-12-08T07:09:45.436973+00:00",
+  "reviewer": "dec8_bluestar",
+  "status": "PASS",
+  "blockers": [],
+  "baseline_commit": "5cc4addd46bd10cdd7a41321d99669a87429eccd",
+  "scope": "Bounded publication review of exact tracked diff, packet narrative, custody and visual receipts, active local links, preservation and accidental data exposure. No financial model execution or new scenario.",
+  "tracked_diff_sha256": "472ba1a9d4c6634c53d2f969501d59d2551d96140ae6c9632fe3bca119656d6e",
+  "tracked_file_sha256": {
+    ".github/workflows/ci.yml": "3087da80d304955480a1298e94275a1cec30acb4e7d25cb8469ce9b0de0a325c",
+    "research/integrated/README.md": "9ec2b5432d4ed76e1c814cb7293db0e5091e4ca1d245fadb0af75014e9c3fcdd",
+    "research/integrated/decision-journal.md": "c222d206f3793ad8bc254b6edefbf7cb0e0009ce71fe52b081dda4c47f0b231e",
+    "research/rta001-summary-v1.json": "02a1baeab26eb5ffaed62e3e665ca4e82146385debfd0953efea9dde01e27cc0",
+    "research/rta001-trials-v1.json": "0764d270c06c4a3beb2905f75730157ec18582a1e32618b57e430f26f51ea700"
+  },
+  "key_packet_file_sha256": {
+    "README.md": "8d78f5a356731953e11fbcddf0105aa8e06cf0c1a4c830ebbb84be0a8b9fb1aa",
+    "source-custody.json": "8348cec47a921aabfc0dac88bdeada233156b78bd62cd62cd8a6e729ec51c7e3",
+    "convergence/SOURCES.md": "736747b5e36aa55e29799261df57548d696fee4edd224fe704dc51888ff83e53",
+    "convergence/handoff.json": "863c8e2fc29bed2a2187e08571666330cf8e1f679d16447980f41f27596fd440",
+    "reviews/visual-brief-review.json": "5bc2d3f766a39c05e1a2694d27600d79a4cdf11776f41a3cc89ea78a4fbbbae6",
+    "reviews/delivery-receipt.json": "a2b2687e311fd00b36205887ef500b7a5873760171bc05da1d6f93c6a4ba0ec8",
+    "reviews/accounting-review.md": "1c8af16b5193ea9037a03205bfc375fbd497b29220feeca92614f1728860ba2c",
+    "reviews/accounting-verification.json": "9781e0c5e50f0786d98f95a9ea77214a63fead9d8d1c20e7c75bd1313f221dff",
+    "reviews/accounting-canonical-validation.json": "015e49c049b2553465890e8c54f570e8919b989bab3cca540887bbd6d8f7d30f",
+    "reviews/source-navigation-maintenance.json": "7fd208259d63182970dce238f7ed2aea6aad72aa5191acaa2a2c5e1b63c377d7"
+  },
+  "checks": {
+    "prior_rta_rows_preserved": 153,
+    "rta_other_manifest_fields_unchanged": true,
+    "new_dependent_artifact_records": 21,
+    "recorded_numerical_execution_increments": 12,
+    "archival_artifacts_without_new_execution": 9,
+    "independent_market_trial_increment": 0,
+    "independent_validation_evidence_increment": 0,
+    "added_rta_result_hash_mismatches": 0,
+    "local_markdown_links_checked": 168,
+    "missing_local_links": [],
+    "publisher_original_payload_files_in_packet": 0,
+    "credential_pattern_findings": 0,
+    "final_local_pdf_matches_visual_receipt": true,
+    "visual_receipt_matches_all_three_current_model_hashes": true,
+    "full_ci_executed_by_this_reviewer": false,
+    "financial_models_executed_by_this_reviewer_during_publication_review": 0
+  },
+  "resolved_findings": [
+    {
+      "finding": "Packet README accounting-review.md was pending.",
+      "resolution": "Final accounting review now exists and was read. It reports dependent execution and archival counts without promoting them to investment evidence."
+    },
+    {
+      "finding": "Fourteen capture-original links pointed to intentionally untracked payloads.",
+      "resolution": "Converted to plain session paths. Public source links retained. Before/after hashes recorded in reviews/source-navigation-maintenance.json. Final active link check has no missing target."
+    }
+  ],
+  "limitations": [
+    "This is not a rerun of the numerical models or full CI. Existing independent model reviews remain the numerical authority.",
+    "Credential-pattern screening and inspected file scope do not constitute a comprehensive security audit.",
+    "Original source bytes remain outside Git. Custody receipts do not promise future availability.",
+    "Visual delivery receipt distinguishes verified local hashes from server-reported size and does not claim a verified remote-byte hash."
+  ]
+}

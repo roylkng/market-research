@@ -1,0 +1,187 @@
+{
+  "scope": "Pre-append core replay only. Supporting model, Daikin review and final RTA inventory pending. Not a full publication pass.",
+  "started_utc": "2026-12-08T06:49:47.191225+00:00",
+  "verifier_sha256": "7298d98e5c3e80615a8def63c0e76754bc3b072998531aa381a7d028686212ea",
+  "execution_map_sha256": "34f2b918facadb9ad79fa8584d0c6a2154fda4f5e021813ecfea622a33b66ec5",
+  "preservation": {
+    "pinned_files_checked": 64,
+    "exact_archival_copy_relations_checked": 22,
+    "archival_copy_is_new_numerical_execution": false
+  },
+  "runs": [
+    {
+      "execution_id": "rategain-current",
+      "status": "REPRODUCED",
+      "outputs": {
+        "convergence/results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+          "bytes": 169933
+        },
+        "convergence/annual.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "9aa3fa60df44fda90a22c1552eeb5f7d7376ed0ff4410da5704596f99b857a01",
+          "bytes": 40872
+        }
+      },
+      "scope": "Replay of one dependent reprice. Its execution/v1 files are checked as exact same-execution archival copies.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    },
+    {
+      "execution_id": "rategain-independent-review",
+      "status": "REPRODUCED",
+      "outputs": {
+        "reviews/convergence/review-results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "1e64b8cc354d1729549aff5918a513d001ba634adf4964e40e66cae7a6f0c341",
+          "bytes": 5409
+        }
+      },
+      "scope": "Separate algebra uses author inputs. Reproduction is not independent market validation.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    },
+    {
+      "execution_id": "bluestar-v001",
+      "status": "REPRODUCED",
+      "outputs": {
+        "bluestar/drafts/v001/results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "d24552c2d61d803e8bb9c900db76bc21b37674b5080bbd215b29d3a82bc846de",
+          "bytes": 26737
+        },
+        "bluestar/drafts/v001/annual-cash-paths.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "1fd67ab449b4740e549baa30fbb491d893069ca7cfdae8a970bb76ab57048113",
+          "bytes": 10413
+        }
+      },
+      "scope": "Exact preserved author execution, including null IRRs when cash cannot fund the path. No financing or growth is added during replay.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    },
+    {
+      "execution_id": "bluestar-v002",
+      "status": "REPRODUCED",
+      "outputs": {
+        "bluestar/drafts/v002/results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "4612537bc7856192f111f6c8a2d10569b092d3bb5dba16fc04d698a8dbfb2ebb",
+          "bytes": 40783
+        },
+        "bluestar/drafts/v002/annual-cash-paths.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "3f635924fb30e05edbc949aecd4f7c996370908da5932516106a946c7679909f",
+          "bytes": 15865
+        }
+      },
+      "scope": "Exact preserved author execution, including null IRRs when cash cannot fund the path. No financing or growth is added during replay.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    },
+    {
+      "execution_id": "bluestar-independent-review",
+      "status": "REPRODUCED",
+      "outputs": {
+        "reviews/bluestar/review-results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "eb8b70abeb5462100a474b2738a29f42f23f065fdc45f90c5808fd4cc416d709",
+          "bytes": 1893
+        }
+      },
+      "scope": "Independent implementation of author inputs, not independent economic evidence.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    },
+    {
+      "execution_id": "daikin-v1-initial-funded-case",
+      "status": "REPRODUCED",
+      "outputs": {
+        "daikin/drafts/v1-initial-funded-case/results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "f1799cca87a122f908f136d89bee85f893834bebee698311737506b8817a8b34",
+          "bytes": 143198
+        },
+        "daikin/drafts/v1-initial-funded-case/annual.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "0a345615d2ce9cc4854046b444df3f0c6eb43eeaa35a326597d8bdb28d3abbf3",
+          "bytes": 17526
+        },
+        "daikin/drafts/v1-initial-funded-case/stress_annual.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "e5a3aa5faf00f96514f583e459ffa949329d40a67913f29b802e800bbb1dea99",
+          "bytes": 11825
+        },
+        "daikin/drafts/v1-initial-funded-case/reverse_growth_trials.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "6d716435523b9b6e0fae230fd33c228bd92a3162c1471cac2854522c3986fd04",
+          "bytes": 24405
+        }
+      },
+      "scope": "Exact author draft. Legacy full sys.version build text may differ across exact3.12.14 builds, with every other JSON value required identical and any non-byte comparison explicitly reported.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    },
+    {
+      "execution_id": "daikin-v2-adaptive-paid-acquisitions",
+      "status": "REPRODUCED",
+      "outputs": {
+        "daikin/drafts/v2-adaptive-paid-acquisitions/results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "71986e82d33d73c9c23b4d7b276472be9fa2119ec3b289a852cdc819b2b33285",
+          "bytes": 325828
+        },
+        "daikin/drafts/v2-adaptive-paid-acquisitions/annual.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "62c004eb477fe83731c5e3b61ec91024c82c14138645cfb9f54762f790f0604b",
+          "bytes": 21499
+        },
+        "daikin/drafts/v2-adaptive-paid-acquisitions/stress_annual.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "3d0b158c14f63caa412e173822369b7ad0eaf346a421d8693804c855a31088a6",
+          "bytes": 13330
+        },
+        "daikin/drafts/v2-adaptive-paid-acquisitions/reverse_growth_trials.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "7960359112b003d91bf29b6b940b3289eecaa26e9b6148faaf81dd5143f781be",
+          "bytes": 67292
+        }
+      },
+      "scope": "Exact author draft. Legacy full sys.version build text may differ across exact3.12.14 builds, with every other JSON value required identical and any non-byte comparison explicitly reported.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    },
+    {
+      "execution_id": "daikin-v3-terminal-and-fcsr-scope",
+      "status": "REPRODUCED",
+      "outputs": {
+        "daikin/drafts/v3-terminal-and-fcsr-scope/results.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "8658d594b38fd148703993da35c805e8c996b8682c97b6d02a8537f9ad78e5ab",
+          "bytes": 476623
+        },
+        "daikin/drafts/v3-terminal-and-fcsr-scope/annual.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "a2af578fa72488254e1ae2551ce83e0b482ecbe06b05eb5f1800362dbdbcbd79",
+          "bytes": 22065
+        },
+        "daikin/drafts/v3-terminal-and-fcsr-scope/stress_annual.csv": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "33a8aebe8dc4a4aefedfeeda598d69af87a487031dc5b514221a6e7c4dd43d61",
+          "bytes": 20548
+        },
+        "daikin/drafts/v3-terminal-and-fcsr-scope/reverse_growth_trials.json": {
+          "status": "BYTE_IDENTICAL",
+          "sha256": "3ede898979860f78665bcf037d6b3f4c6ff5abfe37d80beac61403da34189ef5",
+          "bytes": 58686
+        }
+      },
+      "scope": "Exact author draft. Legacy full sys.version build text may differ across exact3.12.14 builds, with every other JSON value required identical and any non-byte comparison explicitly reported.",
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0
+    }
+  ],
+  "status": "PASS_CORE_REPLAY_ONLY",
+  "finished_utc": "2026-12-08T06:49:51.806803+00:00"
+}

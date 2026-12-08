@@ -1,0 +1,20 @@
+{
+  "schema": "bluestar-customer-and-capital-support-v1",
+  "required_runtime": "3.12.14",
+  "customer_payback": {
+    "scope": "Illustrations, not actual Blue Star quotes, measured customer outcomes or financing offers. ISEER endpoints match2026 BEE split-AC category minima. Delivered cooling load, tariff and upfront premium are analyst assumptions.",
+    "less_efficient_iseer": 4.3,
+    "more_efficient_iseer": 5.6,
+    "electricity_tariff_inr_per_kwh": 8.0,
+    "upfront_price_premium_inr": 6000.0,
+    "annual_delivered_cooling_kwh": [2000,4500,9000],
+    "commercial_retrofit_investment_cr": 0.30,
+    "commercial_current_energy_bill_cr": 1.00,
+    "commercial_energy_saving_fraction": 0.12
+  },
+  "owner_sensitivity": {
+    "read_only_core_results": "results.json",
+    "cash_normalization_change_cr": 66.64,
+    "scope": "Per-share effect of unresolved netcash extension, not permission to add it to available cash. Model capital totals include maintenance and forward investment. No new scenario or probability is created."
+  }
+}

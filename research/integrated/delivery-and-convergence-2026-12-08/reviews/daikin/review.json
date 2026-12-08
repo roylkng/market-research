@@ -1,0 +1,54 @@
+{
+  "review_date": "2026-12-08",
+  "status": "PASS_WITH_EXPLICIT_ASSUMPTION_LIMITS",
+  "reviewer": "dec8_bluestar",
+  "author_version": "v4-explicit-commitment-fee",
+  "author_results_sha256": "5bf425ae015acb12b0fea2ad13c56d1b3f6e52390a51375aa8ddd96a05bf154d",
+  "independent_comparisons": 3079,
+  "failed_comparisons": 0,
+  "annual_rows": 70,
+  "author_replay_output_count": 4,
+  "author_replay_all_outputs_byte_identical": true,
+  "material_numerical_executions": [
+    {
+      "id": "independent-v001",
+      "directory": "review-v001",
+      "command": "python3.12 independent_review.py",
+      "required_runtime": "3.12.14",
+      "outputs": [
+        "independent-checks.json",
+        "independent-summary.json"
+      ],
+      "receipt": "review-v001/independent-run-receipt.json",
+      "exit_code": 0
+    },
+    {
+      "id": "author-replay-v001",
+      "directory": "review-v001/author-replay",
+      "command": "python3.12 calculate.py",
+      "required_runtime": "3.12.14",
+      "outputs": [
+        "results.json",
+        "annual.csv",
+        "stress_annual.csv",
+        "reverse_growth_trials.json"
+      ],
+      "receipt": "review-v001/author-replay/run-receipt.json",
+      "exit_code": 0
+    }
+  ],
+  "independent_scope_limit": "No author import. Acquisitions checked against paid revenue, budgets and binding affordability, not a separately optimized strategy. Reverse-growth root grid replayed but not independently re-solved.",
+  "material_arithmetic_correction_requested": false,
+  "required_interpretation_limits": [
+    "Synthetic opening is not an observed December balance. Annual funding does not prove intrayear liquidity.",
+    "Deposit access and exact bank maturities remain partly unverified.",
+    "Adverse acquisitions deferred imply a strategy shortfall and no unpaid acquired revenue.",
+    "Unidentified historical other financing remains an unresolved future-cost scope item.",
+    "JPY55bn goodwill normalization is rounded from approximately JPY54.725bn LTM, not exact guidance.",
+    "Retained 33.8772x funded-cash valuation, minority proxy and terminal assumptions are conventions.",
+    "Remaining FCSR tranches prevent declaring a settled December denominator.",
+    "Customer study energy savings do not establish installed customer payback or supplier margin.",
+    "JPY100bn cash call is arbitrary stress, not a legal liability estimate or cap."
+  ],
+  "report": "independent-review.md"
+}

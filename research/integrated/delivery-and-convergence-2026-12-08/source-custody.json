@@ -1,0 +1,916 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-08",
+  "verified_utc": "2026-12-08T07:03:13.322400+00:00",
+  "scope": "Original response payloads actually present and rehashed in this session. Receipt records and source URLs alone are not custody. Files are outside git and later availability is not asserted. Retrieval does not establish source truth or independent investment evidence.",
+  "summary": {
+    "physical_payload_files": 62,
+    "unique_sha256_payloads": 61,
+    "total_physical_bytes": 104043310,
+    "payload_files_by_lane": {
+      "bluestar": 18,
+      "convergence": 14,
+      "daikin": 26,
+      "exploration": 4
+    },
+    "declared_source_records_by_lane": {
+      "bluestar": 26,
+      "convergence": 14,
+      "daikin": 26,
+      "exploration": 7
+    },
+    "source_records_without_retained_payload": 11
+  },
+  "duplicate_payloads": [
+    {
+      "sha256": "22eea73533f3a26eed104781781deada03ac7bbf9dda8b48606767b5589fd869",
+      "paths": [
+        "bluestar/originals/nse-close-20261207.csv.zip",
+        "convergence/originals/nse-close-20261207.csv.zip"
+      ],
+      "interpretation": "Same retained bytes. Not an independent source or fresh retrieval for every copy."
+    }
+  ],
+  "records_without_payload": [
+    {
+      "lane": "bluestar",
+      "source_id": "B06",
+      "status": "retrieval_failed",
+      "limitation": "403. No original-byte custody claimed. Price superseded by B20."
+    },
+    {
+      "lane": "bluestar",
+      "source_id": "B08",
+      "status": "retrieval_failed",
+      "limitation": "404. Superseded by audited annual ESOP notes and B10."
+    },
+    {
+      "lane": "bluestar",
+      "source_id": "B13",
+      "status": "retrieval_failed",
+      "limitation": "404. Recovered original under B21."
+    },
+    {
+      "lane": "bluestar",
+      "source_id": "B14",
+      "status": "retrieval_failed",
+      "limitation": "2026-2028 efficiency thresholds retrieved through primary-source search text. Original request503. No original custody."
+    },
+    {
+      "lane": "bluestar",
+      "source_id": "W01",
+      "status": "web_text_observed_no_original_capture",
+      "limitation": "Official explanation and link to IAC notification. Page lastupdated29Sep2026. B14 text gives2026 split thresholds4.3/5.6."
+    },
+    {
+      "lane": "bluestar",
+      "source_id": "W02",
+      "status": "web_text_observed_original_retrieval_redirect_rejected",
+      "limitation": "Search transcription grandtotal205614788,trust21063. Original request redirected elsewhere, no primary September custody. Audited B01 supplies legal count."
+    },
+    {
+      "lane": "bluestar",
+      "source_id": "W03",
+      "status": "web_text_observed_no_original_capture",
+      "limitation": "BThiagarajan term1Apr2026\u201324May2027 and total205614788 shares. Same term inB01."
+    },
+    {
+      "lane": "bluestar",
+      "source_id": "X01",
+      "status": "rejected_not_used",
+      "limitation": "Opened filing has directorsAshokGupta/NeeteshGupta and signatoryVikasChandra, notBlueStar. No allegedfine imported intocase."
+    },
+    {
+      "lane": "exploration",
+      "source_id": "EX01",
+      "status": "failed",
+      "limitation": "HTTP Error 403: Forbidden"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "EX05",
+      "status": "failed",
+      "limitation": "HTTP Error 403: Forbidden"
+    },
+    {
+      "lane": "exploration",
+      "source_id": "EX06",
+      "status": "failed",
+      "limitation": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "payloads": [
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/annual-2024-index.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/annual-2024-index.html",
+      "source_ids": [
+        "B12"
+      ],
+      "bytes": 73559,
+      "sha256": "0c13adbdba5ecc914b29ad6803dbc3492ff15f843422cef5b0723bd75249e02c",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/annual-2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/annual-2026.pdf",
+      "source_ids": [
+        "B01"
+      ],
+      "bytes": 16432255,
+      "sha256": "6f9fdfa71cadd53e336b76a7e580cff2b77c4bab4973d229024b1b8f2a5f6fea",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/esop-grant-2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/esop-grant-2026.pdf",
+      "source_ids": [
+        "B10"
+      ],
+      "bytes": 230884,
+      "sha256": "cd1db1cabebf4c31efea25a4e27fd21f43f1769e1068021bd9cc807d74e2b54d",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/fy22-update.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/fy22-update.pdf",
+      "source_ids": [
+        "B22"
+      ],
+      "bytes": 611603,
+      "sha256": "4ca87510df7db7a5dab9a8dd3becf45226cf9f37d4b6fa8757d2bb9ae999e245",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/h1-2027-ixbrl.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/h1-2027-ixbrl.html",
+      "source_ids": [
+        "B02"
+      ],
+      "bytes": 84101,
+      "sha256": "022919aff7fd6b8f1ba528492f6cb16cdb600209943e550ecfdee7d201a46c47",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/h1-2027-results.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/h1-2027-results.pdf",
+      "source_ids": [
+        "B09"
+      ],
+      "bytes": 3904217,
+      "sha256": "dbe34f0f1bf0a9848db0c89ca3560c893112e75b96d719354b0d0b5a01920f5e",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/investor-update-2022-08-05-recovered.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/investor-update-2022-08-05-recovered.pdf",
+      "source_ids": [
+        "B21"
+      ],
+      "bytes": 585180,
+      "sha256": "743e388396a6644a1b6b00bbe05923d790a25ed167e66c854b889a4e808da2a2",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/nse-close-20261207.csv.zip",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/nse-close-20261207.csv.zip",
+      "source_ids": [
+        "B20"
+      ],
+      "bytes": 210240,
+      "sha256": "22eea73533f3a26eed104781781deada03ac7bbf9dda8b48606767b5589fd869",
+      "declared_payload_status": "captured_original_bytes_via_shared_agent",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/other-updates.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/other-updates.html",
+      "source_ids": [
+        "B17"
+      ],
+      "bytes": 2398382,
+      "sha256": "7d7e9a66c5073214a7b82d8972bf2dd00578856add8cdb2751fd7a25f2a3b713",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/presentation-2026-10-30.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/presentation-2026-10-30.pdf",
+      "source_ids": [
+        "B16"
+      ],
+      "bytes": 1366544,
+      "sha256": "88e5de893151a800f9679f980c43ef110158f032a48300250c118367f3e449e7",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/price-upstox.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/price-upstox.html",
+      "source_ids": [
+        "B18"
+      ],
+      "bytes": 933282,
+      "sha256": "49270d154fd1404d836423f4b6de9ded06f52909a4c6af510ca52c9fc927e578",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/q2-2027-press.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/q2-2027-press.pdf",
+      "source_ids": [
+        "B03"
+      ],
+      "bytes": 366152,
+      "sha256": "6ea3a56fe5abd320ffa63742a23409e2faabb3bfd76407073594914cbc927516",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/q2-2027-transcript.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/q2-2027-transcript.pdf",
+      "source_ids": [
+        "B05"
+      ],
+      "bytes": 775753,
+      "sha256": "bbae18e1f72afd400f14872f7c4fe329f9e0c724164ae762d5960ee9e7dd54ac",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/q2-2027-update.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/q2-2027-update.pdf",
+      "source_ids": [
+        "B04"
+      ],
+      "bytes": 649542,
+      "sha256": "6cac4b7fac868ae836df666af2bb3ff67aae0e181c1e6f4ed15656790f7ac223",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/qatar-acquisition.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/qatar-acquisition.pdf",
+      "source_ids": [
+        "B15"
+      ],
+      "bytes": 356268,
+      "sha256": "79bf485fb9a140ad8e8088b3647ac75c33c7b7bcf723ee66202c71ff8c1acd36",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/rating-2026-09-23.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/rating-2026-09-23.html",
+      "source_ids": [
+        "B11"
+      ],
+      "bytes": 143363,
+      "sha256": "69bde3479a51d55979f5b88938f52c5dcb8b9825804482fc90a629701fdc3118",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/service-solutions.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/service-solutions.html",
+      "source_ids": [
+        "B07"
+      ],
+      "bytes": 330810,
+      "sha256": "3406e73b31437532bbe19db720d8841242d732caf0fd1a4ff1536e445cbe9d50",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "bluestar",
+      "relative_original_path": "bluestar/originals/shareholding-secondary.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/bluestar/originals/shareholding-secondary.html",
+      "source_ids": [
+        "B19"
+      ],
+      "bytes": 70268,
+      "sha256": "4321571b1dc205e84093d348e571f3999189ac8825cf6dd856d42c8530a9a119",
+      "declared_payload_status": "captured_original_bytes",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/announcements-december.json",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/announcements-december.json",
+      "source_ids": [
+        "R01"
+      ],
+      "bytes": 7513,
+      "sha256": "19e85d7e8bb313a14c203b5faaaf8452c54d6c6b320f9186c4b02561f085df03",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/facility-rectification-20261204.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/facility-rectification-20261204.pdf",
+      "source_ids": [
+        "R02"
+      ],
+      "bytes": 766594,
+      "sha256": "dea342eebe4f550f6f9884ab4d52b6e39e744834480c5160c663aacc6ca6d280",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/subsidiary-guarantees-20261205.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/subsidiary-guarantees-20261205.pdf",
+      "source_ids": [
+        "R03"
+      ],
+      "bytes": 935449,
+      "sha256": "e1d3a0c2984270f95bda539409964b791a36e41252144a21c31aef84344a21fd",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/nse-close-20261207.csv.zip",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/nse-close-20261207.csv.zip",
+      "source_ids": [
+        "R04"
+      ],
+      "bytes": 210240,
+      "sha256": "22eea73533f3a26eed104781781deada03ac7bbf9dda8b48606767b5589fd869",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/board-approval-20261130.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/board-approval-20261130.pdf",
+      "source_ids": [
+        "R05"
+      ],
+      "bytes": 878139,
+      "sha256": "fe6bdd85e278e9466b68201e17eea7f6dfd65fdaf9c5a8f9d035fdceb842fade",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/update-20261207.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/update-20261207.pdf",
+      "source_ids": [
+        "R06"
+      ],
+      "bytes": 376743,
+      "sha256": "57f395fdf27083c6bec510f96486d27f4cd86ef2d09941fb05088bf65acbd3be",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/facility-initial-20261204.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/facility-initial-20261204.pdf",
+      "source_ids": [
+        "R07"
+      ],
+      "bytes": 766462,
+      "sha256": "dc4b8cdd762331d55bd08bec8f60c91688b22124901a150baf1c887318d5d519",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/prepayment-20261105.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/prepayment-20261105.pdf",
+      "source_ids": [
+        "R08"
+      ],
+      "bytes": 381721,
+      "sha256": "70ec53d306e87444a63061bd581f7f2340ff6e2de8b0da639347a83eb7eff6f6",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/transcript-q2fy27.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/transcript-q2fy27.pdf",
+      "source_ids": [
+        "R09"
+      ],
+      "bytes": 521692,
+      "sha256": "d697a0e18be8fdc099e5573ddf821433e738e6505bbd2cc7954085645166d441",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/presentation-q2fy27.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/presentation-q2fy27.pdf",
+      "source_ids": [
+        "R10"
+      ],
+      "bytes": 10175315,
+      "sha256": "9c4658de2c4aa467ef7eaa1fe7ba9ae254936be80ab557646899cdd3bbf4fa32",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/leadership-20261201.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/leadership-20261201.pdf",
+      "source_ids": [
+        "R11"
+      ],
+      "bytes": 849067,
+      "sha256": "e85046eb323b1bd20fdafe472bdbbad70743696830aa86594c771c24b5cef14e",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/esop-20261201.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/esop-20261201.pdf",
+      "source_ids": [
+        "R12"
+      ],
+      "bytes": 554616,
+      "sha256": "3fd9412c6fc224827b8f3688634ef63b23dfdfd13d473be142586c780ad7f989",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/sojern-jpmorgan-20260820.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/sojern-jpmorgan-20260820.pdf",
+      "source_ids": [
+        "R13"
+      ],
+      "bytes": 647444,
+      "sha256": "e4f8bd9621f6d3abe57dfb947324408661e9959a094bb80339714831e1062fa8",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "convergence",
+      "relative_original_path": "convergence/originals/cloudbeds-live-integration.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/convergence/originals/cloudbeds-live-integration.html",
+      "source_ids": [
+        "R14"
+      ],
+      "bytes": 99128,
+      "sha256": "45b312f0955529907a14f6694d6f8c28dc8a61ae3989d82e5848644016480dcc",
+      "declared_payload_status": "ORIGINAL_RESPONSE_BYTES_CAPTURED_EXTRACTION_RECOVERED",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D01_h1_report_2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D01_h1_report_2026.pdf",
+      "source_ids": [
+        "D01"
+      ],
+      "bytes": 245985,
+      "sha256": "82b5c5e18b58f1bdc195b1c7272b7bf7db3eaa7ed7424f7f826ed1b0e69af855",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D02_h1_presentation_2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D02_h1_presentation_2026.pdf",
+      "source_ids": [
+        "D02"
+      ],
+      "bytes": 1146974,
+      "sha256": "7d041373cc6cfaaa282249f57a2349c3591955d01a2e483fd70cbc121ad49f26",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D03_integrated_report_2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D03_integrated_report_2026.pdf",
+      "source_ids": [
+        "D03"
+      ],
+      "bytes": 16326169,
+      "sha256": "22dafd043d321f5f5075b01e40d2747da70bac66e26873b56d1b6446b0ba7059",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D04_financial_data_2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D04_financial_data_2026.pdf",
+      "source_ids": [
+        "D04"
+      ],
+      "bytes": 932183,
+      "sha256": "73f680cbe125682109b2cee523aa70dc0e90f271958fcf77a5a904454986ad80",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D05_fusion30_transcript.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D05_fusion30_transcript.pdf",
+      "source_ids": [
+        "D05"
+      ],
+      "bytes": 9438073,
+      "sha256": "de0ca8793a2039eeb1332f594a2ae8f84fa915e5ed9c673ee13a3b7ae4e241e2",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D06_legal_notice_20260514.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D06_legal_notice_20260514.html",
+      "source_ids": [
+        "D06"
+      ],
+      "bytes": 85730,
+      "sha256": "88a27975be1710ac6a6fc00a8466f668026d72d48a25fff8ef85946443a2c667",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D07_buyback_completion_20260907.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D07_buyback_completion_20260907.html",
+      "source_ids": [
+        "D07"
+      ],
+      "bytes": 79110,
+      "sha256": "9b127a0f857409aacd4c3c920b87e90aea26674a7a39c6e37208a1f18c3e8e08",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D08_ai_architecture_20261111.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D08_ai_architecture_20261111.html",
+      "source_ids": [
+        "D08"
+      ],
+      "bytes": 87676,
+      "sha256": "5e171c3dab08f14501e28569db41c28279f5c429ddf01880208ed42a6cb454c5",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D09_stock_information.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D09_stock_information.html",
+      "source_ids": [
+        "D09"
+      ],
+      "bytes": 81456,
+      "sha256": "069c0298a4a2a8962ec658e5902421e63d943ca3824ed6d7cc09f9bb600d00d0",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D10_reference_quote_stockanalysis.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D10_reference_quote_stockanalysis.html",
+      "source_ids": [
+        "D10"
+      ],
+      "bytes": 116623,
+      "sha256": "c005068a33eeae68694cb913a95b5f8ede98ba853d874d44eadb41b6ee2590bb",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D11_reference_quote_ft.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D11_reference_quote_ft.html",
+      "source_ids": [
+        "D11"
+      ],
+      "bytes": 105939,
+      "sha256": "3911f2dbaf033bcdc571bd105ff3e2a270aafdccafef17470d0c7b8865832b7c",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D12_strategy.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D12_strategy.html",
+      "source_ids": [
+        "D12"
+      ],
+      "bytes": 82814,
+      "sha256": "473635cedbf03d4e3961439dc426879bf564ba8dc3d0857d35d1a6132277181b",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D13_financial_history.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D13_financial_history.html",
+      "source_ids": [
+        "D13"
+      ],
+      "bytes": 87302,
+      "sha256": "8cb86889e794247a3b576356892903696c7aecf1167cfc0c7177947370a4c02a",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D14_cee_rtu_study_summary.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D14_cee_rtu_study_summary.html",
+      "source_ids": [
+        "D14"
+      ],
+      "bytes": 28944,
+      "sha256": "deeaab20473452feb3e2a0d8a0d044d1cb6ac94ce01fa64dd073f460a9482a3a",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D15_cee_rtu_report_page.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D15_cee_rtu_report_page.html",
+      "source_ids": [
+        "D15"
+      ],
+      "bytes": 57710,
+      "sha256": "a6fa81593669431d156f84b7aed667051fa988d3f9a8c8a146b4ecf9bc6573e5",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D16_tokyu_customer_trial_20260317.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D16_tokyu_customer_trial_20260317.pdf",
+      "source_ids": [
+        "D16"
+      ],
+      "bytes": 497186,
+      "sha256": "0a29836cc7ba59a91f05cc2432550ea25ae4f913e978dfedb337eebc322e2485",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D17_octopus_service_terms.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D17_octopus_service_terms.html",
+      "source_ids": [
+        "D17"
+      ],
+      "bytes": 295069,
+      "sha256": "b4845a48a958dd92daa2006d32f754c38674092539bc6c6f8fb7f3eae53ec97d",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D18_lennox_20260930_10q.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D18_lennox_20260930_10q.html",
+      "source_ids": [
+        "D18"
+      ],
+      "bytes": 1439656,
+      "sha256": "04f98ecf7713deeeff9c239657b20f7ab872c5394aa5c091159a62c0ccf170a8",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D19_buyback_adjustment_20260907.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D19_buyback_adjustment_20260907.pdf",
+      "source_ids": [
+        "D19"
+      ],
+      "bytes": 137245,
+      "sha256": "341cf56667b30081413d0075ffccf4959a71c48d5d871f447280c40aa3e8a88a",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D20_issuer_news_2026.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D20_issuer_news_2026.html",
+      "source_ids": [
+        "D20"
+      ],
+      "bytes": 110699,
+      "sha256": "a95506aa0724c40f48f20dd71162c50144bf68d26ea351d3d7b87e5e89f103ab",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D21_doe_efficiency_substitutes.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D21_doe_efficiency_substitutes.html",
+      "source_ids": [
+        "D21"
+      ],
+      "bytes": 117468,
+      "sha256": "6fa245150c140e4816b251509a18cab27020cfd46c4a6c1b61f592fa9d23bcb5",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D22_q1_report_2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D22_q1_report_2026.pdf",
+      "source_ids": [
+        "D22"
+      ],
+      "bytes": 239766,
+      "sha256": "5c43edf3454b085b1d0231d2fc9974a92a8de64f1917a9740b2aff5ee3f80dbc",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D23_h1_transcript_2026.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D23_h1_transcript_2026.pdf",
+      "source_ids": [
+        "D23"
+      ],
+      "bytes": 3261280,
+      "sha256": "e1c13052662ab83fe42c68c6c356372a9ac0f52204eb70fdc7b7cb5a5a7e6b9d",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D24_cee_rtu_full_report.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D24_cee_rtu_full_report.pdf",
+      "source_ids": [
+        "D24"
+      ],
+      "bytes": 7046172,
+      "sha256": "9fc25c885947afb84c12e23dd10606ae4a05589d2e48f7d854cd47e447a05af6",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D25_h1_securities_japanese.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D25_h1_securities_japanese.pdf",
+      "source_ids": [
+        "D25"
+      ],
+      "bytes": 753354,
+      "sha256": "210484dcc419c17a7feeaced6bb9e31f37542029c1ad3d094db3099387056e5d",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "daikin",
+      "relative_original_path": "daikin/originals/D26_fy2025_securities_japanese.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/daikin/originals/D26_fy2025_securities_japanese.pdf",
+      "source_ids": [
+        "D26"
+      ],
+      "bytes": 2867051,
+      "sha256": "2a801ae4c791c5ee05f4942ea51bbc9e48993c6b9a60540f80d9246cec028011",
+      "declared_payload_status": "CURRENT_SESSION_ORIGINAL_BYTES_CAPTURED_WITH_TARGETED_TEXT_INSPECTION",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "exploration",
+      "relative_original_path": "exploration/originals/EX02.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/exploration/originals/EX02.pdf",
+      "source_ids": [
+        "EX02"
+      ],
+      "bytes": 9086910,
+      "sha256": "51b0b6d3d9246aa780895a807048d09aa40e0a25c4e726e09a9e920b220f2434",
+      "declared_payload_status": "captured",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "exploration",
+      "relative_original_path": "exploration/originals/EX03.pdf",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/exploration/originals/EX03.pdf",
+      "source_ids": [
+        "EX03"
+      ],
+      "bytes": 2431794,
+      "sha256": "a5789305cc33066395d29e22994d75cb4a4008fbbf156f4b6147a90d12beca67",
+      "declared_payload_status": "captured",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "exploration",
+      "relative_original_path": "exploration/originals/EX04.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/exploration/originals/EX04.html",
+      "source_ids": [
+        "EX04"
+      ],
+      "bytes": 94862,
+      "sha256": "772a6979e5677b1db5ea9906ccbc51284f8342b0b29b22fde182394c21b4c110",
+      "declared_payload_status": "captured",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    },
+    {
+      "lane": "exploration",
+      "relative_original_path": "exploration/originals/EX07.html",
+      "capture_path": "/workspace/scratch/7b209a17c4b0/work/delivery-and-convergence-2026-12-08/exploration/originals/EX07.html",
+      "source_ids": [
+        "EX07"
+      ],
+      "bytes": 69584,
+      "sha256": "4d3e6dc32aaeb94a7c2ef6d1bb5e8dba979c9e1a5d67dce05c1f24314cde102b",
+      "declared_payload_status": "captured",
+      "reverified_utc": "2026-12-08T07:03:13.322400+00:00",
+      "original_bytes_in_git": false
+    }
+  ],
+  "lane_source_ledgers": [
+    "bluestar/sources.json",
+    "convergence/source-ledger.json",
+    "daikin/source-ledger.json",
+    "exploration/sources.json"
+  ]
+}

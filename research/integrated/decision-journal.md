@@ -533,3 +533,14 @@ The existing Indian and global queue, portfolio policy, frozen H/PF/HG/AE protoc
 Current navigation and the journal are updated, and the new verifier joins existing CI. Historical handoff snapshots and anchors are preserved. No portfolio, frozen-protocol, source-state or schedule changes follow from this research.
 
 [Complete cases, cooling exploration, source custody and reviews](delivery-economics-2026-12-04/README.md).
+
+
+## 8 December 2026 | Capability, funded growth and convergence
+
+[Full packet](delivery-and-convergence-2026-12-08/README.md). RateGain's HDFC signature and issuer-reported original USD 125m repayment remove the stale unsigned/execution wait. Its active conditional candidate status remains, with operating delivery and valuation now more material than an exact refinancing coupon in the inherited funded path. The official INR 619.30 close precedes the after-close repayment disclosure. Separate debt, guarantee release and the complete December financing bridge remain unresolved. No financing saving or rolled-forward cash balance is invented.
+
+Blue Star and Daikin move from bounded cooling leads to full cases, both WAIT for price or demonstrated economics. At completed 7 December reference prices, working primary five / ten-year quote-currency returns are 5.67% / 8.73% and -0.15% / 3.99%. Retaining current analytical valuation changes them materially. Blue Star's cash-flow discrepancy is reconciled, with the remaining net-cash extension excluded. An explicit strategic-capital deferral preserves working liquidity while charging catch-up and lost revenue. Daikin funds acquired growth only after purchase and keeps unmet adverse acquisition ambition visible. Initial funding failures and later corrections remain archived.
+
+The December OECD release supplies a fresh macro baseline. AI evidence distinguishes task assistance, actual adoption and immediate unassisted performance. Small routines are proposals to test, not already demonstrated outcomes. The central 2035 scenario remains greater capability with uneven access and delivery, with competing diffusion and investment-disappointment scenarios. Existing HF01-HF12 remain prospective and unresolved.
+
+Maintenance updates this current handoff, preserves historical decisions and adds the new packet to the existing CI research-replay step. Dependent numerical artifacts and exact archival copies are accounted separately from independent trials. No frozen experiment, source-state record, portfolio policy, trade, allocation or schedule changes. Company-level WAIT does not imply all-market cash.

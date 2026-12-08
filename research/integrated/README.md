@@ -1,6 +1,6 @@
 # Investment research: persistent handoff
 
-**Published conclusions through 4 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
+**Published conclusions through 8 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
 
 ## Resume here
 
@@ -10,9 +10,11 @@
 
 ## Work in progress
 
-**Geberit and Novonesis now have full cases and both remain WAIT_FOR_PRICE_OR_EVIDENCE at 3 December reference closes.** Their primary working five / ten-year quote-currency IRRs are -4.21% / 1.68% and 0.09% / 4.55%. Retaining current analytical valuation produces 7.43% / 6.98% and 11.67% / 9.77%. Funding assumptions, different terminal denominators and unresolved evidence materially affect those outcomes. See the [4 December cases and convention comparison](delivery-economics-2026-12-04/README.md).
+**RateGain remains an active conditional compounder with financing execution and original-loan repayment now evidenced.** At the completed 7 December INR 619.30 reference close, the unchanged working operation gives five / ten-year CAGRs of 13.31% / 12.55% under the 18x convention and 11.26% / 11.68% retaining current analytical valuation. The decisive repayment notice arrived after the close. No refinancing saving or new consolidated balance is invented. See the [8 December convergence and cooling cases](delivery-and-convergence-2026-12-08/README.md).
 
-**Next evidence:** Geberit's investigation status, actual debt timing and installer economics. Novonesis's named customer savings, capacity/acquisition returns and contractual maturities. Rational and Veralto retain their prior WAIT decisions, with new customer follow-up. Blue Star and Daikin join as bounded cooling leads. Belimo, ResMed, Wärtsilä and the earlier Indian and global queue remain available. Existing HF01-HF12 forecasts remain prospective and unresolved.
+**Blue Star and Daikin now have full cases and remain WAIT for price or demonstrated economics.** Working primary five / ten-year returns are 5.67% / 8.73% and -0.15% / 3.99%, respectively, in their own quote currencies. Alternative valuation conventions give substantially higher returns. Funding flexibility, paid customer outcomes, investment returns and share claims remain material.
+
+**Next evidence:** RateGain's consistent-perimeter retention, margins and full cash/debt bridge. Blue Star's price realization, collections, safety remediation and capacity returns. Daikin's incremental investment returns, paid solution adoption and post-buyback share claims. Earlier Geberit, Novonesis, Rational and Veralto cases retain their dated WAIT decisions. The wider Indian and global queue remains available. OECD's newly published December forecast updates the macro context. Existing HF01-HF12 remain prospective and unresolved.
 
 The ongoing research connects global forces and small recurring needs to affordable customer outcomes, supplier economics and human welfare. More adoption or supplier revenue does not by itself establish better lives or attractive shareholder returns. Existing Indian and global cases retain their dated status until new evidence supports a dated change.
 
@@ -20,6 +22,7 @@ The ongoing research connects global forces and small recurring needs to afforda
 
 | Dated packet | What it establishes | Decisive continuation |
 |---|---|---|
+| [8 December: capability, funded growth and decision progress](delivery-and-convergence-2026-12-08/README.md) | RateGain's stale financing-execution wait is cleared while conditional candidacy remains. Blue Star and Daikin have full funded-scenario cases, both WAIT. New OECD and AI-learning evidence sharpens the outlook. | Operating cash and retained contribution, price realization, safe delivery and incremental returns. Preserve funding failures, alternative valuations and price/disclosure chronology. |
 | [4 December: delivered outcomes and owner cash](delivery-economics-2026-12-04/README.md) | Full Geberit and Novonesis cases remain WAIT. Customer follow-up strengthens mechanisms while preserving payback limits. Cooling connects global needs with small routines. | Actual funding detail, investment and acquisition returns, paid customer outcomes and price. Blue Star and Daikin require full cases. |
 | [3 December: human needs and funded cash](funded-needs-and-exploration-2026-12-03/README.md) | Full Rational and Veralto cases both remain WAIT. Housing, food and functional independence extend the outlook. Geberit and Novonesis are bounded leads. | Independent customer outcomes, incremental capital returns, acquisition economics, maturity funding and price. Preserve alternative valuation conventions and failed drafts. |
 | [2 December: humanity, everyday needs and testable predictions](humanity-needs-and-predictions-2026-12-02/README.md) | A central 2035 scenario of greater capability, electrification and ageing with uneven access. Twelve exploratory 2027–2030 observations remain separate from market-return experiments. | Test affordability, delivered customer value, retained human competence and full owner economics. Keep forecasts and welfare outcomes distinct. |
