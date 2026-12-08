@@ -1,0 +1,106 @@
+{
+  "date_ist": "2026-12-08",
+  "scope": "DEPENDENT_NUMERICAL_ARTIFACT_ACCOUNTING_ONLY",
+  "contract": "research/RTA001_GLOBAL_RESEARCH_TRIAL_ACCOUNTING_V1.md",
+  "baseline_manifest_file_sha256": "0764d270c06c4a3beb2905f75730157ec18582a1e32618b57e430f26f51ea700",
+  "baseline_summary_file_sha256": "02a1baeab26eb5ffaed62e3e665ca4e82146385debfd0953efea9dde01e27cc0",
+  "updated_manifest_file_sha256": "e2c26d9c7ea0efbcefd2dcaf64a9135381c563dc61ec6b28b6339fb9a6e204d0",
+  "baseline_explicit_record_count": 174,
+  "updated_explicit_record_count": 176,
+  "old_174_record_prefix_sha256_before": "ffb5ee54ad25a9f1dee23857cd76e800129029b8ac79a1f76cab17a4882a2491",
+  "old_174_record_prefix_sha256_after": "ffb5ee54ad25a9f1dee23857cd76e800129029b8ac79a1f76cab17a4882a2491",
+  "old_record_serializations_byte_identical": true,
+  "old_record_order_unchanged": true,
+  "all_other_manifest_fields_except_as_of_date_unchanged": true,
+  "unchanged_other_fields_sha256": "120b4f72b9f3a0eb485b5a8b2a22a5da17e44f0b7c1c52e075cabd4ae99465cd",
+  "fdr_families_unchanged": true,
+  "source_feasibility_records_unchanged": true,
+  "new_records": [
+    {
+      "trial_id": "INTEGRATED-COMMITMENTS-AND-CAPACITY-20261208-01-PRICE-ONLY",
+      "result_path": "research/integrated/commitments-and-capacity-2026-12-08/price/results.json",
+      "result_sha256": "a238e812bed4b1e824e147f1387444140cbaa2dfdfc62013bfe74a947176d113",
+      "new_numerical_execution_increment": 1
+    },
+    {
+      "trial_id": "INTEGRATED-COMMITMENTS-AND-CAPACITY-20261208-02-INDEPENDENT-PRICE-REVIEW",
+      "result_path": "research/integrated/commitments-and-capacity-2026-12-08/reviews/price-review-results.json",
+      "result_sha256": "adc6c8d22e148dbed2c87d3a8712caf542ed32efb7ed63e9194585f9408aa917",
+      "new_numerical_execution_increment": 1
+    }
+  ],
+  "new_dependent_artifact_count": 2,
+  "new_numerical_execution_count": 2,
+  "author_calculation_execution_count": 1,
+  "reviewer_calculation_execution_count": 1,
+  "author_replay_execution_count": 0,
+  "full_operating_model_rerun_count": 0,
+  "independent_market_trial_increment": 0,
+  "independent_validation_evidence_increment": 0,
+  "return_outcomes_opened": false,
+  "new_fdr_membership_count": 0,
+  "summary_build_status": "PASS",
+  "coverage_status": "PASS",
+  "initial_summary_build_runtime_check": {
+    "python_version": "3.12.16",
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "summary_file_sha256": "8564863573f4bdd183dfdcb257b543aa6ca7e48d13943890b826d94247079990",
+    "summary_internal_sha256": "fa0c4deb2a5f452363964aad84f863205569d9c582806e383eca3d08c448d4f1",
+    "build_exit_code": 0,
+    "coverage_exit_code": 0,
+    "baseline_fdr_family_outputs_identical": false,
+    "difference": "Two existing BY q-values differ in their final floating-point digits. No statistical inputs, family membership, p-values or significance flags changed.",
+    "baseline_by_values": [
+      0.21965355210936066,
+      0.1565828800420495
+    ],
+    "rebuilt_by_values": [
+      0.2196535521093607,
+      0.15658288004204954
+    ],
+    "resolution": "Try existing research runtime CPython 3.12.14 without algorithm or input changes."
+  },
+  "summary_build_command": "PYTHONPATH=src /workspace/scratch/1e14f1e75cd7/work/commitments-20261208/runtime/cpython-3.11.18-linux-x86_64-gnu/bin/python3.11 scripts/build_rta001_summary.py",
+  "summary_build_python_version": "3.11.18",
+  "summary_build_exit_code": 0,
+  "updated_summary_file_sha256": "ddc686d15d2b96d8cd580adf5a96b40d918916a8ca64a832251bae71046f1129",
+  "summary_internal_sha256": "750cf0fb254eedbebd713d5dcdc906019f92933d3550959e65ebe4bce4cadb90",
+  "summary_changed_fields": [
+    "category_counts",
+    "explicit_trial_count",
+    "manifest_sha256",
+    "result_state_counts",
+    "summary_sha256",
+    "total_accounted_research_objects"
+  ],
+  "summary_fdr_family_outputs_unchanged": true,
+  "total_accounted_research_objects": 253,
+  "solver_stability_records": 105,
+  "unchanged_source_feasibility_result_count": 77,
+  "coverage_command": "PYTHONPATH=src /workspace/scratch/1e14f1e75cd7/work/commitments-20261208/runtime/rta311-env/bin/python scripts/validate_rta001_coverage.py",
+  "coverage_python_version": "3.11.18",
+  "coverage_pyyaml_version": "6.0.3",
+  "coverage_exit_code": 0,
+  "coverage_report": {
+    "accounted_result_artifact_count": 234,
+    "accounting_id": "RTA001-v1",
+    "ae001_registered_trial_count": 12,
+    "canonical_hypothesis_count": 4,
+    "coverage_complete": true,
+    "live_capital_allowed": false,
+    "manifest_trial_count": 176,
+    "research_result_artifact_count": 234,
+    "summary_sha256": "750cf0fb254eedbebd713d5dcdc906019f92933d3550959e65ebe4bce4cadb90"
+  },
+  "baseline_manifest_date": "2026-12-08",
+  "updated_manifest_date": "2026-12-08",
+  "no_frozen_protocol_or_outcome_changes": true,
+  "runtime_compatibility_resolution": {
+    "python_3_12_14_rebuild_identical_to_3_12_16": true,
+    "python_3_11_18_preserves_baseline_fdr_outputs_exactly": true,
+    "workflow_reference": ".github/workflows/rta001-build-summary.yml",
+    "workflow_python_version": "3.11",
+    "statistical_code_or_input_changes": false,
+    "scope": "Bookkeeping summary runtime compatibility. No company model or return-outcome replay."
+  }
+}
