@@ -1,8 +1,9 @@
 {
   "after_market_close": true,
   "as_of_date": "2026-12-08",
-  "blocker_count": 3,
+  "blocker_count": 4,
   "blockers": [
+    "SC001_STALE",
     "SC002_SAME_DAY_FUTURES_TIMING",
     "T006_SOURCE_TIMING",
     "T012_FUTURE_CALENDAR_EXTENSION_REQUIRED"
@@ -51,10 +52,10 @@
     },
     "SC001": {
       "eligible_session_count": 30,
-      "expected_latest_session": "2026-12-07",
+      "expected_latest_session": "2026-12-08",
       "latest_eligible_session": "2026-12-07",
       "ledger_sha256": "074c5f65825d053364884379eb8b9acaa6ed2d3a137809ef0bee7793e8fd7572",
-      "state": "HEALTHY"
+      "state": "STALE"
     },
     "SC002": {
       "attempt_count": 514,
@@ -238,9 +239,9 @@
     }
   },
   "health_id": "MARKETLAB-PROSPECTIVE-HEALTH-v1",
-  "latest_expected_market_session": "2026-12-07",
+  "latest_expected_market_session": "2026-12-08",
   "live_capital_allowed": false,
-  "sc001_source_cutoff_passed": false,
+  "sc001_source_cutoff_passed": true,
   "schema_version": 1,
-  "summary_sha256": "57171eeb90ea8a6af051b7f3b6fec198ce50e8f5dff26951e937984525002ede"
+  "summary_sha256": "7c1ba82839481fe44a2c44adc7a0d3e4e1f45c75ecaee04728942042af7ea09a"
 }
