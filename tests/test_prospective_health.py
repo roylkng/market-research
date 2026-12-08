@@ -1,8 +1,9 @@
+import copy
 from datetime import UTC, date, datetime
 
 import pytest
 
-from marketlab.alpha import digest
+from marketlab.alpha import AlphaContractError, digest
 from marketlab.alpha_prospective_futures_sources import (
     new_futures_source_ledger,
 )
@@ -13,6 +14,7 @@ from marketlab.calendar_snapshot import build_calendar_snapshot
 from marketlab.prospective_health import (
     _latest_expected_session,
     _sc001_state,
+    _trial_state,
     build_prospective_health_summary,
     health_clock_markers,
 )
@@ -411,3 +413,84 @@ def test_health_summary_uses_after_source_due_flag_for_sc001_expectation() -> No
             **{**params, "after_market_close": False},
             sc001_source_cutoff_passed=True,
         )
+
+
+def _multi_horizon_trial(horizons=(5, 20)):
+    decision, outcome = _empty_trial("SYNTHETIC")
+    sessions = ["2026-09-30", "2026-10-01", "2026-10-05", "2026-10-06"]
+    decision["decisions"] = [{"session_date": session} for session in sessions]
+    decision["decision_count"] = len(sessions)
+    # Three sessions have the first horizon, two also have the second.
+    # Five outcome artifacts are legitimate for four decisions.
+    outcome["outcomes"] = [
+        {"decision_session": sessions[index], "horizon_sessions": horizon}
+        for horizon, indexes in ((horizons[0], (0, 1, 2)), (horizons[1], (0, 1)))
+        for index in indexes
+    ]
+    outcome["outcome_count"] = len(outcome["outcomes"])
+    return decision, outcome
+
+
+@pytest.mark.parametrize("horizons", [(5, 20), (1, 5)])
+def test_trial_health_counts_outcomes_per_registered_horizon(horizons):
+    decision, outcome = _multi_horizon_trial(horizons)
+    original = copy.deepcopy((decision, outcome))
+    health = _trial_state(
+        decision_ledger=decision, outcome_ledger=outcome, horizons=horizons
+    )
+    assert health["state"] == "ACTIVE"
+    assert health["decision_count"] == 4
+    assert health["outcome_count"] == 5
+    assert health["outcome_count_unit"] == "decision_session_horizon_pairs"
+    assert health["decisions_with_outcomes"] == 3
+    assert health["outcome_count_by_horizon"] == {
+        str(horizons[0]): 3, str(horizons[1]): 2
+    }
+    assert health["mature_outcome_fraction"] == 0.75
+    assert health["mature_outcome_fraction_basis"] == (
+        "decisions_with_any_recorded_horizon / decision_count"
+    )
+    assert health["mature_outcome_fraction_by_horizon"] == {
+        str(horizons[0]): 0.75, str(horizons[1]): 0.5
+    }
+    assert (decision, outcome) == original
+
+
+def test_empty_trial_health_has_no_maturity_denominator():
+    decision, outcome = _empty_trial("T004")
+    health = _trial_state(
+        decision_ledger=decision, outcome_ledger=outcome, horizons=(5, 20)
+    )
+    assert health["decisions_with_outcomes"] == 0
+    assert health["outcome_count_by_horizon"] == {"5": 0, "20": 0}
+    assert health["mature_outcome_fraction"] is None
+    assert health["mature_outcome_fraction_by_horizon"] == {"5": None, "20": None}
+
+
+@pytest.mark.parametrize(
+    ("corruption", "message"),
+    [
+        ("duplicate_outcome", "outcome identity is duplicated"),
+        ("orphan_outcome", "outcome has no matching decision"),
+        ("unregistered_horizon", "outcome horizon is not registered"),
+        ("duplicate_decision", "decision identity is invalid or duplicated"),
+        ("decision_count", "count mismatch: decision_count"),
+        ("outcome_count", "count mismatch: outcome_count"),
+    ],
+)
+def test_multi_horizon_trial_health_still_rejects_invalid_ledgers(corruption, message):
+    decision, outcome = _multi_horizon_trial()
+    if corruption == "duplicate_outcome":
+        outcome["outcomes"][-1] = dict(outcome["outcomes"][0])
+    elif corruption == "orphan_outcome":
+        outcome["outcomes"][-1]["decision_session"] = "2026-09-29"
+    elif corruption == "unregistered_horizon":
+        outcome["outcomes"][-1]["horizon_sessions"] = 1
+    elif corruption == "duplicate_decision":
+        decision["decisions"][-1] = dict(decision["decisions"][0])
+    elif corruption == "decision_count":
+        decision["decision_count"] += 1
+    elif corruption == "outcome_count":
+        outcome["outcome_count"] -= 1
+    with pytest.raises(AlphaContractError, match=message):
+        _trial_state(decision_ledger=decision, outcome_ledger=outcome, horizons=(5, 20))
