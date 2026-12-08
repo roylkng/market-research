@@ -1,6 +1,6 @@
 {
   "after_market_close": false,
-  "as_of_date": "2026-11-24",
+  "as_of_date": "2026-12-08",
   "blocker_count": 3,
   "blockers": [
     "SC002_SAME_DAY_FUTURES_TIMING",
@@ -17,24 +17,24 @@
       "summary_sha256": "63e9f3fa9f4692e8126dd01ae924d66aef615074e5c2e89d11b1f391b39f9381"
     },
     "RM001_C002": {
-      "forecast_entry_count": 21,
-      "forecast_ledger_sha256": "0eb95d43eb5a02349b820976c5ed4918a28c01ba009a43c65380d6923a0d376e",
+      "forecast_entry_count": 28,
+      "forecast_ledger_sha256": "b364d4f32c7edc5ef1e4094bd9415c443be1dafe3e493d1f6892b17d4064339a",
       "minimum_evaluated_dates": 20,
-      "outcome_entry_count": 20,
-      "outcome_ledger_sha256": "9ff58b4b055668856b080bffbfc20cc6b5dc77f9d917b84c05c16ee44e9c31f3",
-      "scored_outcome_count": 13,
-      "sealed_forecast_count": 21,
+      "outcome_entry_count": 26,
+      "outcome_ledger_sha256": "b51df745f60e553d36cacc1e1b114fbb07897f5ce492df7c5903ddc2ddd7bd3e",
+      "scored_outcome_count": 18,
+      "sealed_forecast_count": 27,
       "start_date": "2026-10-05",
       "state": "PROSPECTIVE_ACCUMULATION"
     },
     "RM001_SC001_SIZE": {
       "additional_ready_sessions_needed": 0,
-      "distinct_target_session_count": 21,
-      "ledger_sha256": "6ff5a1d48d7753b7919e9e0b607576a199939d6ff5dc18ac2541862735a46b4f",
+      "distinct_target_session_count": 28,
+      "ledger_sha256": "c2d0b725beb535fdc65b2797507f9c4cc58d0a1f7dc80ba15966200c991452f1",
       "minimum_ready_sessions": 3,
       "prospective_size_source_timing_ready": true,
       "prospective_size_use_enabled": false,
-      "ready_before_cutoff_session_count": 21,
+      "ready_before_cutoff_session_count": 28,
       "start_date": "2026-10-02",
       "state": "READY_FOR_PROSPECTIVE_SIZE_USE_DESIGN"
     },
@@ -42,7 +42,7 @@
       "additional_ready_sessions_needed": 3,
       "historical_backfill_allowed": false,
       "industry_factor_enabled": false,
-      "ledger_sha256": "90089d4be446c6b86ad33383c33e46d1e2b373b0ed4c6bf504e0e392386f30f2",
+      "ledger_sha256": "1472ca73fe05d5349a22d622fb9312b9348a82096d9592007c685cd7d099f0c3",
       "minimum_ready_sessions": 3,
       "prospective_industry_source_ready": false,
       "ready_before_cutoff_session_count": 0,
@@ -50,37 +50,48 @@
       "state": "WAITING_FOR_INDUSTRY_TIMING_EVIDENCE"
     },
     "SC001": {
-      "eligible_session_count": 23,
-      "expected_latest_session": "2026-11-23",
-      "latest_eligible_session": "2026-11-23",
-      "ledger_sha256": "a0bbc37b432f5bd33f1d8011cbb0a6452b90d24a351456dfc5b727a07153f952",
+      "eligible_session_count": 30,
+      "expected_latest_session": "2026-12-07",
+      "latest_eligible_session": "2026-12-07",
+      "ledger_sha256": "074c5f65825d053364884379eb8b9acaa6ed2d3a137809ef0bee7793e8fd7572",
       "state": "HEALTHY"
     },
     "SC002": {
-      "attempt_count": 410,
+      "attempt_count": 514,
       "eligible_before_1830_session_count": 0,
-      "late_ready_session_count": 22,
-      "latest_ready_session": "2026-11-13",
-      "ledger_sha256": "da098beeec03c404c81de9289905c44e528320b0dbb6041bb3575aabe0158769",
-      "ready_session_count": 22,
+      "late_ready_session_count": 24,
+      "latest_ready_session": "2026-12-03",
+      "ledger_sha256": "591353f3b464787c0c4c90c0bcc10e4a119cb38f854e048a19da61d7bdc4d9f6",
+      "ready_session_count": 24,
       "state": "BLOCKED_SAME_DAY_FUTURES_TIMING"
     },
     "SC003": {
       "additional_ready_sessions_needed": 0,
-      "distinct_target_session_count": 21,
-      "ledger_sha256": "cf995aeaf8a7717b369f41d36643a0968282ea45ba6a4ff1931672487473922e",
+      "distinct_target_session_count": 29,
+      "ledger_sha256": "8a4bbdbbf10f90d00b4977b6360068203268d5ae19100ca59422d633da85d92a",
       "minimum_ready_sessions": 3,
-      "ready_before_preopen_cutoff_session_count": 21,
+      "ready_before_preopen_cutoff_session_count": 28,
       "state": "READY_FOR_SUCCESSOR_DESIGN"
     },
     "T004": {
-      "decision_count": 19,
-      "decision_ledger_sha256": "c524321816bfd9f41ee7127c5e448c0eb685200f0b3b7cdb28f073530597f625",
-      "latest_readiness_session": "2026-11-23",
-      "mature_outcome_fraction": 1.0,
-      "outcome_count": 19,
-      "outcome_ledger_sha256": "a02859abf54414dd966ce1f75194b1ef0d307d8a39b31f2aa679bcd1541f1c34",
-      "readiness_sha256": "e18b33102f7d204b262a892d9a698c9bf0e95ea282aa57475daeb32922d434bc",
+      "decision_count": 25,
+      "decision_ledger_sha256": "ad18d9847ba2907fb22af74762ac72c19723f572ac6b187aede342fd3db88b4c",
+      "decisions_with_outcomes": 23,
+      "latest_readiness_session": "2026-12-07",
+      "mature_outcome_fraction": 0.92,
+      "mature_outcome_fraction_basis": "decisions_with_any_recorded_horizon / decision_count",
+      "mature_outcome_fraction_by_horizon": {
+        "20": 0.44,
+        "5": 0.92
+      },
+      "outcome_count": 34,
+      "outcome_count_by_horizon": {
+        "20": 11,
+        "5": 23
+      },
+      "outcome_count_unit": "decision_session_horizon_pairs",
+      "outcome_ledger_sha256": "4e85fa969113dc43878682caf2cc8d496a8a559af54f86794920196e3453c109",
+      "readiness_sha256": "7fd4178e39fb49f655122d4aa8267142e1082110111bdc48a540c5b7560c2ad1",
       "readiness_state": "SEALED",
       "state": "ACTIVE"
     },
@@ -92,7 +103,7 @@
       "candidate_trial_id": "AE001-T012",
       "live_capital_allowed": false,
       "minimum_ready_sessions_for_successor_freeze": 3,
-      "ready_target_session_count": 21,
+      "ready_target_session_count": 28,
       "ready_target_sessions": [
         "2026-10-01",
         "2026-10-05",
@@ -114,22 +125,40 @@
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "schema_version": 1,
-      "source_ledger_sha256": "cf995aeaf8a7717b369f41d36643a0968282ea45ba6a4ff1931672487473922e",
+      "source_ledger_sha256": "8a4bbdbbf10f90d00b4977b6360068203268d5ae19100ca59422d633da85d92a",
       "source_timing_sessions_may_be_backfilled_as_predictions": false,
       "state": "READY_TO_FREEZE_SUCCESSOR_TRIAL",
       "successor_trial_frozen": false,
       "successor_trial_registration_permitted": true,
-      "summary_sha256": "c49faa9b106d585b841220ac3c65cf11ae139bb0a9038a65691fb00eaa3ee089",
+      "summary_sha256": "83f7a0788fde03300fc37f9e6cbeee0ce7ecf124f604e843605f12f8c5bd1388",
       "uses_return_or_alpha_outcomes": false
     },
     "T006": {
       "decision_count": 0,
       "decision_ledger_sha256": "de25fc9b3536052a11f7094723eb508f997fd136cf9a2f59b76701260477cc7d",
+      "decisions_with_outcomes": 0,
       "mature_outcome_fraction": null,
+      "mature_outcome_fraction_basis": "decisions_with_any_recorded_horizon / decision_count",
+      "mature_outcome_fraction_by_horizon": {
+        "1": null,
+        "5": null
+      },
       "outcome_count": 0,
+      "outcome_count_by_horizon": {
+        "1": 0,
+        "5": 0
+      },
+      "outcome_count_unit": "decision_session_horizon_pairs",
       "outcome_ledger_sha256": "6b4867ce90aa516f51705c311225b72f47fbea4fe11fcbdbe8ddc4fef980f169",
       "source_timing_feasibility": {
         "alpha_or_return_outcomes_opened": false,
@@ -177,7 +206,7 @@
             "session_date": "2026-10-07"
           }
         ],
-        "source_ledger_sha256": "da098beeec03c404c81de9289905c44e528320b0dbb6041bb3575aabe0158769",
+        "source_ledger_sha256": "591353f3b464787c0c4c90c0bcc10e4a119cb38f854e048a19da61d7bdc4d9f6",
         "start_session": "2026-09-30",
         "state": "ACCUMULATING_EVIDENCE"
       },
@@ -186,8 +215,8 @@
     "T012": {
       "calendar_last_session": "2026-12-31",
       "calendar_minimum_60_session_shortfall": 8,
-      "decision_count": 16,
-      "decision_ledger_sha256": "ac43548e470ed4b829c8409eb21ea2232d0ee636d0ceb83ea332a2b116048c61",
+      "decision_count": 22,
+      "decision_ledger_sha256": "1cfced69474db82029f7c7a669956c2955ea801b20c8f48fcb1e8fcd445daed9",
       "first_eligible_feature_session": "2026-10-15",
       "forward_calendar_extension_not_backfillable": true,
       "forward_only_calendar_extension_required": true,
@@ -209,9 +238,9 @@
     }
   },
   "health_id": "MARKETLAB-PROSPECTIVE-HEALTH-v1",
-  "latest_expected_market_session": "2026-11-23",
+  "latest_expected_market_session": "2026-12-07",
   "live_capital_allowed": false,
   "sc001_source_cutoff_passed": false,
   "schema_version": 1,
-  "summary_sha256": "bf52b40a98bdce65288ec5cfa88332b194e831d6b7f6f045e483484062d17fc6"
+  "summary_sha256": "eaef57bf4769a5507b32581a048a44b61abd8d9e18cc40a0a6771df566c1c7e7"
 }
