@@ -1,0 +1,394 @@
+{
+  "status": "FINAL_FROZEN",
+  "runtime": "3.12.14",
+  "result_artifacts": [
+    {
+      "path": "wartsila/drafts/v1_before_depreciation_scope_correction/results.json",
+      "relation": "SUPERSEDED_AUTHOR_MODEL",
+      "execution_increment": 1
+    },
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/results.json",
+      "relation": "SUPERSEDED_AUTHOR_MODEL",
+      "execution_increment": 1
+    },
+    {
+      "path": "wartsila/results.json",
+      "relation": "CURRENT_AUTHOR_MODEL",
+      "execution_increment": 1
+    },
+    {
+      "path": "customer-value/wartsila-review-results.json",
+      "relation": "INDEPENDENT_ARITHMETIC_REBUILD_OF_SHARED_ASSUMPTIONS",
+      "execution_increment": 1
+    },
+    {
+      "path": "customer-value/wartsila-review-v3-results.json",
+      "relation": "INDEPENDENT_ARITHMETIC_REBUILD_OF_SHARED_ASSUMPTIONS",
+      "execution_increment": 1
+    },
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/independent-review-v2-results.json",
+      "relation": "EXACT_ARCHIVAL_COPY_NOT_ADDITIONAL_EXECUTION",
+      "execution_increment": 0
+    },
+    {
+      "path": "tencent/revisions/v1/results.json",
+      "relation": "SUPERSEDED_AUTHOR_MODEL",
+      "execution_increment": 1
+    },
+    {
+      "path": "tencent/revisions/v2/results.json",
+      "relation": "SUPERSEDED_AUTHOR_MODEL",
+      "execution_increment": 1
+    },
+    {
+      "path": "tencent/results.json",
+      "relation": "CURRENT_AUTHOR_MODEL",
+      "execution_increment": 1
+    },
+    {
+      "path": "reviews/tencent-review-results.json",
+      "relation": "INDEPENDENT_ARITHMETIC_REBUILD_OF_SHARED_ASSUMPTIONS",
+      "execution_increment": 1
+    }
+  ],
+  "runs": [
+    {
+      "id": "wartsila-v1",
+      "command": [
+        "{python}",
+        "{stage}/wartsila/drafts/v1_before_depreciation_scope_correction/calculate.py"
+      ],
+      "outputs": [
+        {
+          "preserved": "wartsila/drafts/v1_before_depreciation_scope_correction/results.json",
+          "generated": "{stage}/wartsila/drafts/v1_before_depreciation_scope_correction/results.json"
+        },
+        {
+          "preserved": "wartsila/drafts/v1_before_depreciation_scope_correction/annual_ledger.csv",
+          "generated": "{stage}/wartsila/drafts/v1_before_depreciation_scope_correction/annual_ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "wartsila-v2",
+      "command": [
+        "{python}",
+        "{stage}/wartsila/drafts/v2_before_impairment_allowance/calculate.py"
+      ],
+      "outputs": [
+        {
+          "preserved": "wartsila/drafts/v2_before_impairment_allowance/results.json",
+          "generated": "{stage}/wartsila/drafts/v2_before_impairment_allowance/results.json"
+        },
+        {
+          "preserved": "wartsila/drafts/v2_before_impairment_allowance/annual_ledger.csv",
+          "generated": "{stage}/wartsila/drafts/v2_before_impairment_allowance/annual_ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "wartsila-v3",
+      "command": [
+        "{python}",
+        "{stage}/wartsila/calculate.py"
+      ],
+      "outputs": [
+        {
+          "preserved": "wartsila/results.json",
+          "generated": "{stage}/wartsila/results.json"
+        },
+        {
+          "preserved": "wartsila/annual_ledger.csv",
+          "generated": "{stage}/wartsila/annual_ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "tencent-v1",
+      "command": [
+        "{python}",
+        "{stage}/tencent/revisions/v1/calculate.py"
+      ],
+      "outputs": [
+        {
+          "preserved": "tencent/revisions/v1/results.json",
+          "generated": "{stage}/tencent/revisions/v1/results.json"
+        },
+        {
+          "preserved": "tencent/revisions/v1/annual-ledger.csv",
+          "generated": "{stage}/tencent/revisions/v1/annual-ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "tencent-v2",
+      "command": [
+        "{python}",
+        "{stage}/tencent/revisions/v2/calculate.py"
+      ],
+      "outputs": [
+        {
+          "preserved": "tencent/revisions/v2/results.json",
+          "generated": "{stage}/tencent/revisions/v2/results.json"
+        },
+        {
+          "preserved": "tencent/revisions/v2/annual-ledger.csv",
+          "generated": "{stage}/tencent/revisions/v2/annual-ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "tencent-v3",
+      "command": [
+        "{python}",
+        "{stage}/tencent/calculate.py"
+      ],
+      "outputs": [
+        {
+          "preserved": "tencent/results.json",
+          "generated": "{stage}/tencent/results.json"
+        },
+        {
+          "preserved": "tencent/annual-ledger.csv",
+          "generated": "{stage}/tencent/annual-ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "wartsila-review-v2",
+      "command": [
+        "{python}",
+        "{stage}/customer-value/review_wartsila.py",
+        "--case-dir",
+        "{stage}/wartsila/drafts/v2_before_impairment_allowance",
+        "--output",
+        "{temporary}/review.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "customer-value/wartsila-review-results.json",
+          "generated": "{temporary}/review.json"
+        }
+      ]
+    },
+    {
+      "id": "wartsila-review-v3",
+      "command": [
+        "{python}",
+        "{stage}/customer-value/review_wartsila.py",
+        "--case-dir",
+        "{stage}/wartsila",
+        "--output",
+        "{temporary}/review.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "customer-value/wartsila-review-v3-results.json",
+          "generated": "{temporary}/review.json"
+        }
+      ]
+    },
+    {
+      "id": "tencent-review-v3",
+      "command": [
+        "{python}",
+        "{stage}/reviews/review_tencent.py",
+        "--case-dir",
+        "{stage}/tencent",
+        "--output",
+        "{temporary}/review.json"
+      ],
+      "outputs": [
+        {
+          "preserved": "reviews/tencent-review-results.json",
+          "generated": "{temporary}/review.json"
+        }
+      ]
+    }
+  ],
+  "exact_archival_copies": [
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/independent-review-v2-results.json",
+      "source_path": "customer-value/wartsila-review-results.json"
+    }
+  ],
+  "pinned_files": [
+    {
+      "path": "customer-value/review_wartsila.py",
+      "sha256": "0ea4ace51822ab67027343415f04e75ab305423092c09cd3b89bc08f458e732b",
+      "bytes": 14829
+    },
+    {
+      "path": "customer-value/source-manifest.json",
+      "sha256": "477ee061b4a2dbb45e86784747d29d48760c3e308434e2c41434233432744bae",
+      "bytes": 27070
+    },
+    {
+      "path": "customer-value/wartsila-review-results.json",
+      "sha256": "907ccc807757271209c16b86527594258606207f4b2b0c46cac914fe3b386b65",
+      "bytes": 178501
+    },
+    {
+      "path": "customer-value/wartsila-review-v3-results.json",
+      "sha256": "d451b57d912c3bd21d59b95875f1b54b7c6922663470654a9e0febd626432202",
+      "bytes": 178399
+    },
+    {
+      "path": "reference/source-manifest.json",
+      "sha256": "68bd90d7e778c8355c75251c130c25a1a1835f228296c8fc1d66fd0ac95eaf10",
+      "bytes": 12553
+    },
+    {
+      "path": "reviews/review_tencent.py",
+      "sha256": "16c84d390f670edf78e44ba6a5a8ae47695ce393c737b2c6903f367ec732399d",
+      "bytes": 16761
+    },
+    {
+      "path": "reviews/tencent-review-results.json",
+      "sha256": "ac3bcc584b403d577c784c10545503cc3559e148c7e3bb1ae69da2511a85b03f",
+      "bytes": 8919
+    },
+    {
+      "path": "source-custody.json",
+      "sha256": "62ff647fa388407ccf41e89679266f1fd6177a6e7faafedb78b512ab997dadab",
+      "bytes": 25202
+    },
+    {
+      "path": "tencent/annual-ledger.csv",
+      "sha256": "adae2f1bb846b763becd8eb426910936f959ad78233532bddb386a94afc4494f",
+      "bytes": 11783
+    },
+    {
+      "path": "tencent/calculate.py",
+      "sha256": "506b090e0ced07261c760e2631f29b7c1ca13ed214278d8632fbfa3c771552ed",
+      "bytes": 17225
+    },
+    {
+      "path": "tencent/inputs.json",
+      "sha256": "88d8631859d6a2576d87feb00979ac0963ab4605feb0a7377e1e67824928ec54",
+      "bytes": 12608
+    },
+    {
+      "path": "tencent/results.json",
+      "sha256": "81587263bf7f17d72aa70f88b8224f51d8fc73159f04eb9fbcdb422253cb7ae1",
+      "bytes": 345385
+    },
+    {
+      "path": "tencent/revisions/v1/annual-ledger.csv",
+      "sha256": "7b7fe160a118e6db220f671a9ad59cdb7ceec9ef2968dde5047e89247553e923",
+      "bytes": 11455
+    },
+    {
+      "path": "tencent/revisions/v1/calculate.py",
+      "sha256": "8cbdb4e0d59b77efff6b3a3206ed454de6667d3ae71536131e82c0e0f4ca7f4c",
+      "bytes": 14379
+    },
+    {
+      "path": "tencent/revisions/v1/inputs.json",
+      "sha256": "459e814510b26293a06abf65143aaaab220101e7f2ef83a6a979e2aa349ec14a",
+      "bytes": 9468
+    },
+    {
+      "path": "tencent/revisions/v1/results.json",
+      "sha256": "1f45946d8ebc1100cf6b9d5dafba024f930a61439084c1008a59d7047ca9749a",
+      "bytes": 204688
+    },
+    {
+      "path": "tencent/revisions/v2/annual-ledger.csv",
+      "sha256": "adae2f1bb846b763becd8eb426910936f959ad78233532bddb386a94afc4494f",
+      "bytes": 11783
+    },
+    {
+      "path": "tencent/revisions/v2/calculate.py",
+      "sha256": "108981df89c2cb989983dc7697b2d9e434bddccef56ea7956712ff8ec739e6f7",
+      "bytes": 16976
+    },
+    {
+      "path": "tencent/revisions/v2/inputs.json",
+      "sha256": "459e814510b26293a06abf65143aaaab220101e7f2ef83a6a979e2aa349ec14a",
+      "bytes": 9468
+    },
+    {
+      "path": "tencent/revisions/v2/results.json",
+      "sha256": "14eebc3b6147001cdf355057988d953a9756a4a3fcaef3e2ac06fadfac58e4b8",
+      "bytes": 313478
+    },
+    {
+      "path": "tencent/source-manifest.json",
+      "sha256": "ac33afd6356d1bb9acd270f0a549c650fff085e8fc64e3cb29bdca550355e364",
+      "bytes": 19101
+    },
+    {
+      "path": "wartsila/annual_ledger.csv",
+      "sha256": "1e7cd2b49ad933f494cc58c390bbcb83e435e91725742464b46e1a266786fb01",
+      "bytes": 41101
+    },
+    {
+      "path": "wartsila/calculate.py",
+      "sha256": "8b723ea28060a31c10f5d27037171aa8e695f69a355fef5c2bc2bd7df92c3818",
+      "bytes": 16359
+    },
+    {
+      "path": "wartsila/drafts/v1_before_depreciation_scope_correction/annual_ledger.csv",
+      "sha256": "716d19e4a4adb1d739062f88a6aeea99a9196898113475170ab2015d670cc07d",
+      "bytes": 41131
+    },
+    {
+      "path": "wartsila/drafts/v1_before_depreciation_scope_correction/calculate.py",
+      "sha256": "8b723ea28060a31c10f5d27037171aa8e695f69a355fef5c2bc2bd7df92c3818",
+      "bytes": 16359
+    },
+    {
+      "path": "wartsila/drafts/v1_before_depreciation_scope_correction/inputs.json",
+      "sha256": "3c4f0b00670952dc886676b6724dc47076c7ed1e4f2093dafbd32a61dfb454e4",
+      "bytes": 8849
+    },
+    {
+      "path": "wartsila/drafts/v1_before_depreciation_scope_correction/results.json",
+      "sha256": "ae9cfc1ab12f4acd7302fd58520521da9416987fb0770a2dcb892ab09b47755e",
+      "bytes": 183124
+    },
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/annual_ledger.csv",
+      "sha256": "40596931afa265bc32a27cc9dab28cd16118733d6d44986a6127f9c63e3cbce7",
+      "bytes": 41193
+    },
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/calculate.py",
+      "sha256": "8b723ea28060a31c10f5d27037171aa8e695f69a355fef5c2bc2bd7df92c3818",
+      "bytes": 16359
+    },
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/independent-review-v2-results.json",
+      "sha256": "907ccc807757271209c16b86527594258606207f4b2b0c46cac914fe3b386b65",
+      "bytes": 178501
+    },
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/inputs.json",
+      "sha256": "5cd63c2978f5d0dddf44692b674593989fc90a13a5b4a3e412b8a278625d4d10",
+      "bytes": 11037
+    },
+    {
+      "path": "wartsila/drafts/v2_before_impairment_allowance/results.json",
+      "sha256": "44ac73f611c301aea59bc6b73956886268deb8aeda6c91be2eb38609b97ec13a",
+      "bytes": 183205
+    },
+    {
+      "path": "wartsila/inputs.json",
+      "sha256": "14d2d2437b69c54525a990caa0be1b555aad6487156750cda134614fb1a3301c",
+      "bytes": 12741
+    },
+    {
+      "path": "wartsila/results.json",
+      "sha256": "d2b17315ba36c455ce71efa72ae53b695cae9a929f72a60fc20a912c15be7c79",
+      "bytes": 183097
+    },
+    {
+      "path": "wartsila/sources.json",
+      "sha256": "e7e60773016e44ebe8879f3945444270e8bbc68a45c84b11c5d53d93e4869048",
+      "bytes": 22478
+    }
+  ]
+}

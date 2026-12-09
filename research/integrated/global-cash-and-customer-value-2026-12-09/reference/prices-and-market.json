@@ -1,0 +1,73 @@
+{
+  "assessment_date": "2026-12-09",
+  "observation_timezone": "Asia/Calcutta",
+  "price_convention": "Most recent completed local session observed during this session. The two securities have asynchronous closes. Neither is an executable fill.",
+  "securities": [
+    {
+      "issuer": "Wartsila Oyj Abp",
+      "exchange": "Nasdaq Helsinki",
+      "ticker": "WRT1V",
+      "security": "ordinary share",
+      "isin": "FI0009003727",
+      "currency": "EUR",
+      "price": 25.55,
+      "price_date": "2026-12-08",
+      "price_status": "ISSUER_HOSTED_QUOTE_WITH_TWO_SECONDARY_COMPLETED_CLOSE_CORROBORATIONS",
+      "source_id": "wartsila-issuer-quote",
+      "corroborating_web_id": "wartsila-stockanalysis-row",
+      "intraday_exclusion": "9 December rows under the history price/close column were still intraday and were excluded.",
+      "identity_limit": "The historical Nasdaq identity source confirms ticker and ISIN. Current capital is assessed separately in the company case.",
+      "corroborating_original_id": "wartsila-price-corroboration",
+      "issuer_quote_timestamp_local": "2026-12-08T18:29:00+02:00",
+      "price_limit": "Issuer-hosted quote widget, not an exchange daily-close data file. Direct original HTML contains the Dec8 quote, while one web-open cache returned a stale Dec1 page."
+    },
+    {
+      "issuer": "Tencent Holdings Limited",
+      "exchange": "Hong Kong Stock Exchange",
+      "ticker": "00700",
+      "security": "ordinary share, HKD counter",
+      "currency": "HKD",
+      "price": 347.6,
+      "price_date": "2026-12-09",
+      "source_quote_timestamp_utc": "2026-12-09T08:08:00Z",
+      "price_status": "SECONDARY_COMPLETED_CLOSE",
+      "source_id": "tencent-secondary-price",
+      "price_limit": "Rawfin attributes its data to Yahoo Finance. The official daily quotation was unavailable in this capture and the HKEX quote page returned a shell. Do not call this an official HKEX close.",
+      "issued_shares": 9090558139,
+      "issued_shares_date": "2026-12-04",
+      "treasury_shares": 0,
+      "share_count_source_id": "tencent-next-day-20261204",
+      "share_count_limit": "Issued shares are not a fully diluted denominator. Scheme claims and the operating model are assessed separately. The scoped HKEX title list contained no filing later than 4 December when inspected."
+    }
+  ],
+  "reference_fx": {
+    "source_id": "ecb-reference-20261208",
+    "date": "2026-12-08",
+    "base": "EUR",
+    "currency_per_eur": {
+      "USD": 1.0846,
+      "CNY": 7.2381,
+      "HKD": 8.4939,
+      "INR": 100.369
+    },
+    "convention": "ECB information reference. No execution spread or currency forecast. Main cases hold conversion constant. The reporting and quote currencies are distinct for Tencent."
+  },
+  "market_context": {
+    "acwi": {
+      "source_id": "msci-acwi-web",
+      "date": "2026-11-30",
+      "pe": 19.52,
+      "forward_pe": 14.8,
+      "dividend_yield_percent": 1.66,
+      "constituents": 2413,
+      "scope": "Large and mid cap developed and emerging-market equities. These ratios are not forecasts of total return."
+    },
+    "us_treasury_10y": {
+      "source_id": "fred-ten-year-web",
+      "observation_date": "2026-12-07",
+      "yield_percent": 5.01,
+      "source_updated_at": "2026-12-08T15:16:00-06:00",
+      "scope": "Nominal USD constant-maturity yield. Not a cash-account rate, guaranteed interim holding-period return or INR risk-free alternative."
+    }
+  }
+}
