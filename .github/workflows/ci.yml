@@ -130,6 +130,11 @@ jobs:
               [sys.executable, str(convergence / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          global_cash = repo / "research/integrated/global-cash-and-customer-value-2026-12-09"
+          subprocess.run(
+              [sys.executable, str(global_cash / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test
