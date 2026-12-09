@@ -1,9 +1,8 @@
 {
   "after_market_close": true,
   "as_of_date": "2026-12-09",
-  "blocker_count": 4,
+  "blocker_count": 3,
   "blockers": [
-    "SC001_STALE",
     "SC002_SAME_DAY_FUTURES_TIMING",
     "T006_SOURCE_TIMING",
     "T012_FUTURE_CALENDAR_EXTENSION_REQUIRED"
@@ -51,18 +50,18 @@
       "state": "WAITING_FOR_INDUSTRY_TIMING_EVIDENCE"
     },
     "SC001": {
-      "eligible_session_count": 30,
+      "eligible_session_count": 31,
       "expected_latest_session": "2026-12-08",
-      "latest_eligible_session": "2026-12-07",
-      "ledger_sha256": "074c5f65825d053364884379eb8b9acaa6ed2d3a137809ef0bee7793e8fd7572",
-      "state": "STALE"
+      "latest_eligible_session": "2026-12-09",
+      "ledger_sha256": "b51a1d81fef009eb106682e15887c419de6f539de3e9dadadbb4f439df2d1953",
+      "state": "AHEAD_OF_EXPECTED_CALENDAR"
     },
     "SC002": {
-      "attempt_count": 526,
+      "attempt_count": 527,
       "eligible_before_1830_session_count": 0,
       "late_ready_session_count": 24,
       "latest_ready_session": "2026-12-03",
-      "ledger_sha256": "476de12e4a60b71b9e0d2d2552347f15c8e9ad654faaa5779ea8b27f7f27cdad",
+      "ledger_sha256": "3161d3fd5d1b58fa044e9d033f39bf00340ee6dc0c02f6bbd75218dd82a30e41",
       "ready_session_count": 24,
       "state": "BLOCKED_SAME_DAY_FUTURES_TIMING"
     },
@@ -207,7 +206,7 @@
             "session_date": "2026-10-07"
           }
         ],
-        "source_ledger_sha256": "476de12e4a60b71b9e0d2d2552347f15c8e9ad654faaa5779ea8b27f7f27cdad",
+        "source_ledger_sha256": "3161d3fd5d1b58fa044e9d033f39bf00340ee6dc0c02f6bbd75218dd82a30e41",
         "start_session": "2026-09-30",
         "state": "ACCUMULATING_EVIDENCE"
       },
@@ -243,5 +242,5 @@
   "live_capital_allowed": false,
   "sc001_source_cutoff_passed": false,
   "schema_version": 1,
-  "summary_sha256": "d1fb998524d913c3c4fcd96fd9a9582debbd58901059a6827e6d7f079180e0f6"
+  "summary_sha256": "1dce7ab8bbefb34cdd5a9e2de34efb7c84cd8f5397ffad290ea99a18d749ea19"
 }
