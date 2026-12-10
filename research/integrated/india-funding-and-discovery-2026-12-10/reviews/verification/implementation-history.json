@@ -1,0 +1,48 @@
+{
+  "recorded_at_utc": "2026-12-10T17:13:01.154542+00:00",
+  "scope": "Preserved verifier implementation history, not a new numerical research execution.",
+  "versions": [
+    {
+      "source_path": "reviews/verification/verify_packet-v001.py",
+      "sha256": "80967250c869324f11020d160effb5af17b47134ac9cb025b4169e406d8f6895",
+      "bytes": 21157,
+      "attempts": [
+        "attempt-v001.json",
+        "attempt-v002.json"
+      ],
+      "custody_note": "Exact first implementation bytes reconstructed by reversing the three known runtime-gate edits. SHA256 matches both receipts recorded before those edits. This archival copy is not intended to run from its archival directory."
+    },
+    {
+      "source_path": "verify_packet.py",
+      "sha256": "4e70620dae79512c3f7d1e152393a0fa950185d04c22954dcafb41127fbd95e6",
+      "bytes": 21363,
+      "attempts": [
+        "attempt-v003.json"
+      ],
+      "change": "Explicit CPython implementation gate, implementation recorded in receipt, and specification runtime assertion. No replay adapter, numerical output or source verification logic changed."
+    }
+  ],
+  "archive_copies": [
+    {
+      "source": "reviews/verification/verify_packet-v001.py",
+      "archive_copy": "reviews/verification/versions/v001/verify_packet.py",
+      "bytes": 21157,
+      "sha256": "80967250c869324f11020d160effb5af17b47134ac9cb025b4169e406d8f6895",
+      "purpose": "Archival implementation or specification snapshot. Not an additional execution."
+    },
+    {
+      "source": "verify_packet.py",
+      "archive_copy": "reviews/verification/versions/v002/verify_packet.py",
+      "bytes": 21363,
+      "sha256": "4e70620dae79512c3f7d1e152393a0fa950185d04c22954dcafb41127fbd95e6",
+      "purpose": "Archival implementation or specification snapshot. Not an additional execution."
+    },
+    {
+      "source": "verification-pins.json",
+      "archive_copy": "reviews/verification/versions/verification-pins.json",
+      "bytes": 17135,
+      "sha256": "572ed0dc15a6e14b26b88eed7d1f384b853994a362d7dc02fa240526d21e75fc",
+      "purpose": "Archival implementation or specification snapshot. Not an additional execution."
+    }
+  ]
+}

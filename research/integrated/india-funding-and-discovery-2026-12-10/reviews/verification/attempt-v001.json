@@ -1,0 +1,304 @@
+{
+  "schema": "india-funding-packet-verification-v1",
+  "started_at_utc": "2026-12-10T17:10:25.796001+00:00",
+  "status": "PASS_WITH_EXPLICIT_SCOPE",
+  "python": "3.12.14 (main, Sep 29 2026, 15:01:18) [Clang 22.1.3 ]",
+  "verifier_sha256": "80967250c869324f11020d160effb5af17b47134ac9cb025b4169e406d8f6895",
+  "portable_adapter_sha256": "cb13acd69f74faebe06d7d943a8beea05b914a7ce4b7b2ef09bcff559041a983",
+  "replays": [
+    {
+      "id": "vintage-author-v001",
+      "kind": "author",
+      "expected_exit": 0,
+      "started_at_utc": "2026-12-10T17:10:25.836276+00:00",
+      "replay_mode": "output_directory",
+      "preserved_program_changed": false,
+      "source_io_adapter": null,
+      "exit_code": 0,
+      "stdout": "{\"annual_ledger_rows\": 68, \"budget_cases\": 3, \"result_path\": \"/tmp/india-funding-verification-bu28zacq/fresh-output/results.json\", \"reverse_cases\": 8}\n",
+      "stderr": "",
+      "outputs": [
+        {
+          "preserved_path": "vintage/execution/v001/results.json",
+          "preserved_sha256": "300744abdeabce6244da2f6cc145a6a9a7a9b2d91f4a53416b06ceb51ae58db4",
+          "replay_sha256": "300744abdeabce6244da2f6cc145a6a9a7a9b2d91f4a53416b06ceb51ae58db4",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "vintage/execution/v001/annual-ledger.csv",
+          "preserved_sha256": "242373a1f0834caedca22111db610fe0fa9eb263436c4822f6f535453e324ea3",
+          "replay_sha256": "242373a1f0834caedca22111db610fe0fa9eb263436c4822f6f535453e324ea3",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "vintage/execution/v001/historical-cash-bridge.csv",
+          "preserved_sha256": "f50bca9c067c71bdf0116b752af017a6dd365b6207068ab3a81c674ed195ec71",
+          "replay_sha256": "f50bca9c067c71bdf0116b752af017a6dd365b6207068ab3a81c674ed195ec71",
+          "status": "BYTE_IDENTICAL"
+        }
+      ],
+      "status": "PASS_NUMERICAL_REPLAY_ONLY",
+      "finished_at_utc": "2026-12-10T17:10:25.898126+00:00"
+    },
+    {
+      "id": "discovery-author-v001",
+      "kind": "author",
+      "expected_exit": 0,
+      "started_at_utc": "2026-12-10T17:10:25.899102+00:00",
+      "replay_mode": "in_place",
+      "preserved_program_changed": false,
+      "source_io_adapter": null,
+      "exit_code": 0,
+      "stdout": "{\n  \"companies\": {\n    \"SHARDAMOTR\": {\n      \"market_cap_cr\": 6566.29341228,\n      \"single_session_turnover_cr\": 7.96139393,\n      \"close\": 1143.8,\n      \"shares\": 57407706,\n      \"isin\": \"INE597I01028\"\n    },\n    \"STYLAMIND\": {\n      \"market_cap_cr\": 5541.168217,\n      \"single_session_turnover_cr\": 11.98867487,\n      \"close\": 3269.5,\n      \"shares\": 16948060,\n      \"isin\": \"INE239C01020\"\n    },\n    \"SBCL\": {\n      \"market_cap_cr\": 7251.792738,\n      \"single_session_turnover_cr\": 21.73926055,\n      \"close\": 1258.9,\n      \"shares\": 57604200,\n      \"isin\": \"INE386D01027\"\n    }\n  },\n  \"sharda_historical\": {\n    \"fy26\": {\n      \"selected_cash_cr\": 264.5756,\n      \"working_capital_cash_release_cr\": 56.384000000000015,\n      \"selected_cash_ex_wc_movement_cr\": 208.1916\n    },\n    \"h1_fy27\": {\n      \"selected_cash_cr\": 199.9529,\n      \"working_capital_cash_release_cr\": 92.52469999999997,\n      \"selected_cash_ex_wc_movement_cr\": 107.42820000000003\n    },\n    \"h1_fy26\": {\n      \"selected_cash_cr\": 94.42240000000001,\n      \"working_capital_cash_release_cr\": -2.575700000000012,\n      \"selected_cash_ex_wc_movement_cr\": 96.99810000000002\n    },\n    \"ttm_to_20260930\": {\n      \"selected_cash_cr\": 370.10609999999997,\n      \"working_capital_cash_release_cr\": 151.4844,\n      \"selected_cash_ex_wc_movement_cr\": 218.62170000000003\n    },\n    \"selected_financial_assets_cr\": 1313.1446,\n    \"lease_liabilities_cr\": 59.1118,\n    \"top_three_customer_revenue_share\": 0.8311857938024082,\n    \"investment_note_vs_fair_value_table_difference_cr\": 200.0,\n    \"analytical_price_less_gross_financial_assets_to_cash_ex_wc\": 24.028487621677076\n  },\n  \"stylam_h1\": {\n    \"reported_selected_cash_cr\": -65.299,\n    \"current_borrowing_change_cr\": 15.185200000000002,\n    \"other_current_financial_liability_change_cr\": -3.3677,\n    \"combined_changes_cr\": 11.817500000000003,\n    \"difference_from_reported_operating_line_cr\": 1.7763568394002505e-15,\n    \"cfo_if_borrowing_increase_is_reclassified_cr\": 11.485699999999998,\n    \"selected_cash_if_borrowing_increase_is_reclassified_cr\": -80.48420000000002,\n    \"classification_status\": \"Exact arithmetic correspondence, possible reclassification, not a certified correction to the issuer cash flow statement\"\n  },\n  \"shivalik_h1\": {\n    \"selected_cash_cr\": -21.5704\n  },\n  \"reverse_cases\": 14\n}\n",
+      "stderr": "",
+      "outputs": [
+        {
+          "preserved_path": "discovery/execution/v001/results.json",
+          "preserved_sha256": "95c71e52121a05e5e38bf41b426f52cc62901125dd3a5babedfd523b796cb6cd",
+          "replay_sha256": "95c71e52121a05e5e38bf41b426f52cc62901125dd3a5babedfd523b796cb6cd",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "discovery/execution/v001/annual-ledger.csv",
+          "preserved_sha256": "c9583301de1b0976488b3e8602f33b10f8412b5d73dae40b62d9c97888e4c075",
+          "replay_sha256": "c9583301de1b0976488b3e8602f33b10f8412b5d73dae40b62d9c97888e4c075",
+          "status": "BYTE_IDENTICAL"
+        }
+      ],
+      "status": "PASS_NUMERICAL_REPLAY_ONLY",
+      "finished_at_utc": "2026-12-10T17:10:25.943495+00:00"
+    },
+    {
+      "id": "discovery-author-v002",
+      "kind": "author",
+      "expected_exit": 0,
+      "started_at_utc": "2026-12-10T17:10:25.944490+00:00",
+      "replay_mode": "in_place",
+      "preserved_program_changed": false,
+      "source_io_adapter": null,
+      "exit_code": 0,
+      "stdout": "{\n  \"companies\": {\n    \"SHARDAMOTR\": {\n      \"market_cap_cr\": 6566.29341228,\n      \"single_session_turnover_cr\": 7.96139393,\n      \"close\": 1143.8,\n      \"shares\": 57407706,\n      \"isin\": \"INE597I01028\"\n    },\n    \"STYLAMIND\": {\n      \"market_cap_cr\": 5541.168217,\n      \"single_session_turnover_cr\": 11.98867487,\n      \"close\": 3269.5,\n      \"shares\": 16948060,\n      \"isin\": \"INE239C01020\"\n    },\n    \"SBCL\": {\n      \"market_cap_cr\": 7251.792738,\n      \"single_session_turnover_cr\": 21.73926055,\n      \"close\": 1258.9,\n      \"shares\": 57604200,\n      \"isin\": \"INE386D01027\"\n    }\n  },\n  \"sharda_historical\": {\n    \"fy26\": {\n      \"selected_cash_cr\": 264.5756,\n      \"working_capital_cash_release_cr\": 56.384000000000015,\n      \"selected_cash_ex_wc_movement_cr\": 208.1916\n    },\n    \"h1_fy27\": {\n      \"selected_cash_cr\": 199.9529,\n      \"working_capital_cash_release_cr\": 92.52469999999997,\n      \"selected_cash_ex_wc_movement_cr\": 107.42820000000003\n    },\n    \"h1_fy26\": {\n      \"selected_cash_cr\": 94.42240000000001,\n      \"working_capital_cash_release_cr\": -2.575700000000012,\n      \"selected_cash_ex_wc_movement_cr\": 96.99810000000002\n    },\n    \"ttm_to_20260930\": {\n      \"selected_cash_cr\": 370.10609999999997,\n      \"working_capital_cash_release_cr\": 151.4844,\n      \"selected_cash_ex_wc_movement_cr\": 218.62170000000003\n    },\n    \"selected_financial_assets_cr\": 1313.1446,\n    \"lease_liabilities_cr\": 59.1118,\n    \"top_three_customer_revenue_share\": 0.8311857938024082,\n    \"investment_note_vs_fair_value_table_difference_cr\": 200.0,\n    \"analytical_price_less_gross_financial_assets_to_cash_ex_wc\": 24.028487621677076\n  },\n  \"stylam_h1\": {\n    \"reported_selected_cash_cr\": -65.299,\n    \"current_borrowing_change_cr\": 15.185200000000002,\n    \"other_current_financial_liability_change_cr\": -3.3677,\n    \"combined_changes_cr\": 11.817500000000003,\n    \"difference_from_reported_operating_line_cr\": 1.7763568394002505e-15,\n    \"cfo_if_borrowing_increase_is_reclassified_cr\": 11.485699999999998,\n    \"selected_cash_if_borrowing_increase_is_reclassified_cr\": -80.48420000000002,\n    \"classification_status\": \"Exact arithmetic correspondence, possible reclassification, not a certified correction to the issuer cash flow statement\"\n  },\n  \"shivalik_h1\": {\n    \"selected_cash_cr\": -21.5704\n  },\n  \"reverse_cases\": 18\n}\n",
+      "stderr": "",
+      "outputs": [
+        {
+          "preserved_path": "discovery/execution/v002/results.json",
+          "preserved_sha256": "aa389cc90864ddc4f00869a4f1540b615d1423fc4d9dafeb46790b582b84fba3",
+          "replay_sha256": "aa389cc90864ddc4f00869a4f1540b615d1423fc4d9dafeb46790b582b84fba3",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "discovery/execution/v002/annual-ledger.csv",
+          "preserved_sha256": "81246c2cd7d5e7f537a7192cf801e7fd2f92fd9622704f136a3e2affa5dad454",
+          "replay_sha256": "81246c2cd7d5e7f537a7192cf801e7fd2f92fd9622704f136a3e2affa5dad454",
+          "status": "BYTE_IDENTICAL"
+        }
+      ],
+      "status": "PASS_NUMERICAL_REPLAY_ONLY",
+      "finished_at_utc": "2026-12-10T17:10:26.000477+00:00"
+    },
+    {
+      "id": "pricol-author-v001",
+      "kind": "author",
+      "expected_exit": 0,
+      "started_at_utc": "2026-12-10T17:10:26.001270+00:00",
+      "replay_mode": "output_directory",
+      "preserved_program_changed": false,
+      "source_io_adapter": null,
+      "exit_code": 0,
+      "stdout": "{\n  \"schema_version\": 1,\n  \"classification\": \"DATED_BALANCE_RECONCILIATION_NOT_RETURN_FORECAST\",\n  \"unit\": \"INR crore unless explicitly percent\",\n  \"p3pl_fy26_converted\": {\n    \"cash\": \"3.3097\",\n    \"opening_cash\": \"0.9531\",\n    \"noncurrent_borrowings_amortized\": \"97.1599\",\n    \"current_borrowings\": \"43.5979\",\n    \"term_noncurrent_principal\": \"97.2876\",\n    \"term_current_principal\": \"29.9346\",\n    \"prepaid_upfront_fee\": \"0.1277\",\n    \"treds_borrowing\": \"13.6633\",\n    \"cfo_after_tax\": \"61.255\",\n    \"gross_ppe_cash\": \"101.5379\",\n    \"ppe_sale_cash\": \"2.081\",\n    \"other_deposit_cash_outflow\": \"1.3521\",\n    \"interest_received\": \"0.1083\",\n    \"reported_investing_cash\": \"-100.7007\",\n    \"term_draws\": \"62.00\",\n    \"term_repayments\": \"14.7778\",\n    \"short_term_net_receipts\": \"6.6633\",\n    \"lease_principal_cash\": \"0.3536\",\n    \"finance_cost_cash\": \"11.7295\",\n    \"reported_financing_cash\": \"41.8024\",\n    \"reported_cash_increase\": \"2.3566\",\n    \"nonrecourse_receivables_derecognized\": \"37.6723\",\n    \"signed_capital_contracts_remaining\": \"18.2346\"\n  },\n  \"p3pl_reconciliation\": {\n    \"borrowings_amortized_total\": \"140.7578\",\n    \"term_principal_total\": \"127.2222\",\n    \"term_amortized_total\": \"127.0945\",\n    \"computed_investing_cash\": \"-100.7007\",\n    \"computed_financing_cash\": \"41.8024\",\n    \"selected_cfo_minus_gross_ppe_cash_leases_finance\": \"-52.3660\",\n    \"reported_subtotal_rounding_residual\": \"0.0001\"\n  },\n  \"september_consolidation_residual\": {\n    \"group_borrowings\": \"510.80\",\n    \"parent_borrowings\": \"379.20\",\n    \"non_parent_borrowing_residual\": \"131.60\",\n    \"group_cash\": \"120.74\",\n    \"parent_cash\": \"4.68\",\n    \"non_parent_cash_residual\": \"116.06\",\n    \"non_parent_share_of_group_cash_percent\": \"96.12390260062945171442769588\"\n  },\n  \"support_context\": {\n    \"may_total_described_guarantee_authorization_max\": \"400.00\",\n    \"october_p3pl_rated_facilities\": \"230.00\",\n    \"warning\": \"Guarantees, rated facilities, drawn debt and cash are different measures. None of these totals clears post-demerger funding.\"\n  },\n  \"calibrated_expected_return\": null,\n  \"independent_market_validation_units\": 0\n}\n",
+      "stderr": "",
+      "outputs": [
+        {
+          "preserved_path": "pricol/execution/v001/inputs.json",
+          "preserved_sha256": "69dd75bc2304ca6193b244faae9d89f8c903aaca2be92b5562d205e8cdcb6847",
+          "replay_sha256": "69dd75bc2304ca6193b244faae9d89f8c903aaca2be92b5562d205e8cdcb6847",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "pricol/execution/v001/calculate.py",
+          "preserved_sha256": "2e916a62885db53b52334451115febbf5010d391e569b1b7ac3256643e519ac6",
+          "replay_sha256": "2e916a62885db53b52334451115febbf5010d391e569b1b7ac3256643e519ac6",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "pricol/execution/v001/results.json",
+          "preserved_sha256": "e8cd1211c018049a7ed47edcf849d2764cc4e4173d986aad52a26f435c7d9fc9",
+          "replay_sha256": "e8cd1211c018049a7ed47edcf849d2764cc4e4173d986aad52a26f435c7d9fc9",
+          "status": "BYTE_IDENTICAL"
+        }
+      ],
+      "status": "PASS_NUMERICAL_REPLAY_ONLY",
+      "finished_at_utc": "2026-12-10T17:10:26.044761+00:00"
+    },
+    {
+      "id": "vintage-independent-v001",
+      "kind": "independent_arithmetic_review",
+      "expected_exit": 0,
+      "started_at_utc": "2026-12-10T17:10:26.046141+00:00",
+      "replay_mode": "in_place",
+      "preserved_program_changed": false,
+      "source_io_adapter": null,
+      "exit_code": 0,
+      "stdout": "{\"numeric_scalar_checks\": 548, \"maximum_absolute_difference\": 3e-13, \"tolerance_absolute\": 1e-08, \"reverse_cases\": 8, \"funding_cases\": 3, \"annual_ledger_rows\": 68, \"historical_bridge_rows\": 8, \"all_match\": true}\n",
+      "stderr": "",
+      "outputs": [
+        {
+          "preserved_path": "reviews/vintage-arithmetic/v001/results.json",
+          "preserved_sha256": "484a84db12e481b24552de526dea9390b8bd639bbd098e514228f5693735dafc",
+          "replay_sha256": "484a84db12e481b24552de526dea9390b8bd639bbd098e514228f5693735dafc",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "reviews/vintage-arithmetic/v001/annual-ledger.csv",
+          "preserved_sha256": "2e84af6cde13b4773d59fafb3d6b23e823a5fb47a71ac373618424e9f92f438d",
+          "replay_sha256": "2e84af6cde13b4773d59fafb3d6b23e823a5fb47a71ac373618424e9f92f438d",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "reviews/vintage-arithmetic/v001/historical-cash-bridge.csv",
+          "preserved_sha256": "7f3f3f01339513fe8023736237ccb5d7ea812dce3d4dfad290c70ad4c8b2708c",
+          "replay_sha256": "7f3f3f01339513fe8023736237ccb5d7ea812dce3d4dfad290c70ad4c8b2708c",
+          "status": "BYTE_IDENTICAL"
+        }
+      ],
+      "status": "PASS_NUMERICAL_REPLAY_ONLY",
+      "finished_at_utc": "2026-12-10T17:10:26.090449+00:00"
+    },
+    {
+      "id": "discovery-independent-v001-failed",
+      "kind": "failed_independent_arithmetic_attempt",
+      "expected_exit": 1,
+      "started_at_utc": "2026-12-10T17:10:26.091473+00:00",
+      "replay_mode": "in_place",
+      "preserved_program_changed": false,
+      "source_io_adapter": "discovery",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 43, in <module>\n  File \"/tmp/india-funding-verification-6bq8sldb/repo/research/integrated/india-funding-and-discovery-2026-12-10/reviews/discovery-arithmetic/v001/reconstruct.py\", line 99, in <module>\n    assert selected - release == ex_wc\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "adapter_event": {
+        "mode": "NUMERICAL_BODY_REPLAY_WITH_SOURCE_IO_OMITTED",
+        "original_program_sha256": "f1474949e602dd4f907d6c4b4a2783a5108e68936a1d36cea3bc6b506849e578",
+        "omitted_statement_count": 6,
+        "omitted_start_line": 54,
+        "omitted_end_line": 78,
+        "omitted_ast_sha256": "d45f7b5762362d79080b5e1354588087f43122c7c528c3e91ce91450010a5825",
+        "fresh_original_source_reads": 0,
+        "cached_market_rows_used": 3,
+        "exception": {
+          "type": "AssertionError",
+          "message": "",
+          "filename": "/tmp/india-funding-verification-6bq8sldb/repo/research/integrated/india-funding-and-discovery-2026-12-10/reviews/discovery-arithmetic/v001/reconstruct.py",
+          "line": 99,
+          "source_line": "assert selected - release == ex_wc"
+        }
+      },
+      "status": "EXPECTED_HISTORICAL_FAILURE_REPRODUCED",
+      "finished_at_utc": "2026-12-10T17:10:26.176359+00:00"
+    },
+    {
+      "id": "discovery-independent-v002",
+      "kind": "independent_arithmetic_review",
+      "expected_exit": 0,
+      "started_at_utc": "2026-12-10T17:10:26.177012+00:00",
+      "replay_mode": "in_place",
+      "preserved_program_changed": false,
+      "source_io_adapter": "discovery",
+      "exit_code": 0,
+      "stdout": "{\"review_status\": \"PASS_ARITHMETIC\", \"cases\": 18, \"annual_rows\": 140, \"comparisons\": 1942, \"sources_rehashed\": 0, \"max_difference\": \"1.3823672309942751774242371478683186E-11\"}\n",
+      "stderr": "",
+      "adapter_event": {
+        "mode": "NUMERICAL_BODY_REPLAY_WITH_SOURCE_IO_OMITTED",
+        "original_program_sha256": "3dbeb9e5c59583c9b52ecf83ed25945cbc49108dea97382260740362e1b82a1b",
+        "omitted_statement_count": 6,
+        "omitted_start_line": 54,
+        "omitted_end_line": 78,
+        "omitted_ast_sha256": "d45f7b5762362d79080b5e1354588087f43122c7c528c3e91ce91450010a5825",
+        "fresh_original_source_reads": 0,
+        "cached_market_rows_used": 3
+      },
+      "outputs": [
+        {
+          "preserved_path": "reviews/discovery-arithmetic/v002/results.json",
+          "preserved_sha256": "651053737ef7649b5541f3457b34f0786ec41566e0324ff2067085fdfd4075c5",
+          "replay_sha256": "651053737ef7649b5541f3457b34f0786ec41566e0324ff2067085fdfd4075c5",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "reviews/discovery-arithmetic/v002/annual-ledger.csv",
+          "preserved_sha256": "421e99020a77fc0cbb42dbef63d05f7880e2535a6ccbdadbb431e9cdaf107e35",
+          "replay_sha256": "421e99020a77fc0cbb42dbef63d05f7880e2535a6ccbdadbb431e9cdaf107e35",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "reviews/discovery-arithmetic/v002/author-comparisons.json",
+          "preserved_sha256": "e76525ff6e50c1cafbda90c4f966176f76b1ae38b5d757382a89c86c9c5f3550",
+          "replay_sha256": "e76525ff6e50c1cafbda90c4f966176f76b1ae38b5d757382a89c86c9c5f3550",
+          "status": "BYTE_IDENTICAL"
+        },
+        {
+          "preserved_path": "reviews/discovery-arithmetic/v002/author-pins.json",
+          "preserved_sha256": "07838b89b2dec099bc3737cc2c56450d27c0e15d957694683af9f6ddbffe9176",
+          "replay_sha256": "07838b89b2dec099bc3737cc2c56450d27c0e15d957694683af9f6ddbffe9176",
+          "status": "BYTE_IDENTICAL"
+        }
+      ],
+      "status": "PASS_NUMERICAL_REPLAY_ONLY",
+      "finished_at_utc": "2026-12-10T17:10:26.291054+00:00"
+    },
+    {
+      "id": "pricol-independent-v001",
+      "kind": "independent_arithmetic_review",
+      "expected_exit": 0,
+      "started_at_utc": "2026-12-10T17:10:26.292126+00:00",
+      "replay_mode": "in_place",
+      "preserved_program_changed": false,
+      "source_io_adapter": "pricol",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS_BOUNDED_DATED_SOURCE_AND_ARITHMETIC_REVIEW\",\n  \"comparisons\": 39,\n  \"source_payloads\": 0,\n  \"max_difference\": \"4.565181381480867980785E-27\",\n  \"errors\": []\n}\n",
+      "stderr": "",
+      "adapter_event": {
+        "mode": "NUMERICAL_BODY_REPLAY_WITH_SOURCE_IO_OMITTED",
+        "original_program_sha256": "e74e769f95d8f1e89433424a0c8ececbf15277a5f221dd56a02de974b8b65080",
+        "omitted_statement_count": 5,
+        "omitted_start_line": 66,
+        "omitted_end_line": 85,
+        "omitted_ast_sha256": "18491eec091cb4378524f8bbd39238b9602b92f322b7007fe3a7c02566504725",
+        "fresh_original_source_reads": 0,
+        "cached_market_rows_used": 0
+      },
+      "outputs": [
+        {
+          "preserved_path": "reviews/pricol-arithmetic/v001/results.json",
+          "preserved_sha256": "92fc46758be6ebddd7779d7c9ab3a5e1599da7a6b972097110efeb98493cd45f",
+          "replay_sha256": "4866474d2d05d6eb47d0f185c140eb2f254525403c0f98050be207a95da1c21c",
+          "status": "IDENTICAL_JSON_EXCEPT_TWO_EXPLICIT_SOURCE_CUSTODY_FIELDS"
+        }
+      ],
+      "status": "PASS_NUMERICAL_REPLAY_ONLY",
+      "finished_at_utc": "2026-12-10T17:10:26.342539+00:00"
+    }
+  ],
+  "independent_market_trials_added": 0,
+  "independent_validation_units_added": 0,
+  "scope": "Frozen-file custody and isolated numerical reproduction. Source-semantic and investment validation are excluded.",
+  "verification_pins_sha256": "572ed0dc15a6e14b26b88eed7d1f384b853994a362d7dc02fa240526d21e75fc",
+  "pinned_files_checked": 62,
+  "receipt_file_declarations_checked": 63,
+  "retained_price_consistency": {
+    "discovery_cached_rows": 3,
+    "pricol_cms_cached_prices": 2,
+    "fresh_original_market_reads": 0
+  },
+  "source_custody": {
+    "declared_payloads": 73,
+    "declared_aliases": 76,
+    "actual_original_paths_hashed": 0,
+    "actual_archive": null,
+    "source_semantic_review_performed": false
+  },
+  "successful_author_replays": 4,
+  "successful_independent_numerical_replays": 3,
+  "expected_failed_review_replays": 1,
+  "persistent_pinned_files_unchanged": true,
+  "finished_at_utc": "2026-12-10T17:10:26.360295+00:00"
+}
