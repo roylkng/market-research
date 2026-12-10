@@ -140,6 +140,11 @@ jobs:
               [sys.executable, str(india_cash / "verify_packet.py")],
               cwd=repo, check=True,
           )
+          india_capital = repo / "research/integrated/india-capacity-and-value-2026-12-10"
+          subprocess.run(
+              [sys.executable, str(india_capital / "verify_packet.py")],
+              cwd=repo, check=True,
+          )
           print("Forecast scorecard, four-case models, TCI and future-business checks passed")
           PY
       - name: Test

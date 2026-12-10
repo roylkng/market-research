@@ -1,0 +1,436 @@
+{
+  "version": 4,
+  "prior_input_path": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/inputs.json",
+  "prior_input_sha256": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+  "prior_calculator_path": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/calculate.py",
+  "prior_calculator_sha256": "14483a94611e4bb93e282ffc3a4e4aa6fc428826467e9259c001b4e01191ea5e",
+  "observed": {
+    "security": "PRICOLLTD",
+    "isin": "INE726V01018",
+    "price_inr": 635.45,
+    "price_session": "2026-12-10 NSE CM EQ completed close",
+    "issued_shares_crore": 12.1881498,
+    "secondary_transaction": {
+      "maximum_consideration_cr": 1663.07,
+      "shares_sold_crore": 4.6934833,
+      "percentage_disclosed": 38.51,
+      "buyer": "Topaz Terrace Investments B.V.",
+      "status": "conditional agreement, future Autotech shares, secondary promoter sale"
+    },
+    "balance_2026_09_30": {
+      "borrowings": 510.8,
+      "cash_and_equivalents": 120.74,
+      "standalone_cash_and_equivalents": 4.68,
+      "lease_liabilities": 26.33,
+      "inventory_plus_receivables_less_trade_payables": 731.51,
+      "inventory": 676.67,
+      "receivables": 812.77,
+      "trade_payables": 757.93
+    },
+    "fy2026": {
+      "revenue": 3963.85,
+      "dicvs_revenue": 2424.63,
+      "polymer_revenue_rating_rounded": 923.0,
+      "acfms_residual_revenue_calculation": 616.22,
+      "pbt": 330.94,
+      "finance": 30.04,
+      "da": 119.96,
+      "other_income": 11.57,
+      "other_operating_revenue": 76.95
+    },
+    "h1_2027": {
+      "revenue": 2417.6,
+      "other_operating_revenue": 44.16,
+      "pbt": 199.54,
+      "finance": 17.22,
+      "da": 65.75,
+      "other_income": 5.56,
+      "cfo": 71.83,
+      "cash_ppe": 174.27,
+      "cash_capital_adjustment": 23.72,
+      "lease_principal": 3.46,
+      "finance_cash": 17.21
+    },
+    "existing_dilutive_claims": {
+      "status": "September2026 shareholding XML reports no convertibles, warrants, outstanding ESOP, partly paid shares. FY26 secretarial audit says no employee share scheme. Future awards unknown.",
+      "model_opening_additional_shares": 0
+    },
+    "price_source": "../market-reference.json"
+  },
+  "model": {
+    "years": 10,
+    "start_date": "2026-12-10",
+    "period_definition": "Ten hypothetical 12-month periods ending 10 December, starting 2026. September opening balances held unchanged. As-if separate funding pools from inception is a conditional approximation, not legal demerger completion.",
+    "tax_rate": 0.25,
+    "minimum_cash_fraction": 0.02,
+    "scheduled_amortization_fraction": 0.1,
+    "surplus_dividend_fraction": 0.5,
+    "first_dividend_year": 4,
+    "issuance_fee_fraction": 0.02,
+    "blended_current_cash_lease_fraction": 0.0029,
+    "equity_policy": "Nonparticipating existing holder. Gross equity divided by assumed issue price creates shares, net proceeds after 2% fees fund the company. Finite scenario caps are not signed facilities. No promoter secondary proceeds enter company cash.",
+    "lease_policy": "Subtract recurring cash lease proxy before taxes and terminal EBITDA. Do not also deduct capitalized lease liability at exit. This changes the multiple basis from reported IFRS EBITDA.",
+    "technology_policy": "Ordinary R&D remains in EBITDA. Separate finite cash envelope is additional purchased IP/acquisition/technology asset investment. No separate future revenue is credited to acquired businesses. This is an explicit scenario envelope, not disclosed guidance. Operating capacity and maintenance are charged separately. Years5-10 also charge 0.5% of Autotech revenue as continuing purchased-technology cash. No technology tax deduction is assumed because asset character and tax treatment are unspecified. This zero is an explicit conservative scenario assumption, not a factual allocation.",
+    "historical_cash_policy": "No annualization of the negative H1 cash residual. Initial NWC is carried in full and subsequent growth consumes NWC.",
+    "technology_tax_deduction_fraction": 0,
+    "overhead_growth_rate": 0.05,
+    "personal_tax_policy": "Before personal investor tax, after 0.5% entry and exit dealing-cost allowances. Issuer cash taxes and financing costs charged. Corporate issuance fee remains 2%. No additional trading on the split is assumed.",
+    "entry_cost_fraction": 0.005,
+    "exit_cost_fraction": 0.005,
+    "terminal_cash_policy": "Only cash in excess of modeled 2% revenue operating minimum is added to exit equity. Original all-cash valuation retained separately as a diagnostic."
+  },
+  "base_case": {
+    "name": "working",
+    "autotech": {
+      "opening_annual_revenue_proxy": {
+        "dicvs": 3050
+      },
+      "revenue": [
+        {
+          "dicvs": 3500
+        },
+        {
+          "dicvs": 4025
+        },
+        {
+          "dicvs": 4508
+        },
+        {
+          "dicvs": 4959
+        },
+        {
+          "dicvs": 5405
+        },
+        {
+          "dicvs": 5891
+        },
+        {
+          "dicvs": 6362
+        },
+        {
+          "dicvs": 6807
+        },
+        {
+          "dicvs": 7284
+        },
+        {
+          "dicvs": 7794
+        }
+      ],
+      "ebitda_margin": [
+        {
+          "dicvs": 0.125
+        },
+        {
+          "dicvs": 0.13
+        },
+        {
+          "dicvs": 0.135
+        },
+        {
+          "dicvs": 0.14
+        },
+        {
+          "dicvs": 0.145
+        },
+        {
+          "dicvs": 0.145
+        },
+        {
+          "dicvs": 0.145
+        },
+        {
+          "dicvs": 0.145
+        },
+        {
+          "dicvs": 0.145
+        },
+        {
+          "dicvs": 0.145
+        }
+      ],
+      "nwc_fraction": {
+        "dicvs": 0.15
+      },
+      "cash_lease_fraction": 0.0025,
+      "maintenance_capex_fraction": 0.025,
+      "operating_depreciation_fraction": 0.027,
+      "incremental_asset_turnover": 3.5,
+      "additional_purchased_technology_cash": [
+        300,
+        350,
+        300,
+        150,
+        27.025,
+        29.455,
+        31.81,
+        34.035,
+        36.42,
+        38.97
+      ],
+      "gross_debt_ceiling": 800,
+      "gross_equity_cash_ceiling": 1200,
+      "hypothetical_issue_price": 280,
+      "interest_rate": 0.095,
+      "additional_standalone_overhead_year1": 15,
+      "separation_one_time_cash": [
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "retained": {
+      "opening_annual_revenue_proxy": {
+        "acfms": 780,
+        "polymer": 1200
+      },
+      "revenue": [
+        {
+          "acfms": 1050,
+          "polymer": 1750
+        },
+        {
+          "acfms": 1300,
+          "polymer": 2300
+        },
+        {
+          "acfms": 1500,
+          "polymer": 2600
+        },
+        {
+          "acfms": 1635,
+          "polymer": 2860
+        },
+        {
+          "acfms": 1782,
+          "polymer": 3117
+        },
+        {
+          "acfms": 1942,
+          "polymer": 3398
+        },
+        {
+          "acfms": 2097,
+          "polymer": 3670
+        },
+        {
+          "acfms": 2244,
+          "polymer": 3927
+        },
+        {
+          "acfms": 2401,
+          "polymer": 4202
+        },
+        {
+          "acfms": 2569,
+          "polymer": 4496
+        }
+      ],
+      "ebitda_margin": [
+        {
+          "acfms": 0.14,
+          "polymer": 0.1
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.105
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.11
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.115
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.12
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.12
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.12
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.12
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.12
+        },
+        {
+          "acfms": 0.14,
+          "polymer": 0.12
+        }
+      ],
+      "nwc_fraction": {
+        "acfms": 0.17,
+        "polymer": 0.15
+      },
+      "cash_lease_fraction": 0.0035,
+      "maintenance_capex_fraction": 0.03,
+      "operating_depreciation_fraction": 0.032,
+      "incremental_asset_turnover": 3.25,
+      "installed_capacity_revenue_proxy": {
+        "acfms": 1500,
+        "polymer": 2400
+      },
+      "announced_capacity_remaining_cash_assumption": [
+        275,
+        150,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "additional_purchased_technology_cash": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gross_debt_ceiling": 500,
+      "gross_equity_cash_ceiling": 500,
+      "hypothetical_issue_price": 180,
+      "interest_rate": 0.095,
+      "additional_standalone_overhead_year1": 10,
+      "separation_one_time_cash": [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "allocation": {
+    "name": "hypothetical_60_60",
+    "autotech_debt_fraction": 0.6,
+    "autotech_cash_fraction": 0.6,
+    "autotech_nwc_fraction": 0.6151658897349319
+  },
+  "scenarios": [
+    {
+      "name": "working_imported",
+      "autotech_phase_years": 4,
+      "retained_phase_years": 3,
+      "new_primary_equity": true,
+      "new_debt_draws": true,
+      "margin_change": 0,
+      "description": "Prior working operation, updated price/costs and surplus-only terminal cash. Financing remains hypothetical."
+    },
+    {
+      "name": "working_without_primary_equity",
+      "autotech_phase_years": 4,
+      "retained_phase_years": 3,
+      "new_primary_equity": false,
+      "new_debt_draws": true,
+      "margin_change": 0,
+      "description": "Same accelerated business, no primary equity, original hypothetical debt ceilings."
+    },
+    {
+      "name": "paced_6_5_without_primary_equity",
+      "autotech_phase_years": 6,
+      "retained_phase_years": 5,
+      "new_primary_equity": false,
+      "new_debt_draws": true,
+      "margin_change": 0,
+      "description": "Autotech initial technology stretched from 4 to 6 years. Retained capacity program stretched from 3 to 5 years. Business revenue and margin clock slows by same factor during each program."
+    },
+    {
+      "name": "paced_8_6_without_primary_equity",
+      "autotech_phase_years": 8,
+      "retained_phase_years": 6,
+      "new_primary_equity": false,
+      "new_debt_draws": true,
+      "margin_change": 0,
+      "description": "Autotech initial technology stretched from 4 to 8 years. Retained capacity stretched from 3 to 6 years. Revenue and margin clock slows by same factor. Later growth uses normal clock and pays new capacity."
+    },
+    {
+      "name": "paced_8_6_without_external_capital",
+      "autotech_phase_years": 8,
+      "retained_phase_years": 6,
+      "new_primary_equity": false,
+      "new_debt_draws": false,
+      "margin_change": 0,
+      "description": "Same slower operation, no new borrowing or equity. Existing debt repays 10% annually under the model policy, not an asserted contractual schedule."
+    },
+    {
+      "name": "paced_8_6_margin_minus_2pp",
+      "autotech_phase_years": 8,
+      "retained_phase_years": 6,
+      "new_primary_equity": false,
+      "new_debt_draws": true,
+      "margin_change": -0.02,
+      "description": "Same slower investment with all segment EBITDA margins two percentage points lower, including loss of relevance or price/engineering recovery."
+    },
+    {
+      "name": "flat_revenue_retained_program_paid",
+      "autotech_phase_years": 4,
+      "retained_phase_years": 3,
+      "new_primary_equity": false,
+      "new_debt_draws": true,
+      "margin_change": 0,
+      "operating_policy": "flat_revenue_preserve_retained_program",
+      "description": "Counterfactual no discretionary technology expansion. Revenue and margins stay at opening/first-year levels, ordinary R&D stays in margins, technology support0.5%revenue paid everyyear, physical maintenance paid. The full hypothetical retained450crcapacity program is still paid275/150/25. The1100cradditional Autotech expansion is assumed wholly uncommitted and cancellable at no cost. This is not known to be a commercially feasible plan."
+    },
+    {
+      "name": "flat_revenue_with_primary_reserve_bridge",
+      "autotech_phase_years": 4,
+      "retained_phase_years": 3,
+      "new_primary_equity": true,
+      "new_debt_draws": true,
+      "margin_change": 0,
+      "operating_policy": "flat_revenue_preserve_retained_program",
+      "description": "Same flat-revenue diagnostic, with hypothetical primary equity available only to fill the2%operating-reserve gap after debt caps. Preserves all costs, retained450crprogram and ownership dilution. Actual bridge amount is calculated, not a signed commitment."
+    }
+  ],
+  "terminal_conventions": {
+    "central_illustration": {
+      "autotech": 16,
+      "retained": 14
+    },
+    "lower_multiple": {
+      "autotech": 12,
+      "retained": 10
+    }
+  },
+  "notes": {
+    "not_guidance": "All paced paths are analyst capital-policy counterfactuals, not management guidance or proof existing commitments are deferrable. Sources have not established binding original cash commitments or new primary financing.",
+    "slow_clock": "Linearly interpolate prior cumulative initial technology and capacity spend, revenues and margins on the same business clock. During initial programs the clock advances original years / stretched years. After completion it advances one business year per calendar year. Maintenance, overhead growth, interest, taxes and 0.5% revenue technology refresh after calendar year4 remain calendar costs. Initial technology envelope remains1100cr and retained initial capacity450cr.",
+    "working_capital": "Original actual opening consolidated NWC731.51 and hypothetical split carried in full. Slower growth can defer incremental NWC, it does not delete existing needs.",
+    "liquidity": "New borrowing caps800cr Autotech/500cr retained are prior assumptions, not lender commitments. No new draw policy genuinely sets all debt draws to0. A2% cash floor breach is model funding-policy failure, not default.",
+    "capex_scope": "500cr FY27 group capex is a rating premise. H1 cash PPE174.27 plus capital adjustments23.72 is197.99. Difference302.01 is only a same-scope diagnostic requiring capex-definition and dates reconciliation, not verified remaining commitment. Neither is subtracted from hypothetical450cr retained expansion because scope/time differ.",
+    "future_equity": "September121881498 shares with no disclosed listed convertibles/warrants/ESOP. Bounded later announcements show no new public issuance. Future issue conditions remain unknown.",
+    "v1_correction": "Preserved execution/v1 delayed additional technology refresh until the stretched initial program finished. Version2 restores refresh after calendar year4 in every path. Version1 is superseded and retained as an executed research attempt.",
+    "no_expansion_bound": "Version3 adds one explicit flat-revenue diagnostic. It retains450crretained-program cash and separate maintenance despite no new revenue. Assumes1100crAutotech discretionary expansion can be abandoned without penalties. Existing/pending commitments are unknown, so this is an assumption-bound illustration, not guidance or a certified liquidation/downside floor.",
+    "v4_extension": "Version4 preserves the flat-case policy failure and adds a hypothetical equity reserve bridge so a small positive-cash reserve shortfall does not suppress the economic valuation. No claim of new issuer financing."
+  }
+}

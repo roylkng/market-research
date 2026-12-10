@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "independent_method": "Decimal cash and balance reconstruction, no author calculator import or replay",
+  "comparison_count": 3672,
+  "maximum_absolute_difference": 5.550124078033252e-13,
+  "mismatches": [],
+  "reviewed_paths": [
+    {
+      "strategy": "build_now",
+      "financing": "cash_only",
+      "npv": {
+        "0.08": -61.915395158987394,
+        "0.1": -154.1523379956741,
+        "0.12": -224.6395930433773
+      },
+      "peak_parent_need": 658.1106849315069,
+      "mature_wc": 160.81068493150684,
+      "delivered_tonnes": 92100.0,
+      "gross_term_advances": 0.0,
+      "term_principal_paid": 0.0,
+      "gross_wc_advances": 0.0,
+      "wc_principal_paid": 0.0,
+      "total_interest": 0.0
+    },
+    {
+      "strategy": "build_now",
+      "financing": "conditional_wc_only",
+      "npv": {
+        "0.08": -41.042911005680956,
+        "0.1": -118.86857863957053,
+        "0.12": -179.41472040006678
+      },
+      "peak_parent_need": 566.7777139726028,
+      "mature_wc": 160.81068493150684,
+      "delivered_tonnes": 92100.0,
+      "gross_term_advances": 0.0,
+      "term_principal_paid": 0.0,
+      "gross_wc_advances": 128.64854794520548,
+      "wc_principal_paid": 128.64854794520548,
+      "total_interest": 185.9603112328767
+    },
+    {
+      "strategy": "build_now",
+      "financing": "conditional_wc_and_plant",
+      "npv": {
+        "0.08": -24.659219031089247,
+        "0.1": -78.95634863092494,
+        "0.12": -118.72049822072513
+      },
+      "peak_parent_need": 337.37414356164385,
+      "mature_wc": 160.81068493150684,
+      "delivered_tonnes": 92100.0,
+      "gross_term_advances": 385.0,
+      "term_principal_paid": 385.0,
+      "gross_wc_advances": 128.64854794520548,
+      "wc_principal_paid": 128.64854794520548,
+      "total_interest": 324.5603112328767
+    },
+    {
+      "strategy": "bridge_three_years_then_own",
+      "financing": "cash_only",
+      "npv": {
+        "0.08": -84.82515573240603,
+        "0.1": -164.34363969009158,
+        "0.12": -222.94971534341835
+      },
+      "peak_parent_need": 696.4352054794521,
+      "mature_wc": 160.81068493150684,
+      "delivered_tonnes": 92100.0,
+      "gross_term_advances": 0.0,
+      "term_principal_paid": 0.0,
+      "gross_wc_advances": 0.0,
+      "wc_principal_paid": 0.0,
+      "total_interest": 0.0
+    },
+    {
+      "strategy": "bridge_three_years_then_own",
+      "financing": "conditional_wc_only",
+      "npv": {
+        "0.08": -65.09290802540364,
+        "0.1": -131.22344600105356,
+        "0.12": -180.80738569642645
+      },
+      "peak_parent_need": 593.5580021917808,
+      "mature_wc": 160.81068493150684,
+      "delivered_tonnes": 92100.0,
+      "gross_term_advances": 0.0,
+      "term_principal_paid": 0.0,
+      "gross_wc_advances": 128.64854794520548,
+      "wc_principal_paid": 128.64854794520548,
+      "total_interest": 180.2594893150685
+    },
+    {
+      "strategy": "bridge_three_years_then_own",
+      "financing": "conditional_wc_and_plant",
+      "npv": {
+        "0.08": -47.05195456570088,
+        "0.1": -91.54149297198308,
+        "0.12": -122.78032479454083
+      },
+      "peak_parent_need": 344.1795402739726,
+      "mature_wc": 160.81068493150684,
+      "delivered_tonnes": 92100.0,
+      "gross_term_advances": 396.55,
+      "term_principal_paid": 396.55,
+      "gross_wc_advances": 128.64854794520548,
+      "wc_principal_paid": 128.64854794520548,
+      "total_interest": 323.0174893150685
+    }
+  ],
+  "bridge_thresholds": [
+    {
+      "discount_rate": 0.08,
+      "owned_spread": 180,
+      "contract_spread_at_indifference": 93.32436666818191
+    },
+    {
+      "discount_rate": 0.08,
+      "owned_spread": 220,
+      "contract_spread_at_indifference": 135.29681942660164
+    },
+    {
+      "discount_rate": 0.08,
+      "owned_spread": 300,
+      "contract_spread_at_indifference": 215.29681942660164
+    },
+    {
+      "discount_rate": 0.1,
+      "owned_spread": 180,
+      "contract_spread_at_indifference": 53.34895246329269
+    },
+    {
+      "discount_rate": 0.1,
+      "owned_spread": 220,
+      "contract_spread_at_indifference": 95.35594354769628
+    },
+    {
+      "discount_rate": 0.1,
+      "owned_spread": 300,
+      "contract_spread_at_indifference": 175.35594354769628
+    },
+    {
+      "discount_rate": 0.12,
+      "owned_spread": 180,
+      "contract_spread_at_indifference": 14.554464665418243
+    },
+    {
+      "discount_rate": 0.12,
+      "owned_spread": 220,
+      "contract_spread_at_indifference": 53.81897635914488
+    },
+    {
+      "discount_rate": 0.12,
+      "owned_spread": 300,
+      "contract_spread_at_indifference": 133.81897635914487
+    }
+  ],
+  "owned_zero_npv": [
+    {
+      "discount_rate": 0.08,
+      "owned_spread_for_zero_npv": 240.37304585078837
+    },
+    {
+      "discount_rate": 0.1,
+      "owned_spread_for_zero_npv": 280.321153405878
+    },
+    {
+      "discount_rate": 0.12,
+      "owned_spread_for_zero_npv": 323.40480268320437
+    }
+  ],
+  "favorable_owned_300_per_kg_npv_at_10pct": {
+    "build_now": 50.28982438599239,
+    "bridge_three_years_then_own": 17.038633639157844
+  },
+  "group_cash_diagnostic_before_growth_and_principal": 408.729,
+  "group_reverse_cash": [
+    {
+      "costs": false,
+      "starting_fully_funded_owner_cash": 442.02192450666666
+    },
+    {
+      "costs": true,
+      "starting_fully_funded_owner_cash": 445.7177599958528
+    }
+  ],
+  "source_input_hashes": {
+    "research/integrated/india-capacity-and-value-2026-12-10/ccl/execution/v1/input.json": "879eb5a551847a596b79517220fd124200734f938c33e13758ce86309d5a56ae",
+    "research/integrated/india-capacity-and-value-2026-12-10/ccl/execution/v1/calculate.py": "ef94357451c0d354245d0eed0b7f56e7c735578169251474a44da02755ac5fb5",
+    "research/integrated/india-capacity-and-value-2026-12-10/ccl/execution/v1/results.json": "ac90f889aeca864d2ef31dbee99331a9451e4f837826dce3ecbba8b9dcfe2e6d",
+    "research/integrated/india-capacity-and-value-2026-12-10/ccl/execution/v1/annual-paths.csv": "135814937cc938f1c8c608d316cb72f22ecbd306cabd5d8d8806a6ab18546145",
+    "research/integrated/india-capacity-and-value-2026-12-10/ccl/capture-receipts.json": "51e715b924c313ac4683944e8b5ba9f5a35b2c1eec59c1da54dce4783daa813a"
+  },
+  "semantic_findings": [
+    "The two core strategies each deliver92100tonnes on a common20year calendar. Three contract years are needed to preserve that delivery under the delayed owned ramp.",
+    "Tonnes multiplied by1000kg and rupees perkg divided by10millionrupees per crore is the correct unit conversion. Mature owned workingcapital160.8106849cr includes raw, WIP/finished goods, supplier advances and full receivables less raw payables.",
+    "Funding workingcapital one period before use is applied consistently. Full recovery at the final horizon and full repayment of both debt types are included.",
+    "total_principal_cr means term principal only. Separate negative WC debt changes fully repay WC advances. Schema note resolves the label without changing historical output.",
+    "Financing cases retain comparison discount rates despite leverage. Their higher equity NPVs are not a standalone risk-adjusted demonstration that borrowing creates enterprise value.",
+    "Owned-spread sensitivity changes selling price with raw and processing costs fixed. It is not a pure manufacturing-efficiency change, and receivables move accordingly.",
+    "The two-year stop option is a smaller finite opportunity and cannot substitute for matching92100tonnes. Zero salvage, tax rules, preproduction costs and100percentWC recovery remain scenario assumptions.",
+    "At300rupees perkg the owned project is positive. A negative working project does not establish that all CCL capacity or the stock is unattractive.",
+    "No primary source establishes the hypothetical project price, margins or finance terms. Rating credit headroom does not establish plant-loan permission.",
+    "The408.729crgroup diagnostic is before growth and principal. It is not equivalent to the445.7171cr fully funded starting cash required by the specified priced illustration."
+  ]
+}
