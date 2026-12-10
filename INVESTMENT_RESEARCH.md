@@ -4,7 +4,7 @@ Use the [current integrated handoff](research/integrated/README.md) for the late
 
 The [integrated investment framework](docs/integrated-investment-framework-v1.md) governs company analysis. The [decision and correction journal](research/integrated/decision-journal.md) retains dated changes and superseding conclusions.
 
-Published research is current through **3 December 2026**. The latest packet completes Rational and Veralto cases and adds housing, food and functional-independence exploration. Work in progress and completed conclusions are identified separately in the integrated handoff. Each company case retains its own price date, evidence limits and research disposition.
+The latest published research and active priorities are identified in the [integrated handoff](research/integrated/README.md). The current focus is Indian-listed businesses, including companies serving customers overseas. Each company case retains its own price date, evidence limits and research disposition. Earlier global cases remain available as dated research.
 
 The [complete prior root handoff](INVESTMENT_RESEARCH-history-through-2026-12-02.md) is preserved byte for byte. Its prices, priorities and publication statements describe their original sessions. The [maintenance record](research/integrated/repository-maintenance-2026-12-03/README.md) documents the navigation changes and preservation checks.
 

@@ -1,0 +1,433 @@
+{
+  "claims": [
+    {
+      "id": "KC01",
+      "type": "FACT",
+      "claim": "Official completed 9 December close is INR 630 for KIRLPNU EQ, ISIN INE811A01038.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-12-09",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "PARENT_M1"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Identity and price",
+      "verification_limit": "One completed session, not an executable fill or average liquidity."
+    },
+    {
+      "id": "KC02",
+      "type": "FACT",
+      "claim": "October 27 cover gives 129,969,580 issued shares after the August two-for-one split.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-10-27",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K2"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Per-share claims",
+      "verification_limit": "Current full award rollforward not obtained."
+    },
+    {
+      "id": "KC03",
+      "type": "INFERENCE",
+      "claim": "Mechanical September TTM revenue is 1,748.035 crore and operating EBITDA is 351.599 crore.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "FY26 plus H1 FY27 less H1 FY26",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1",
+        "K2"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Starting operating scale",
+      "verification_limit": "Mixed perimeter, rounded interim data. EBITDA strips other income and exceptionals."
+    },
+    {
+      "id": "KC04",
+      "type": "INFERENCE",
+      "claim": "Selected historical owner-cash diagnostic is 160.792 crore.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "Mechanical September TTM",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1",
+        "K2"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Historical cash conversion",
+      "verification_limit": "Before acquisition and principal. Land-gain cash treatment and comparative regrouping unresolved."
+    },
+    {
+      "id": "KC05",
+      "type": "FACT",
+      "claim": "September cash is 68.7 crore and current investments are 442.8 crore. Other bank balances of 3.6 crore are separate.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-09-30",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K2"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Opening liquidity",
+      "verification_limit": "No claim all investment realization is tax-free or immediately distributable."
+    },
+    {
+      "id": "KC06",
+      "type": "FACT",
+      "claim": "March other-bank funds of 3.43 crore are earmarked unpaid-dividend balances.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-03-31",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Restricted cash exclusion",
+      "verification_limit": "September full note not published. Entire September other-bank line excluded conservatively."
+    },
+    {
+      "id": "KC07",
+      "type": "FACT",
+      "claim": "September noncurrent investments of 144.5 crore are separate from operating cash.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-09-30",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K2"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Noncore value",
+      "verification_limit": "No full September holdings schedule or realization-tax computation."
+    },
+    {
+      "id": "KC08",
+      "type": "SCENARIO_ASSUMPTION",
+      "claim": "The model applies a 30 crore cash haircut and 50% noncurrent-equity realization, with 0% and 100% alternatives.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "Forward model",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1",
+        "K2"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Cash and terminal sensitivity",
+      "verification_limit": "Analyst assumptions, not reported restrictions or fair value determinations."
+    },
+    {
+      "id": "KC09",
+      "type": "FACT",
+      "claim": "The FY26 labour-code exceptional expense is 14.098 crore.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "FY26",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Finite employee claim",
+      "verification_limit": "Cash settlement timing and any amount already paid are unknown."
+    },
+    {
+      "id": "KC10",
+      "type": "SCENARIO_ASSUMPTION",
+      "claim": "The full 14.098 crore labour claim is paid in year 1 without another tax benefit.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "Forward year 1",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Funded normalization",
+      "verification_limit": "Conservative relative to possible partial prior payment. No-payment sensitivity supplied."
+    },
+    {
+      "id": "KC11",
+      "type": "FACT",
+      "claim": "The dated Crisil facility table comprises 40 crore cash credit and 800 crore nonfund limits.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-05-05",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K12"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Available financing",
+      "verification_limit": "Not current bank confirmation. Renewal would be assumed if drawn. No core draw required."
+    },
+    {
+      "id": "KC12",
+      "type": "FACT",
+      "claim": "FY26 outstanding capital commitments are 11.01 crore and performance guarantees are 317.996 crore.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-03-31",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Claims and contingent risk",
+      "verification_limit": "Not additive funded debt. Capital commitments included in capex, no guarantee loss rate inferred."
+    },
+    {
+      "id": "KC13",
+      "type": "ISSUER_ASSERTION",
+      "claim": "Management reports an October 1 order book of 2,040 crore and 1,060 CNG stations under O&M.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-10-01 and October 27 call",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K7"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Demand and installed service base",
+      "verification_limit": "No equation from backlog or station count to collected owner cash."
+    },
+    {
+      "id": "KC14",
+      "type": "ISSUER_ASSERTION",
+      "claim": "Management states precision-order documentation was incomplete and dispatch had started after correction.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-10-27",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K7"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Execution reliability",
+      "verification_limit": "Acceptance, collections and concessions not independently verified."
+    },
+    {
+      "id": "KC15",
+      "type": "FACT_ABOUT_PRIOR_GUIDANCE",
+      "claim": "January 23 management expected FY26 sales of 1,800 to 1,850 crore and smoother FY27 quarterly sales.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-01-23",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K17"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Promise/action/outcome history",
+      "verification_limit": "Guidance primarily standalone. No retrospective rewriting of original forecast."
+    },
+    {
+      "id": "KC16",
+      "type": "FACT",
+      "claim": "FY26 standalone sales are 1,759.2 crore, PBT is 342.2 crore, and pre-exceptional PBT is 356.2 crore.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "FY26",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K2"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Outcome versus guidance",
+      "verification_limit": "Clear sales miss. PBT comparison depends on treatment of labour-code expense."
+    },
+    {
+      "id": "KC17",
+      "type": "ISSUER_ASSERTION",
+      "claim": "January Zephyros units were internal demonstrators. October sold units had not been commissioned.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-01-23 and 2026-10-27",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K17",
+        "K7"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Product adoption",
+      "verification_limit": "Sold is not installed or a demonstrated paid customer outcome."
+    },
+    {
+      "id": "KC18",
+      "type": "ISSUER_ASSERTION",
+      "claim": "Management states some of the 320 crore PLI plan was already deployed and further spending would track sales.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-10-27",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K7"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Project phasing",
+      "verification_limit": "Already-deployed amount unquantified.300 crore remaining in model is assumption."
+    },
+    {
+      "id": "KC19",
+      "type": "FACT",
+      "claim": "The NTPC award register includes Kirloskar compressor, spare and maintenance contracts.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "Awards June\u2013October 2026",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K10"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Buyer corroboration",
+      "verification_limit": "Awards not paid invoices. Duplicate contract rows preserved, not summed."
+    },
+    {
+      "id": "KC20",
+      "type": "FACT",
+      "claim": "Kobe Steel confirms a collaboration memorandum with KPCL.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-10-27",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K8",
+        "K9"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Capability and counterparty corroboration",
+      "verification_limit": "No commercial terms, exclusivity, orders or contribution guaranteed."
+    },
+    {
+      "id": "KC21",
+      "type": "FACT_ABOUT_PLAN",
+      "claim": "Atlas Copco announced a 25,000 square metre Indian factory investment in 2023.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2023-08-25",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K11"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Competitive supply response",
+      "verification_limit": "Historical plan only. Current completion/utilization not verified."
+    },
+    {
+      "id": "KC22",
+      "type": "FACT",
+      "claim": "The auditor reports user-identification gaps for certain parent stock entries and subsidiary common logins, without observed tampering.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "FY26",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Independent integrity/control gate",
+      "verification_limit": "Unmodified opinion does not establish current remediation. Not misconduct evidence."
+    },
+    {
+      "id": "KC23",
+      "type": "FACT",
+      "claim": "The remaining 44.74% of SCIPL was purchased in May 2026. The 99.49% KSEA purchase completed on August 3.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "2026-05 and2026-08",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K2",
+        "K15"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Acquisition capital and minorities",
+      "verification_limit": "Completed cash already in September balance. Investment returns and related-party fairness not established."
+    },
+    {
+      "id": "KC24",
+      "type": "MIXED",
+      "claim": "Named finance and secretarial continuity, MD succession, and November retirement and appointment are documented.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "January\u2013November 2026",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1",
+        "K7",
+        "K13",
+        "K14",
+        "K17"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Team depth",
+      "verification_limit": "Positions and experience do not prove delegation or team effectiveness."
+    },
+    {
+      "id": "KC25",
+      "type": "ISSUER_ASSERTION",
+      "claim": "The FY26 essential safety table reports 20 worker injuries versus 13, two employee injuries versus three, and no fatalities.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "FY26",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Employee stakeholder evidence",
+      "verification_limit": "Later core table uses different year labels and frequency rates. No harmonized trend or independent safety clearance."
+    },
+    {
+      "id": "KC26",
+      "type": "SCENARIO_ASSUMPTION",
+      "claim": "Working growth is 15% for five years and 9% for five years, with margin increasing from 18% to 20% and NWC at 20.5% of revenue.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "Ten forward analytical years",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Operating forecast",
+      "verification_limit": "Analyst path, no calibrated probability. Catch-up shipments do not demonstrate durable compounding."
+    },
+    {
+      "id": "KC27",
+      "type": "SCENARIO_ASSUMPTION",
+      "claim": "Twenty times next-year fully funded cash and retained 21.82 times operating EBITDA are alternative exit conventions.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "Five-year and ten-year exit",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Valuation",
+      "verification_limit": "Different assumed terminal multiples dominate returns. Neither is a verified market exit price."
+    },
+    {
+      "id": "KC28",
+      "type": "UNKNOWN",
+      "claim": "Paid product-level contribution, commissioning outcomes, the current award rollforward and current control remediation remain missing.",
+      "security": "KIRLPNU EQ INE811A01038",
+      "reporting_scope": "Scope in claim and period, consolidated model unless explicitly standalone",
+      "source_period": "As of 2026-12-10",
+      "observed_on_ist": "2026-12-10",
+      "source_ids": [
+        "K1",
+        "K2",
+        "K7"
+      ],
+      "source_details_and_original_custody": "source-manifest.json, or parent reference/source-manifest.json for PARENT_M1",
+      "decision_affected": "Purchase evidence",
+      "verification_limit": "Absence is not a zero value or adverse finding."
+    }
+  ],
+  "status": "Source facts, issuer assertions, analyst inferences and scenario assumptions are distinct. Forecast outputs in results.json are conditional arithmetic, not source facts."
+}
