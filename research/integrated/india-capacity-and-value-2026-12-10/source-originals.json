@@ -1,0 +1,2203 @@
+{
+  "schema_version": 1,
+  "scope": "Original-source custody for India capital choices, 10 December 2026. This inventory is not a financial result or a new market observation.",
+  "verified_at_utc": "2026-12-10T14:49:14.024920+00:00",
+  "originals_root_repository_relative": "work/india-capacity-value/originals",
+  "path_conventions": {
+    "original_path": "originals[].path is relative to --originals-root",
+    "archive_member": "originals/ followed by original path",
+    "receipt_and_evidence_paths": "Relative to this packet directory"
+  },
+  "definitions": {
+    "capture_state": "Actual retained bytes were rehashed and matched to every applicable receipt. This alone does not validate the source statements.",
+    "format_check": "Structural parse or document signature check performed during inventory assembly. Not a fresh semantic audit.",
+    "inspection_records": "Dated session inspection scope documented by the named author or integrator. Raw pending-inspection capture labels are preserved in aliases.",
+    "deduplication": "One member per actual relative file path. Identical contents at different source paths remain distinct requests and are not counted as independent economic evidence.",
+    "derivatives": "Extracted text and rendered PNG files were identified and rehashed but excluded from original counts, bytes and ZIP membership."
+  },
+  "totals": {
+    "original_file_count": 40,
+    "original_bytes": 106989628,
+    "source_alias_records": 60,
+    "retrieval_failure_events": 2,
+    "processing_failure_records": 7,
+    "excluded_derivative_count": 26,
+    "excluded_derivative_bytes": 6670208
+  },
+  "groups": {
+    "ccl": {
+      "original_file_count": 7,
+      "original_bytes": 36755306
+    },
+    "cms": {
+      "original_file_count": 15,
+      "original_bytes": 21738448
+    },
+    "competition": {
+      "original_file_count": 7,
+      "original_bytes": 12447725
+    },
+    "market": {
+      "original_file_count": 2,
+      "original_bytes": 223262
+    },
+    "pricol": {
+      "original_file_count": 9,
+      "original_bytes": 35824887
+    }
+  },
+  "originals": [
+    {
+      "path": "ccl/announcements-dec08-dec10.json",
+      "repository_path": "work/india-capacity-value/originals/ccl/announcements-dec08-dec10.json",
+      "archive_member": "originals/ccl/announcements-dec08-dec10.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "JSON",
+        "method": "Standard-library JSON parse",
+        "top_level_type": "list",
+        "top_level_rows": 0
+      },
+      "aliases": [
+        {
+          "receipt_path": "ccl/capture-receipts.json",
+          "source_id": "S6",
+          "recorded_id": "announcements-dec08-dec10.json",
+          "requested_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=CCL&from_date=08-12-2026&to_date=10-12-2026",
+          "final_url": "https://www.nseindia.in/api/corporate-announcements?index=equities&symbol=CCL&from_date=08-12-2026&to_date=10-12-2026",
+          "source_date": "2026-12-08 through 2026-12-10 scoped query",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:24.912842+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_PENDING_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "STRUCTURED_RESPONSE_PARSED",
+          "details": "`announcements-dec08-dec10.json`, original two-byte `[]` response. No new rows in this exact response. Not comprehensive exchange/news coverage.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "ccl/annual-fy26.pdf",
+      "repository_path": "work/india-capacity-value/originals/ccl/annual-fy26.pdf",
+      "archive_member": "originals/ccl/annual-fy26.pdf",
+      "bytes": 17929471,
+      "sha256": "0dac7bbe571a69ff0738f52e1e2934b85417b7928a922affb9d5828153e763e6",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "ccl/capture-receipts.json",
+          "source_id": "S3",
+          "recorded_id": "annual-fy26.pdf",
+          "requested_url": "https://nsearchives.nseindia.in/annual_reports/AR_30394_CCL_2025_2026_A_17929471_17082026222101.pdf",
+          "final_url": "https://nsearchives.nseindia.in/annual_reports/AR_30394_CCL_2025_2026_A_17929471_17082026222101.pdf",
+          "source_date": "2026-08-17",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.755160+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_PENDING_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_PAGES_VISUALLY_INSPECTED",
+          "details": "`annual-fy26.pdf`. Printed pages 30–32, 214–215, 220–221, 245 and 252–254 inspected for the scoped claims. PDF pages 241 and 249, printed 245 and 253, visually checked. Raw inventory, advances, receivables, payables, raw purchases, repairs and reported capital structure. Closing balances are not average day measures. Group aggregates are not a new FDC plant specification.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "ccl/call-oct16.pdf",
+      "repository_path": "work/india-capacity-value/originals/ccl/call-oct16.pdf",
+      "archive_member": "originals/ccl/call-oct16.pdf",
+      "bytes": 875232,
+      "sha256": "90d86b384bd2699ecf3b7d7c7422164b606b6af07539c8f1ffa106904784eb15",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "ccl/capture-receipts.json",
+          "source_id": "S1",
+          "recorded_id": "call-oct16.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CCL_21102026175354_transcriptccl.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CCL_21102026175354_transcriptccl.pdf",
+          "source_date": "2026-10-21",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.757313+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_PENDING_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "`call-oct16.pdf`, 20 pages, original bytes plus text checked. PDF pages 8–9, 14–16 and 19–20. Capacity alternatives, historical cost reference, approximate lead time, desired volume underwriting and temporary bridge. All are issuer statements. Actual unit contribution, commercial contracts and future outcomes remain unknown.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "ccl/h1-fy27.pdf",
+      "repository_path": "work/india-capacity-value/originals/ccl/h1-fy27.pdf",
+      "archive_member": "originals/ccl/h1-fy27.pdf",
+      "bytes": 10905764,
+      "sha256": "f73e9f993d3dddc97d7b4e3be9ea06b02866b26aa218e431685cd9def27fcf0b",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "ccl/capture-receipts.json",
+          "source_id": "S4",
+          "recorded_id": "h1-fy27.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CCL_15102026203337_CCLBMOUTCOME.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CCL_15102026203337_CCLBMOUTCOME.pdf",
+          "source_date": "2026-10-15",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.756079+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_PENDING_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_PAGES_VISUALLY_INSPECTED",
+          "details": "`h1-fy27.pdf`, PDF pages 9–10 rendered and visually checked. Reproduces the earlier annual cash diagnostic, with explicit tax and sustaining-capex assumptions. Comparison cash-flow column is full FY26. Cash balance of449.6267cr uses the balance sheet. Cash-flow table rounds to449.6266cr.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "ccl/issued-shares-sep28.pdf",
+      "repository_path": "work/india-capacity-value/originals/ccl/issued-shares-sep28.pdf",
+      "archive_member": "originals/ccl/issued-shares-sep28.pdf",
+      "bytes": 521132,
+      "sha256": "cb944e5c9427803cf05b6332fa77b8a3933eff680db2d6c755d38f37471af79f",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "ccl/capture-receipts.json",
+          "source_id": "S5",
+          "recorded_id": "issued-shares-sep28.pdf",
+          "requested_url": "https://nsearchives.nseindia.in/corporate/CCL_28092026145811_All.pdf",
+          "final_url": "https://nsearchives.nseindia.in/corporate/CCL_28092026145811_All.pdf",
+          "source_date": "2026-09-28",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.759783+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_PENDING_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "`issued-shares-sep28.pdf`, text inspected. Issued shares133,527,920 unchanged after trust transfer. Later broad capital audit not implied.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "ccl/rating-dec02.pdf",
+      "repository_path": "work/india-capacity-value/originals/ccl/rating-dec02.pdf",
+      "archive_member": "originals/ccl/rating-dec02.pdf",
+      "bytes": 572657,
+      "sha256": "ea364ca2a5cf156c2d76cb8acc8c41d25c1e4045386be470982ed16615bfb535",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "ccl/capture-receipts.json",
+          "source_id": "S2",
+          "recorded_id": "rating-dec02.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CCL_02122026194019_Credit_Rating_December_2026.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CCL_02122026194019_Credit_Rating_December_2026.pdf",
+          "source_date": "2026-12-02",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.754306+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_PENDING_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "`rating-dec02.pdf`, 9 pages. PDF pages 2–6 read. Group undrawn limits, Vietnam working-capital subset, rating premise and cash/funding risk. Issuer-compensated credit opinion. No legal drawdown eligibility or plant sanction established.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "ccl/tata-q2-fy27.pdf",
+      "repository_path": "work/india-capacity-value/originals/ccl/tata-q2-fy27.pdf",
+      "archive_member": "originals/ccl/tata-q2-fy27.pdf",
+      "bytes": 5951048,
+      "sha256": "19aebb3b33d5bb01cc603e55a373326d19b36896453ab7163e06829a74b01469",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "ccl/capture-receipts.json",
+          "source_id": "S7",
+          "recorded_id": "tata-q2-fy27.pdf",
+          "requested_url": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2026-10/102626_TCPL_Q2FY27%20Investor%20Presentation.pdf",
+          "final_url": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2026-10/102626_TCPL_Q2FY27%20Investor%20Presentation.pdf",
+          "source_date": "2026-10-26",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:23.418095+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_PENDING_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "competition-challenge.md",
+          "source_id": "C3",
+          "recorded_id": "C3",
+          "requested_url": null,
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": null,
+          "raw_capture_status": null,
+          "http_status": null,
+          "source_scope": "Shared Tata presentation used in the integrated competition challenge."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "`tata-q2-fy27.pdf`, 29 pages. PDF page21 text checked. Solubles volume+21% and constant-currency revenue+23%, issuer claims. This does not establish commissioning of the earlier5,500t project. Root supplies the separate original project disclosure and broader competition challenge.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        },
+        {
+          "state": "SELECTED_TEXT_INDEPENDENTLY_INSPECTED_DURING_INTEGRATION",
+          "details": "PDF page 21 was also read independently during integration.",
+          "evidence_path": "competition-challenge.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/agm_voting.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/agm_voting.pdf",
+      "archive_member": "originals/cms/agm_voting.pdf",
+      "bytes": 3166963,
+      "sha256": "2d1bae1e3e51718aa656d427dd0620a0325f6806f97c965d3e704a9bdd8c1ba8",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C5",
+          "recorded_id": "agm_voting.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/Voting_543441_21092026231123.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/Voting_543441_21092026231123.pdf",
+          "source_date": "2026-09-21",
+          "source_period": "AGM cutoff14September2026",
+          "observed_at_utc": "2026-12-10T14:21:09.982990+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "agm_voting.pdf",
+          "recorded_id": "agm_voting.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/Voting_543441_21092026231123.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/Voting_543441_21092026231123.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:09.982990+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "TEXT_EXTRACTED_FOR_CONTINUITY_NO_NEW_INDEPENDENT_CLAIM",
+          "details": "Original retained and text extracted. Current denominator established byC12/C15.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/announcements_20261128_20261210.json",
+      "repository_path": "work/india-capacity-value/originals/cms/announcements_20261128_20261210.json",
+      "archive_member": "originals/cms/announcements_20261128_20261210.json",
+      "bytes": 1380,
+      "sha256": "28a5999d675f8c10636a23288e86609f1995ebf0b999b4a897aaf2c6eba40fd6",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "JSON",
+        "method": "Standard-library JSON parse",
+        "top_level_type": "list",
+        "top_level_rows": 1
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C6A",
+          "recorded_id": "announcements_20261128_20261210.json",
+          "requested_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "final_url": "https://www.nseindia.in/api/corporate-announcements?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "source_date": null,
+          "source_period": "28November-10December query",
+          "observed_at_utc": "2026-12-10T14:21:16.995900+00:00",
+          "raw_capture_status": "ORIGINAL_JSON_RESPONSE_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "announcements_20261128_20261210.json",
+          "recorded_id": "announcements_20261128_20261210.json",
+          "requested_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "final_url": "https://www.nseindia.in/api/corporate-announcements?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:16.995900+00:00",
+          "raw_capture_status": "ORIGINAL_JSON_RESPONSE_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "STRUCTURED_RESPONSE_PARSED",
+          "details": "One row,4December meeting notice. Bounded query, not certified exchange completeness.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/annual_fy26.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/annual_fy26.pdf",
+      "archive_member": "originals/cms/annual_fy26.pdf",
+      "bytes": 8261846,
+      "sha256": "880184e08744ef6eda30eb7f992344cd493a15536c126b3de5538d000a17fe89",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C1",
+          "recorded_id": "annual_fy26.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/annual_reports/AR_30753_CMSINFO_2025_2026_A_8261846_27082026202233.pdf",
+          "final_url": "https://nsearchives.nseindia.com/annual_reports/AR_30753_CMSINFO_2025_2026_A_8261846_27082026202233.pdf",
+          "source_date": "2026-08-27",
+          "source_period": "Audited14May2026, exchange filing27August2026",
+          "observed_at_utc": "2026-12-10T14:21:09.979989+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "annual_fy26.pdf",
+          "recorded_id": "annual_fy26.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/annual_reports/AR_30753_CMSINFO_2025_2026_A_8261846_27082026202233.pdf",
+          "final_url": "https://nsearchives.nseindia.com/annual_reports/AR_30753_CMSINFO_2025_2026_A_8261846_27082026202233.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:09.979989+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Text checked: capital allocation, share capital, PDF109 cash,118-119 assets/loans,126 leases. No fresh financial-page image inspection.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/call_h1fy27.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/call_h1fy27.pdf",
+      "archive_member": "originals/cms/call_h1fy27.pdf",
+      "bytes": 581502,
+      "sha256": "cded9c5ec4c5e0f00525b343af3bef5d8036da344868366d6a4339bba40aba7a",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C3",
+          "recorded_id": "call_h1fy27.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_18112026164906_TranscriptSEIntimationsd.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_18112026164906_TranscriptSEIntimationsd.pdf",
+          "source_date": "2026-11-18",
+          "source_period": "Call14November2026",
+          "observed_at_utc": "2026-12-10T14:21:09.983751+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "call_h1fy27.pdf",
+          "recorded_id": "call_h1fy27.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_18112026164906_TranscriptSEIntimationsd.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_18112026164906_TranscriptSEIntimationsd.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:09.983751+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Text checked: business/mix, capital claims, PDF12-13 capex/aging and20 customer loan.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/cms_disclosure_index.html",
+      "repository_path": "work/india-capacity-value/originals/cms/cms_disclosure_index.html",
+      "archive_member": "originals/cms/cms_disclosure_index.html",
+      "bytes": 148452,
+      "sha256": "5f3ad5b707a1bd9ae03014dee67cef9c1e8626bdce6a64740ed740d7377a6140",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C11",
+          "recorded_id": "cms_disclosure_index.html",
+          "requested_url": "https://www.cms.com/announcements-and-disclosures/index",
+          "final_url": "https://www.cms.com/announcements-and-disclosures/index",
+          "source_date": null,
+          "source_period": "Live page observed10December",
+          "observed_at_utc": "2026-12-10T14:23:28.688012+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_BYTES_CAPTURED_CONTENT_SCOPE_INSPECTED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-02.json",
+          "source_id": "cms_disclosure_index.html",
+          "recorded_id": "cms_disclosure_index.html",
+          "requested_url": "https://www.cms.com/announcements-and-disclosures/index",
+          "final_url": "https://www.cms.com/announcements-and-disclosures/index",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:23:28.688012+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_RESPONSE_CAPTURED_PENDING_CONTENT_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Titles and allotment/buyback links inspected. Latest exchange coverage incomplete.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/cms_ir_index.html",
+      "repository_path": "work/india-capacity-value/originals/cms/cms_ir_index.html",
+      "archive_member": "originals/cms/cms_ir_index.html",
+      "bytes": 50435,
+      "sha256": "1383eb1af8c63d7d38b4238de37895951804c79dee345fea0825b4cd322e8c3d",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C10",
+          "recorded_id": "cms_ir_index.html",
+          "requested_url": "https://www.cms.com/investor-relations",
+          "final_url": "https://www.cms.com/investor-relations",
+          "source_date": null,
+          "source_period": "Live page observed10December",
+          "observed_at_utc": "2026-12-10T14:21:21.389579+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_BYTES_CAPTURED_CONTENT_SCOPE_INSPECTED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "cms_ir_index.html",
+          "recorded_id": "cms_ir_index.html",
+          "requested_url": "https://www.cms.com/investor-relations",
+          "final_url": "https://www.cms.com/investor-relations",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:21.389579+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_RESPONSE_CAPTURED_PENDING_CONTENT_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Investor index and latest period read. Not a complete exchange inventory.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/esop_june2026.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/esop_june2026.pdf",
+      "archive_member": "originals/cms/esop_june2026.pdf",
+      "bytes": 2053748,
+      "sha256": "9bcdd2c5bfbdd368dae4ed879a1b5cd13594a7d6a7cef40e6d15fcc573ffd762",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C15",
+          "recorded_id": "esop_june2026.pdf",
+          "requested_url": "https://www.cms.com/secretarial-admin/uploads/investor/announcements-and-disclosures/financial-year/esopallotmentjune2026.pdf",
+          "final_url": "https://www.cms.com/secretarial-admin/uploads/investor/announcements-and-disclosures/financial-year/esopallotmentjune2026.pdf",
+          "source_date": "2026-06-19",
+          "source_period": "19June allotment after buyback",
+          "observed_at_utc": "2026-12-10T14:24:56.336173+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-03.json",
+          "source_id": "esop_june2026.pdf",
+          "recorded_id": "esop_june2026.pdf",
+          "requested_url": "https://www.cms.com/secretarial-admin/uploads/investor/announcements-and-disclosures/financial-year/esopallotmentjune2026.pdf",
+          "final_url": "https://www.cms.com/secretarial-admin/uploads/investor/announcements-and-disclosures/financial-year/esopallotmentjune2026.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:24:56.336173+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Original1pagePDF text checked. Exact365000newshares,4939126retired and160063415post-event.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/h1fy27.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/h1fy27.pdf",
+      "archive_member": "originals/cms/h1fy27.pdf",
+      "bytes": 5219082,
+      "sha256": "d09e13a0255f81000cfa04d240e7dcff300482a0e8d2a0111b0ff8c093c523b0",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C2",
+          "recorded_id": "h1fy27.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026211617_OutcomeofBoardMeetingfinal.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026211617_OutcomeofBoardMeetingfinal.pdf",
+          "source_date": "2026-11-13",
+          "source_period": "H1 to30September2026",
+          "observed_at_utc": "2026-12-10T14:21:09.980961+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "h1fy27.pdf",
+          "recorded_id": "h1fy27.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026211617_OutcomeofBoardMeetingfinal.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026211617_OutcomeofBoardMeetingfinal.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:09.980961+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "PDF7-9 consolidated profit, balance and cash statements text checked.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/investor_meeting_20261204.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/investor_meeting_20261204.pdf",
+      "archive_member": "originals/cms/investor_meeting_20261204.pdf",
+      "bytes": 307525,
+      "sha256": "a21270158513fca08b9182a43493c6f450c4f3a9c70aa0bfd952e8925e595cb6",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C13",
+          "recorded_id": "investor_meeting_20261204.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_04122026171548_InvestormeetSD.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_04122026171548_InvestormeetSD.pdf",
+          "source_date": "2026-12-04",
+          "source_period": "Scheduled10December11:00-12:00IST",
+          "observed_at_utc": "2026-12-10T14:23:28.687461+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-02.json",
+          "source_id": "investor_meeting_20261204.pdf",
+          "recorded_id": "investor_meeting_20261204.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_04122026171548_InvestormeetSD.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_04122026171548_InvestormeetSD.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:23:28.687461+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Primary web text read. Public information notice, not proof of meeting outcome.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/presentation_h1fy27.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/presentation_h1fy27.pdf",
+      "archive_member": "originals/cms/presentation_h1fy27.pdf",
+      "bytes": 1267658,
+      "sha256": "5088e50e20b59462e0e9ba01b0a557b52d113ebf600ec3da32378f9c452cdab5",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C4",
+          "recorded_id": "presentation_h1fy27.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026205917_InvestorCallPresentation.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026205917_InvestorCallPresentation.pdf",
+          "source_date": "2026-11-13",
+          "source_period": "H1 FY27",
+          "observed_at_utc": "2026-12-10T14:21:09.982326+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "presentation_h1fy27.pdf",
+          "recorded_id": "presentation_h1fy27.pdf",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026205917_InvestorCallPresentation.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/CMSINFO_13112026205917_InvestorCallPresentation.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:09.982326+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "TEXT_EXTRACTED_FOR_CONTINUITY_NO_NEW_INDEPENDENT_CLAIM",
+          "details": "Original retained and text extracted. Continuity corroboration, no new independent claim.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/rbi_oct2025.html",
+      "repository_path": "work/india-capacity-value/originals/cms/rbi_oct2025.html",
+      "archive_member": "originals/cms/rbi_oct2025.html",
+      "bytes": 165092,
+      "sha256": "4e7eb2c8c1e6f2d0156b0730dbccebfbe25f5494b16b0ffe26a4e992883b555b",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C8",
+          "recorded_id": "rbi_oct2025.html",
+          "requested_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=176",
+          "final_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=176",
+          "source_date": null,
+          "source_period": "October2025 provisional",
+          "observed_at_utc": "2026-12-10T14:21:17.726123+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_BYTES_CAPTURED_CONTENT_SCOPE_INSPECTED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "rbi_oct2025.html",
+          "recorded_id": "rbi_oct2025.html",
+          "requested_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=176",
+          "final_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=176",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.726123+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_RESPONSE_CAPTURED_PENDING_CONTENT_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Header, total row and26numeric columns read in HTML and primary web extraction. Value units INR000.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/rbi_oct2026.html",
+      "repository_path": "work/india-capacity-value/originals/cms/rbi_oct2026.html",
+      "archive_member": "originals/cms/rbi_oct2026.html",
+      "bytes": 166119,
+      "sha256": "7f39cc243d6d92c4d38f5b732112958e7486f969dca59f7c07f2a390da181d96",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C7",
+          "recorded_id": "rbi_oct2026.html",
+          "requested_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=188",
+          "final_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=188",
+          "source_date": null,
+          "source_period": "October2026 provisional",
+          "observed_at_utc": "2026-12-10T14:21:17.280887+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_BYTES_CAPTURED_CONTENT_SCOPE_INSPECTED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "rbi_oct2026.html",
+          "recorded_id": "rbi_oct2026.html",
+          "requested_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=188",
+          "final_url": "https://www.rbi.org.in/scripts/ATMView.aspx?atmid=188",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.280887+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_RESPONSE_CAPTURED_PENDING_CONTENT_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Header, total row and26numeric columns read in HTML and primary web extraction. Value units INR000.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/rbi_psi_oct2026.html",
+      "repository_path": "work/india-capacity-value/originals/cms/rbi_psi_oct2026.html",
+      "archive_member": "originals/cms/rbi_psi_oct2026.html",
+      "bytes": 158139,
+      "sha256": "965325d3c6194085ce4ef5d8c1e5843b91316a20fb8724b20cf2deb0c2e5a716",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C9",
+          "recorded_id": "rbi_psi_oct2026.html",
+          "requested_url": "https://www.rbi.org.in/scriptS/PSIUserView.aspx?Id=65",
+          "final_url": "https://www.rbi.org.in/scriptS/PSIUserView.aspx?Id=65",
+          "source_date": null,
+          "source_period": "October2026 provisional",
+          "observed_at_utc": "2026-12-10T14:21:19.815303+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_BYTES_CAPTURED_CONTENT_SCOPE_INSPECTED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "rbi_psi_oct2026.html",
+          "recorded_id": "rbi_psi_oct2026.html",
+          "requested_url": "https://www.rbi.org.in/scriptS/PSIUserView.aspx?Id=65",
+          "final_url": "https://www.rbi.org.in/scriptS/PSIUserView.aspx?Id=65",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:19.815303+00:00",
+          "raw_capture_status": "ORIGINAL_HTML_RESPONSE_CAPTURED_PENDING_CONTENT_INSPECTION",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Primary table text inspected for scope. Not mixed with bankwise ATM counts.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/sast_20261128_20261210.json",
+      "repository_path": "work/india-capacity-value/originals/cms/sast_20261128_20261210.json",
+      "archive_member": "originals/cms/sast_20261128_20261210.json",
+      "bytes": 28,
+      "sha256": "4a9c86d3493e06f2d6a05cbc88290c94aa423e9ae17c825dae2868c4ee60aeae",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "JSON",
+        "method": "Standard-library JSON parse",
+        "top_level_type": "dict"
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C6B",
+          "recorded_id": "sast_20261128_20261210.json",
+          "requested_url": "https://www.nseindia.com/api/corporate-sast-reg29?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "final_url": "https://www.nseindia.in/api/corporate-sast-reg29?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "source_date": null,
+          "source_period": "28November-10December query",
+          "observed_at_utc": "2026-12-10T14:21:17.136648+00:00",
+          "raw_capture_status": "ORIGINAL_JSON_RESPONSE_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-01.json",
+          "source_id": "sast_20261128_20261210.json",
+          "recorded_id": "sast_20261128_20261210.json",
+          "requested_url": "https://www.nseindia.com/api/corporate-sast-reg29?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "final_url": "https://www.nseindia.in/api/corporate-sast-reg29?index=equities&symbol=CMSINFO&from_date=28-11-2026&to_date=10-12-2026",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:17.136648+00:00",
+          "raw_capture_status": "ORIGINAL_JSON_RESPONSE_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "STRUCTURED_RESPONSE_PARSED",
+          "details": "Empty acqNameList/data. Positive BSE disclosureC12 exposes coverage limitation.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "cms/sbi_disposal_20261204.pdf",
+      "repository_path": "work/india-capacity-value/originals/cms/sbi_disposal_20261204.pdf",
+      "archive_member": "originals/cms/sbi_disposal_20261204.pdf",
+      "bytes": 190479,
+      "sha256": "8abf34ba2a4b8c700d8a7e01d43cde7e96c7aa4d21bb6f23e4a89b73abd94716",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C12",
+          "recorded_id": "sbi_disposal_20261204.pdf",
+          "requested_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0B6ACF25_91EC_4C9D_AF52_69DB336C35AA_110640.pdf",
+          "final_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0B6ACF25_91EC_4C9D_AF52_69DB336C35AA_110640.pdf",
+          "source_date": "2026-12-04",
+          "source_period": "Letter3December, transaction2December",
+          "observed_at_utc": "2026-12-10T14:23:28.686445+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-02.json",
+          "source_id": "sbi_disposal_20261204.pdf",
+          "recorded_id": "sbi_disposal_20261204.pdf",
+          "requested_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0B6ACF25_91EC_4C9D_AF52_69DB336C35AA_110640.pdf",
+          "final_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0B6ACF25_91EC_4C9D_AF52_69DB336C35AA_110640.pdf",
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:23:28.686445+00:00",
+          "raw_capture_status": "ORIGINAL_PDF_BYTES_CAPTURED",
+          "http_status": 200,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "BOTH_PAGES_VISUALLY_INSPECTED",
+          "details": "Image-only2pagePDF. Both pages rendered and visually inspected.160063415shares, market sale.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "competition/ofi-plma-2026.html",
+      "repository_path": "work/india-capacity-value/originals/competition/ofi-plma-2026.html",
+      "archive_member": "originals/competition/ofi-plma-2026.html",
+      "bytes": 412296,
+      "sha256": "13d1eee86494c3bb9ce8414c500582b46eb0fc7eb3b9dd7d2eb5f86e9a327635",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "competition-sources.json",
+          "source_id": "COMP-OFI-2026",
+          "recorded_id": "COMP-OFI-2026",
+          "requested_url": "https://www.ofi.com/en-us/news-and-events/events/event-plma-2026",
+          "final_url": "https://www.ofi.com/en-us/news-and-events/events/event-plma-2026",
+          "source_date": "Event dated2026-05-19 to2026-05-20, webpage publication date not established",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:24:29.353769+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_RETAINED",
+          "http_status": 200,
+          "source_scope": "Supplier marketing capabilities, no audited shares, margins or buyer-retention proof."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_TEXT_INSPECTED",
+          "details": "Supplier capability wording read. Marketing assertions remain attributed to the supplier.",
+          "evidence_path": "competition-challenge.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "competition/tata-fy26-solubles.html",
+      "repository_path": "work/india-capacity-value/originals/competition/tata-fy26-solubles.html",
+      "archive_member": "originals/competition/tata-fy26-solubles.html",
+      "bytes": 149455,
+      "sha256": "4c8c009d714f655014d305bf7dea1cc21bd50a309c5a186a1891aea708118fb5",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "competition-sources.json",
+          "source_id": "COMP-TATA-FY26",
+          "recorded_id": "COMP-TATA-FY26",
+          "requested_url": "https://www.tataconsumer.com/iar-2025-26/delivering-on-strategy/build-new-opportunities/",
+          "final_url": "https://www.tataconsumer.com/iar-2025-26/delivering-on-strategy/build-new-opportunities/",
+          "source_date": "FY2025-26, exact publication date not established on this webpage",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:24:29.352051+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_RETAINED",
+          "http_status": 200,
+          "source_scope": "Issuer annual-report narrative, expected commissioning in following fiscal year."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_TEXT_INSPECTED",
+          "details": "Relevant Solubles and production-facility wording read in original HTML.",
+          "evidence_path": "competition-challenge.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "competition/tata-vietnam-expansion-20231130.pdf",
+      "repository_path": "work/india-capacity-value/originals/competition/tata-vietnam-expansion-20231130.pdf",
+      "archive_member": "originals/competition/tata-vietnam-expansion-20231130.pdf",
+      "bytes": 270915,
+      "sha256": "4dc4a48e5e5331c5503d57e10ab6338c24405683e77a7b260686dac12037fd67",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "competition-sources.json",
+          "source_id": "COMP-TATA-2023",
+          "recorded_id": "COMP-TATA-2023",
+          "requested_url": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2023-12/capacity-expansion-by-tata-coffee-vietnam-company-limited.pdf",
+          "final_url": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2023-12/capacity-expansion-by-tata-coffee-vietnam-company-limited.pdf",
+          "source_date": "2023-11-30",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:24:29.351173+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_RETAINED",
+          "http_status": 200,
+          "source_scope": "Issuer capacity approval, not commissioning or current project cost."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_TABLE_VISUALLY_INSPECTED",
+          "details": "Original two-page filing retained. Capacity table on PDF page 2 visually inspected.",
+          "evidence_path": "competition-challenge.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "competition/vintage-announcements-20261111-20261210.json",
+      "repository_path": "work/india-capacity-value/originals/competition/vintage-announcements-20261111-20261210.json",
+      "archive_member": "originals/competition/vintage-announcements-20261111-20261210.json",
+      "bytes": 2232,
+      "sha256": "dbcfef90a52ec4b06ed4dd596816580ce119b6280ecc7122721515a5764e3a8a",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "JSON",
+        "method": "Standard-library JSON parse",
+        "top_level_type": "list",
+        "top_level_rows": 3
+      },
+      "aliases": [
+        {
+          "receipt_path": "vintage-announcement-receipt.json",
+          "source_id": null,
+          "recorded_id": null,
+          "requested_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=VINCOFE&from_date=11-11-2026&to_date=10-12-2026",
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:34:02.480247+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_RETAINED",
+          "http_status": null,
+          "source_scope": "Bounded symbol query,11November to10December2026. Not complete exchange or corporate-action coverage."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "STRUCTURED_RESPONSE_PARSED",
+          "details": "Three rows in the bounded symbol/date response. Not comprehensive exchange coverage.",
+          "evidence_path": "vintage-discovery.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "competition/vintage-monitoring-20261112.pdf",
+      "repository_path": "work/india-capacity-value/originals/competition/vintage-monitoring-20261112.pdf",
+      "archive_member": "originals/competition/vintage-monitoring-20261112.pdf",
+      "bytes": 3899245,
+      "sha256": "0c88023ec7fee11ecc1f7090a0ce664df88589601a2d968409245b2929298f5c",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "vintage-capital-sources.json",
+          "source_id": "V3",
+          "recorded_id": null,
+          "requested_url": "https://nsearchives.nseindia.in/corporate/VINTAGE_12112026123620_CL_Montoring_Agency_Report.pdf",
+          "final_url": null,
+          "source_date": "2026-11-12 filing, September 2026 reporting period",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:35:59.348883+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_RETAINED",
+          "http_status": null,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_TEXT_AND_UTILIZATION_TABLE_INSPECTED",
+          "details": "PDF pages 4 and 6–10 initially inspected. During integration, root also checked PDF page 13 table header (printed 12), PDF page 15 total (printed 14), and PDF page 16 footnote. The dated table states ₹191.33cr utilized and ₹0 unutilized through 30 September 2026. The report is not an audit.",
+          "evidence_path": "vintage-discovery.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "competition/vintage-q2-fy27-call.pdf",
+      "repository_path": "work/india-capacity-value/originals/competition/vintage-q2-fy27-call.pdf",
+      "archive_member": "originals/competition/vintage-q2-fy27-call.pdf",
+      "bytes": 4106814,
+      "sha256": "b95300ee671dbac42ad21d6aad321ba48d9691da34fff83fcfadaed4a365422a",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "vintage-source.json",
+          "source_id": "V1",
+          "recorded_id": "COMP-VINTAGE-Q2FY27",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/VINTAGE_11112026120331_Transcripts_letter.pdf",
+          "final_url": null,
+          "source_date": "2026-11-04 call, filed2026-11-11",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:33:26.733739+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_RETAINED",
+          "http_status": null,
+          "source_scope": "Management call, operational claims and future plans. No independently certified capacity returns or share-value case."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_TEXT_INSPECTED",
+          "details": "Call printed pages 3–5 and 9 inspected. Management statements remain attributed claims.",
+          "evidence_path": "vintage-discovery.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "competition/vintage-warrants-20261111.pdf",
+      "repository_path": "work/india-capacity-value/originals/competition/vintage-warrants-20261111.pdf",
+      "archive_member": "originals/competition/vintage-warrants-20261111.pdf",
+      "bytes": 3606768,
+      "sha256": "278ebed64e15cacfab01da45405796c2ecf63e2060bfc38603023c6709fadc98",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "vintage-capital-sources.json",
+          "source_id": "V2",
+          "recorded_id": null,
+          "requested_url": "https://nsearchives.nseindia.in/corporate/VINTAGE_11112026164643_CROutcome.pdf",
+          "final_url": null,
+          "source_date": "2026-11-11",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:35:59.348048+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_RETAINED",
+          "http_status": null,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_TABLE_VISUALLY_INSPECTED",
+          "details": "PDF pages 1 and 3, warrant table visually inspected.",
+          "evidence_path": "vintage-discovery.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "market/nse-equities-20261210.zip",
+      "repository_path": "work/india-capacity-value/originals/market/nse-equities-20261210.zip",
+      "archive_member": "originals/market/nse-equities-20261210.zip",
+      "bytes": 207425,
+      "sha256": "abfebd1f29d736f876f4dd2548cce77a16a0df60a023281998f41708c3cf9dfd",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "ZIP",
+        "method": "Every member CRC checked",
+        "members": [
+          {
+            "name": "BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv",
+            "bytes": 638921
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "receipt_path": "market-sources.json",
+          "source_id": null,
+          "recorded_id": null,
+          "requested_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:20:56.157048+00:00",
+          "raw_capture_status": "OFFICIAL_COMPLETED_EQ_CLOSE",
+          "http_status": null,
+          "source_scope": "Reparsed the exact original bytes after correcting symbol and index-name selectors. Current prices are completed closes, not fills."
+        },
+        {
+          "receipt_path": "reviews/market-capture-initial.json",
+          "source_id": null,
+          "recorded_id": null,
+          "requested_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:20:56.157048+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTION_ASSERTION_FAILED",
+          "http_status": null,
+          "source_scope": "Initial selector expected PRICOL instead of actual PRICOLLTD and uppercase index names. Source bytes were acquired before the parser assertion."
+        },
+        {
+          "receipt_path": "ccl/source-ledger.md",
+          "source_id": "M1",
+          "recorded_id": "M1",
+          "requested_url": null,
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": null,
+          "raw_capture_status": null,
+          "http_status": null,
+          "source_scope": "Shared official equity archive used for the CCL row."
+        },
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "M",
+          "recorded_id": null,
+          "requested_url": null,
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": null,
+          "raw_capture_status": null,
+          "http_status": null,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "STRUCTURED_SOURCE_PARSED_SELECTED_ROWS_VERIFIED",
+          "details": "Reparsed the exact original bytes after correcting symbol and index-name selectors. Current prices are completed closes, not fills.",
+          "evidence_path": "market-and-scope.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        },
+        {
+          "state": "SELECTED_ROW_CHECKED",
+          "details": "CCL EQ, ISIN INE421D01022, completed close used rather than last trade.",
+          "evidence_path": "ccl/source-ledger.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        },
+        {
+          "state": "SELECTED_ROW_INDEPENDENTLY_PARSED",
+          "details": "CMS EQ row independently parsed from shared original ZIP, exact date/ISIN/close matched.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "market/nse-indices-20261210.csv",
+      "repository_path": "work/india-capacity-value/originals/market/nse-indices-20261210.csv",
+      "archive_member": "originals/market/nse-indices-20261210.csv",
+      "bytes": 15837,
+      "sha256": "f5f1d18db67a4e8ab4631783bcaf3ca8293d2bad8e8df483f3f378f8f5e7208e",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "CSV",
+        "method": "Standard-library CSV parse",
+        "data_rows": 146
+      },
+      "aliases": [
+        {
+          "receipt_path": "market-sources.json",
+          "source_id": null,
+          "recorded_id": null,
+          "requested_url": "https://archives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:04.681100+00:00",
+          "raw_capture_status": "OFFICIAL_INDEX_DATED_ROWS",
+          "http_status": null,
+          "source_scope": "Reparsed the exact original bytes after correcting symbol and index-name selectors. Current prices are completed closes, not fills."
+        },
+        {
+          "receipt_path": "reviews/market-capture-initial.json",
+          "source_id": null,
+          "recorded_id": null,
+          "requested_url": "https://archives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:04.681100+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTION_ASSERTION_FAILED",
+          "http_status": null,
+          "source_scope": "Initial selector expected PRICOL instead of actual PRICOLLTD and uppercase index names. Source bytes were acquired before the parser assertion."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "STRUCTURED_SOURCE_PARSED_SELECTED_ROWS_VERIFIED",
+          "details": "Reparsed the exact original bytes after correcting symbol and index-name selectors. Current prices are completed closes, not fills.",
+          "evidence_path": "market-and-scope.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/board-20261113.pdf",
+      "repository_path": "work/india-capacity-value/originals/pricol/board-20261113.pdf",
+      "archive_member": "originals/pricol/board-20261113.pdf",
+      "bytes": 366055,
+      "sha256": "aef8cac58bad0dd52e45f7e837c6f4531ee4f98d2bd090628fba2c06a8b0af8a",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S4",
+          "recorded_id": "board-20261113",
+          "requested_url": "https://pricol.com/wp-content/uploads/2026/11/Board-meeting-Outcome-%E2%80%93-13th-Nov-2026.pdf",
+          "final_url": "https://pricol.com/wp-content/uploads/2026/11/Board-meeting-Outcome-%E2%80%93-13th-Nov-2026.pdf",
+          "source_date": "2026-11-13",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:11.282480+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Conditional secondary sale, not issuer capital"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "PDF extracted text and web rendering checked for seller consideration, conditional completion, one-for-one entitlement and primary price not applicable. Public terms are not the complete private contract",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/call-20261119.pdf",
+      "repository_path": "work/india-capacity-value/originals/pricol/call-20261119.pdf",
+      "archive_member": "originals/pricol/call-20261119.pdf",
+      "bytes": 477893,
+      "sha256": "0b025a276dbabe91ab0bf7501fc5a25465253e67062fe20420ddcc270d29d88a",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S3",
+          "recorded_id": "call-20261119",
+          "requested_url": "https://pricol.com/wp-content/uploads/2026/11/sedisclosuresigned.pdf",
+          "final_url": "https://pricol.com/wp-content/uploads/2026/11/sedisclosuresigned.pdf",
+          "source_date": "Call 2026-11-19, exchange filing 2026-11-23",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:11.284417+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Management capital explanation and scheduled plant milestones"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "PDF text inspected, especially printed pages2–5,7–10. Source confirms management's statements on capital, control preference, customer continuity, technology timing and scheduled plants. It does not independently corroborate customers or financing. [Exchange copy readable in web retrieval](https://nsearchives.nseindia.com/corporate/PRICOLLTD_23112026152253_sedisclosuresigned.pdf)",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/h1-20260930.pdf",
+      "repository_path": "work/india-capacity-value/originals/pricol/h1-20260930.pdf",
+      "archive_member": "originals/pricol/h1-20260930.pdf",
+      "bytes": 2872663,
+      "sha256": "8949caabf77dbb7f71f556bc421d4f55582ab98150259018fba398a7a8a95aed",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "PDF",
+        "method": "Header and end marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S9",
+          "recorded_id": "h1-financials",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/PRICOLLTD_04112026152908_sedisclosure.pdf",
+          "final_url": "https://nsearchives.nseindia.com/corporate/PRICOLLTD_04112026152908_sedisclosure.pdf",
+          "source_date": "Report 2026-09-30, issued 2026-11-04",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:18.084025+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "30 September balances and H1 cash, issued 4 November"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Original PDF pages3and4 rendered and visually inspected. ₹82.22crnoncurrentplus₹428.58crcurrentborrowings equals₹510.80cr. Cash₹120.74cr, standalone₹4.68cr. Inventory676.67+receivables812.77−tradepayables757.93 equals731.51. H1cashflowCFO71.83, PPE174.27, capitaladvance/creditoradjustment23.72, leases3.46andcashfinance17.21 verified. Other operating assumptions remain imported",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/investors.html",
+      "repository_path": "work/india-capacity-value/originals/pricol/investors.html",
+      "archive_member": "originals/pricol/investors.html",
+      "bytes": 31598206,
+      "sha256": "ef260a956308990d4d064e95a703ab274961ced619f1cbfb1a36a13c13a598f9",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S8",
+          "recorded_id": "issuer-investor-index",
+          "requested_url": "https://pricol.com/investors/",
+          "final_url": "https://pricol.com/investors/",
+          "source_date": "Query/indexretrieved 2026-12-10",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:11.280109+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Current issuer index, bounded discovery only"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Original HTML retained, upload-link pattern inspected. Fourteen distinct November/December2026 links in that pattern, all November. This may miss external, differently named or unindexed filings",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/nse-announcements-20261113-1210.json",
+      "repository_path": "work/india-capacity-value/originals/pricol/nse-announcements-20261113-1210.json",
+      "archive_member": "originals/pricol/nse-announcements-20261113-1210.json",
+      "bytes": 5163,
+      "sha256": "ea92658fb43c7797f880a913f294595efb7d8766600b2de398fd93c37c5719ed",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "JSON",
+        "method": "Standard-library JSON parse",
+        "top_level_type": "list",
+        "top_level_rows": 7
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S2",
+          "recorded_id": "nse-20261113-1210",
+          "requested_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=PRICOLLTD&from_date=13-11-2026&to_date=10-12-2026",
+          "final_url": "https://www.nseindia.in/api/corporate-announcements?index=equities&symbol=PRICOLLTD&from_date=13-11-2026&to_date=10-12-2026",
+          "source_date": "Query/indexretrieved 2026-12-10",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:11.281710+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Bounded transaction-to-observation filing check"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Seven rows parsed, latest23November15:23:04. Returned symbol/ISIN agrees with PRICOLLTD/INE726V01018",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/nse-announcements-20261208-10.json",
+      "repository_path": "work/india-capacity-value/originals/pricol/nse-announcements-20261208-10.json",
+      "archive_member": "originals/pricol/nse-announcements-20261208-10.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "JSON",
+        "method": "Standard-library JSON parse",
+        "top_level_type": "list",
+        "top_level_rows": 0
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S1",
+          "recorded_id": "nse-20261208-10",
+          "requested_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=PRICOLLTD&from_date=08-12-2026&to_date=10-12-2026",
+          "final_url": "https://www.nseindia.in/api/corporate-announcements?index=equities&symbol=PRICOLLTD&from_date=08-12-2026&to_date=10-12-2026",
+          "source_date": "Query/indexretrieved 2026-12-10",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:11.281038+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Targeted NSE announcement query, not comprehensive disclosure coverage"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "JSON parsed. HTTP200, two-byte empty array. Only this query's returned coverage",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/p3pl-rating-20261001.html",
+      "repository_path": "work/india-capacity-value/originals/pricol/p3pl-rating-20261001.html",
+      "archive_member": "originals/pricol/p3pl-rating-20261001.html",
+      "bytes": 136380,
+      "sha256": "02e9f61e7091fd9f600a225b5abb07ae905b8efb2dde0a6f1fe2fd776178f045",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S7",
+          "recorded_id": "p3pl-rating-20261001",
+          "requested_url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/PricolPrecisionProductsPrivateLimited_October%2001_%202026_RR_405637.html",
+          "final_url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/PricolPrecisionProductsPrivateLimited_October%2001_%202026_RR_405637.html",
+          "source_date": "2026-10-01",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:25.579466+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Rating premises, dated undrawn sanction and maturity"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Text, capital program, liquidity, Sanand and annexures read. ₹200crtermloan rating,30April2030maturity,₹30crdemandloan and March₹58crundrawn sanction. ₹30crFY27principal and₹55–60crsubsequent-year premise are not a complete September-to-December annual schedule",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/pricol-rating-20261001.html",
+      "repository_path": "work/india-capacity-value/originals/pricol/pricol-rating-20261001.html",
+      "archive_member": "originals/pricol/pricol-rating-20261001.html",
+      "bytes": 142264,
+      "sha256": "9395de0e00003ac01d715d514c97d8de862a57c2627edebf02cfce7f79f0be16",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "HTML",
+        "method": "HTML document marker checked. No fresh page-level interpretation implied."
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S6",
+          "recorded_id": "pricol-rating-20261001",
+          "requested_url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/PricolLimited_October%2001_%202026_RR_406293.html",
+          "final_url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/PricolLimited_October%2001_%202026_RR_406293.html",
+          "source_date": "2026-10-01",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:23.752782+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Rating premises and facility annexures, not loan contracts"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "Text, detailed rationale and lender/instrument annexures read. ₹500cr FY27 group capex premise, cash-accrual forecast and rated₹145cr facilities. Its dates and definitions differ from the model. This is not a credit contract or a complete current group facility ledger",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "path": "pricol/shareholding-20260930.xml",
+      "repository_path": "work/india-capacity-value/originals/pricol/shareholding-20260930.xml",
+      "archive_member": "originals/pricol/shareholding-20260930.xml",
+      "bytes": 226261,
+      "sha256": "6798e179fdd6423eaf11783396f0a2a251adbaaec7eab07fdb7ece6908e3ff73",
+      "capture_state": "ORIGINAL_BYTES_RETAINED_AND_REHASHED",
+      "format_check": {
+        "status": "PASS",
+        "semantic_claim_validation": false,
+        "kind": "XML",
+        "method": "Standard-library XML parse",
+        "root_tag": "{http://www.xbrl.org/2003/instance}xbrl"
+      },
+      "aliases": [
+        {
+          "receipt_path": "pricol/source-manifest.json",
+          "source_id": "S5",
+          "recorded_id": "september-shareholding",
+          "requested_url": "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1734677_09102026120055_WEB.xml",
+          "final_url": "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1734677_09102026120055_WEB.xml",
+          "source_date": "Report 2026-09-30, filing 2026-10-09",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:21:18.307643+00:00",
+          "raw_capture_status": "ORIGINAL_BYTES_CAPTURED_SELECTED_CONTENT_CHECKED",
+          "http_status": 200,
+          "source_scope": "Dated outstanding shares and disclosed existing dilutive claims"
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "SELECTED_SOURCE_CONTENT_INSPECTED",
+          "details": "XML parsed. ShareholdingPattern_ContextI fully paid and fully diluted shares121881498. MainI reports no listed outstanding ESOP, warrants, convertibles or partly paid shares. This establishes the reporting date, with bounded later issue search, not unrestricted present certification",
+          "evidence_path": "pricol/source-notes.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    }
+  ],
+  "retrieval_failures": [
+    {
+      "requested_url": "https://www.cms.com/secretarial-admin/uploads/investor/announcements-and-disclosures/financial-year/extinguishmentofsharesseintimationfinal.pdf",
+      "observed_at_utc": "2026-12-10T14:24:56.337157+00:00",
+      "capture_state": "NO_ORIGINAL_PAYLOAD_RETAINED",
+      "error": "TimeoutError('The read operation timed out')",
+      "aliases": [
+        {
+          "receipt_path": "cms/source-manifest.json",
+          "source_id": "C16",
+          "recorded_id": "buyback_extinguishment_202606.pdf",
+          "requested_url": "https://www.cms.com/secretarial-admin/uploads/investor/announcements-and-disclosures/financial-year/extinguishmentofsharesseintimationfinal.pdf",
+          "final_url": null,
+          "source_date": null,
+          "source_period": "Optional historical closure source",
+          "observed_at_utc": "2026-12-10T14:24:56.337157+00:00",
+          "raw_capture_status": "RETRIEVAL_FAILED",
+          "http_status": null,
+          "source_scope": null
+        },
+        {
+          "receipt_path": "cms/capture-03.json",
+          "source_id": "buyback_extinguishment_202606.pdf",
+          "recorded_id": "buyback_extinguishment_202606.pdf",
+          "requested_url": "https://www.cms.com/secretarial-admin/uploads/investor/announcements-and-disclosures/financial-year/extinguishmentofsharesseintimationfinal.pdf",
+          "final_url": null,
+          "source_date": null,
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:24:56.337157+00:00",
+          "raw_capture_status": "RETRIEVAL_FAILED",
+          "http_status": null,
+          "source_scope": null
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "NO_ORIGINAL_INSPECTION_RETRIEVAL_FAILED",
+          "details": "Timed out. No original. June allotmentC15 independently supplies complete bridge.",
+          "evidence_path": "cms/source-manifest.json",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ldc.com/vn/en/press-releases/louis-dreyfus-company-and-instanta-inaugurate-instant-coffee-joint-venture-in-vietnam/",
+      "observed_at_utc": "2026-12-10T14:24:29.353090+00:00",
+      "capture_state": "NO_ORIGINAL_PAYLOAD_RETAINED",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "aliases": [
+        {
+          "receipt_path": "competition-sources.json",
+          "source_id": "COMP-LDC-2023",
+          "recorded_id": "COMP-LDC-2023",
+          "requested_url": "https://www.ldc.com/vn/en/press-releases/louis-dreyfus-company-and-instanta-inaugurate-instant-coffee-joint-venture-in-vietnam/",
+          "final_url": null,
+          "source_date": "2023-09-29",
+          "source_period": null,
+          "observed_at_utc": "2026-12-10T14:24:29.353090+00:00",
+          "raw_capture_status": "CAPTURE_OR_FORMAT_FAILED",
+          "http_status": null,
+          "source_scope": "Historical operator release, reported facility size and capabilities, not December2026 utilization."
+        }
+      ],
+      "inspection_records": [
+        {
+          "state": "PUBLISHER_TEXT_INSPECTED_WITHOUT_RETAINED_ORIGINAL",
+          "details": "Publisher text inspected through web retrieval. Direct original-byte request returned HTTP 403. No original payload in this archive.",
+          "evidence_path": "competition-challenge.md",
+          "attribution": "Recorded in the named lane or integration source note. Inventory assembly rechecks custody and format only."
+        }
+      ]
+    }
+  ],
+  "processing_failures": [
+    {
+      "record_source": "reviews/market-capture-initial.json",
+      "stage": "Initial row selection",
+      "associated_path": "market/nse-equities-20261210.zip",
+      "error": "AssertionError()",
+      "resolution": "Corrected selectors reparsed the same retained bytes. No new capture or financial-model execution.",
+      "details": "Initial selector expected PRICOL instead of actual PRICOLLTD and uppercase index names. Source bytes were acquired before the parser assertion."
+    },
+    {
+      "record_source": "reviews/market-capture-initial.json",
+      "stage": "Initial row selection",
+      "associated_path": "market/nse-indices-20261210.csv",
+      "error": "AssertionError()",
+      "resolution": "Corrected selectors reparsed the same retained bytes. No new capture or financial-model execution.",
+      "details": "Initial selector expected PRICOL instead of actual PRICOLLTD and uppercase index names. Source bytes were acquired before the parser assertion."
+    },
+    {
+      "record_source": "cms/source-manifest.json",
+      "type": "HTML link parsing",
+      "failure": "BeautifulSoup ModuleNotFoundError",
+      "resolution": "Standard-library and bounded HTML inspection. No valuation executed."
+    },
+    {
+      "record_source": "cms/source-manifest.json",
+      "type": "Search-service primary PDF open",
+      "source": "C12",
+      "failure": "Web provider could not open BSE PDF",
+      "resolution": "Original downloaded directly, rendered and visually inspected."
+    },
+    {
+      "record_source": "cms/source-manifest.json",
+      "type": "Metadata assembly helper",
+      "failure": "SyntaxError in final summary print, before any statements executed",
+      "resolution": "Corrected in retained assemble_metadata.py. No valuation executed or result produced."
+    },
+    {
+      "record_source": "market-and-scope.md",
+      "stage": "Web reader",
+      "associated_path": "market/nse-indices-20261210.csv",
+      "error": "Web-search reader could not open index CSV",
+      "resolution": "Direct acquisition succeeded. Original CSV retained and parsed."
+    },
+    {
+      "record_source": "vintage-discovery.md",
+      "stage": "Web reader",
+      "associated_path": "competition/vintage-monitoring-20261112.pdf",
+      "error": "The .in URLs failed in web reader",
+      "resolution": "Direct retrieval and .com web reading succeeded. Original bytes retained."
+    }
+  ],
+  "excluded_derivatives": [
+    {
+      "path": "ccl/annual-cost-page.png",
+      "bytes": 254314,
+      "sha256": "aba7b5f0196cd3329eb5a287c7840e124c8066523199bb50062369e7c9177f55",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/annual-fy26.txt",
+      "bytes": 1424750,
+      "sha256": "d886339f587f4c26412c04166cd3f9b238c983c60ceedcd5fe5edccf2263a2ee",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/annual-wc-page.png",
+      "bytes": 253201,
+      "sha256": "9042c5d262fb1624f919335887935d01c539e0ad59e5e68752ae358c4609bacc",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/call-oct16.txt",
+      "bytes": 73243,
+      "sha256": "be9d9d17b6ad1d0c4e45ba7dcfc312e1df212e8e6b2e8e9ed68248419d6a9783",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/h1-balance-page.png",
+      "bytes": 785619,
+      "sha256": "101a94d8f168837c40adb4d16aa0f103c1967e687e104a85be586b12690de2ae",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/h1-cash-page.png",
+      "bytes": 1106546,
+      "sha256": "e1a728bed9e8a4d1b412f25e74eab94c19d053ad35e9b22b9a343cea662970f8",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/h1-fy27.txt",
+      "bytes": 66175,
+      "sha256": "7820b6cb9cbc9f2245ffe8cb046ba992c2052afaaf951caf105e9154f786f139",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/issued-shares-sep28.txt",
+      "bytes": 6801,
+      "sha256": "5a5833c15e28fee58cf6c568b8f3fab68c921cbbd94699e2c467328371c657f0",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/rating-dec02.txt",
+      "bytes": 33325,
+      "sha256": "202d2bf18b06f729aa74a857c9b2b9520268baced2cf8b5ebac4463eae778dfe",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "ccl/tata-q2-fy27.txt",
+      "bytes": 30832,
+      "sha256": "bdb8233dd7c569f0db9958c3a7a06b8d3cef2b152ce5bb911ecb4e52ea5f72c4",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/agm_voting.txt",
+      "bytes": 19440,
+      "sha256": "bcfacbca563a17287d5b5975f5fc015268c6bac8483e136e33787ff6f8aa3800",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/annual_fy26.txt",
+      "bytes": 862687,
+      "sha256": "a800d30cd80a2eeca32c2516e0e043e5822788c4fcc6a7a4c92326dcedf091e7",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/call_h1fy27.txt",
+      "bytes": 58661,
+      "sha256": "83cb66b8f99b2fda1a375918a9f49c96018fdee37cf93cd76c43b0ca8e96711d",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/esop_june2026.txt",
+      "bytes": 2228,
+      "sha256": "ab942120596847aecb437945f7ada20cb49c1fb5cfe03a1409c020d5323807dc",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/h1fy27.txt",
+      "bytes": 42841,
+      "sha256": "b80b354f3376fa293c70db6f5ae902bd54cc6700b7485fbd6e3491bf9ffb788a",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/presentation_h1fy27.txt",
+      "bytes": 19699,
+      "sha256": "6de68649a333cdc20b22e08864bc6ca291a70635a6d52a5a9cf4ea18069f8ade",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/sbi-disposal-page-1.png",
+      "bytes": 185323,
+      "sha256": "0cad0c7a1069ceb8e967f28c90cc98f3ed0cc1c3016fd454955892c40b478835",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/sbi-disposal-page-2.png",
+      "bytes": 186695,
+      "sha256": "25c0a3eaef12cca2c15c2cc37bb4bcb592ef26e76506da3f309e10c03cca21ea",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "cms/sbi_disposal_20261204.txt",
+      "bytes": 27,
+      "sha256": "dfbedf951250a32c519c6db1f93ed28744fdb5a8193fa58e3a5249512a33b3cf",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "pricol/board-20261113.pdf.txt",
+      "bytes": 23501,
+      "sha256": "176e25978bbb55c3acd299a1aa6536e92846c0b2931409abefe7d218f57397f4",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "pricol/call-20261119.pdf.txt",
+      "bytes": 32142,
+      "sha256": "62c78502fa90bf07a12a64607063307c27305a1f37916f7f77ecd49e80d8ca2b",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "pricol/h1-20260930.pdf.txt",
+      "bytes": 28508,
+      "sha256": "7f54d76f62e72500fa1300614b539aa91e6bc02df8206d8785930fb3341c7a9d",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "pricol/h1-balance-page3.png",
+      "bytes": 424862,
+      "sha256": "c679382032a6e11fb4fefa61960a3fb6530b83b37a7253938e88aedf5bc44ac3",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "pricol/h1-cash-page4.png",
+      "bytes": 681841,
+      "sha256": "9825ebfd57b4c59f3583b89d10b9cb71c589ea0afc06e308b2701e1532249143",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "pricol/p3pl-rating-20261001.html.txt",
+      "bytes": 32574,
+      "sha256": "fb7adcd5c76834213f8859a849bea4a236ccc8a3a51397f018067dcbad652596",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    },
+    {
+      "path": "pricol/pricol-rating-20261001.html.txt",
+      "bytes": 34373,
+      "sha256": "aec861512a2be93f7b789e800e23335d5b6e745f2c481bfe493a54c2a74c5859",
+      "reason": "Extracted text or rendered page derivative. Not a publisher original and not an archive member."
+    }
+  ],
+  "manifest_receipts": [
+    {
+      "path": "ccl/capture-receipts.json",
+      "bytes": 4956,
+      "sha256": "51e715b924c313ac4683944e8b5ba9f5a35b2c1eec59c1da54dce4783daa813a"
+    },
+    {
+      "path": "ccl/source-ledger.md",
+      "bytes": 4924,
+      "sha256": "95f91735ad3d7bfaf9e487bb33d78adf891ac608059a1c7d501eee1e6852d64a"
+    },
+    {
+      "path": "cms/capture-01.json",
+      "bytes": 6999,
+      "sha256": "e99b6c38450c5761b2b19f6fd741619dec85158e6d4ddb8b2af6bfe26a36819b"
+    },
+    {
+      "path": "cms/capture-02.json",
+      "bytes": 1921,
+      "sha256": "edda8e727f7dc6782c9d3390c917bffa5fdc12317fb917ebdbd81c8f6be46c63"
+    },
+    {
+      "path": "cms/capture-03.json",
+      "bytes": 1077,
+      "sha256": "8923d90bc32902fffc5475452e42efa63ef5fa691423af2df2e68f06bf92f282"
+    },
+    {
+      "path": "cms/source-manifest.json",
+      "bytes": 15391,
+      "sha256": "3cb495fc9f13988fe92e99a4de88aebeb7e22bd8978b7affffd6d352e8ad7334"
+    },
+    {
+      "path": "competition-challenge.md",
+      "bytes": 6144,
+      "sha256": "e8c0264885a3e84f35cebc941d61b2292fb8bfe0308f1fdd59cc6ea6c08b262c"
+    },
+    {
+      "path": "competition-sources.json",
+      "bytes": 2964,
+      "sha256": "4bc45718de77bfb2694f1fde6bcae0b29d0cde7bba173b8d9ec15d7b3de331df"
+    },
+    {
+      "path": "market-and-scope.md",
+      "bytes": 3537,
+      "sha256": "2302aa600f6a36739797cce650a71433b67551124120f7540a9727cde20f1434"
+    },
+    {
+      "path": "market-sources.json",
+      "bytes": 1352,
+      "sha256": "a09f60d2020fdca18050bf1f53b90ce8e3d461ea3952ef3e589fc9352ac1a90d"
+    },
+    {
+      "path": "pricol/source-manifest.json",
+      "bytes": 8158,
+      "sha256": "c850aaedc953851b90eaed53d8b1397e8afb5c7b5d6d3cba149c695ef8f90816"
+    },
+    {
+      "path": "pricol/source-notes.md",
+      "bytes": 6331,
+      "sha256": "f44ead0ecec6eda151795a9aaab6594e799526b81144fc82134ba7bb038cd205"
+    },
+    {
+      "path": "reviews/market-capture-initial.json",
+      "bytes": 1172,
+      "sha256": "9274433380d0b2f8a6c455da7d84a575a61038eadfdfb39d83c4f54da4b22231"
+    },
+    {
+      "path": "vintage-announcement-receipt.json",
+      "bytes": 543,
+      "sha256": "a328990838c7ba041ab25f58e7d95d8f75ac71bde9bd302482fb94b69bfb9233"
+    },
+    {
+      "path": "vintage-capital-sources.json",
+      "bytes": 762,
+      "sha256": "b3c79a62cfde4c87484fe7963c9c7f7625714ae9978d83b77aa881b74da1bdce"
+    },
+    {
+      "path": "vintage-discovery.md",
+      "bytes": 4665,
+      "sha256": "1ac54d7b6bc89c31556fcfa5219cec8328c2ceadaaac5506cf7f2e011dca5f9c"
+    },
+    {
+      "path": "vintage-source.json",
+      "bytes": 582,
+      "sha256": "1917bb2107d3ea4cd7e3548f366fa1039225779800eadb61fdac52e0936733d3"
+    }
+  ],
+  "limitations": [
+    "All source dates and observation dates remain source-specific. Capturing an older filing does not make it a new financial observation.",
+    "Bounded empty exchange responses do not prove the absence of other disclosures.",
+    "The source bundle contains no acquired payload for failed LDC and optional CMS requests.",
+    "This archive does not include earlier-period source originals referenced by historical research outside this session."
+  ]
+}

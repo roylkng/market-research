@@ -1,0 +1,31 @@
+# Source inspection and limits
+
+All nine original responses listed below were captured during this research session. Hashes, byte counts, observation timestamps and exact local original paths are in `source-manifest.json`. Parsed text and page images are convenience derivatives. The manifest does not imply that every page or all possible disclosure venues were reviewed.
+
+| Key | Original | Inspection and what it supports |
+|---|---|---|
+| S1 | [NSE 8–10 December query](https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=PRICOLLTD&from_date=08-12-2026&to_date=10-12-2026) | JSON parsed. HTTP200, two-byte empty array. Only this query's returned coverage |
+| S2 | [NSE 13 November–10 December query](https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=PRICOLLTD&from_date=13-11-2026&to_date=10-12-2026) | Seven rows parsed, latest23November15:23:04. Returned symbol/ISIN agrees with PRICOLLTD/INE726V01018 |
+| S3 | [19 November call, filed23November](https://pricol.com/wp-content/uploads/2026/11/sedisclosuresigned.pdf) | PDF text inspected, especially printed pages2–5,7–10. Source confirms management's statements on capital, control preference, customer continuity, technology timing and scheduled plants. It does not independently corroborate customers or financing. [Exchange copy readable in web retrieval](https://nsearchives.nseindia.com/corporate/PRICOLLTD_23112026152253_sedisclosuresigned.pdf) |
+| S4 | [13 November board outcome](https://pricol.com/wp-content/uploads/2026/11/Board-meeting-Outcome-%E2%80%93-13th-Nov-2026.pdf) | PDF extracted text and web rendering checked for seller consideration, conditional completion, one-for-one entitlement and primary price not applicable. Public terms are not the complete private contract |
+| S5 | [September shareholding, filed9October](https://nsearchives.nseindia.com/corporate/xbrl/SHP_1734677_09102026120055_WEB.xml) | XML parsed. ShareholdingPattern_ContextI fully paid and fully diluted shares121881498. MainI reports no listed outstanding ESOP, warrants, convertibles or partly paid shares. This establishes the reporting date, with bounded later issue search, not unrestricted present certification |
+| S6 | [Pricol CRISIL1October](https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/PricolLimited_October%2001_%202026_RR_406293.html) | Text, detailed rationale and lender/instrument annexures read. ₹500cr FY27 group capex premise, cash-accrual forecast and rated₹145cr facilities. Its dates and definitions differ from the model. This is not a credit contract or a complete current group facility ledger |
+| S7 | [P3PL CRISIL1October](https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/PricolPrecisionProductsPrivateLimited_October%2001_%202026_RR_405637.html) | Text, capital program, liquidity, Sanand and annexures read. ₹200crtermloan rating,30April2030maturity,₹30crdemandloan and March₹58crundrawn sanction. ₹30crFY27principal and₹55–60crsubsequent-year premise are not a complete September-to-December annual schedule |
+| S8 | [Issuer investor index](https://pricol.com/investors/) | Original HTML retained, upload-link pattern inspected. Fourteen distinct November/December2026 links in that pattern, all November. This may miss external, differently named or unindexed filings |
+| S9 | [H1 September financial statements,4November](https://nsearchives.nseindia.com/corporate/PRICOLLTD_04112026152908_sedisclosure.pdf) | Original PDF pages3and4 rendered and visually inspected. ₹82.22crnoncurrentplus₹428.58crcurrentborrowings equals₹510.80cr. Cash₹120.74cr, standalone₹4.68cr. Inventory676.67+receivables812.77−tradepayables757.93 equals731.51. H1cashflowCFO71.83, PPE174.27, capitaladvance/creditoradjustment23.72, leases3.46andcashfinance17.21 verified. Other operating assumptions remain imported |
+
+Common official price custody is maintained by the parent packet, not duplicated here. The10DecemberNSEarchive SHA256 is `abfebd1f29d736f876f4dd2548cce77a16a0df60a023281998f41708c3cf9dfd`. PRICOLLTD EQ close is₹635.45. Last price₹638.00 is not the close.
+
+## Source freshness and model freshness differ
+
+The9October shareholding XML,1October ratings,4November statements and19Novembercall were newly retrieved on10December. They remain old observations. Capturing the same source again is not a new financing event. The two fresh NSE queries constrain the searched interval but do not prove absence of private commitments.
+
+The full2Decembercase remains the source of the three-segment opening run-rate proxies, initial margin paths, hypothetical borrowing ceilings, capex envelopes, tax assumptions, separation overhead and broad leadership/competition coverage. Its input and calculator are pinned by SHA256 in this extension's input. None is relabelled a new reported forecast.
+
+## Replaying preserved revisions
+
+The final calculator runs from its tracked lane with `--output-dir` pointing to a temporary directory. It checks the pinned prior input and calculator before computing. The preserved `execution/v1` through `execution/v4` folders contain immutable copies of each invocation's code and inputs, as well as its outputs and receipt.
+
+Those copied calculators determine the repository root from their path. To replay an older revision, stage its `calculate.py` and `inputs.json` in a temporary `research/integrated/india-capacity-and-value-2026-12-10/pricol/` layout. Copy the two pinned prior files into the same temporary root under `research/integrated/global-outlook-and-discovery-2026-12-02/pricol/`. Invoke that staged calculator with CPython3.12.14 and a separate temporary `--output-dir`. Compare numerical JSON and CSV outputs to the matching preserved revision. Do not execute copied calculators directly inside `execution/v*`, where their relative root would differ. No original research file is overwritten by this staging method.
+
+Receipt wording in v3andv4 retained a stale count of six from the wrapper. Actual scenario counts are seven and eight, supported by the immutable inputs. The inventory explicitly records this metadata limitation. Four real result-producing invocations occurred. Later reading, formatting and source extraction are not additional independent financial experiments.

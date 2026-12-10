@@ -1,0 +1,78 @@
+{
+  "result_producing_invocations": 4,
+  "final_revision": "v4",
+  "independent_market_observations_added": 0,
+  "fdr_tests_added": 0,
+  "runs": [
+    {
+      "revision": "v1",
+      "purpose": "Initial six capital-policy variants. A technology-refresh correction was later needed.",
+      "scenario_count": 6,
+      "return_code": 0,
+      "result_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v1/results.json",
+      "receipt_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v1/run-receipt.json",
+      "artifact_sha256": {
+        "calculate.py": "7b8d7a669d6ecf5d3d12aecbcc0e67fea185ee6a8ca6e95a10e41ba28cb93128",
+        "inputs.json": "6b15d501c3bc1d43eb59a5ad61a200c5be65d41adc6fe373aaf8dcddc1ee12ec",
+        "results.json": "641bb94d322f474a2039291c708c01dec37c99395e1164bf04a786e9ab005e0a",
+        "annual-ledger.csv": "b4dbc2518c175770ff9208a87aa865c54ddb1fb3ece97a4a68db131143f7869e",
+        "run-receipt.json": "bc2c583697546ee77e7b73f7e4706ecee92482caaa80938f47dc0461d3fa9325"
+      },
+      "status": "PRESERVED_SUPERSEDED_AUTHOR_CALCULATION",
+      "receipt_metadata_limitation": null
+    },
+    {
+      "revision": "v2",
+      "purpose": "Restore technology refresh after calendar year four in the paced paths.",
+      "scenario_count": 6,
+      "return_code": 0,
+      "result_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v2/results.json",
+      "receipt_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v2/run-receipt.json",
+      "artifact_sha256": {
+        "calculate.py": "b5460426edf107b70e9be12a0b21dd331f100bf413b0361d9019d87f1617bb03",
+        "inputs.json": "731e33c8f1f2fe5fd44cae5401c65c953713827516ca0e9b57c42068c797e5e2",
+        "results.json": "42e4c496182877a10097c0aaa32086966131b1cad12662c22541760832bec2be",
+        "annual-ledger.csv": "dc3b9207bd050c02839b34f57ddd19fee6a695fa702f7f7eb52486433b31a2c4",
+        "run-receipt.json": "fbafa0216ca074f05607936ac81b36922088bb88af7afe871668d4aa0a6874d8"
+      },
+      "status": "PRESERVED_SUPERSEDED_AUTHOR_CALCULATION",
+      "receipt_metadata_limitation": null
+    },
+    {
+      "revision": "v3",
+      "purpose": "Add a flat-revenue bound with the retained capacity program paid.",
+      "scenario_count": 7,
+      "return_code": 0,
+      "result_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v3/results.json",
+      "receipt_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v3/run-receipt.json",
+      "artifact_sha256": {
+        "calculate.py": "b51c5a8ba0421b96424a05cacf14419ce1d6016cad93fc1743bf18f076beb615",
+        "inputs.json": "e0b36024b4075c8efc936d4b0df0483b79757bcd6c1966a958ee8d744c0df623",
+        "results.json": "4c78639c9010c20a8a413442cb31ad55d35b1d8b00ebc1fc0d610a87bcce9f98",
+        "annual-ledger.csv": "31c37b6eb25b00bdc2b99a9f1a5fb22987adb0534a7a479e2cd344d9bf605c40",
+        "run-receipt.json": "5c8d58fe2b3bd92b2b26060048584a5c9e92d7f193d346ffac02afe3d66be0b7"
+      },
+      "status": "PRESERVED_SUPERSEDED_AUTHOR_CALCULATION",
+      "receipt_metadata_limitation": "Static six-policy prose is inaccurate. Immutable inputs and this inventory give actual count."
+    },
+    {
+      "revision": "v4",
+      "purpose": "Add a hypothetical primary equity bridge to the flat-case reserve.",
+      "scenario_count": 8,
+      "return_code": 0,
+      "result_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v4/results.json",
+      "receipt_path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/execution/v4/run-receipt.json",
+      "artifact_sha256": {
+        "calculate.py": "b2379f1824c5db0acf4fe50e80d2ccbeb9c62cfbe4c8a9cd6df57e6081632700",
+        "inputs.json": "a2b83fc6c09b93b2ae39d19852544f15f4434ece2322882a0fe6eb73e67a715a",
+        "results.json": "5770c77b435cc02e666d893c9febb0c29c9ed85e07178dcb4e0105fa0393dfad",
+        "annual-ledger.csv": "ab84955ee9482119f9fb19b5d12a8e95e1191284193eaec6ba01b857684bf420",
+        "run-receipt.json": "730724be7b25795519a5ba18e9547c8e80c76274123f06b95fffc4e487cf8c79"
+      },
+      "status": "CURRENT_AUTHOR_CALCULATION",
+      "receipt_metadata_limitation": "Static six-policy prose is inaccurate. Immutable inputs and this inventory give actual count."
+    }
+  ],
+  "portability": "Replay staging instructions in source-notes.md. Do not execute copied snapshots in place.",
+  "metadata_note": "run_preserved.py now reports actual scenario count. Earlier receipts are unchanged."
+}

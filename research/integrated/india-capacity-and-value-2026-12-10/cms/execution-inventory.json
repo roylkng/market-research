@@ -1,0 +1,24 @@
+{
+  "scope": "Dependent CMS financial scenarios and sensitivity arithmetic. No new independent market-return test or FDR evidence.",
+  "executions": [
+    {
+      "id": "cms-v001",
+      "runtime": "CPython3.12.14",
+      "receipt": "execution/v001/run-receipt.json",
+      "input": "execution/v001/inputs.json",
+      "calculator": "execution/v001/calculate.py",
+      "result_path": "execution/v001/results.json",
+      "status": "SUCCESS",
+      "main_scenarios": 3,
+      "named_sensitivities": 11,
+      "reverse_solves": 6,
+      "new_market_evidence": 0,
+      "fdr_contribution": 0
+    }
+  ],
+  "result_artifact_count": 1,
+  "result_artifact_copies": 0,
+  "subsequent_valution_model_executions": 0,
+  "metadata_only_operations": "assemble_metadata.py reads existing output and source bytes, validates hashes and exact primary price row, and writes source/decision manifests without rerunning valuation.",
+  "failed_source_helpers": "BeautifulSoup missing, metadata helper initial SyntaxError, one optional timed-out PDF. Listed in source manifest. No valuation ran during these helpers."
+}

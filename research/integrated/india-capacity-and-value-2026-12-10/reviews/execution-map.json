@@ -1,0 +1,830 @@
+{
+  "schema_version": 1,
+  "status": "FINAL_FROZEN",
+  "accounting_group": "INTEGRATED-INDIA-CAPACITY-VALUE-20261210",
+  "runtime": "CPython 3.12.14",
+  "source_inventory": "source-originals.json",
+  "scope": "Six retained author executions and three independently coded arithmetic reviews. Temporary replays are verification, not new research trials.",
+  "runs": [
+    {
+      "id": "ccl-author-v1",
+      "kind": "author",
+      "command": [
+        "{python}",
+        "{stage}/ccl/execution/v1/calculate.py",
+        "--output-dir",
+        "{temporary}/ccl-output"
+      ],
+      "receipt": "ccl/execution/v1/execution-receipt.json",
+      "receipt_exit_key": "returncode",
+      "receipt_file_groups": [
+        "files"
+      ],
+      "outputs": [
+        {
+          "preserved": "ccl/execution/v1/results.json",
+          "generated": "{temporary}/ccl-output/results.json"
+        },
+        {
+          "preserved": "ccl/execution/v1/annual-paths.csv",
+          "generated": "{temporary}/ccl-output/annual-paths.csv"
+        }
+      ]
+    },
+    {
+      "id": "pricol-author-v1",
+      "kind": "author",
+      "command": [
+        "{python}",
+        "{stage}/pricol/calculate.py",
+        "--output-dir",
+        "{temporary}/pricol-output"
+      ],
+      "prerequisites": [
+        "pricol-dec02-input",
+        "pricol-dec02-calculator"
+      ],
+      "staging_overlays": [
+        {
+          "source": "pricol/execution/v1/calculate.py",
+          "target": "pricol/calculate.py"
+        },
+        {
+          "source": "pricol/execution/v1/inputs.json",
+          "target": "pricol/inputs.json"
+        }
+      ],
+      "receipt": "pricol/execution/v1/run-receipt.json",
+      "receipt_exit_key": "return_code",
+      "receipt_file_groups": [
+        "inputs",
+        "outputs"
+      ],
+      "outputs": [
+        {
+          "preserved": "pricol/execution/v1/results.json",
+          "generated": "{temporary}/pricol-output/results.json"
+        },
+        {
+          "preserved": "pricol/execution/v1/annual-ledger.csv",
+          "generated": "{temporary}/pricol-output/annual-ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "pricol-author-v2",
+      "kind": "author",
+      "command": [
+        "{python}",
+        "{stage}/pricol/calculate.py",
+        "--output-dir",
+        "{temporary}/pricol-output"
+      ],
+      "prerequisites": [
+        "pricol-dec02-input",
+        "pricol-dec02-calculator"
+      ],
+      "staging_overlays": [
+        {
+          "source": "pricol/execution/v2/calculate.py",
+          "target": "pricol/calculate.py"
+        },
+        {
+          "source": "pricol/execution/v2/inputs.json",
+          "target": "pricol/inputs.json"
+        }
+      ],
+      "receipt": "pricol/execution/v2/run-receipt.json",
+      "receipt_exit_key": "return_code",
+      "receipt_file_groups": [
+        "inputs",
+        "outputs"
+      ],
+      "outputs": [
+        {
+          "preserved": "pricol/execution/v2/results.json",
+          "generated": "{temporary}/pricol-output/results.json"
+        },
+        {
+          "preserved": "pricol/execution/v2/annual-ledger.csv",
+          "generated": "{temporary}/pricol-output/annual-ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "pricol-author-v3",
+      "kind": "author",
+      "command": [
+        "{python}",
+        "{stage}/pricol/calculate.py",
+        "--output-dir",
+        "{temporary}/pricol-output"
+      ],
+      "prerequisites": [
+        "pricol-dec02-input",
+        "pricol-dec02-calculator"
+      ],
+      "staging_overlays": [
+        {
+          "source": "pricol/execution/v3/calculate.py",
+          "target": "pricol/calculate.py"
+        },
+        {
+          "source": "pricol/execution/v3/inputs.json",
+          "target": "pricol/inputs.json"
+        }
+      ],
+      "receipt": "pricol/execution/v3/run-receipt.json",
+      "receipt_exit_key": "return_code",
+      "receipt_file_groups": [
+        "inputs",
+        "outputs"
+      ],
+      "outputs": [
+        {
+          "preserved": "pricol/execution/v3/results.json",
+          "generated": "{temporary}/pricol-output/results.json"
+        },
+        {
+          "preserved": "pricol/execution/v3/annual-ledger.csv",
+          "generated": "{temporary}/pricol-output/annual-ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "pricol-author-v4",
+      "kind": "author",
+      "command": [
+        "{python}",
+        "{stage}/pricol/calculate.py",
+        "--output-dir",
+        "{temporary}/pricol-output"
+      ],
+      "prerequisites": [
+        "pricol-dec02-input",
+        "pricol-dec02-calculator"
+      ],
+      "staging_overlays": [
+        {
+          "source": "pricol/execution/v4/calculate.py",
+          "target": "pricol/calculate.py"
+        },
+        {
+          "source": "pricol/execution/v4/inputs.json",
+          "target": "pricol/inputs.json"
+        }
+      ],
+      "receipt": "pricol/execution/v4/run-receipt.json",
+      "receipt_exit_key": "return_code",
+      "receipt_file_groups": [
+        "inputs",
+        "outputs"
+      ],
+      "outputs": [
+        {
+          "preserved": "pricol/execution/v4/results.json",
+          "generated": "{temporary}/pricol-output/results.json"
+        },
+        {
+          "preserved": "pricol/execution/v4/annual-ledger.csv",
+          "generated": "{temporary}/pricol-output/annual-ledger.csv"
+        }
+      ]
+    },
+    {
+      "id": "cms-author-v001",
+      "kind": "author",
+      "command": [
+        "{python}",
+        "{stage}/cms/execution/v001/calculate.py",
+        "--inputs",
+        "{stage}/cms/execution/v001/inputs.json"
+      ],
+      "stdout_generated": "{temporary}/cms-output/results.json",
+      "receipt": "cms/execution/v001/run-receipt.json",
+      "receipt_exit_key": "returncode",
+      "receipt_file_groups": [
+        "files"
+      ],
+      "outputs": [
+        {
+          "preserved": "cms/execution/v001/results.json",
+          "generated": "{temporary}/cms-output/results.json"
+        }
+      ]
+    },
+    {
+      "id": "ccl-independent-review",
+      "kind": "independent_arithmetic_review",
+      "command": [
+        "{python}",
+        "{stage}/reviews/ccl/review.py",
+        "--output-dir",
+        "{temporary}/ccl-review-output"
+      ],
+      "receipt": "reviews/ccl/execution/v1/run-receipt.json",
+      "receipt_exit_key": "return_code",
+      "outputs": [
+        {
+          "preserved": "reviews/ccl/execution/v1/review-results.json",
+          "generated": "{temporary}/ccl-review-output/review-results.json"
+        }
+      ]
+    },
+    {
+      "id": "cms-independent-review",
+      "kind": "independent_arithmetic_review",
+      "command": [
+        "{python}",
+        "{stage}/reviews/cms/review.py",
+        "--repo-root",
+        "{repo}",
+        "--out-dir",
+        "{temporary}/cms-review-output"
+      ],
+      "receipt": "reviews/cms/execution-receipt.json",
+      "receipt_exit_key": "returncode",
+      "receipt_file_groups": [
+        "files"
+      ],
+      "outputs": [
+        {
+          "preserved": "reviews/cms/review-results.json",
+          "generated": "{temporary}/cms-review-output/review-results.json"
+        }
+      ]
+    },
+    {
+      "id": "pricol-independent-review",
+      "kind": "independent_arithmetic_review",
+      "command": [
+        "{python}",
+        "{stage}/reviews/pricol/replay.py",
+        "--skip-originals",
+        "--repo-root",
+        "{repo}",
+        "--output",
+        "{temporary}/pricol-review-output/review-results.json"
+      ],
+      "command_with_originals": [
+        "{python}",
+        "{stage}/reviews/pricol/replay.py",
+        "--check-originals",
+        "--originals-root",
+        "{originals_root}",
+        "--repo-root",
+        "{repo}",
+        "--output",
+        "{temporary}/pricol-review-output/review-results.json"
+      ],
+      "receipt": "reviews/pricol/review-receipt.json",
+      "receipt_exit_key": "return_code",
+      "receipt_file_groups": [
+        "files"
+      ],
+      "outputs": [
+        {
+          "preserved": "reviews/pricol/review-results.json",
+          "generated": "{temporary}/pricol-review-output/review-results.json",
+          "portable_metadata_difference": {
+            "field": "original_sources_hash_checked",
+            "preserved": 9,
+            "portable": 0
+          }
+        }
+      ]
+    }
+  ],
+  "result_artifacts": [
+    {
+      "path": "ccl/execution/v1/results.json",
+      "bytes": 132902,
+      "sha256": "ac90f889aeca864d2ef31dbee99331a9451e4f837826dce3ecbba8b9dcfe2e6d",
+      "run_id": "ccl-author-v1",
+      "kind": "author"
+    },
+    {
+      "path": "pricol/execution/v1/results.json",
+      "bytes": 67283,
+      "sha256": "641bb94d322f474a2039291c708c01dec37c99395e1164bf04a786e9ab005e0a",
+      "run_id": "pricol-author-v1",
+      "kind": "author"
+    },
+    {
+      "path": "pricol/execution/v2/results.json",
+      "bytes": 67343,
+      "sha256": "42e4c496182877a10097c0aaa32086966131b1cad12662c22541760832bec2be",
+      "run_id": "pricol-author-v2",
+      "kind": "author"
+    },
+    {
+      "path": "pricol/execution/v3/results.json",
+      "bytes": 72857,
+      "sha256": "4c78639c9010c20a8a413442cb31ad55d35b1d8b00ebc1fc0d610a87bcce9f98",
+      "run_id": "pricol-author-v3",
+      "kind": "author"
+    },
+    {
+      "path": "pricol/execution/v4/results.json",
+      "bytes": 96092,
+      "sha256": "5770c77b435cc02e666d893c9febb0c29c9ed85e07178dcb4e0105fa0393dfad",
+      "run_id": "pricol-author-v4",
+      "kind": "author"
+    },
+    {
+      "path": "cms/execution/v001/results.json",
+      "bytes": 189498,
+      "sha256": "07b59748ab38579cf6bd61c54377f76a9859ef4cfca1e9b49655e01851231826",
+      "run_id": "cms-author-v001",
+      "kind": "author"
+    },
+    {
+      "path": "reviews/ccl/execution/v1/review-results.json",
+      "bytes": 8088,
+      "sha256": "3e60a13544a7a2f1df12219e8c0c15f6553e288aab1a7995de276f0d3e7e11d4",
+      "run_id": "ccl-independent-review",
+      "kind": "independent_arithmetic_review"
+    },
+    {
+      "path": "reviews/cms/review-results.json",
+      "bytes": 140407,
+      "sha256": "82af210231f3682c807e2ff9a32720abe27adf1e62db4c3aac546c10b3dc3cac",
+      "run_id": "cms-independent-review",
+      "kind": "independent_arithmetic_review"
+    },
+    {
+      "path": "reviews/pricol/review-results.json",
+      "bytes": 13232,
+      "sha256": "d25c5a4d8e45b321bb37ac21fad5257f7f1b42a81771f9609e76de01a192c806",
+      "run_id": "pricol-independent-review",
+      "kind": "independent_arithmetic_review"
+    }
+  ],
+  "prerequisites": [
+    {
+      "path": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/inputs.json",
+      "bytes": 27440,
+      "sha256": "e4a5dc87c087bb5230c3967dfcf9d6da883d5d109e4962b33a9cb99c55bae2f8",
+      "id": "pricol-dec02-input"
+    },
+    {
+      "path": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/calculate.py",
+      "bytes": 20884,
+      "sha256": "14483a94611e4bb93e282ffc3a4e4aa6fc428826467e9259c001b4e01191ea5e",
+      "id": "pricol-dec02-calculator"
+    }
+  ],
+  "exact_archival_copies": [
+    {
+      "path": "pricol/calculate.py",
+      "source_path": "pricol/execution/v4/calculate.py"
+    },
+    {
+      "path": "pricol/inputs.json",
+      "source_path": "pricol/execution/v4/inputs.json"
+    },
+    {
+      "path": "cms/calculate.py",
+      "source_path": "cms/execution/v001/calculate.py"
+    },
+    {
+      "path": "cms/inputs.json",
+      "source_path": "cms/execution/v001/inputs.json"
+    }
+  ],
+  "pinned_files": [
+    {
+      "path": "ccl/capture-receipts.json",
+      "bytes": 4956,
+      "sha256": "51e715b924c313ac4683944e8b5ba9f5a35b2c1eec59c1da54dce4783daa813a"
+    },
+    {
+      "path": "ccl/execution/v1/annual-paths.csv",
+      "bytes": 63696,
+      "sha256": "135814937cc938f1c8c608d316cb72f22ecbd306cabd5d8d8806a6ab18546145"
+    },
+    {
+      "path": "ccl/execution/v1/calculate.py",
+      "bytes": 21837,
+      "sha256": "ef94357451c0d354245d0eed0b7f56e7c735578169251474a44da02755ac5fb5"
+    },
+    {
+      "path": "ccl/execution/v1/execution-receipt.json",
+      "bytes": 1561,
+      "sha256": "d34bc939eafd01bfe7dd31cae6757fe5762b67c3bc5f78c49cd3014ef0ed29a3"
+    },
+    {
+      "path": "ccl/execution/v1/input.json",
+      "bytes": 3959,
+      "sha256": "879eb5a551847a596b79517220fd124200734f938c33e13758ce86309d5a56ae"
+    },
+    {
+      "path": "ccl/execution/v1/results.json",
+      "bytes": 132902,
+      "sha256": "ac90f889aeca864d2ef31dbee99331a9451e4f837826dce3ecbba8b9dcfe2e6d"
+    },
+    {
+      "path": "ccl/execution/v1/run.py",
+      "bytes": 1444,
+      "sha256": "5ccfbdaaf61846735aeabe26814b6618ff98d791af9026c618c77b0ed48a2213"
+    },
+    {
+      "path": "ccl/execution/v1/schema-notes.md",
+      "bytes": 1808,
+      "sha256": "f616161d7fd400e27f76c4a3c36d25209ca153a7bde3cfc27eed16653bd64074"
+    },
+    {
+      "path": "ccl/execution/v1/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ccl/execution/v1/stdout.txt",
+      "bytes": 92,
+      "sha256": "301b9086412bf1b3caee232624b5fc046312694e8e9104b211adb083c5aaa1d4"
+    },
+    {
+      "path": "ccl/source-ledger.md",
+      "bytes": 4924,
+      "sha256": "95f91735ad3d7bfaf9e487bb33d78adf891ac608059a1c7d501eee1e6852d64a"
+    },
+    {
+      "path": "cms/calculate.py",
+      "bytes": 13338,
+      "sha256": "918dd28af63a2c0b9619198b09e3ec447d5596db3ba9231875efacc33584346b"
+    },
+    {
+      "path": "cms/capture-01.json",
+      "bytes": 6999,
+      "sha256": "e99b6c38450c5761b2b19f6fd741619dec85158e6d4ddb8b2af6bfe26a36819b"
+    },
+    {
+      "path": "cms/capture-02.json",
+      "bytes": 1921,
+      "sha256": "edda8e727f7dc6782c9d3390c917bffa5fdc12317fb917ebdbd81c8f6be46c63"
+    },
+    {
+      "path": "cms/capture-03.json",
+      "bytes": 1077,
+      "sha256": "8923d90bc32902fffc5475452e42efa63ef5fa691423af2df2e68f06bf92f282"
+    },
+    {
+      "path": "cms/execution/v001/calculate.py",
+      "bytes": 13338,
+      "sha256": "918dd28af63a2c0b9619198b09e3ec447d5596db3ba9231875efacc33584346b"
+    },
+    {
+      "path": "cms/execution/v001/inputs.json",
+      "bytes": 6097,
+      "sha256": "477ae5d0dae778ab170da5b3f3e4260e01c9643cca8b2b0e6826f7baa1f66081"
+    },
+    {
+      "path": "cms/execution/v001/results.json",
+      "bytes": 189498,
+      "sha256": "07b59748ab38579cf6bd61c54377f76a9859ef4cfca1e9b49655e01851231826"
+    },
+    {
+      "path": "cms/execution/v001/run-receipt.json",
+      "bytes": 1485,
+      "sha256": "6e4a805f1e06af764f0c1fd02ad9ed0aa8e8cf9473cb8d62f2df8a2b48c65a6b"
+    },
+    {
+      "path": "cms/execution/v001/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cms/execution-inventory.json",
+      "bytes": 1098,
+      "sha256": "abbe1518c7f1bb54c6b8914e97431e31ed518d6ce271f6db409018ae8547c301"
+    },
+    {
+      "path": "cms/inputs.json",
+      "bytes": 6097,
+      "sha256": "477ae5d0dae778ab170da5b3f3e4260e01c9643cca8b2b0e6826f7baa1f66081"
+    },
+    {
+      "path": "cms/source-manifest.json",
+      "bytes": 15391,
+      "sha256": "3cb495fc9f13988fe92e99a4de88aebeb7e22bd8978b7affffd6d352e8ad7334"
+    },
+    {
+      "path": "competition-challenge.md",
+      "bytes": 6144,
+      "sha256": "e8c0264885a3e84f35cebc941d61b2292fb8bfe0308f1fdd59cc6ea6c08b262c"
+    },
+    {
+      "path": "competition-sources.json",
+      "bytes": 2964,
+      "sha256": "4bc45718de77bfb2694f1fde6bcae0b29d0cde7bba173b8d9ec15d7b3de331df"
+    },
+    {
+      "path": "market-and-scope.md",
+      "bytes": 3537,
+      "sha256": "2302aa600f6a36739797cce650a71433b67551124120f7540a9727cde20f1434"
+    },
+    {
+      "path": "market-reference.json",
+      "bytes": 10560,
+      "sha256": "6949ad2c79ec728126bac37903c6d60207d51e8bf587d20744d831a140f94781"
+    },
+    {
+      "path": "market-sources.json",
+      "bytes": 1352,
+      "sha256": "a09f60d2020fdca18050bf1f53b90ce8e3d461ea3952ef3e589fc9352ac1a90d"
+    },
+    {
+      "path": "pricol/calculate.py",
+      "bytes": 20010,
+      "sha256": "b2379f1824c5db0acf4fe50e80d2ccbeb9c62cfbe4c8a9cd6df57e6081632700"
+    },
+    {
+      "path": "pricol/execution/v1/annual-ledger.csv",
+      "bytes": 31355,
+      "sha256": "b4dbc2518c175770ff9208a87aa865c54ddb1fb3ece97a4a68db131143f7869e"
+    },
+    {
+      "path": "pricol/execution/v1/calculate.py",
+      "bytes": 18899,
+      "sha256": "7b8d7a669d6ecf5d3d12aecbcc0e67fea185ee6a8ca6e95a10e41ba28cb93128"
+    },
+    {
+      "path": "pricol/execution/v1/inputs.json",
+      "bytes": 13495,
+      "sha256": "6b15d501c3bc1d43eb59a5ad61a200c5be65d41adc6fe373aaf8dcddc1ee12ec"
+    },
+    {
+      "path": "pricol/execution/v1/results.json",
+      "bytes": 67283,
+      "sha256": "641bb94d322f474a2039291c708c01dec37c99395e1164bf04a786e9ab005e0a"
+    },
+    {
+      "path": "pricol/execution/v1/run-receipt.json",
+      "bytes": 1696,
+      "sha256": "bc2c583697546ee77e7b73f7e4706ecee92482caaa80938f47dc0461d3fa9325"
+    },
+    {
+      "path": "pricol/execution/v1/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pricol/execution/v1/stdout.txt",
+      "bytes": 11743,
+      "sha256": "ae98dd4df9ca060eb4e2711147bd9ea94d1c8b401b8fe48f87e9ab69c8317377"
+    },
+    {
+      "path": "pricol/execution/v2/annual-ledger.csv",
+      "bytes": 31372,
+      "sha256": "dc3b9207bd050c02839b34f57ddd19fee6a695fa702f7f7eb52486433b31a2c4"
+    },
+    {
+      "path": "pricol/execution/v2/calculate.py",
+      "bytes": 19144,
+      "sha256": "b5460426edf107b70e9be12a0b21dd331f100bf413b0361d9019d87f1617bb03"
+    },
+    {
+      "path": "pricol/execution/v2/inputs.json",
+      "bytes": 13821,
+      "sha256": "731e33c8f1f2fe5fd44cae5401c65c953713827516ca0e9b57c42068c797e5e2"
+    },
+    {
+      "path": "pricol/execution/v2/results.json",
+      "bytes": 67343,
+      "sha256": "42e4c496182877a10097c0aaa32086966131b1cad12662c22541760832bec2be"
+    },
+    {
+      "path": "pricol/execution/v2/run-receipt.json",
+      "bytes": 1696,
+      "sha256": "fbafa0216ca074f05607936ac81b36922088bb88af7afe871668d4aa0a6874d8"
+    },
+    {
+      "path": "pricol/execution/v2/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pricol/execution/v2/stdout.txt",
+      "bytes": 11788,
+      "sha256": "bc7d2ec0ad798d4a8e5e6b7181d9797546634c8177fe91e3915a4c9991a81dbf"
+    },
+    {
+      "path": "pricol/execution/v3/annual-ledger.csv",
+      "bytes": 36108,
+      "sha256": "31c37b6eb25b00bdc2b99a9f1a5fb22987adb0534a7a479e2cd344d9bf605c40"
+    },
+    {
+      "path": "pricol/execution/v3/calculate.py",
+      "bytes": 19955,
+      "sha256": "b51c5a8ba0421b96424a05cacf14419ce1d6016cad93fc1743bf18f076beb615"
+    },
+    {
+      "path": "pricol/execution/v3/inputs.json",
+      "bytes": 14967,
+      "sha256": "e0b36024b4075c8efc936d4b0df0483b79757bcd6c1966a958ee8d744c0df623"
+    },
+    {
+      "path": "pricol/execution/v3/results.json",
+      "bytes": 72857,
+      "sha256": "4c78639c9010c20a8a413442cb31ad55d35b1d8b00ebc1fc0d610a87bcce9f98"
+    },
+    {
+      "path": "pricol/execution/v3/run-receipt.json",
+      "bytes": 1696,
+      "sha256": "5c8d58fe2b3bd92b2b26060048584a5c9e92d7f193d346ffac02afe3d66be0b7"
+    },
+    {
+      "path": "pricol/execution/v3/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pricol/execution/v3/stdout.txt",
+      "bytes": 13630,
+      "sha256": "4b00ee372e7ec00b6425012a6af8ce31d6b173368d19eabdc17ba82d71e1e615"
+    },
+    {
+      "path": "pricol/execution/v4/annual-ledger.csv",
+      "bytes": 44749,
+      "sha256": "ab84955ee9482119f9fb19b5d12a8e95e1191284193eaec6ba01b857684bf420"
+    },
+    {
+      "path": "pricol/execution/v4/calculate.py",
+      "bytes": 20010,
+      "sha256": "b2379f1824c5db0acf4fe50e80d2ccbeb9c62cfbe4c8a9cd6df57e6081632700"
+    },
+    {
+      "path": "pricol/execution/v4/inputs.json",
+      "bytes": 15778,
+      "sha256": "a2b83fc6c09b93b2ae39d19852544f15f4434ece2322882a0fe6eb73e67a715a"
+    },
+    {
+      "path": "pricol/execution/v4/results.json",
+      "bytes": 96092,
+      "sha256": "5770c77b435cc02e666d893c9febb0c29c9ed85e07178dcb4e0105fa0393dfad"
+    },
+    {
+      "path": "pricol/execution/v4/run-receipt.json",
+      "bytes": 1696,
+      "sha256": "730724be7b25795519a5ba18e9547c8e80c76274123f06b95fffc4e487cf8c79"
+    },
+    {
+      "path": "pricol/execution/v4/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pricol/execution/v4/stdout.txt",
+      "bytes": 15529,
+      "sha256": "e49ea4385597df52b13c8164e14b3b95e99ab39427815822e860f227c0393bdd"
+    },
+    {
+      "path": "pricol/execution-inventory.json",
+      "bytes": 4601,
+      "sha256": "1d9c48b624e6b27fa2a7510dc613b44476597bd298612c4ff47a88b80505baeb"
+    },
+    {
+      "path": "pricol/inputs.json",
+      "bytes": 15778,
+      "sha256": "a2b83fc6c09b93b2ae39d19852544f15f4434ece2322882a0fe6eb73e67a715a"
+    },
+    {
+      "path": "pricol/source-manifest.json",
+      "bytes": 8158,
+      "sha256": "c850aaedc953851b90eaed53d8b1397e8afb5c7b5d6d3cba149c695ef8f90816"
+    },
+    {
+      "path": "pricol/source-notes.md",
+      "bytes": 6331,
+      "sha256": "f44ead0ecec6eda151795a9aaab6594e799526b81144fc82134ba7bb038cd205"
+    },
+    {
+      "path": "reviews/accounting-baseline.json",
+      "bytes": 595,
+      "sha256": "2f55c654840c2e9bde6af69e3dd946f9fe68b6877fa733e0fdd83bdf21d42a51"
+    },
+    {
+      "path": "reviews/ccl/execution/v1/review-results.json",
+      "bytes": 8088,
+      "sha256": "3e60a13544a7a2f1df12219e8c0c15f6553e288aab1a7995de276f0d3e7e11d4"
+    },
+    {
+      "path": "reviews/ccl/execution/v1/run-receipt.json",
+      "bytes": 2265,
+      "sha256": "04d4ce57762c7f8b3478d5ce71cd995f422f38b6512be9baa08b214d8fcea991"
+    },
+    {
+      "path": "reviews/ccl/execution/v1/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reviews/ccl/review.py",
+      "bytes": 19528,
+      "sha256": "01cd45fcf3e9439e99cfb3f9c962c9b74ec9423a5f1963a277f1fae31fc1da8e"
+    },
+    {
+      "path": "reviews/cms/execution-receipt.json",
+      "bytes": 1389,
+      "sha256": "808a3630330e7f94b1cb976b06c4180ee1cf7799f006d9918e8b1f8d699e9c01"
+    },
+    {
+      "path": "reviews/cms/input.json",
+      "bytes": 1998,
+      "sha256": "df5d9eaaa15a61b3286ff7e686fc3c980824c5e40fa2de7dcb19913373631ace"
+    },
+    {
+      "path": "reviews/cms/review-results.json",
+      "bytes": 140407,
+      "sha256": "82af210231f3682c807e2ff9a32720abe27adf1e62db4c3aac546c10b3dc3cac"
+    },
+    {
+      "path": "reviews/cms/review.py",
+      "bytes": 16911,
+      "sha256": "9904769bf7ff4778af5a8d15b4b17075b91e9a254cbfbdc1bb58a5ed28002b03"
+    },
+    {
+      "path": "reviews/cms/run_review.py",
+      "bytes": 1203,
+      "sha256": "1558ab6c50b77782ac5434fa8bdda80d4acba26533fd2f3569f39938a466f8de"
+    },
+    {
+      "path": "reviews/cms/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reviews/cms/stdout.txt",
+      "bytes": 138,
+      "sha256": "ee11d7ab341b65af42e36888e16564ea798276a2e0d6a1a7dac680fc21d99315"
+    },
+    {
+      "path": "reviews/market-capture-initial.json",
+      "bytes": 1172,
+      "sha256": "9274433380d0b2f8a6c455da7d84a575a61038eadfdfb39d83c4f54da4b22231"
+    },
+    {
+      "path": "reviews/pricol/replay.py",
+      "bytes": 4131,
+      "sha256": "748fab6826b2cd89953a6951bfffe8f7610e56d9126e694eb3c6beb37456bfbf"
+    },
+    {
+      "path": "reviews/pricol/review-inputs.json",
+      "bytes": 22718,
+      "sha256": "f01da489d45c384eadc253ccfea55330120241c296c9d071eb51ae7a080716e9"
+    },
+    {
+      "path": "reviews/pricol/review-receipt.json",
+      "bytes": 1021,
+      "sha256": "7f6a10077e8cef4d5da2e2d3d47ec33c226db98d20a17977ec0df61ec3c2955d"
+    },
+    {
+      "path": "reviews/pricol/review-results.json",
+      "bytes": 13232,
+      "sha256": "d25c5a4d8e45b321bb37ac21fad5257f7f1b42a81771f9609e76de01a192c806"
+    },
+    {
+      "path": "reviews/pricol/review-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reviews/pricol/review.py",
+      "bytes": 20288,
+      "sha256": "710326a3ff1a3b39109522e142d88d06681c2e983874d89d7319b87a5aa7eee9"
+    },
+    {
+      "path": "source-originals.json",
+      "bytes": 105089,
+      "sha256": "2c22794e7f012e3fbba2fe1fd26f27724c77c42cb92a122c175cfc325ea8cc42"
+    },
+    {
+      "path": "vintage-announcement-receipt.json",
+      "bytes": 543,
+      "sha256": "a328990838c7ba041ab25f58e7d95d8f75ac71bde9bd302482fb94b69bfb9233"
+    },
+    {
+      "path": "vintage-capital-sources.json",
+      "bytes": 762,
+      "sha256": "b3c79a62cfde4c87484fe7963c9c7f7625714ae9978d83b77aa881b74da1bdce"
+    },
+    {
+      "path": "vintage-discovery.md",
+      "bytes": 4665,
+      "sha256": "1ac54d7b6bc89c31556fcfa5219cec8328c2ceadaaac5506cf7f2e011dca5f9c"
+    },
+    {
+      "path": "vintage-source.json",
+      "bytes": 582,
+      "sha256": "1917bb2107d3ea4cd7e3548f366fa1039225779800eadb61fdac52e0936733d3"
+    }
+  ],
+  "preserved_history": [
+    "Pricol v1 retains the technology-refresh timing mistake. v2 corrects calendar years 5 onward. v3 and v4 add explicitly named capital-policy bounds.",
+    "Pricol historical receipt prose says six policies in v3 and v4. Actual policy counts are 6, 6, 7, 8 and are reconciled in execution-inventory.json.",
+    "CCL reviewer semantic-findings prose rounds one cash requirement imprecisely. Its structured value 445.7177599958528 is correct and the review note corrects the prose.",
+    "The immutable Pricol review initially required original sources. Its pinned portability adapter changes only that custody block and the reported checked-source count."
+  ],
+  "source_custody_policy": "Default replays require no raw originals. Optional --originals-root checks each declared original. Only the Pricol adapter count differs in portable mode. No replay asserts fresh source-semantic inspection.",
+  "independence_policy": "All nine outputs are dependent on shared data and assumptions. Each adds zero independent market observations, zero independent validation evidence and zero FDR tests."
+}
