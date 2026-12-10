@@ -1,0 +1,120 @@
+{
+  "as_of_date": "2026-12-10",
+  "scope": "Historical cash bridges and bounded reverse economics, not a funded forward operating case",
+  "currency_unit": "INR crore except prices and exact share counts",
+  "market_source_sha256": "abfebd1f29d736f876f4dd2548cce77a16a0df60a023281998f41708c3cf9dfd",
+  "companies": {
+    "SHARDAMOTR": {
+      "isin": "INE597I01028",
+      "close": 1143.8,
+      "shares": 57407706,
+      "traded_shares": 69022,
+      "traded_value_rupees": 79613939.3
+    },
+    "STYLAMIND": {
+      "isin": "INE239C01020",
+      "close": 3269.5,
+      "shares": 16948060,
+      "traded_shares": 36425,
+      "traded_value_rupees": 119886748.7
+    },
+    "SBCL": {
+      "isin": "INE386D01027",
+      "close": 1258.9,
+      "shares": 57604200,
+      "traded_shares": 172696,
+      "traded_value_rupees": 217392605.5
+    }
+  },
+  "sharda_historical": {
+    "fy26": {
+      "cfo": 362.899,
+      "cash_before_wc": 419.1467,
+      "cash_generated_before_tax": 475.5307,
+      "cash_tax": 112.6317,
+      "gross_capex": 91.7061,
+      "lease_principal": 2.4771,
+      "finance_cash": 4.1402
+    },
+    "h1_fy27": {
+      "cfo": 265.4065,
+      "cash_before_wc": 232.2598,
+      "cash_generated_before_tax": 324.7845,
+      "cash_tax": 59.378,
+      "gross_capex": 61.7303,
+      "lease_principal": 1.2638,
+      "finance_cash": 2.4595
+    },
+    "h1_fy26": {
+      "cfo": 145.001,
+      "cash_before_wc": 200.2151,
+      "cash_generated_before_tax": 197.6394,
+      "cash_tax": 52.6383,
+      "gross_capex": 47.2915,
+      "lease_principal": 1.1883,
+      "finance_cash": 2.0988
+    },
+    "september_financial_assets": {
+      "cash_equivalents": 114.7432,
+      "current_investments": 968.3938,
+      "other_noncurrent_investments": 230.0076,
+      "excluded_other_bank_balances": 14.3453,
+      "excluded_jv_associate_investments": 37.6658
+    },
+    "september_lease_liability": {
+      "current": 3.5771,
+      "noncurrent": 55.5347
+    },
+    "h1_trade_payables_cash_inflow": 150.4975,
+    "fy26_top_three_customer_revenue": 2823.3478,
+    "fy26_revenue": 3396.771,
+    "annual_fair_value_table_mutual_funds": 646.0219,
+    "annual_investment_note_quoted_fvtpl": 846.0219
+  },
+  "stylam_h1_cash": {
+    "cfo": 26.6709,
+    "gross_capex": 90.5109,
+    "interest_paid": 1.459,
+    "current_borrowings_open": 29.089,
+    "current_borrowings_close": 44.2742,
+    "other_current_financial_liabilities_open": 3.5104,
+    "other_current_financial_liabilities_close": 0.1427,
+    "cfo_other_current_financial_liability_inflow": 11.8175,
+    "proposed_haripur_capital_contribution_limit": 22.44,
+    "haripur_proposed_interest": 0.51
+  },
+  "shivalik_h1_cash": {
+    "cfo": 11.9036,
+    "gross_capex": 28.699,
+    "lease_principal": 1.4344,
+    "interest_paid": 3.3406,
+    "inventory_absorption": 81.5366
+  },
+  "reverse_assumptions": {
+    "required_return": 0.1,
+    "entry_cost": 0.005,
+    "exit_cost": 0.005,
+    "horizons": [
+      5,
+      10
+    ],
+    "cash_growth_rates": [
+      0.0,
+      0.05,
+      0.1
+    ],
+    "terminal_owner_cash_multiples": [
+      16,
+      20
+    ],
+    "primary_terminal_treasury_credit": 1000,
+    "treasury_challenge_credits": [
+      0,
+      1313.1446
+    ],
+    "distribution_policy": "Primary cells distribute all fully funded annual owner cash. Retained-cash challenges distribute 50%, retain 50% without interest and include retained cash once in the terminal sale. Existing treasury retained at flat nominal value and credited only on sale. Gross terminal sale charged exit cost.",
+    "cash_definition": "F0 is an unknown sustainable owner-cash base, after all tax, replacement, growth investment, working capital, leases, debt service and dilution. Historical cash bridge is only a diagnostic, not evidence that this future cash path is funded.",
+    "valuation_status": "Exit multiples and treasury realization are analyst sensitivities, not peer-derived fair values or issuer commitments. No calibrated probabilities or forecast returns.",
+    "retained_cash_challenge_payout_fraction": 0.5
+  }
+}

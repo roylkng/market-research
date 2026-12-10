@@ -1,0 +1,506 @@
+{
+  "schema": "india-funding-frozen-execution-pins-v1",
+  "status": "FROZEN",
+  "created_at_utc": "2026-12-10T17:10:03.746955+00:00",
+  "python": "3.12.14",
+  "scope": "Four author executions, three successful arithmetic reviews and one preserved failed review. Portable replay omits only declared source-I/O AST blocks and never substitutes claimed fresh source hashes.",
+  "runs": [
+    {
+      "id": "vintage-author-v001",
+      "directory": "vintage/execution/v001",
+      "program": "calculate.py",
+      "kind": "author",
+      "replay_mode": "output_directory",
+      "expected_exit": 0,
+      "outputs": [
+        {
+          "name": "results.json"
+        },
+        {
+          "name": "annual-ledger.csv"
+        },
+        {
+          "name": "historical-cash-bridge.csv"
+        }
+      ],
+      "runtime_key": "python_runtime",
+      "runtime_value": "CPython 3.12.14",
+      "receipt_assertions": {
+        "status": "COMPLETE_NUMERICAL_REPRODUCTION_ONLY"
+      },
+      "remove_in_staged_copy": []
+    },
+    {
+      "id": "discovery-author-v001",
+      "directory": "discovery/execution/v001",
+      "program": "calculate.py",
+      "kind": "author",
+      "replay_mode": "in_place",
+      "expected_exit": 0,
+      "outputs": [
+        {
+          "name": "results.json"
+        },
+        {
+          "name": "annual-ledger.csv"
+        }
+      ],
+      "runtime_key": "python_version",
+      "runtime_value": "3.12.14",
+      "receipt_assertions": {},
+      "remove_in_staged_copy": [
+        "results.json",
+        "annual-ledger.csv",
+        "run-receipt.json"
+      ]
+    },
+    {
+      "id": "discovery-author-v002",
+      "directory": "discovery/execution/v002",
+      "program": "calculate.py",
+      "kind": "author",
+      "replay_mode": "in_place",
+      "expected_exit": 0,
+      "outputs": [
+        {
+          "name": "results.json"
+        },
+        {
+          "name": "annual-ledger.csv"
+        }
+      ],
+      "runtime_key": "python_version",
+      "runtime_value": "3.12.14",
+      "receipt_assertions": {},
+      "remove_in_staged_copy": [
+        "results.json",
+        "annual-ledger.csv",
+        "run-receipt.json"
+      ]
+    },
+    {
+      "id": "pricol-author-v001",
+      "directory": "pricol/execution/v001",
+      "program": "calculate.py",
+      "kind": "author",
+      "replay_mode": "output_directory",
+      "expected_exit": 0,
+      "outputs": [
+        {
+          "name": "inputs.json"
+        },
+        {
+          "name": "calculate.py"
+        },
+        {
+          "name": "results.json"
+        }
+      ],
+      "runtime_key": "python",
+      "runtime_value": "3.12.14",
+      "receipt_assertions": {},
+      "remove_in_staged_copy": []
+    },
+    {
+      "id": "vintage-independent-v001",
+      "directory": "reviews/vintage-arithmetic/v001",
+      "program": "independent.py",
+      "kind": "independent_arithmetic_review",
+      "replay_mode": "in_place",
+      "expected_exit": 0,
+      "outputs": [
+        {
+          "name": "results.json"
+        },
+        {
+          "name": "annual-ledger.csv"
+        },
+        {
+          "name": "historical-cash-bridge.csv"
+        }
+      ],
+      "runtime_key": "numeric_python",
+      "runtime_value": "3.12.14",
+      "receipt_assertions": {
+        "status": "SUCCESS",
+        "exit_code": 0,
+        "author_code_imported_or_executed": false
+      },
+      "remove_in_staged_copy": [
+        "results.json",
+        "annual-ledger.csv",
+        "historical-cash-bridge.csv",
+        "run-receipt.json"
+      ]
+    },
+    {
+      "id": "discovery-independent-v001-failed",
+      "directory": "reviews/discovery-arithmetic/v001",
+      "program": "reconstruct.py",
+      "kind": "failed_independent_arithmetic_attempt",
+      "replay_mode": "in_place",
+      "expected_exit": 1,
+      "outputs": [],
+      "runtime_key": "python_version",
+      "runtime_value": "3.12.14",
+      "receipt_assertions": {
+        "exit_code": 1,
+        "execution_type": "FAILED_INDEPENDENT_DECIMAL_RECONSTRUCTION",
+        "author_calculator_read_or_imported": false
+      },
+      "remove_in_staged_copy": [
+        "results.json",
+        "annual-ledger.csv",
+        "run-receipt.json",
+        "source-hash-verification.json",
+        "market-rows.json",
+        "author-comparisons.json",
+        "author-pins.json",
+        "execution-log.txt"
+      ],
+      "portable_adapter": "discovery",
+      "omitted_ast_sha256": "d45f7b5762362d79080b5e1354588087f43122c7c528c3e91ce91450010a5825",
+      "omitted_start_line": 54,
+      "omitted_end_line": 78
+    },
+    {
+      "id": "discovery-independent-v002",
+      "directory": "reviews/discovery-arithmetic/v002",
+      "program": "reconstruct.py",
+      "kind": "independent_arithmetic_review",
+      "replay_mode": "in_place",
+      "expected_exit": 0,
+      "outputs": [
+        {
+          "name": "results.json"
+        },
+        {
+          "name": "annual-ledger.csv"
+        },
+        {
+          "name": "author-comparisons.json"
+        },
+        {
+          "name": "author-pins.json"
+        }
+      ],
+      "runtime_key": "python_version",
+      "runtime_value": "3.12.14",
+      "receipt_assertions": {
+        "comparison_failures": 0,
+        "author_calculator_read_or_imported": false,
+        "author_numeric_comparisons": 1942,
+        "annual_rows": 140
+      },
+      "remove_in_staged_copy": [
+        "results.json",
+        "annual-ledger.csv",
+        "run-receipt.json",
+        "source-hash-verification.json",
+        "market-rows.json",
+        "author-comparisons.json",
+        "author-pins.json",
+        "execution-log.txt"
+      ],
+      "portable_adapter": "discovery",
+      "omitted_ast_sha256": "d45f7b5762362d79080b5e1354588087f43122c7c528c3e91ce91450010a5825",
+      "omitted_start_line": 54,
+      "omitted_end_line": 78
+    },
+    {
+      "id": "pricol-independent-v001",
+      "directory": "reviews/pricol-arithmetic/v001",
+      "program": "calculate.py",
+      "kind": "independent_arithmetic_review",
+      "replay_mode": "in_place",
+      "expected_exit": 0,
+      "outputs": [
+        {
+          "name": "results.json",
+          "normalization": "pricol_portable_source_fields"
+        }
+      ],
+      "runtime_key": "python_version",
+      "runtime_value": "3.12.14",
+      "receipt_assertions": {
+        "author_code_imported_or_executed": false,
+        "cms_model_executions": 0
+      },
+      "remove_in_staged_copy": [
+        "results.json",
+        "run-receipt.json"
+      ],
+      "portable_adapter": "pricol",
+      "omitted_ast_sha256": "18491eec091cb4378524f8bbd39238b9602b92f322b7007fe3a7c02566504725",
+      "omitted_start_line": 66,
+      "omitted_end_line": 85
+    }
+  ],
+  "pinned_files": {
+    "SOURCE_ARCHIVE_README.md": {
+      "bytes": 4132,
+      "sha256": "d0363ab97f058ef8a40cc3a54b4b1b18f0e5de86cc4474544521a278f8b60e45"
+    },
+    "cms/README.md": {
+      "bytes": 10802,
+      "sha256": "25e335a1520da96442524617200a7e2b035666e11dd06dad4bafcf4442db8aca"
+    },
+    "cms/source-manifest.json": {
+      "bytes": 14934,
+      "sha256": "fcaced61a7b8edee819fc6a7cd12c2e4703253451ffd9d44bf3da0443cafca5c"
+    },
+    "cms/source-notes.md": {
+      "bytes": 6579,
+      "sha256": "046c45a71588dcf71379d4b5d8e96d62c24abf22bce53bd762886505b18c82c2"
+    },
+    "discovery/execution/v001/annual-ledger.csv": {
+      "bytes": 8925,
+      "sha256": "c9583301de1b0976488b3e8602f33b10f8412b5d73dae40b62d9c97888e4c075"
+    },
+    "discovery/execution/v001/calculate.py": {
+      "bytes": 7662,
+      "sha256": "73d0c551b5d8a096e58db5f913cf7ba4e8283847b308a4786a5f6d6759214f5c"
+    },
+    "discovery/execution/v001/inputs.json": {
+      "bytes": 3549,
+      "sha256": "443a819e700688eecdb640f0af37d40d590fd4f58c0c5b99efea1f1e37e7cbc1"
+    },
+    "discovery/execution/v001/results.json": {
+      "bytes": 10292,
+      "sha256": "95c71e52121a05e5e38bf41b426f52cc62901125dd3a5babedfd523b796cb6cd"
+    },
+    "discovery/execution/v001/run-receipt.json": {
+      "bytes": 582,
+      "sha256": "595cf256f627cc7b2822d43235752dae811f5f4df767442ba5efa971fea735f5"
+    },
+    "discovery/execution/v002/annual-ledger.csv": {
+      "bytes": 15668,
+      "sha256": "81246c2cd7d5e7f537a7192cf801e7fd2f92fd9622704f136a3e2affa5dad454"
+    },
+    "discovery/execution/v002/calculate.py": {
+      "bytes": 8301,
+      "sha256": "9f96a5235f2fc47518e7607545e9a6b9477db2dd00748c3e35993562016cbe5f"
+    },
+    "discovery/execution/v002/inputs.json": {
+      "bytes": 4062,
+      "sha256": "1ee5c4cd8426f2be4188dd3a57bafe794156e54b2c03b1d0ab8f352632b963ce"
+    },
+    "discovery/execution/v002/results.json": {
+      "bytes": 13172,
+      "sha256": "aa389cc90864ddc4f00869a4f1540b615d1423fc4d9dafeb46790b582b84fba3"
+    },
+    "discovery/execution/v002/run-receipt.json": {
+      "bytes": 582,
+      "sha256": "d50e87697f455b058578c739b3fca924fb73722bf7ee3d394083f992270ce0d3"
+    },
+    "discovery/source-manifest.json": {
+      "bytes": 44073,
+      "sha256": "c47271fdfe656df83970b5a109eab80b8078deb25f6fa6e7d54eb4d99ea45e5a"
+    },
+    "market-reference.json": {
+      "bytes": 2081,
+      "sha256": "8a87bc336cf4bbcc9ec1c0a16ce0c23282482a343df8b69203eef5dcd8957e9a"
+    },
+    "pricol/README.md": {
+      "bytes": 9950,
+      "sha256": "67571917da38b707a411e1d7e50a7532f64009684f0c81ba47ba2144b32f07f9"
+    },
+    "pricol/calculate.py": {
+      "bytes": 4921,
+      "sha256": "2e916a62885db53b52334451115febbf5010d391e569b1b7ac3256643e519ac6"
+    },
+    "pricol/execution/v001/calculate.py": {
+      "bytes": 4921,
+      "sha256": "2e916a62885db53b52334451115febbf5010d391e569b1b7ac3256643e519ac6"
+    },
+    "pricol/execution/v001/inputs.json": {
+      "bytes": 2809,
+      "sha256": "69dd75bc2304ca6193b244faae9d89f8c903aaca2be92b5562d205e8cdcb6847"
+    },
+    "pricol/execution/v001/results.json": {
+      "bytes": 2121,
+      "sha256": "e8cd1211c018049a7ed47edcf849d2764cc4e4173d986aad52a26f435c7d9fc9"
+    },
+    "pricol/execution/v001/run-receipt.json": {
+      "bytes": 618,
+      "sha256": "d62fcbdb68509a00813b55f372d516bf63f068a90abb91829e2d97850390946d"
+    },
+    "pricol/inputs.json": {
+      "bytes": 2809,
+      "sha256": "69dd75bc2304ca6193b244faae9d89f8c903aaca2be92b5562d205e8cdcb6847"
+    },
+    "pricol/source-corrections.json": {
+      "bytes": 388,
+      "sha256": "668ec1244963e5d30ad5c2b52d6dcdf58391d1895f049af70c2c6392b48200b9"
+    },
+    "pricol/source-manifest.json": {
+      "bytes": 5231,
+      "sha256": "d4e03475811a525da5799c3b1b21f29d1779523e3d582f8b0a9c445b79daee68"
+    },
+    "pricol/source-notes.md": {
+      "bytes": 3801,
+      "sha256": "69b9e4ea3488df98d807d722a0891f777e6371841ea5af1196cf9f33476707dd"
+    },
+    "reviews/discovery-arithmetic/v001/annual-ledger.csv": {
+      "bytes": 162,
+      "sha256": "f801cf3e75c043005e4ce4362131dcd095b6f9e344d185efc57f61a88744eac4"
+    },
+    "reviews/discovery-arithmetic/v001/execution-log.txt": {
+      "bytes": 228,
+      "sha256": "21d392c3e262d4b35ebfa2230e7047eb078603de97ceaf7091c0ece855b8b075"
+    },
+    "reviews/discovery-arithmetic/v001/inputs.json": {
+      "bytes": 3441,
+      "sha256": "efc583b5e8f1b9d3bddb842f5f37c4b2116200f09c05e59bf14e48f605ef17d4"
+    },
+    "reviews/discovery-arithmetic/v001/reconstruct.py": {
+      "bytes": 14311,
+      "sha256": "f1474949e602dd4f907d6c4b4a2783a5108e68936a1d36cea3bc6b506849e578"
+    },
+    "reviews/discovery-arithmetic/v001/results.json": {
+      "bytes": 476,
+      "sha256": "92526624a11c3dd1ee6a826813c7c2cd6bf52aabd6d5a8751d6fb678b14b53c6"
+    },
+    "reviews/discovery-arithmetic/v001/run-receipt.json": {
+      "bytes": 800,
+      "sha256": "5339e408b24d66db9e057810e8a714a9ef68b8662dd4998cd34ebfa6822836e1"
+    },
+    "reviews/discovery-arithmetic/v002/annual-ledger.csv": {
+      "bytes": 41042,
+      "sha256": "421e99020a77fc0cbb42dbef63d05f7880e2535a6ccbdadbb431e9cdaf107e35"
+    },
+    "reviews/discovery-arithmetic/v002/author-comparisons.json": {
+      "bytes": 534541,
+      "sha256": "e76525ff6e50c1cafbda90c4f966176f76b1ae38b5d757382a89c86c9c5f3550"
+    },
+    "reviews/discovery-arithmetic/v002/author-pins.json": {
+      "bytes": 1915,
+      "sha256": "07838b89b2dec099bc3737cc2c56450d27c0e15d957694683af9f6ddbffe9176"
+    },
+    "reviews/discovery-arithmetic/v002/inputs.json": {
+      "bytes": 4025,
+      "sha256": "e6f9d4534976bf52af9d7fe28413e3efb2bf62fc8755420efa30c8c6dadf0449"
+    },
+    "reviews/discovery-arithmetic/v002/market-rows.json": {
+      "bytes": 2923,
+      "sha256": "c988b29dd2ac10f9ce629a9a888a4a719cef1f6a8fbe954fd92ebff5e4bd5a50"
+    },
+    "reviews/discovery-arithmetic/v002/reconstruct.py": {
+      "bytes": 14417,
+      "sha256": "3dbeb9e5c59583c9b52ecf83ed25945cbc49108dea97382260740362e1b82a1b"
+    },
+    "reviews/discovery-arithmetic/v002/results.json": {
+      "bytes": 17227,
+      "sha256": "651053737ef7649b5541f3457b34f0786ec41566e0324ff2067085fdfd4075c5"
+    },
+    "reviews/discovery-arithmetic/v002/run-receipt.json": {
+      "bytes": 1249,
+      "sha256": "638263117e5b2335de2d518f1bcdecec12ac963930953ad995b1638ccb91de16"
+    },
+    "reviews/discovery-arithmetic/v002/source-hash-verification.json": {
+      "bytes": 16529,
+      "sha256": "4c7670254f1dcfcf76c21eaae6d81fc1817eccb33538e953607327b94f786afa"
+    },
+    "reviews/pricol-arithmetic/v001/calculate.py": {
+      "bytes": 8014,
+      "sha256": "e74e769f95d8f1e89433424a0c8ececbf15277a5f221dd56a02de974b8b65080"
+    },
+    "reviews/pricol-arithmetic/v001/inputs.json": {
+      "bytes": 2682,
+      "sha256": "f99a0d1e9f6ababd50ae608e0623006c6d2f0497cc2deaec205e1e50467a196a"
+    },
+    "reviews/pricol-arithmetic/v001/results.json": {
+      "bytes": 15792,
+      "sha256": "92fc46758be6ebddd7779d7c9ab3a5e1599da7a6b972097110efeb98493cd45f"
+    },
+    "reviews/pricol-arithmetic/v001/run-receipt.json": {
+      "bytes": 2456,
+      "sha256": "c326fc979e48d55f10d1a9828c7a2b44fe745657e65d163a917c0cc432089739"
+    },
+    "reviews/vintage-arithmetic/v001/annual-ledger.csv": {
+      "bytes": 11274,
+      "sha256": "2e84af6cde13b4773d59fafb3d6b23e823a5fb47a71ac373618424e9f92f438d"
+    },
+    "reviews/vintage-arithmetic/v001/author-pins.json": {
+      "bytes": 1259,
+      "sha256": "ae4b9b6319111b52331363e8b568837235441df2e7eadcec3f572dd027ccdd38"
+    },
+    "reviews/vintage-arithmetic/v001/historical-cash-bridge.csv": {
+      "bytes": 315,
+      "sha256": "7f3f3f01339513fe8023736237ccb5d7ea812dce3d4dfad290c70ad4c8b2708c"
+    },
+    "reviews/vintage-arithmetic/v001/independent.py": {
+      "bytes": 12889,
+      "sha256": "71bf9773b4c44eb1c0d33f90e35b6fe4448f03c7290f7be939a3445fa9131e00"
+    },
+    "reviews/vintage-arithmetic/v001/inputs.json": {
+      "bytes": 5944,
+      "sha256": "c8d8a14d14c54d1d82c9aa0fbf32baaac737e18430728f71282bf9a12288cacd"
+    },
+    "reviews/vintage-arithmetic/v001/results.json": {
+      "bytes": 8544,
+      "sha256": "484a84db12e481b24552de526dea9390b8bd639bbd098e514228f5693735dafc"
+    },
+    "reviews/vintage-arithmetic/v001/run-receipt.json": {
+      "bytes": 1691,
+      "sha256": "47a12f5626d7e402fcceafdf3d2d66c2d7e15d248379a823662f881c1874f1dd"
+    },
+    "reviews/vintage-arithmetic/v001/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "reviews/vintage-arithmetic/v001/stdout.txt": {
+      "bytes": 212,
+      "sha256": "5cb120fd54dd5dc82fbb71339a22fdcbedc94450768d13b77608e7c13f7759f1"
+    },
+    "source-originals.json": {
+      "bytes": 287943,
+      "sha256": "76bdd8fdbae54ae657f757b08ef2517bc58e5cd96ebb6bafb9d324fbae0cdcd3"
+    },
+    "vintage/execution/v001/annual-ledger.csv": {
+      "bytes": 5228,
+      "sha256": "242373a1f0834caedca22111db610fe0fa9eb263436c4822f6f535453e324ea3"
+    },
+    "vintage/execution/v001/calculate.py": {
+      "bytes": 10115,
+      "sha256": "aa88cfb4f52b4648b78afa03b231057477e5ce97c362565ca44b61f0f19e9f91"
+    },
+    "vintage/execution/v001/historical-cash-bridge.csv": {
+      "bytes": 306,
+      "sha256": "f50bca9c067c71bdf0116b752af017a6dd365b6207068ab3a81c674ed195ec71"
+    },
+    "vintage/execution/v001/inputs.json": {
+      "bytes": 5944,
+      "sha256": "c8d8a14d14c54d1d82c9aa0fbf32baaac737e18430728f71282bf9a12288cacd"
+    },
+    "vintage/execution/v001/results.json": {
+      "bytes": 7738,
+      "sha256": "300744abdeabce6244da2f6cc145a6a9a7a9b2d91f4a53416b06ceb51ae58db4"
+    },
+    "vintage/execution/v001/run-receipt.json": {
+      "bytes": 2279,
+      "sha256": "ec6deee4daab018f626553f5c4167a30c13e57032a9b79ddb97f64a91bdce69e"
+    },
+    "vintage/source-manifest.json": {
+      "bytes": 25448,
+      "sha256": "d5b760f760ee92806813e0e2eb51bb4257a904830974d62274b814637032275e"
+    }
+  },
+  "exact_archival_copies": [
+    [
+      "pricol/inputs.json",
+      "pricol/execution/v001/inputs.json"
+    ],
+    [
+      "pricol/calculate.py",
+      "pricol/execution/v001/calculate.py"
+    ]
+  ],
+  "source_archive": {
+    "name": "India_New_Leads_and_Funding_Sources_2026-12-10.zip",
+    "bytes": 173032746,
+    "sha256": "69bfce3503ca15622e47d96c1566afd2d6791b8b3d6b12c880224639cee8fd35"
+  },
+  "independent_market_trials_added": 0,
+  "independent_validation_units_added": 0
+}
