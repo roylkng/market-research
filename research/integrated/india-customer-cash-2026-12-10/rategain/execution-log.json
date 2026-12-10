@@ -1,0 +1,60 @@
+{
+  "current_numerical_executions": [
+    {
+      "id": "RATEGAIN-FIXED-RECEIPTS-20261210-V1",
+      "entrypoint": "execution/v1/calculate.py",
+      "input": "execution/v1/inputs.json",
+      "result": "execution/v1/results.json",
+      "csv": "execution/v1/receipt-sensitivity.csv",
+      "receipt": "execution/v1/receipt.json",
+      "classification": "DEPENDENT_CALCULATION",
+      "new_independent_market_trials": 0,
+      "new_validation_evidence": 0,
+      "annual_operating_paths_executed": 0,
+      "fixed_cash_paths_repriced": 12,
+      "horizon_rows": 24
+    }
+  ],
+  "publication_copies": [
+    {
+      "path": "inputs.json",
+      "exact_copy_of": "execution/v1/inputs.json",
+      "sha256": "44c5c28ec2c97840971992e6df5abbf7312cca42b607ef6ac0cf10bcafb32e28"
+    },
+    {
+      "path": "calculate.py",
+      "exact_copy_of": "execution/v1/calculate.py",
+      "sha256": "ca467cadad992b0b1aba75b6fc6a44c540b077f9724929ded9d07deefed58b4e"
+    },
+    {
+      "path": "results.json",
+      "exact_copy_of": "execution/v1/results.json",
+      "sha256": "3bde5c389a83a87623676342510a41ef8af57e06a228478c4b7af39787ef60c5"
+    },
+    {
+      "path": "receipt-sensitivity.csv",
+      "exact_copy_of": "execution/v1/receipt-sensitivity.csv",
+      "sha256": "0c198800e9ec07684c640ba0528842f539eba303084da8574297a3264117f205"
+    }
+  ],
+  "inherited_source_artifacts": [
+    {
+      "path": "inherited-results.json",
+      "source_repo_path": "research/integrated/delivery-and-convergence-2026-12-08/convergence/results.json",
+      "sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+      "classification": "EXACT_PRIOR_RESULT_BYTES_NOT_NEW_EXECUTION"
+    },
+    {
+      "path": "execution/v1/inherited-results.json",
+      "exact_copy_of": "inherited-results.json",
+      "sha256": "f75d0976950d288ecd4143846ce562af267170d4d17af697046fbb219d76f4bb",
+      "classification": "EXACT_PRIOR_RESULT_COPY_NOT_NEW_EXECUTION"
+    }
+  ],
+  "superseded_executions": [],
+  "failed_numerical_executions": [],
+  "notes": [
+    "One actual execution. Canonical publication copies and the two inherited-result copies are accounted but are not new executions.",
+    "No author operating model was imported or run."
+  ]
+}

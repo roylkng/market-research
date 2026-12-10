@@ -1,6 +1,6 @@
 # Investment research: persistent handoff
 
-**Published conclusions through 9 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
+**Published conclusions through 10 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
 
 ## Resume here
 
@@ -9,6 +9,12 @@
 3. Preserve the [analyst and fund-manager contract](../../docs/analyst-fund-manager-operating-system-v1.md), the [decision-first review](../../docs/investment-approach-review-2026-11-10.md), frozen experiments and existing capital restrictions.
 
 ## Work in progress
+
+**Current focus: Indian-listed businesses, including exporters.** The [10 December India packet](india-customer-cash-2026-12-10/README.md) completes Ajanta Pharma and Kirloskar Pneumatic and advances RateGain. Official completed 9 December closes are ₹3,265.40, ₹630.00 and ₹650.20 respectively. Ajanta is a current-price pass with working five / ten-year returns of −1.89% / 3.87% under the primary continuing-cash convention. Kirloskar remains an active valuation-sensitive watch at 2.99% / 7.54%. Retaining dated operating valuations gives ten-year 9.20% and 13.51%, so assumed compression must remain explicit. RateGain retains conditional purchase-candidate status at 12.21% / 12.01% under 18x, or 10.18% / 11.14% under the fixed earlier 16.1913x convention. Different distribution policies and costs prevent a mechanical expected-return ranking.
+
+**Next Indian decisions:** RateGain's consistent-perimeter operating and cash result. Kirloskar's paid commissioning, repeat orders, execution and capital productivity. CCL's matched-duration capacity economics and eligible funding. Pricol's actual primary financing and dilution. Ajanta's branded cash delivery, US normalization and control remediation. New CCL and Pricol prices in the packet are continuity observations only, with no new model repricing. Earlier global follow-ups remain available behind this Indian queue. Prior decisions, frozen protocols, portfolio authority and schedules remain unchanged.
+
+### Earlier dated updates
 
 **9 December global cases:** [Customer value and funded cash](global-cash-and-customer-value-2026-12-09/README.md) completes the deeper Wärtsilä and Tencent work. Wärtsilä remains active underwriting / WAIT at EUR 25.55, with conditional working five / ten-year EUR returns of 9.26% / 9.73%. Tencent remains an active research watch / WAIT at the secondary HKD 347.60 close, with working cash-convention returns of −1.58% / 6.40%. Different valuation conventions give materially higher results. Tencent's lower capital-intensity conditions reach 9.46%–10.13% over ten years, requiring the same operating delivery with less investment. Financing-policy failures are not default predictions. The next decisive evidence is Wärtsilä's post-Valo cash and lifetime service contribution, and Tencent's procurement-to-paid-contribution reconciliation. GE Vernova and Yum China become bounded follow-up cases, without current purchase valuations.
 
@@ -28,6 +34,7 @@ The ongoing research connects global forces and small recurring needs to afforda
 
 | Dated packet | What it establishes | Decisive continuation |
 |---|---|---|
+| [10 December: India, customer needs and funded cash](india-customer-cash-2026-12-10/README.md) | Full Ajanta and Kirloskar cases, plus a RateGain price and financing update. Terminal valuation is more decisive than bounded accounting uncertainties. Sources, corrections and failed attempts remain explicit. | RateGain cash durability, Kirloskar commissioned customer economics, CCL capacity choices and Pricol primary funding. Keep current-price passes separate from all-market allocation. |
 | [9 December: customer value and funded cash](global-cash-and-customer-value-2026-12-09/README.md) | Full Wärtsilä and Tencent cases, both active research waits at dated references. Paid customer relationships are established, while cash conversion and terminal valuation remain conditional. Conservative financing and capital assumptions are explicitly challenged. | Post-Valo cash and service contribution. AI procurement, usable capacity and paid contribution after replacement. Extend power and meal economics through GE Vernova and Yum China. |
 | [8 December: credit access, capital choices and price](commitments-and-capacity-2026-12-08/README.md) | CCL liquidity evidence improves while project-return and financing-use gates remain. Pricol existing lender support is clearer, with no new primary-funding clearance. Both prices are updated from the official completed session. | Matched-duration capacity alternatives, fully funded owner cash, issuer financing and lifetime program contribution. Preserve the separate cash definitions and price-only scope. |
 | [8 December: capability, funded growth and decision progress](delivery-and-convergence-2026-12-08/README.md) | RateGain's stale financing-execution wait is cleared while conditional candidacy remains. Blue Star and Daikin have full funded-scenario cases, both WAIT. New OECD and AI-learning evidence sharpens the outlook. | Operating cash and retained contribution, price realization, safe delivery and incremental returns. Preserve funding failures, alternative valuations and price/disclosure chronology. |

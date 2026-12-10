@@ -1,0 +1,11 @@
+{
+  "status": "FAILED_REVIEW_EXECUTION_NO_RESULT_FILE",
+  "exit_code": 1,
+  "exception_type": "KeyError",
+  "exception_value": "0.10",
+  "cause": "Decimal display of input discount rate did not match author float JSON key. Failure after partial numerical comparisons, before result publication.",
+  "code_sha256": "b4d825ceed65b8972c9acef531595c88fec0f595ea5a4078ce6a12157bc55103",
+  "result_file_written": false,
+  "fix": "Normalize only JSON key lookup with str(float(rate)). Economic formulas unchanged.",
+  "independent_market_trials_added": 0
+}

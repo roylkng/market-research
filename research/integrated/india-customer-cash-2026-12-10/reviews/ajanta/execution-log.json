@@ -1,0 +1,88 @@
+{
+  "review_numerical_execution_count": 2,
+  "current_execution": "ajanta-independent-review-v2",
+  "author_numerical_executions_performed_by_reviewer": 0,
+  "original_downloads_by_reviewer": 0,
+  "independent_market_evidence": 0,
+  "executions": [
+    {
+      "id": "ajanta-independent-review-v1",
+      "version": "v1",
+      "status": "superseded after author source correction",
+      "receipt": "execution/v1/receipt.json",
+      "author_snapshot": "author-snapshots/v1",
+      "core_paths": 3,
+      "core_annual_rows": 30,
+      "author_sensitivity_paths": 9,
+      "author_sensitivity_annual_rows": 81,
+      "additional_review_bounds": 4,
+      "additional_review_annual_rows": 40,
+      "numerical_comparisons": 4785,
+      "mismatches": 0,
+      "market_evidence_count": 0
+    },
+    {
+      "id": "ajanta-independent-review-v2",
+      "version": "v2",
+      "status": "current",
+      "receipt": "execution/v2/receipt.json",
+      "author_snapshot": "author-snapshots/v2",
+      "core_paths": 3,
+      "core_annual_rows": 30,
+      "author_sensitivity_paths": 9,
+      "author_sensitivity_annual_rows": 81,
+      "additional_review_bounds": 4,
+      "additional_review_annual_rows": 40,
+      "numerical_comparisons": 4785,
+      "mismatches": 0,
+      "market_evidence_count": 0
+    }
+  ],
+  "result_named_artifact_map": [
+    {
+      "path": "author-snapshots/v1/results.json",
+      "bytes": 242803,
+      "sha256": "1d52e2365eaca6382b1136d59d99cafb5fe1ab0f88b7782f80bcd3a33ea5c4a1",
+      "classification": "Exact author output custody copy, not a reviewer execution",
+      "execution_id": null,
+      "source_execution": "author-ajanta-v1",
+      "independent_market_evidence": 0
+    },
+    {
+      "path": "author-snapshots/v2/results.json",
+      "bytes": 243015,
+      "sha256": "6a015035c4622244cce3ddb51efcfcc12c0cbf9242aef78be6add7e3ae5dccbc",
+      "classification": "Exact author output custody copy, not a reviewer execution",
+      "execution_id": null,
+      "source_execution": "author-ajanta-v2",
+      "independent_market_evidence": 0
+    },
+    {
+      "path": "execution/v1/review-results.json",
+      "bytes": 303393,
+      "sha256": "cc4ac5ebb3fbdebe9d291b245a34fc4bc45619a97270c8d585ba51984e116e37",
+      "classification": "Independent numerical review output",
+      "execution_id": "ajanta-independent-review-v1",
+      "source_execution": null,
+      "independent_market_evidence": 0
+    },
+    {
+      "path": "execution/v2/review-results.json",
+      "bytes": 303461,
+      "sha256": "af5f3110944a18c65ab42f8ce77c05950ac9d38b360428d09076b98b04627eb6",
+      "classification": "Independent numerical review output",
+      "execution_id": "ajanta-independent-review-v2",
+      "source_execution": null,
+      "independent_market_evidence": 0
+    }
+  ],
+  "nonexecution_operations": [
+    "Author input/code/result custody snapshots",
+    "Selected source text and rendered-page inspection",
+    "Original SHA256 and byte verification",
+    "Shared official price ZIP parse",
+    "Output extraction for narrative",
+    "Publication and manifest writing"
+  ],
+  "note": "v1 andv2 are dependent validations of the same operating thesis, not independent research trials. Exact author output copies do not create extra executions."
+}

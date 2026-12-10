@@ -1,0 +1,107 @@
+{
+  "reference_runtime": "/workspace/scratch/1e14f1e75cd7/work/india-20261210/runtime/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12",
+  "runtime_version": "Python 3.12.14",
+  "author_numerical_executions": 3,
+  "distinct_executed_versions": 2,
+  "executions": [
+    {
+      "execution": 1,
+      "version": "v1",
+      "mode": "write",
+      "result_file_mtime_utc": "2026-12-10T04:44:51.842619+00:00",
+      "time_precision": "File mtime is the preserved execution proxy. Separate wall-clock start/stdout were not captured.",
+      "command": "/workspace/scratch/1e14f1e75cd7/work/india-20261210/runtime/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12 calculate.py",
+      "files": [
+        {
+          "file": "calculate.py",
+          "bytes": 14397,
+          "sha256": "818adf51026cd5d93bc1fc3fcc3aef1a024212801ecdb7c7f0415118d2511485",
+          "observed_mtime_utc": "2026-12-10T04:44:29.741919+00:00"
+        },
+        {
+          "file": "inputs.json",
+          "bytes": 10907,
+          "sha256": "16eac8e1adf62d785727ddc8f08f3a48f5f7abbe3ee6a2160826bd3c9796249b",
+          "observed_mtime_utc": "2026-12-10T04:42:55.238183+00:00"
+        },
+        {
+          "file": "results.json",
+          "bytes": 242803,
+          "sha256": "1d52e2365eaca6382b1136d59d99cafb5fe1ab0f88b7782f80bcd3a33ea5c4a1",
+          "observed_mtime_utc": "2026-12-10T04:44:51.842619+00:00"
+        },
+        {
+          "file": "annual_ledger.csv",
+          "bytes": 54593,
+          "sha256": "de44d5d6bb75de1ce063046550fc1abbdf3911d40086441b0fd356018835944f",
+          "observed_mtime_utc": "2026-12-10T04:44:51.843405+00:00"
+        }
+      ],
+      "core_rows": 30,
+      "sensitivity_rows": 81,
+      "case_invocations": 12,
+      "new_independent_market_trials": 0
+    },
+    {
+      "execution": 2,
+      "version": "v2",
+      "mode": "write",
+      "result_file_mtime_utc": "2026-12-10T04:51:42.039346+00:00",
+      "time_precision": "File mtime is execution proxy. Tool stdout reported hashes and counts.",
+      "command": "/workspace/scratch/1e14f1e75cd7/work/india-20261210/runtime/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12 calculate.py",
+      "files": [
+        {
+          "file": "calculate.py",
+          "bytes": 14585,
+          "sha256": "922e7d6c41f93d4ad61db1b9b84d36330c7242e1ded595c81a12dc52473e4963",
+          "mtime_utc": "2026-12-10T04:51:41.680287+00:00"
+        },
+        {
+          "file": "inputs.json",
+          "bytes": 11091,
+          "sha256": "6b9d7a9d2af8b074f79c25969adb8a29e6caa1fb8f0216b0bcb176d26f1ccbd4",
+          "mtime_utc": "2026-12-10T04:51:41.072293+00:00"
+        },
+        {
+          "file": "results.json",
+          "bytes": 243015,
+          "sha256": "6a015035c4622244cce3ddb51efcfcc12c0cbf9242aef78be6add7e3ae5dccbc",
+          "mtime_utc": "2026-12-10T04:51:42.039346+00:00"
+        },
+        {
+          "file": "annual_ledger.csv",
+          "bytes": 54640,
+          "sha256": "0ee3c67ed5d04495f50be0f9c7de1b22c12ba4ab80e3f9d5bc2e0658d6515357",
+          "mtime_utc": "2026-12-10T04:51:42.040555+00:00"
+        }
+      ],
+      "core_rows": 30,
+      "sensitivity_rows": 81,
+      "case_invocations": 12,
+      "new_independent_market_trials": 0,
+      "changes": [
+        "Remove erroneous higher_current_share_claim based on total capital divided by par. Annual forfeited capital resolves that issue.",
+        "Replace it with inherited_hedge_claim_stress using dated March 90.92 crore without offsets.",
+        "Add source facts for forfeited capital and hedge proxy. Remove three unused terminal-assumption keys.",
+        "Core path values unchanged."
+      ]
+    },
+    {
+      "execution": 3,
+      "version": "v2",
+      "mode": "verify",
+      "started_at_utc": "2026-12-10T04:57:40.380767+00:00",
+      "completed_at_utc": "2026-12-10T04:57:40.497000+00:00",
+      "command": "/workspace/scratch/1e14f1e75cd7/work/india-20261210/runtime/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12 calculate.py --verify",
+      "stdout": "executed-versions/v2/verification-stdout.json",
+      "core_rows": 30,
+      "sensitivity_rows": 81,
+      "case_invocations": 12,
+      "new_independent_market_trials": 0,
+      "changes": []
+    }
+  ],
+  "dependent_rows_processed_across_author_executions": 333,
+  "interpretation": "Three executions of the same evidence, including one deterministic reproduction. These are not three market trials, not 333 observations and not calibrated probabilities. Read-only JSON displays, source acquisition, hashing, copying and document generation do not execute the numerical model.",
+  "independent_review": "../reviews/ajanta/execution-log.json records its two rebuilds and review-only bounds separately. Do not add them as independent empirical evidence."
+}

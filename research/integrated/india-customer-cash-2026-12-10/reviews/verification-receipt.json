@@ -1,0 +1,92 @@
+{
+  "declared_payload_bytes": 85863522,
+  "declared_payload_count": 53,
+  "dependent_accounting_records": 15,
+  "exact_archival_copies_checked": 22,
+  "execution_map_sha256": "ca1d790c4f343f6618a6c854d478ed0da17306e65c2fb7c33578e31bd9dc4b85",
+  "explicit_trial_count": 201,
+  "independent_market_trials_added": 0,
+  "independent_validation_evidence_added": 0,
+  "live_capital_allowed": false,
+  "numerical_replay_count": 8,
+  "original_payloads_rehashed": true,
+  "pinned_files_checked": 58,
+  "preserved_failed_attempts": [
+    {
+      "id": "kirloskar-review-attempt1",
+      "status": "EXPECTED_FAILURE_PRESERVED"
+    }
+  ],
+  "prior_rows_preserved": 186,
+  "publication_baseline_checked": true,
+  "python": "3.12.14",
+  "runs": [
+    {
+      "id": "ajanta-author-v1",
+      "outputs": [
+        "ajanta/executed-versions/v1/results.json",
+        "ajanta/executed-versions/v1/annual_ledger.csv"
+      ],
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "id": "ajanta-author-v2",
+      "outputs": [
+        "ajanta/results.json",
+        "ajanta/annual_ledger.csv"
+      ],
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "id": "kirloskar-author-v1",
+      "outputs": [
+        "kirloskar/results.json",
+        "kirloskar/annual-ledger.csv",
+        "kirloskar/results.md"
+      ],
+      "status": "IDENTICAL_EXCEPT_DECLARED_EXECUTION_TIMESTAMP"
+    },
+    {
+      "id": "rategain-price-v1",
+      "outputs": [
+        "rategain/results.json",
+        "rategain/receipt-sensitivity.csv"
+      ],
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "id": "ajanta-independent-review-v1",
+      "outputs": [
+        "reviews/ajanta/execution/v1/review-results.json",
+        "reviews/ajanta/execution/v1/review-annual.csv"
+      ],
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "id": "ajanta-independent-review-v2",
+      "outputs": [
+        "reviews/ajanta/execution/v2/review-results.json",
+        "reviews/ajanta/execution/v2/review-annual.csv"
+      ],
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "id": "kirloskar-independent-review",
+      "outputs": [
+        "reviews/kirloskar-review-results.json"
+      ],
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "id": "rategain-independent-review",
+      "outputs": [
+        "reviews/rategain-review-results.json"
+      ],
+      "status": "BYTE_IDENTICAL"
+    }
+  ],
+  "scope": "Temporary numerical replay and custody only. Default mode does not inspect original publisher bytes. No economic or predictive validation.",
+  "status": "PASS_WITH_EXPLICIT_SCOPE",
+  "total_accounted_objects": 278,
+  "verifier_sha256": "c050a498768698829b1a8ba50adff66e2691e32f8214af30043b5a2df4a46b32"
+}

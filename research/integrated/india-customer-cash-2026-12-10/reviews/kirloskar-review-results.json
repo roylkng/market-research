@@ -1,0 +1,161 @@
+{
+  "author_inputs_sha256": "91bfdb4f4c76e0636419ca9411bb1b216be4285eefd8be4b4e34699c4695d4c6",
+  "author_results_sha256": "adcab9cdfc9fef108215ed1d250044b1ece6437849c94f57ed42e3366f9d0863",
+  "author_sensitivity_annual_rows": 90,
+  "core_annual_rows": 40,
+  "horizon_funding_checks": [
+    {
+      "case": "adverse",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "adverse",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "working",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "working",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "success",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "success",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "slow_execution_recovery",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "slow_execution_recovery",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "zero_opening_cash_haircut",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "zero_opening_cash_haircut",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "no_noncurrent_equity_value",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "no_noncurrent_equity_value",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "full_noncurrent_equity_value",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "full_noncurrent_equity_value",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "issued_shares_only",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "issued_shares_only",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "additional_annual_025pct_dilution",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "additional_annual_025pct_dilution",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "no_additional_labour_cash",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "no_additional_labour_cash",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "full_320_remaining",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "full_320_remaining",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "growth_capital_productivity_3",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "growth_capital_productivity_3",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "collection_and_inventory_stress",
+      "horizon": 5,
+      "max_funding_gap": 0.0
+    },
+    {
+      "case": "collection_and_inventory_stress",
+      "horizon": 10,
+      "max_funding_gap": 0.0
+    }
+  ],
+  "independent_implementation": "Decimal ledger, closed-form debt draw, independent present-value root solver. No author import.",
+  "independent_market_trials_added": 0,
+  "independent_validation_evidence_added": 0,
+  "limits": "Arithmetic reconstruction uses shared facts and assumptions. Source and economic review are separate. Terminal-reserve comparison changes only exit valuation, not operating cash or funding.",
+  "maximum_absolute_difference": 5.000862519019157e-08,
+  "numeric_comparisons": 5326,
+  "python": "3.12.14",
+  "reviewer_code_sha256": "c0d333796954e1387a6e285ce760b32a8ad636cfc946d5c19e375839b3d67473",
+  "status": "PASS_WITH_ECONOMIC_LIMITS",
+  "terminal_reserve_valuation_comparison": {
+    "10": {
+      "author_adds_all_terminal_cash_at_par": 0.07537257636555879,
+      "interpretation": "Cash added at exit is a valuation convention. If this reserve is necessary to sustain the capitalized operation, exclude it from separately distributable assets. No actual cash is destroyed.",
+      "operating_reserve_crore": 432.7746387231846,
+      "required_operating_cash_not_separately_added": 0.07230305094864338
+    },
+    "5": {
+      "author_adds_all_terminal_cash_at_par": 0.029869194369138655,
+      "interpretation": "Cash added at exit is a valuation convention. If this reserve is necessary to sustain the capitalized operation, exclude it from separately distributable assets. No actual cash is destroyed.",
+      "operating_reserve_crore": 281.273820900125,
+      "required_operating_cash_not_separately_added": 0.02343202396356735
+    }
+  }
+}
