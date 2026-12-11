@@ -1,0 +1,140 @@
+{
+  "schema": "dated_company_forecast_supplement",
+  "publication_cutoff_ist": "2026-12-11 after market close, date precision; no later information admitted",
+  "target_period_end": "2026-12-31",
+  "symbol": "FINEORG",
+  "isin": "INE686Y01026",
+  "scope": "consolidated PAT attributable to owners of parent",
+  "unit": "INR crore",
+  "frozen_register_blob": "baaf66ffe9a07933cfc46d51a0918dff535741a8",
+  "source_status": "Signed original PDF pages rendered and visually inspected; no new original-byte archive; not independent review or full disclosures reconciliation",
+  "sources": [
+    {
+      "url": "https://nsearchives.nseindia.com/corporate/FINEORG_02112026165429_Outcomeofboardmeeting.pdf",
+      "publication": "2026-11-02",
+      "page_zero_based": 11
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/corporate/FINEORG_19052026172532_Outcome_of_the_meeting.pdf",
+      "publication": "2026-05-19",
+      "page_zero_based": 17,
+      "units": "INR lakh converted to crore"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/corporate/FINEORG_03112026212059_Investor_Release.pdf",
+      "publication": "2026-11-03",
+      "page_zero_based": 2
+    }
+  ],
+  "history": {
+    "q1_fy27": {
+      "revenue": 694.17,
+      "pre_jv_pbt": 185.48,
+      "jv_after_tax": -1.93,
+      "current_tax": 50.8,
+      "deferred_tax": -5.39,
+      "owner_pat": 138.14
+    },
+    "q2_fy27": {
+      "revenue": 729.39,
+      "other_income": 30.64,
+      "materials": 426.87,
+      "stock_purchases": 3.17,
+      "inventory_change": -16.17,
+      "employee": 44.43,
+      "finance": 2.11,
+      "depreciation": 14.43,
+      "other_expenses": 86.16,
+      "pre_jv_pbt": 199.03,
+      "jv_after_tax": -2.44,
+      "pbt": 196.59,
+      "current_tax": 51.17,
+      "deferred_tax": -6.7,
+      "group_pat": 152.12,
+      "nci": -0.11,
+      "owner_pat": 152.23
+    },
+    "q2_fy26": {
+      "revenue": 597.29,
+      "other_income": 21.13,
+      "materials": 356.4,
+      "stock_purchases": 3.2,
+      "inventory_change": -10.62,
+      "employee": 37.38,
+      "finance": 0.43,
+      "depreciation": 12.81,
+      "other_expenses": 78.76,
+      "pre_jv_pbt": 143.06,
+      "jv_after_tax": -1.04,
+      "pbt": 142.02,
+      "current_tax": 33.16,
+      "deferred_tax": 0.31,
+      "owner_pat": 108.55
+    },
+    "q3_fy26": {
+      "revenue": 554.804,
+      "other_income": 21.1286,
+      "materials": 329.8313,
+      "stock_purchases": 0.0232,
+      "inventory_change": 13.8993,
+      "employee": 49.9578,
+      "finance": 0.4599,
+      "depreciation": 13.7681,
+      "other_expenses": 71.7266,
+      "pre_jv_pbt": 101.2664,
+      "jv_after_tax": -0.4847,
+      "pbt": 100.7817,
+      "current_tax": 29.6169,
+      "deferred_tax": -2.7699,
+      "owner_pat": 73.9347,
+      "labour_code_expense": 7.1142
+    }
+  },
+  "normalization": {
+    "prior_dec_owner_pat": 79.16283584249071,
+    "method": "Add back disclosed 7.1142 labour charge at prior Dec effective tax proxy 26.847/101.2664 (pre-JV PBT, JV already after tax). No separate ownership adjustment on historical zero NCI; explicit tax proxy, not disclosed one-off tax. No adjustment of frozen Q1/Q2 PAT. No assumed new one-off."
+  },
+  "drivers": {
+    "revenue": 677.5075584054647,
+    "cogs_ratio": 0.6027420820308187,
+    "employee_cost": 49.8936,
+    "depreciation": 15.3881,
+    "finance_cost": 2.11,
+    "other_expenses": 86.16,
+    "other_income": 30.64,
+    "pre_jv_pbt": 146.23354206053838,
+    "jv_after_tax": -2.44,
+    "effective_tax_pre_jv": 0.23375204806116875,
+    "nci": -0.11,
+    "assumptions": "Revenue applies prior Sep-Dec ratio to latest consolidated sales. COGS = materials + stock purchases + inventory change, apply prior seasonal ratio delta to current ratio. Employee prior seasonal delta after labour code adjustment; depreciation prior seasonal absolute delta; finance and other income held latest, other expenses held latest due freight pressure rather than assume prior seasonal reduction. JV after-tax and NCI held latest; no quantified additional full-quarter consolidation effect. Sept9 80% Oleofine Malaysia acquisition and Thailand consolidation create perimeter uncertainty; no disclosed separate incremental revenue or earnings, do not invent them. Tax = pooled H1 current plus deferred expense / pre-JV PBT. Apply tax only to pre-JV PBT, add JV after-tax, subtract NCI. Future inputs are scenario assumptions tied to measured historical lines, not issuer guidance."
+  },
+  "forecasts": {
+    "latest": 152.23,
+    "two_quarter_mean": 145.185,
+    "damped_sequential": 155.7525,
+    "accounting_driver": null,
+    "seasonal_naive": 73.9347,
+    "seasonal_additive": 117.61469999999998,
+    "raw_yoy_trend": 103.6856691017964,
+    "adjusted_seasonal_additive": 122.84283584249069,
+    "adjusted_yoy_trend": 111.01758176234326,
+    "assisted": 109.72115210864847
+  },
+  "sensitivity": {
+    "cogs_ratio_plus_2pp": 99.33837652762315,
+    "cogs_ratio_minus_2pp": 120.10392768967378,
+    "no_deferred_credit": 105.12318710510654,
+    "additional_perimeter_effect": null
+  },
+  "frozen_driver_abstention": "pbt_bridge. Original pre-JV profit and after-tax JV reconcile group PAT; not an issuer error. Preserve frozen comparator abstention.",
+  "comparison": {
+    "fixed_cohort": 100,
+    "assisted_count": 20,
+    "assisted_missing": 80,
+    "accounting_driver_count": 38,
+    "accounting_driver_missing": 62,
+    "within_this_row": "All numeric methods on identical owner PAT, same quarter; accounting-driver unavailable. Cross-method common subset observed count zero, all errors null. Cohort overlaps not inferred; separate original four-name denominator never pooled."
+  },
+  "actual_pat_cr": null,
+  "errors": null
+}
