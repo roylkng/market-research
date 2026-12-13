@@ -1,0 +1,55 @@
+{
+  "artifact_id": 16693022859,
+  "artifact_sha256": "a35db40fd7edd4a1d22ce3b820bf39a87f156db2a5fa1b091b579c0e44405cd2",
+  "observed_at": "2026-12-13T19:47:16.733581+00:00",
+  "requested_start": "2026-12-08",
+  "requested_end": "2026-12-14",
+  "security_master_sha256": "1e07ecc2cae21b51191cbe6f5ac1faafeac9e3989a0c551bae80bceeb67b1ee0",
+  "current_eq_identities": 2428,
+  "retained_response_hashes": [
+    "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+    "49cbb883ca03b0d3091ffbe70108385bf2fed7ad376dd0b38fc0e7af81e76906"
+  ],
+  "network_requests": 0,
+  "old": {
+    "archive_hosts": [
+      "archives.nseindia.com",
+      "nsearchives.nseindia.com"
+    ],
+    "received_rows": 1908,
+    "accepted_distinct_rows": 0,
+    "accepted_by_lane": {},
+    "accepted_by_initial_state": {},
+    "excluded_rows": 1908,
+    "exclusion_counts": {
+      "NOT_IN_CURRENT_EQ_MASTER": 137,
+      "UNSUPPORTED_ORIGINAL_URL": 1762,
+      "NOT_INTEGRATED_FINANCIALS": 9
+    },
+    "matches_retained_exclusions_exactly": true
+  },
+  "new": {
+    "archive_hosts": [
+      "archives.nseindia.com",
+      "nsearchives.nseindia.com",
+      "nsearchives.nseindia.in"
+    ],
+    "received_rows": 1908,
+    "accepted_distinct_rows": 1681,
+    "accepted_by_lane": {
+      "financials": 97,
+      "announcements": 1584
+    },
+    "accepted_by_initial_state": {
+      "PENDING": 97,
+      "NEEDS_SEMANTIC_MAPPING": 1584
+    },
+    "excluded_rows": 227,
+    "exclusion_counts": {
+      "NOT_IN_CURRENT_EQ_MASTER": 137,
+      "NOT_INTEGRATED_FINANCIALS": 9,
+      "UNSUPPORTED_ORIGINAL_URL": 81
+    },
+    "remaining_exclusions_are_unchanged": true
+  }
+}

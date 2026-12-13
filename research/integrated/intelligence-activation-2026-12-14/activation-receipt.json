@@ -1,0 +1,389 @@
+{
+  "schema": "INVESTMENT-INTELLIGENCE-ACTIVATION-v1",
+  "assessment_date_ist": "2026-12-14",
+  "observed_at_utc": "2026-12-13T21:00:45.337849+00:00",
+  "is_preview": false,
+  "publication_status": "MERGED",
+  "deployment_status": "PERSISTENCE_AND_NEWS_VERIFIED_WITH_PARTIAL_INTAKE",
+  "summary": "The recovery and source-reader repairs are merged. Thirteen historical snapshots are preserved, and the repaired daily run acquired four recent announcement originals and persisted its state. Financial intake remains partial because UTKARSHBNK has an unsupported context. Its financial documents are November backlog. Reviewed company evidence and mature outcomes remain separate gates.",
+  "pr_url": "https://github.com/roylkng/market-research/pull/648",
+  "merge_commit": "eae34a496ab4570975ba1bd79fd5dabf293c5c11",
+  "implementation_merge_commit": "6973c831fc80d168ed55470ddeea528819330f82",
+  "source_ref": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+  "run_url": "https://github.com/roylkng/market-research/actions/runs/49161868021",
+  "runtime_before": {
+    "status": "HISTORICAL_CHECKPOINT_WITH_FAILED_NEWS",
+    "export_clock_ist": "27 November 2026, 04:52 IST",
+    "active_unreviewed_periods": 754,
+    "discovered_rows": 8043,
+    "extraction_versions": 762,
+    "news_status": "FAILED",
+    "source_ref": "e39eb657820693887257664f8573b32c8671a4d2",
+    "limit": "Age of the saved checkpoint does not prove an absence of later ephemeral acquisition.",
+    "evidence": {
+      "path": "state-before-publication.json",
+      "sha256": "b611e671b4119b3027490069fd4e9226b00bfdd7d980b83274c9f3dc0a53befc"
+    }
+  },
+  "runtime_recovered": {
+    "status": "HISTORICAL_RECOVERY_VERIFIED",
+    "exact_snapshots": 13,
+    "unique_originals_across_history": 638,
+    "active_unreviewed_periods": 831,
+    "extraction_versions": 841,
+    "compressed_storage_bytes": 25745927,
+    "source_ref": "fa66970396fb06bcade1444a05eaed8d62047c24",
+    "new_acquisition_during_recovery": false,
+    "original_source_clocks_preserved": true,
+    "all_13_trees_match_reviewed_local_history": true,
+    "evidence": {
+      "path": "recovery-independent-git-verification.json",
+      "sha256": "6050ea016b39caab41396d6d0a56e6b7cbac2ec875013c5c3883fec34f2d9944"
+    }
+  },
+  "runtime_after": {
+    "status": "PARTIAL_FINANCIAL_INTAKE_WITH_NEWS_AND_PERSISTENCE_VERIFIED",
+    "latest_financial_capture_ist": "14 December 2026, 02:18:47 IST",
+    "financial_publication_date": "3 November 2026, backlog first seen 7 November",
+    "news_originals_and_bytes": "4 documents, 2,249,055 bytes, no news failures or deferrals",
+    "news_publication_dates": "12–13 December 2026",
+    "active_unreviewed_periods": 979,
+    "workflow_conclusion": "failure: unsupported UTKARSHBNK context",
+    "verified_automated_economic_events": 0,
+    "source_ref": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+    "discovered_rows": 9724,
+    "extraction_versions": 993,
+    "capture_records": 1119,
+    "news_quoted_passage_readings": 3,
+    "news_manual_review_required": "EMIL",
+    "all_four_automated_news_readings_unreviewed": true,
+    "evidence_blocked_automated_decision_cards": 27,
+    "three_clocks": {
+      "export_utc": "2026-12-13T20:49:13.995330+00:00",
+      "export_ist": "2026-12-14T02:19:13.995330+05:30",
+      "last_capture_utc": "2026-12-13T20:49:12.785856+00:00",
+      "last_capture_ist": "2026-12-14T02:19:12.785856+05:30",
+      "last_financial_source_capture_utc": "2026-12-13T20:48:47.539513+00:00",
+      "last_financial_source_capture_ist": "2026-12-14T02:18:47.539513+05:30",
+      "last_financial_extraction_utc": "2026-12-13T20:48:47.539743+00:00",
+      "processed_financial_publication_range": [
+        "2026-11-03T15:17:51+00:00",
+        "2026-11-03T17:33:45+00:00"
+      ],
+      "processed_financial_first_seen_range": [
+        "2026-11-07T09:09:27.756880+00:00",
+        "2026-11-07T09:09:27.756880+00:00"
+      ],
+      "financial_limit": "All forty processed financial queue rows were published 3 Nov 2026 and first seen 7 Nov. Fresh acquisition advances backlog processing, not current-financial-filings coverage.",
+      "news_limit": "Four originals published 12-13 Dec were captured this run. Acquisition and passage extraction remain separate from accepted economic facts."
+    },
+    "financial_intake": {
+      "attempted_documents": 40,
+      "successful_documents": 39,
+      "new_extraction_versions": 78,
+      "new_financial_capture_records": 78,
+      "new_financial_distinct_document_hashes": 39,
+      "actual_intake_step_outcome": "failure",
+      "failures": [
+        {
+          "source_id": "09ffed00330a26fac447049bf78c8d901f758a7bfadbfb9778b636d4185ce117",
+          "symbol": "UTKARSHBNK",
+          "reason": "ChangeError: no supported undimensioned XBRL financial context"
+        }
+      ],
+      "failure_surface_preserved": true,
+      "source_acceptance_rules_changed": false,
+      "github_step_summary_limit": "The intake step conclusion reflects continue-on-error. Its actual outcome and final failure step retain partial-intake failure."
+    },
+    "news": {
+      "status": "SUCCESS",
+      "original_documents_read": 4,
+      "verified_raw_bytes": 2249055,
+      "failures": [],
+      "deferred": [],
+      "quoted_passage_readings": 3,
+      "manual_review_without_supported_passage": 1,
+      "readings": [
+        {
+          "symbol": "JINDALPOLY",
+          "isin": "INE197D01010",
+          "issuer_name": "Jindal Poly Films Limited",
+          "candidate_id": "4df2a796fe60078b253c70e3d3989fb58c2f47bd14cb402a094f32756e1430cc",
+          "reading_id": "87e83f347f0df621c27a7bd9a798547ebc37815f7dd01363442f517fe86594bd",
+          "subject": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+          "routing_family": "RISK",
+          "source_url": "https://nsearchives.nseindia.in/corporate/JINDALPOLY_13122026003226_JPFLSEIntimationLegal.pdf",
+          "raw_sha256": "4620f7875c81558a7e512b255c1edf4e9dc8662f880bc99676c0c9716cd53d4d",
+          "raw_bytes": 317288,
+          "published_at": "2026-12-12T19:02:44+00:00",
+          "published_at_ist": "2026-12-13T00:32:44+05:30",
+          "first_seen_at": "2026-12-13T20:32:45.242500+00:00",
+          "captured_at": "2026-12-13T20:49:09.220061+00:00",
+          "known_at": "2026-12-13T20:49:09.221791+00:00",
+          "source_origin": "HTTP_RESPONSE_BYTES",
+          "exchange_row_sha256": "c37f1f86c5274a189235b8035f67382ae9a8784fc7f97e17302fdfc56472d513",
+          "reading_status": "QUOTED_PASSAGES_READY",
+          "review_status": "UNREVIEWED",
+          "economic_event_verified": false,
+          "forecast_earnings_effect": null,
+          "forecast_cash_effect": null,
+          "live_capital_allowed": false
+        },
+        {
+          "symbol": "UNIDT",
+          "isin": "INE961D01019",
+          "issuer_name": "United Drilling Tools Limited",
+          "candidate_id": "1be4f9faf621d858e6f36fc18871d102e1e74d5b9f549f4cd9ec442c19f4125c",
+          "reading_id": "60175e77c29647c2cbff9bcb58bfb3709d08c8cbe03686c19d297217e171fda6",
+          "subject": "Awarding of order(s)/contract(s)",
+          "routing_family": "ORDER",
+          "source_url": "https://nsearchives.nseindia.in/corporate/UNIDT_12122026170357_Intimation1.pdf",
+          "raw_sha256": "df159dc2250d74c2b558486822339958eeedc0e4c45c2ec9aa3fd5d702d3f3c1",
+          "raw_bytes": 482083,
+          "published_at": "2026-12-12T11:34:07+00:00",
+          "published_at_ist": "2026-12-12T17:04:07+05:30",
+          "first_seen_at": "2026-12-13T20:32:45.242500+00:00",
+          "captured_at": "2026-12-13T20:49:10.298013+00:00",
+          "known_at": "2026-12-13T20:49:10.298991+00:00",
+          "source_origin": "HTTP_RESPONSE_BYTES",
+          "exchange_row_sha256": "919749d08083bd5b573b11a63448888435283a4cc5634c2ab3adb1abac8980a6",
+          "reading_status": "QUOTED_PASSAGES_READY",
+          "review_status": "UNREVIEWED",
+          "economic_event_verified": false,
+          "forecast_earnings_effect": null,
+          "forecast_cash_effect": null,
+          "live_capital_allowed": false
+        },
+        {
+          "symbol": "EMIL",
+          "isin": "INE02YR01019",
+          "issuer_name": "Electronics Mart India Limited",
+          "candidate_id": "2138d6b5c5d38cca714b6645a178bbb163cd695224fa20372379b4ea98afd4bd",
+          "reading_id": "09608de0deea5f1e61894a98d297ad9689a67a93321011ee07aab621a5437978",
+          "subject": "Commencement of commercial production/operations",
+          "routing_family": "CAPACITY",
+          "source_url": "https://nsearchives.nseindia.in/corporate/EMILTD_12122026142442_Intimation.pdf",
+          "raw_sha256": "de2895d23fdd7b455a5eb7482ea9649b62b3b1030785c42d9ddcbc77b12fc348",
+          "raw_bytes": 599141,
+          "published_at": "2026-12-12T08:59:49+00:00",
+          "published_at_ist": "2026-12-12T14:29:49+05:30",
+          "first_seen_at": "2026-12-13T20:32:45.242500+00:00",
+          "captured_at": "2026-12-13T20:49:10.990174+00:00",
+          "known_at": "2026-12-13T20:49:10.991195+00:00",
+          "source_origin": "HTTP_RESPONSE_BYTES",
+          "exchange_row_sha256": "557e612fd49b97616c6a4a6d97987107131b27f89c211b04a594d33985a86943",
+          "reading_status": "NO_SUPPORTED_PASSAGE_MANUAL_REVIEW",
+          "review_status": "UNREVIEWED",
+          "economic_event_verified": false,
+          "forecast_earnings_effect": null,
+          "forecast_cash_effect": null,
+          "live_capital_allowed": false
+        },
+        {
+          "symbol": "ASIANENE",
+          "isin": "INE276G01015",
+          "issuer_name": "Asian Energy Services Limited",
+          "candidate_id": "6d8e2ce61a1691fc48e82a16fbfd13f68c574a0848a2cd6e6f59d373b08ae312",
+          "reading_id": "7062ac6186a5797d0deb3ee8c158a56fc955d0423cafc6a9a8d15c35f26b78b9",
+          "subject": "Scheme of Arrangement",
+          "routing_family": "ACQUISITION",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ASIANENE_13122026182325_SEIntimationpostreceiptofMOPNGapproval_signed.pdf",
+          "raw_sha256": "67194aceefa7b4a5dd71470e23f248da764eb7dca052d9c2bec11c2067cd110b",
+          "raw_bytes": 850543,
+          "published_at": "2026-12-13T12:55:45+00:00",
+          "published_at_ist": "2026-12-13T18:25:45+05:30",
+          "first_seen_at": "2026-12-13T20:32:45.242500+00:00",
+          "captured_at": "2026-12-13T20:49:12.785856+00:00",
+          "known_at": "2026-12-13T20:49:12.786933+00:00",
+          "source_origin": "HTTP_RESPONSE_BYTES",
+          "exchange_row_sha256": "85900bd444c42b612e8ab387322b24ab81cc0818ca609e231dce995042b01018",
+          "reading_status": "QUOTED_PASSAGES_READY",
+          "review_status": "UNREVIEWED",
+          "economic_event_verified": false,
+          "forecast_earnings_effect": null,
+          "forecast_cash_effect": null,
+          "live_capital_allowed": false
+        }
+      ],
+      "all_unreviewed": true,
+      "verified_economic_events": 0
+    },
+    "persistence": {
+      "verified": true,
+      "artifact_files_matching_persisted_git_blobs": 784,
+      "checkpoint_restore_verified_files": 691,
+      "format": "CC001-PILOT-STATE-v2",
+      "checkpoint_sha256": "7efddbc73fe8df01474ab240482de2e3e11232d0a13eb69ae435e6245d5d4128",
+      "active_expanded_bytes": 21327872,
+      "source_expanded_bytes": 153615496,
+      "source_objects_referenced_by_manifest": 690,
+      "storage_compressed_bytes": 29989672,
+      "active_limit_bytes": 134217728,
+      "compressed_limit_bytes": 83886080,
+      "latest_checkpoint_intelligence_status_match_api_and_artifact": true,
+      "database_matches_persisted_latest": true,
+      "all_prior_capture_extraction_and_reading_rows_preserved": true
+    },
+    "evidence": {
+      "path": "runtime/repaired-run/verification-receipt.json",
+      "sha256": "aefa880b8378a258ab274e94500e3628da6aa19413272f6b8ee8d660e886890b"
+    }
+  },
+  "ci_status": {
+    "status": "PASSED",
+    "scope": "Applicable current-head PR checks. This does not label the daily runtime successful.",
+    "implementation": {
+      "pr": 647,
+      "head": "a624f1ff07a30a2bd4f02412230c9be55bef0d65",
+      "successful_workflows": 11,
+      "effective_jobs": 12,
+      "test_count": 3918,
+      "skipped": 5,
+      "subtests": 18,
+      "earlier_failures_and_retries_preserved": true,
+      "evidence": {
+        "path": "ci-pr647.json",
+        "sha256": "1c7951af26dca9790db044b5ee64be9c372b389d1913ca855e047090b8db6aef"
+      }
+    },
+    "news_ordering_repair": {
+      "pr": 648,
+      "head": "7d97495b4a0f1e741619aa0c39617e5edec45ef3",
+      "successful_workflows": 1,
+      "evidence": {
+        "path": "ci-pr648.json",
+        "sha256": "8974ea9558fdd9ecd315a15f6b6739eda4b5891c9c9c8c3661c73ffa35a07ef6"
+      }
+    }
+  },
+  "source_host_replay": {
+    "status": "VERIFIED_RETAINED_RESPONSE_REPLAY",
+    "received_rows": 1908,
+    "before_eligible_rows": 0,
+    "after_eligible_rows": 1681,
+    "remaining_exclusions": 227,
+    "existing_exclusions_preserved": true,
+    "network_requests_during_replay": 0,
+    "meaning": "Discovery eligibility and routing. Not accepted financial facts or company conclusions.",
+    "evidence": {
+      "path": "discovery-host-replay.json",
+      "sha256": "620d553196ace5476f04decc4dbf640bc5e8df0ccf30a3a3b42c7ccb1025a6de"
+    }
+  },
+  "initial_event_routing": {
+    "new_discovery_rows_matching_existing_watches": 7,
+    "watched_issuers_matched": 5,
+    "potential_review_targets": 3,
+    "low_relevance_cues": 4,
+    "accepted_economic_events_at_triage": 0,
+    "evidence": {
+      "path": "event_routing/first-run-question-routing.json",
+      "sha256": "ca147ce0bff7fb5148f0be8a6b9d7c9240afc78f8898fb7f629619bf93461509"
+    },
+    "limit": "This records initial routing. Any subsequent original-document review is a separately dated append."
+  },
+  "decision_and_forecast_coverage": {
+    "named_structured_files": 27,
+    "dated_primary_records": 78,
+    "fixed_baseline_identities": 100,
+    "assisted_forecasts": 20,
+    "separate_pilots": 4,
+    "missing_mapped_source_cutoff": 76,
+    "missing_mapped_price_date": 15,
+    "accepted_full_identity_decision_forecast_links": 0,
+    "scope": "Retained integrated reader snapshot. Metadata gaps do not prove absence of underlying case evidence. No prospective outcome horizon is mature in the seven-name comparison.",
+    "later_append": {
+      "path": "research/integrated/intelligence-activation-2026-12-14/cms_revision_followthrough/decision.json",
+      "parsed_new_records": 1,
+      "old_snapshot_records": 78,
+      "combined_retained_plus_append": 79,
+      "old_named_files": 27,
+      "combined_named_files": 28,
+      "new_full_identity_forecast_links": 0,
+      "reader_receipt": "cms_revision_followthrough/decision-reader-receipt.json"
+    }
+  },
+  "performance_scope": {
+    "broader_symbols": 92,
+    "broader_episodes": 128,
+    "broader_endpoint": "2026-12-10",
+    "earlier_98_symbol_scope": "UNRECONCILED",
+    "reference_dates_before_recording_ist": 83,
+    "later_official_quote_date": "2026-12-11",
+    "later_official_quote_count": 11,
+    "quotes_acquired_in_this_pass": false,
+    "separate_comparison_start": "2026-11-30",
+    "separate_comparison_end": "2026-12-11",
+    "separate_comparison_symbols": 7,
+    "completed_sessions_after_entry": 9,
+    "twenty_sixty_onehundredtwenty_session_outcomes_mature": false,
+    "validated_predictive_edge": false
+  },
+  "first_run_failure_preserved": {
+    "path": "runtime/first-run/verification-receipt.json",
+    "sha256": "eb8e46ceaa04151cd97de1656f1742342a8c2e7c8e6010e018cd12e199a3c631"
+  },
+  "live_capital_allowed": false,
+  "links": [
+    {
+      "label": "Original implementation and accountability changes",
+      "url": "https://github.com/roylkng/market-research/pull/647"
+    },
+    {
+      "label": "News ordering repair",
+      "url": "https://github.com/roylkng/market-research/pull/648"
+    },
+    {
+      "label": "First daily run, failure retained",
+      "url": "https://github.com/roylkng/market-research/actions/runs/49160187783"
+    },
+    {
+      "label": "Exact recovered history",
+      "url": "https://github.com/roylkng/market-research/tree/fa66970396fb06bcade1444a05eaed8d62047c24"
+    },
+    {
+      "label": "Exact verified source state",
+      "url": "https://github.com/roylkng/market-research/tree/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe"
+    }
+  ],
+  "cms_followthrough": {
+    "status": "REVIEWED_NO_CHANGE",
+    "symbol": "CMSINFO",
+    "isin": "INE925R01014",
+    "question_id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+    "reviewed_primary_documents": 2,
+    "published_date_ist": "2026-12-08",
+    "acquired_at_ist": "14 December 2026, 02:26 IST",
+    "prior_disposition": {
+      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+      "json_pointer": "/research_disposition",
+      "literal": "ACTIVE_CONDITIONAL_CASH_CANDIDATE_NO_PROMOTION",
+      "status": "UNCHANGED_IMPORTED_PRIOR_DISPOSITION_NOT_NEW_RECOMMENDATION"
+    },
+    "h1_consolidated_cfo_crore": 177.255,
+    "h1_consolidated_asset_cash_payments_crore": 149.442,
+    "checked_core_figures_unchanged": true,
+    "questions_resolved": 0,
+    "decisions_promoted": 0,
+    "unchanged_gates": [
+      "FSS final settlement and receivable offsets",
+      "Statutory-to-management asset-spending reconciliation",
+      "Named customer-cohort collections",
+      "Future recurring replacement and renewal economics"
+    ],
+    "conclusion": "The checked historical economic figures repeat retained case inputs. Neither original supplies the missing settlement, cash-spending or collection bridge. The conditional disposition is preserved.",
+    "revision_limit": "Preceding same-scope XML versions were not acquired. The exact revision delta is unknown. Do not label the entire documents as duplicates.",
+    "scope_and_period_limit": "Standalone and consolidated stay separate. H1 cash flows are not Q2 cash flows.",
+    "automated_runtime_unmodified": true,
+    "evidence": {
+      "path": "cms_revision_followthrough/cms-revision-followthrough.json",
+      "sha256": "39c00e168ecb501b4897e4f241a4ed43905da3c7562e5f88c6ecdab12ab1fcd4"
+    },
+    "common_decision_record": "cms_revision_followthrough/decision.json",
+    "reader_adapter": "flat_symbol_decision_v1"
+  },
+  "implementation_pr_url": "https://github.com/roylkng/market-research/pull/647",
+  "repair_pr_url": "https://github.com/roylkng/market-research/pull/648",
+  "repair_merge_commit": "eae34a496ab4570975ba1bd79fd5dabf293c5c11",
+  "merge_commit_scope": "Final repaired code used by the verified second runtime. PR648 is the paired pull request."
+}

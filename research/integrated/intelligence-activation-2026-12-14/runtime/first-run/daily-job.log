@@ -1,0 +1,665 @@
+﻿2026-12-13T20:32:04.7079220Z Current runner version: '2.338.2'
+2026-12-13T20:32:04.7105263Z ##[group]Runner Image Provisioner
+2026-12-13T20:32:04.7106165Z Hosted Compute Agent
+2026-12-13T20:32:04.7106747Z Version: 20261111.635
+2026-12-13T20:32:04.7107454Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-13T20:32:04.7108358Z Build Date: 2026-11-11T01:49:01Z
+2026-12-13T20:32:04.7109090Z Worker ID: {10c7a2b3-3f1b-479d-9990-ee74ed96c168}
+2026-12-13T20:32:04.7109845Z Region: us-east-1
+2026-12-13T20:32:04.7110396Z Cloud: AWS
+2026-12-13T20:32:04.7110965Z ##[endgroup]
+2026-12-13T20:32:04.7112916Z ##[group]Operating System
+2026-12-13T20:32:04.7113604Z Ubuntu
+2026-12-13T20:32:04.7114117Z 26.04.1
+2026-12-13T20:32:04.7114685Z LTS
+2026-12-13T20:32:04.7115187Z ##[endgroup]
+2026-12-13T20:32:04.7115741Z ##[group]Runner Image
+2026-12-13T20:32:04.7116349Z Image: ubuntu-26.04
+2026-12-13T20:32:04.7116909Z Version: 20261129.15.1
+2026-12-13T20:32:04.7118214Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-13T20:32:04.7119866Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-13T20:32:04.7120847Z ##[endgroup]
+2026-12-13T20:32:04.7121979Z ##[group]GITHUB_TOKEN Permissions
+2026-12-13T20:32:04.7124696Z Contents: write
+2026-12-13T20:32:04.7125345Z Metadata: read
+2026-12-13T20:32:04.7125896Z ##[endgroup]
+2026-12-13T20:32:04.7128281Z Secret source: Actions
+2026-12-13T20:32:04.7129243Z Cache mode: write
+2026-12-13T20:32:04.7130078Z Prepare workflow directory
+2026-12-13T20:32:04.7471555Z Prepare all required actions
+2026-12-13T20:32:04.7523456Z Getting action download info
+2026-12-13T20:32:05.0107436Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-13T20:32:06.7907917Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-13T20:32:06.9401204Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-13T20:32:07.2150123Z Complete job name: refresh-research-workspace
+2026-12-13T20:32:07.2881303Z ##[group]Run actions/checkout@v4
+2026-12-13T20:32:07.2882204Z with:
+2026-12-13T20:32:07.2883096Z   repository: roylkng/market-research
+2026-12-13T20:32:07.2886646Z   token: ***
+2026-12-13T20:32:07.2887291Z   ssh-strict: true
+2026-12-13T20:32:07.2887926Z   ssh-user: git
+2026-12-13T20:32:07.2888594Z   persist-credentials: true
+2026-12-13T20:32:07.2889239Z   clean: true
+2026-12-13T20:32:07.2889886Z   sparse-checkout-cone-mode: true
+2026-12-13T20:32:07.2890591Z   fetch-depth: 1
+2026-12-13T20:32:07.2891220Z   fetch-tags: false
+2026-12-13T20:32:07.2891888Z   show-progress: true
+2026-12-13T20:32:07.2892530Z   lfs: false
+2026-12-13T20:32:07.2893299Z   submodules: false
+2026-12-13T20:32:07.2893969Z   set-safe-directory: true
+2026-12-13T20:32:07.2894663Z   allow-unsafe-pr-checkout: false
+2026-12-13T20:32:07.2895558Z ##[endgroup]
+2026-12-13T20:32:10.4398356Z Syncing repository: roylkng/market-research
+2026-12-13T20:32:10.4400070Z ##[group]Getting Git version info
+2026-12-13T20:32:10.4400649Z Working directory is '/home/runner/work/market-research/market-research'
+2026-12-13T20:32:10.4401307Z [command]/usr/bin/git version
+2026-12-13T20:32:10.4413916Z git version 2.56.1
+2026-12-13T20:32:10.4426146Z ##[endgroup]
+2026-12-13T20:32:10.4437273Z Temporarily overriding HOME='/home/runner/work/_temp/d9d94de3-51a6-4d86-919b-a928929ec741' before making global git config changes
+2026-12-13T20:32:10.4438459Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T20:32:10.4442251Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/market-research/market-research
+2026-12-13T20:32:10.4528077Z Deleting the contents of '/home/runner/work/market-research/market-research'
+2026-12-13T20:32:10.4530521Z ##[group]Initializing the repository
+2026-12-13T20:32:10.4534545Z [command]/usr/bin/git init /home/runner/work/market-research/market-research
+2026-12-13T20:32:10.5233121Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-13T20:32:10.5234016Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-13T20:32:10.5234562Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-13T20:32:10.5235004Z hint: call:
+2026-12-13T20:32:10.5235323Z hint:
+2026-12-13T20:32:10.5235692Z hint: 	git config --global init.defaultBranch <name>
+2026-12-13T20:32:10.5236083Z hint:
+2026-12-13T20:32:10.5236521Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-13T20:32:10.5237081Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-13T20:32:10.5237503Z hint:
+2026-12-13T20:32:10.5237752Z hint: 	git branch -m <name>
+2026-12-13T20:32:10.5238042Z hint:
+2026-12-13T20:32:10.5238402Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-13T20:32:10.5257944Z Initialized empty Git repository in /home/runner/work/market-research/market-research/.git/
+2026-12-13T20:32:10.5267937Z [command]/usr/bin/git remote add origin https://github.com/roylkng/market-research
+2026-12-13T20:32:10.5329669Z ##[endgroup]
+2026-12-13T20:32:10.5330195Z ##[group]Disabling automatic garbage collection
+2026-12-13T20:32:10.5331728Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-13T20:32:10.5354138Z ##[endgroup]
+2026-12-13T20:32:10.5354676Z ##[group]Setting up auth
+2026-12-13T20:32:10.5359606Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T20:32:10.5381432Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T20:32:10.8523102Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T20:32:10.8553121Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T20:32:10.8734891Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T20:32:10.8764816Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T20:32:10.8935411Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-13T20:32:10.8961395Z ##[endgroup]
+2026-12-13T20:32:10.8961930Z ##[group]Fetching the repository
+2026-12-13T20:32:10.8970008Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6973c831fc80d168ed55470ddeea528819330f82:refs/remotes/origin/main
+2026-12-13T20:32:15.0288538Z From https://github.com/roylkng/market-research
+2026-12-13T20:32:15.0289198Z  * [new ref]         6973c831fc80d168ed55470ddeea528819330f82 -> origin/main
+2026-12-13T20:32:15.0292092Z ##[endgroup]
+2026-12-13T20:32:15.0292629Z ##[group]Determining the checkout info
+2026-12-13T20:32:15.0294040Z ##[endgroup]
+2026-12-13T20:32:15.0298415Z [command]/usr/bin/git sparse-checkout disable
+2026-12-13T20:32:15.0374222Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-13T20:32:15.0384996Z ##[group]Checking out the ref
+2026-12-13T20:32:15.0385841Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-13T20:32:16.0975452Z Updating files:  67% (4780/7118)
+2026-12-13T20:32:16.0985547Z Updating files:  68% (4841/7118)
+2026-12-13T20:32:16.1028322Z Updating files:  69% (4912/7118)
+2026-12-13T20:32:16.1084468Z Updating files:  70% (4983/7118)
+2026-12-13T20:32:16.1108925Z Updating files:  71% (5054/7118)
+2026-12-13T20:32:16.1201747Z Updating files:  72% (5125/7118)
+2026-12-13T20:32:16.1219344Z Updating files:  73% (5197/7118)
+2026-12-13T20:32:16.1913839Z Updating files:  74% (5268/7118)
+2026-12-13T20:32:16.2339973Z Updating files:  75% (5339/7118)
+2026-12-13T20:32:16.2458433Z Updating files:  76% (5410/7118)
+2026-12-13T20:32:16.2857090Z Updating files:  77% (5481/7118)
+2026-12-13T20:32:16.2939418Z Updating files:  78% (5553/7118)
+2026-12-13T20:32:16.2972026Z Updating files:  79% (5624/7118)
+2026-12-13T20:32:16.3063832Z Updating files:  80% (5695/7118)
+2026-12-13T20:32:16.3084347Z Updating files:  81% (5766/7118)
+2026-12-13T20:32:16.3107760Z Updating files:  82% (5837/7118)
+2026-12-13T20:32:16.3128812Z Updating files:  83% (5908/7118)
+2026-12-13T20:32:16.3155089Z Updating files:  84% (5980/7118)
+2026-12-13T20:32:16.3176418Z Updating files:  85% (6051/7118)
+2026-12-13T20:32:16.3203494Z Updating files:  86% (6122/7118)
+2026-12-13T20:32:16.3243708Z Updating files:  87% (6193/7118)
+2026-12-13T20:32:16.3286838Z Updating files:  88% (6264/7118)
+2026-12-13T20:32:16.3328378Z Updating files:  89% (6336/7118)
+2026-12-13T20:32:16.3362231Z Updating files:  90% (6407/7118)
+2026-12-13T20:32:16.3399475Z Updating files:  91% (6478/7118)
+2026-12-13T20:32:16.3440089Z Updating files:  92% (6549/7118)
+2026-12-13T20:32:16.3463733Z Updating files:  93% (6620/7118)
+2026-12-13T20:32:16.3490209Z Updating files:  94% (6691/7118)
+2026-12-13T20:32:16.3516031Z Updating files:  95% (6763/7118)
+2026-12-13T20:32:16.3540649Z Updating files:  96% (6834/7118)
+2026-12-13T20:32:16.3566650Z Updating files:  97% (6905/7118)
+2026-12-13T20:32:16.3593037Z Updating files:  98% (6976/7118)
+2026-12-13T20:32:16.3616548Z Updating files:  99% (7047/7118)
+2026-12-13T20:32:16.3617121Z Updating files: 100% (7118/7118)
+2026-12-13T20:32:16.3617478Z Updating files: 100% (7118/7118), done.
+2026-12-13T20:32:16.3683408Z Switched to a new branch 'main'
+2026-12-13T20:32:16.3691601Z branch 'main' set up to track 'origin/main'.
+2026-12-13T20:32:16.3731553Z ##[endgroup]
+2026-12-13T20:32:16.3780311Z [command]/usr/bin/git log -1 --format=%H
+2026-12-13T20:32:16.3798542Z 6973c831fc80d168ed55470ddeea528819330f82
+2026-12-13T20:32:16.3972605Z ##[group]Run printf 'CC_WORKSPACE=%s/cc001-workspace\n' "$RUNNER_TEMP" >> "$GITHUB_ENV"
+2026-12-13T20:32:16.3973687Z [36;1mprintf 'CC_WORKSPACE=%s/cc001-workspace\n' "$RUNNER_TEMP" >> "$GITHUB_ENV"[0m
+2026-12-13T20:32:16.3974178Z [36;1mprintf 'CC_STATE=%s/cc001-state\n' "$RUNNER_TEMP" >> "$GITHUB_ENV"[0m
+2026-12-13T20:32:16.3996925Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-13T20:32:16.3997262Z ##[endgroup]
+2026-12-13T20:32:16.4136651Z ##[group]Run actions/setup-python@v5
+2026-12-13T20:32:16.4136944Z with:
+2026-12-13T20:32:16.4137201Z   python-version: 3.11
+2026-12-13T20:32:16.4137443Z   check-latest: false
+2026-12-13T20:32:16.4139403Z   token: ***
+2026-12-13T20:32:16.4139641Z   update-environment: true
+2026-12-13T20:32:16.4139902Z   allow-prereleases: false
+2026-12-13T20:32:16.4140175Z   freethreaded: false
+2026-12-13T20:32:16.4140405Z env:
+2026-12-13T20:32:16.4140663Z   CC_WORKSPACE: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:32:16.4141004Z   CC_STATE: /home/runner/work/_temp/cc001-state
+2026-12-13T20:32:16.4141315Z ##[endgroup]
+2026-12-13T20:32:16.5165317Z ##[group]Installed versions
+2026-12-13T20:32:16.8808512Z (node:2369) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T20:32:16.8809363Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T20:32:16.8809901Z Successfully set up CPython (3.11.18)
+2026-12-13T20:32:16.8810412Z ##[endgroup]
+2026-12-13T20:32:16.8890149Z ##[group]Run python -m pip install -e '.[dev]'
+2026-12-13T20:32:16.8890555Z [36;1mpython -m pip install -e '.[dev]'[0m
+2026-12-13T20:32:16.9199371Z shell: /usr/bin/bash -e {0}
+2026-12-13T20:32:16.9199700Z env:
+2026-12-13T20:32:16.9199981Z   CC_WORKSPACE: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:32:16.9200344Z   CC_STATE: /home/runner/work/_temp/cc001-state
+2026-12-13T20:32:16.9200686Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:16.9201120Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T20:32:16.9201630Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:16.9201962Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:16.9202326Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:16.9202687Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T20:32:16.9203154Z ##[endgroup]
+2026-12-13T20:32:21.3560677Z Obtaining file:///home/runner/work/market-research/market-research
+2026-12-13T20:32:21.3572908Z   Installing build dependencies: started
+2026-12-13T20:32:23.0813726Z   Installing build dependencies: finished with status 'done'
+2026-12-13T20:32:23.0816293Z   Checking if build backend supports build_editable: started
+2026-12-13T20:32:23.1088576Z   Checking if build backend supports build_editable: finished with status 'done'
+2026-12-13T20:32:23.1094394Z   Getting requirements to build editable: started
+2026-12-13T20:32:23.2030588Z   Getting requirements to build editable: finished with status 'done'
+2026-12-13T20:32:23.2037558Z   Installing backend dependencies: started
+2026-12-13T20:32:24.1450815Z   Installing backend dependencies: finished with status 'done'
+2026-12-13T20:32:24.1456866Z   Preparing editable metadata (pyproject.toml): started
+2026-12-13T20:32:24.3728023Z   Preparing editable metadata (pyproject.toml): finished with status 'done'
+2026-12-13T20:32:24.4401214Z Collecting beautifulsoup4>=4.12 (from marketlab==0.1.0)
+2026-12-13T20:32:24.4949298Z   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+2026-12-13T20:32:24.6779998Z Collecting numpy>=2.0 (from marketlab==0.1.0)
+2026-12-13T20:32:24.6941217Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-13T20:32:24.7763896Z Collecting pandas>=2.2 (from marketlab==0.1.0)
+2026-12-13T20:32:24.7920459Z   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+2026-12-13T20:32:24.8254680Z Collecting pypdf==6.17.0 (from marketlab==0.1.0)
+2026-12-13T20:32:24.8421553Z   Downloading pypdf-6.17.0-py3-none-any.whl.metadata (7.5 kB)
+2026-12-13T20:32:24.8811319Z Collecting pyyaml>=6.0 (from marketlab==0.1.0)
+2026-12-13T20:32:24.8971821Z   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-13T20:32:24.9237237Z Collecting requests>=2.32 (from marketlab==0.1.0)
+2026-12-13T20:32:24.9393370Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-12-13T20:32:25.0374792Z Collecting scipy>=1.14 (from marketlab==0.1.0)
+2026-12-13T20:32:25.0530583Z   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-13T20:32:25.1037569Z Collecting typer>=0.12 (from marketlab==0.1.0)
+2026-12-13T20:32:25.1196850Z   Downloading typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+2026-12-13T20:32:25.1507520Z Collecting pytest>=8.0 (from marketlab==0.1.0)
+2026-12-13T20:32:25.1663741Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-13T20:32:25.3949775Z Collecting ruff>=0.6 (from marketlab==0.1.0)
+2026-12-13T20:32:25.4110549Z   Downloading ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (20 kB)
+2026-12-13T20:32:25.4377783Z Collecting soupsieve>=1.6.1 (from beautifulsoup4>=4.12->marketlab==0.1.0)
+2026-12-13T20:32:25.4532975Z   Downloading soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)
+2026-12-13T20:32:25.4779394Z Collecting typing-extensions>=4.0.0 (from beautifulsoup4>=4.12->marketlab==0.1.0)
+2026-12-13T20:32:25.4929763Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-13T20:32:25.5182084Z Collecting python-dateutil>=2.9.0 (from pandas>=2.2->marketlab==0.1.0)
+2026-12-13T20:32:25.5337766Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-13T20:32:25.5550542Z Collecting iniconfig>=2 (from pytest>=8.0->marketlab==0.1.0)
+2026-12-13T20:32:25.5703475Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+2026-12-13T20:32:25.5768596Z Collecting packaging>=24 (from pytest>=8.0->marketlab==0.1.0)
+2026-12-13T20:32:25.5778113Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-13T20:32:25.5814677Z Collecting pluggy<2,>=1.6 (from pytest>=8.0->marketlab==0.1.0)
+2026-12-13T20:32:25.5823407Z   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+2026-12-13T20:32:25.6070483Z Collecting pygments>=2.15 (from pytest>=8.0->marketlab==0.1.0)
+2026-12-13T20:32:25.6241679Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-13T20:32:25.6488914Z Collecting tzdata (from python-dateutil>=2.9.0->pandas>=2.2->marketlab==0.1.0)
+2026-12-13T20:32:25.6641368Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-13T20:32:25.7521587Z Collecting charset_normalizer<4,>=2 (from requests>=2.32->marketlab==0.1.0)
+2026-12-13T20:32:25.7688316Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+2026-12-13T20:32:25.7956985Z Collecting idna<4,>=2.5 (from requests>=2.32->marketlab==0.1.0)
+2026-12-13T20:32:25.8110060Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+2026-12-13T20:32:25.8383124Z Collecting urllib3<3,>=1.26 (from requests>=2.32->marketlab==0.1.0)
+2026-12-13T20:32:25.8576528Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+2026-12-13T20:32:25.8826851Z Collecting certifi>=2023.5.7 (from requests>=2.32->marketlab==0.1.0)
+2026-12-13T20:32:25.8984317Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-13T20:32:25.9752550Z Collecting pydantic>=2.5.3 (from typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:25.9909641Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+2026-12-13T20:32:26.0330471Z Collecting shellingham>=1.3.0 (from typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.0485498Z   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+2026-12-13T20:32:26.0783617Z Collecting rich>=13.8.0 (from typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.0938579Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-13T20:32:26.1156708Z Collecting annotated-doc>=0.0.2 (from typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.1323166Z   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+2026-12-13T20:32:26.1543444Z Collecting annotated-types>=0.6.0 (from pydantic>=2.5.3->typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.1698877Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+2026-12-13T20:32:26.6217255Z Collecting pydantic-core==2.50.5 (from pydantic>=2.5.3->typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.6444979Z   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-12-13T20:32:26.6665520Z Collecting typing-inspection>=0.4.4 (from pydantic>=2.5.3->typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.6824568Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-12-13T20:32:26.7065494Z Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.7724649Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-13T20:32:26.7979547Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer>=0.12->marketlab==0.1.0)
+2026-12-13T20:32:26.8513147Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-13T20:32:26.8750721Z Downloading pypdf-6.17.0-py3-none-any.whl (388 kB)
+2026-12-13T20:32:26.9106138Z Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+2026-12-13T20:32:26.9309039Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+2026-12-13T20:32:27.0976153Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 102.5 MB/s  0:00:00
+2026-12-13T20:32:27.1158756Z Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+2026-12-13T20:32:27.2032295Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 142.2 MB/s  0:00:00
+2026-12-13T20:32:27.2199433Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+2026-12-13T20:32:27.2242669Z Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+2026-12-13T20:32:27.2493418Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+2026-12-13T20:32:27.2520338Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-13T20:32:27.2739645Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-13T20:32:27.2831421Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 135.1 MB/s  0:00:00
+2026-12-13T20:32:27.3055199Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-13T20:32:27.3345404Z Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+2026-12-13T20:32:27.4996359Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 3.5 MB/s  0:00:00
+2026-12-13T20:32:27.5323877Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-13T20:32:27.5498050Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+2026-12-13T20:32:27.5709003Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+2026-12-13T20:32:27.5879383Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+2026-12-13T20:32:27.6050933Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-13T20:32:27.6219538Z Downloading ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.7 MB)
+2026-12-13T20:32:27.7273917Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.7/10.7 MB 101.8 MB/s  0:00:00
+2026-12-13T20:32:27.7445456Z Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-13T20:32:28.9988204Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 28.0 MB/s  0:00:01
+2026-12-13T20:32:29.0419798Z Downloading soupsieve-4.1.5-py3-none-any.whl (62 kB)
+2026-12-13T20:32:29.0602031Z Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+2026-12-13T20:32:29.0864789Z Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+2026-12-13T20:32:29.1033022Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+2026-12-13T20:32:29.1759271Z Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-12-13T20:32:29.2601461Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 32.6 MB/s  0:00:00
+2026-12-13T20:32:29.2761593Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+2026-12-13T20:32:29.2940244Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-13T20:32:29.3332351Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-13T20:32:29.3502017Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-13T20:32:29.3676532Z Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+2026-12-13T20:32:29.3877808Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-13T20:32:29.4080888Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-12-13T20:32:29.4253756Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-13T20:32:29.5594024Z Building wheels for collected packages: marketlab
+2026-12-13T20:32:29.5600790Z   Building editable for marketlab (pyproject.toml): started
+2026-12-13T20:32:29.5850419Z   Building editable for marketlab (pyproject.toml): finished with status 'done'
+2026-12-13T20:32:29.5854397Z   Created wheel for marketlab: filename=marketlab-0.1.0-py3-none-any.whl size=5161 sha256=831b96b8a0dcbd21e72423e1dda4cb344a8ef9dbcd3efb9fb8de2333515a7dec
+2026-12-13T20:32:29.5855512Z   Stored in directory: /tmp/pip-ephem-wheel-cache-1o_1qc29/wheels/21/4b/16/ae0f2fb7523833a9d7e4164193069a89f7638e00665b03fd40
+2026-12-13T20:32:29.5867125Z Successfully built marketlab
+2026-12-13T20:32:29.6449412Z Installing collected packages: urllib3, tzdata, typing-extensions, soupsieve, shellingham, ruff, pyyaml, pypdf, pygments, pluggy, packaging, numpy, mdurl, iniconfig, idna, charset_normalizer, certifi, annotated-types, annotated-doc, typing-inspection, scipy, requests, python-dateutil, pytest, pydantic-core, markdown-it-py, beautifulsoup4, rich, pydantic, pandas, typer, marketlab
+2026-12-13T20:32:37.9446642Z 
+2026-12-13T20:32:37.9460550Z Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 idna-3.22 iniconfig-2.3.1 markdown-it-py-4.3.0 marketlab-0.1.0 mdurl-0.1.2 numpy-2.4.6 packaging-26.4 pandas-3.1.2 pluggy-1.7.0 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pypdf-6.17.0 pytest-9.2.0 python-dateutil-4.0.0 pyyaml-6.0.4 requests-2.34.2 rich-15.0.0 ruff-0.17.7 scipy-1.17.1 shellingham-1.5.4 soupsieve-4.1.5 typer-0.29.3 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0
+2026-12-13T20:32:37.9466999Z 
+2026-12-13T20:32:37.9467268Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+2026-12-13T20:32:37.9467915Z [notice] To update, run: pip install --upgrade pip
+2026-12-13T20:32:38.0725767Z ##[group]Run set -euo pipefail
+2026-12-13T20:32:38.0726195Z [36;1mset -euo pipefail[0m
+2026-12-13T20:32:38.0726442Z [36;1mset +e[0m
+2026-12-13T20:32:38.0726865Z [36;1mgit ls-remote --exit-code --heads origin cc001-state > "$RUNNER_TEMP/cc001-remote-ref"[0m
+2026-12-13T20:32:38.0727351Z [36;1mstatus=$?[0m
+2026-12-13T20:32:38.0727573Z [36;1mset -e[0m
+2026-12-13T20:32:38.0727815Z [36;1mif [ "$status" -eq 0 ]; then[0m
+2026-12-13T20:32:38.0728099Z [36;1m  git fetch --depth=1 origin cc001-state[0m
+2026-12-13T20:32:38.0728481Z [36;1m  git worktree add --detach "$CC_STATE" FETCH_HEAD[0m
+2026-12-13T20:32:38.0728798Z [36;1m  case "$(cat "$CC_STATE/STATE_FORMAT")" in[0m
+2026-12-13T20:32:38.0729115Z [36;1m    CC001-PILOT-STATE-v1|CC001-PILOT-STATE-v2) ;;[0m
+2026-12-13T20:32:38.0729458Z [36;1m    *) echo 'Unsupported pilot state format.' >&2; exit 1 ;;[0m
+2026-12-13T20:32:38.0729760Z [36;1m  esac[0m
+2026-12-13T20:32:38.0730373Z [36;1m  python -m marketlab.company_change_checkpoint restore --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" --objects "$CC_STATE/source-objects"[0m
+2026-12-13T20:32:38.0730985Z [36;1melif [ "$status" -eq 2 ]; then[0m
+2026-12-13T20:32:38.0731305Z [36;1m  git worktree add --detach "$CC_STATE" HEAD[0m
+2026-12-13T20:32:38.0731621Z [36;1m  git -C "$CC_STATE" checkout --orphan cc001-state[0m
+2026-12-13T20:32:38.0731965Z [36;1m  git -C "$CC_STATE" rm -rf .[0m
+2026-12-13T20:32:38.0732241Z [36;1m  mkdir -p "$CC_WORKSPACE"[0m
+2026-12-13T20:32:38.0732485Z [36;1melse[0m
+2026-12-13T20:32:38.0732980Z [36;1m  echo 'Unable to read state branch. Refusing to reinitialize an unknown workspace.' >&2[0m
+2026-12-13T20:32:38.0733359Z [36;1m  exit 1[0m
+2026-12-13T20:32:38.0733572Z [36;1mfi[0m
+2026-12-13T20:32:38.0733903Z [36;1m# Prepare verified immutable originals before any new source admission.[0m
+2026-12-13T20:32:38.0734505Z [36;1m# This is a local migration. State is published only in the final commit.[0m
+2026-12-13T20:32:38.0734938Z [36;1mif [ -f "$CC_WORKSPACE/evidence.sqlite3" ]; then[0m
+2026-12-13T20:32:38.0735579Z [36;1m  python -m marketlab.company_change_checkpoint save --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" --objects "$CC_STATE/source-objects" > "$CC_STATE/checkpoint.json.tmp"[0m
+2026-12-13T20:32:38.0736266Z [36;1m  mv "$CC_STATE/checkpoint.json.tmp" "$CC_STATE/checkpoint.json"[0m
+2026-12-13T20:32:38.0736601Z [36;1mfi[0m
+2026-12-13T20:32:38.0736881Z [36;1mprintf '%s\n' 'CC001-PILOT-STATE-v2' > "$CC_STATE/STATE_FORMAT"[0m
+2026-12-13T20:32:38.0737227Z [36;1mecho 'ready=true' >> "$GITHUB_OUTPUT"[0m
+2026-12-13T20:32:38.0755985Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-13T20:32:38.0756315Z env:
+2026-12-13T20:32:38.0756576Z   CC_WORKSPACE: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:32:38.0756908Z   CC_STATE: /home/runner/work/_temp/cc001-state
+2026-12-13T20:32:38.0757255Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:38.0757628Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T20:32:38.0758016Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:38.0758498Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:38.0758875Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:38.0759221Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T20:32:38.0759513Z ##[endgroup]
+2026-12-13T20:32:39.3569779Z From https://github.com/roylkng/market-research
+2026-12-13T20:32:39.3570296Z  * branch            cc001-state -> FETCH_HEAD
+2026-12-13T20:32:39.3570896Z  * [new branch]      cc001-state -> origin/cc001-state
+2026-12-13T20:32:39.3594195Z Preparing worktree (detached HEAD fa66970)
+2026-12-13T20:32:39.5276011Z HEAD is now at fa66970 CC001: retrospectively retain source snapshot 13/13 from artifact 16659126374
+2026-12-13T20:32:40.1055919Z {"restored_files": 600, "format": "CC001-PILOT-STATE-v2"}
+2026-12-13T20:32:40.9489850Z ##[group]Run python -m marketlab.company_change_discovery --workspace "$CC_WORKSPACE" --days 7 --limit 40 --fetch
+2026-12-13T20:32:40.9490522Z [36;1mpython -m marketlab.company_change_discovery --workspace "$CC_WORKSPACE" --days 7 --limit 40 --fetch[0m
+2026-12-13T20:32:40.9508864Z shell: /usr/bin/bash -e {0}
+2026-12-13T20:32:40.9509161Z env:
+2026-12-13T20:32:40.9509456Z   CC_WORKSPACE: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:32:40.9509795Z   CC_STATE: /home/runner/work/_temp/cc001-state
+2026-12-13T20:32:40.9510202Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:40.9510629Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T20:32:40.9511012Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:40.9511395Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:40.9511733Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:32:40.9512190Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T20:32:40.9512500Z ##[endgroup]
+2026-12-13T20:33:02.1499118Z CC001_DISCOVERY={"engine": "CC001-DISCOVERY-v1", "coverage": {"counts": {"EXTRACTED": 469, "FAILED": 4, "NEEDS_SEMANTIC_MAPPING": 8032, "PENDING": 1219}, "total_discovered": 9724, "last_discovery_at": "2026-12-13T20:32:45.242500+00:00", "unsupported_in_denominator": true, "live_capital_allowed": false}, "attempted_documents": 40, "successes": [{"source_id": "xbrl-102225eb7b2a6ad25e23debbaa59bf33574a3f5521dd6fd592f03fd135b23294-2026-04-01-2026-09-30", "extraction_id": "3b194d42135c1c2766a967f85a76bd604793570281c940a49ce61c0b98c37ca9", "symbol": "XPROINDIA", "raw_sha256": "500f0fe778a4d8ac7a2cae174e85319eacbce1cf26dd8d148d343c7609224f8a", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-102225eb7b2a6ad25e23debbaa59bf33574a3f5521dd6fd592f03fd135b23294-2026-07-01-2026-09-30", "extraction_id": "4591563cd2c7359821e62c1943ee7eee089f789979a308778e8600ac3bb990a7", "symbol": "XPROINDIA", "raw_sha256": "500f0fe778a4d8ac7a2cae174e85319eacbce1cf26dd8d148d343c7609224f8a", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-f8c784cc1c0b981ccd442eb6ffb5f4d1242ef85576f53905dfbbecf6f4ebae6f-2026-04-01-2026-09-30", "extraction_id": "796a25760a01f8743765c1beeaefe8b02e87f5312c9d1392c1499ca561b81a4a", "symbol": "BLS", "raw_sha256": "c98d3a2decbab84ff91506e3d33ae5ec1edd8f25acd0c3b6de2957b8a2a67169", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-f8c784cc1c0b981ccd442eb6ffb5f4d1242ef85576f53905dfbbecf6f4ebae6f-2026-07-01-2026-09-30", "extraction_id": "5d05d8696350cde65c02e96ff941dd8b0acf8258ea3e431d194df59d40d8fe09", "symbol": "BLS", "raw_sha256": "c98d3a2decbab84ff91506e3d33ae5ec1edd8f25acd0c3b6de2957b8a2a67169", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-62c8e417b62321ff118bf0558fe352fd052d2c5e0db5bf921217a436c75186ba-2026-04-01-2026-09-30", "extraction_id": "ac7e120668aa832fc26695d39b9971c81f727107536c0833b2fea20fb2daff97", "symbol": "JYOTISTRUC", "raw_sha256": "42044b846846bd58f465f67af587cee3c55f91339224b48d2fe8f2c720829401", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-62c8e417b62321ff118bf0558fe352fd052d2c5e0db5bf921217a436c75186ba-2026-07-01-2026-09-30", "extraction_id": "81039b9af617dcbc261e77610c547f99e3c9cac0ace7abb90cdf4886a47d2c2c", "symbol": "JYOTISTRUC", "raw_sha256": "42044b846846bd58f465f67af587cee3c55f91339224b48d2fe8f2c720829401", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-1223f714a03296d97bdbee2ced1023edac6784a681e022bb4a2994fb84019cba-2026-04-01-2026-09-30", "extraction_id": "ae0a46965a44302c4dc2c1409f848fd03e6cd9269681f427a17d9cd9d0696f45", "symbol": "BLS", "raw_sha256": "98a2bbe58614d563955b407b3832d9945b4c6674815f3f48954698e195fa057f", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-1223f714a03296d97bdbee2ced1023edac6784a681e022bb4a2994fb84019cba-2026-07-01-2026-09-30", "extraction_id": "32e3e9ec1726d1544077700fe50be952ae8181e74f7f132246ba23c92b7ef94b", "symbol": "BLS", "raw_sha256": "98a2bbe58614d563955b407b3832d9945b4c6674815f3f48954698e195fa057f", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-dbfcea24121700014f0e603af0f3371e8a258a1a7eaeedea1d2f13858ac95d12-2026-04-01-2026-09-30", "extraction_id": "9031fb1462b05975806f9d829bf2d40048130afa8bfc0567aa291ff6cf0a37a3", "symbol": "FAZE3Q", "raw_sha256": "8707ea7c754c5b4e0f935fadccdb768cc210787731a817563cb9879eb689c410", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-dbfcea24121700014f0e603af0f3371e8a258a1a7eaeedea1d2f13858ac95d12-2026-07-01-2026-09-30", "extraction_id": "baa453e6a30aa993805e3b7d59b23c2f92284551c7418c033e859ea261cf5d54", "symbol": "FAZE3Q", "raw_sha256": "8707ea7c754c5b4e0f935fadccdb768cc210787731a817563cb9879eb689c410", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-70f6f2e33df3084d212ac1b11891ea7990822da76fffed9bc265d20d00379d8d-2026-04-01-2026-09-30", "extraction_id": "a3c7b17b9c42c113063e6c399ca9dce4c5a932f55e151e2f158ac18e102235e1", "symbol": "JYOTISTRUC", "raw_sha256": "f3ab879e75b60f08d8dc880da61c9f7b603e37a527cfd04e4ad55cf999b3364d", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-70f6f2e33df3084d212ac1b11891ea7990822da76fffed9bc265d20d00379d8d-2026-07-01-2026-09-30", "extraction_id": "07cff286c9e4f43e62a17b0e188ad879166665441e59c3326dbfa09175ea50d8", "symbol": "JYOTISTRUC", "raw_sha256": "f3ab879e75b60f08d8dc880da61c9f7b603e37a527cfd04e4ad55cf999b3364d", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-98f0eeb0da05c6916c5ad1d1cb8ee6081a8ead170bf34d380acde3614fb7ae89-2026-04-01-2026-09-30", "extraction_id": "f44ed23376925e1dbbc623ac382b7c0abaa0efb1da7135aff7cfc9c651b0b336", "symbol": "FAZE3Q", "raw_sha256": "8ac5a8fa12d8388bc40b41b2eb817b7d67b519481667c99b07e961a62db7e6d6", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-98f0eeb0da05c6916c5ad1d1cb8ee6081a8ead170bf34d380acde3614fb7ae89-2026-07-01-2026-09-30", "extraction_id": "3c6fea9c4a8d200eca93e878886181e52e8787d1e2676ef0ed03dde77413bb62", "symbol": "FAZE3Q", "raw_sha256": "8ac5a8fa12d8388bc40b41b2eb817b7d67b519481667c99b07e961a62db7e6d6", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-f2c075e6b035cc8e01e26f89b19a20f88e6cd722e50a1f463107f67cf8af2b12-2026-04-01-2026-09-30", "extraction_id": "ce751156621420872c75bd1da53e2e83dd545fabdcdbcb2a17c22be59f680906", "symbol": "METROPOLIS", "raw_sha256": "92980db549a95282e7d68acb758794f23cfe7d6ca3d6643bba40eb582ff88888", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-f2c075e6b035cc8e01e26f89b19a20f88e6cd722e50a1f463107f67cf8af2b12-2026-07-01-2026-09-30", "extraction_id": "4026d8b1e03fae1a0474d9140786abfc28abaeaea7891d8aeaf5c9f1930d7c56", "symbol": "METROPOLIS", "raw_sha256": "92980db549a95282e7d68acb758794f23cfe7d6ca3d6643bba40eb582ff88888", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-455bdb3c542e7dfa82d3d9de7dd2a11805d6f2ad7782da152db48148c5ee2fcf-2026-04-01-2026-09-30", "extraction_id": "c1653b3a1b1e18730b0f5aaaf05623cf43b46a186b8f339aebfd18541661b1be", "symbol": "METROPOLIS", "raw_sha256": "54c41ea0afe64efa020fa7ef5d60aca40ee04a870284a5dea5d62dda3075be97", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-455bdb3c542e7dfa82d3d9de7dd2a11805d6f2ad7782da152db48148c5ee2fcf-2026-07-01-2026-09-30", "extraction_id": "d4ad773713f3e1dc9dedf43011e7749f410ae2b974adb8f5c57a895dee2bcff1", "symbol": "METROPOLIS", "raw_sha256": "54c41ea0afe64efa020fa7ef5d60aca40ee04a870284a5dea5d62dda3075be97", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-4a63776b52f23db0a0c9fe90905a7db7559a61bb9125de59467bebb7499296c4-2026-04-01-2026-09-30", "extraction_id": "75778c9ef8d95ce95c8398653833b64dfbf2898d467dea43639a6118f69c4d1b", "symbol": "GEECEE", "raw_sha256": "576ea0508738afe482d9ad9793f33bf2d32897099c889117258aaea65ac98417", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-4a63776b52f23db0a0c9fe90905a7db7559a61bb9125de59467bebb7499296c4-2026-07-01-2026-09-30", "extraction_id": "f1e926641240c70074e2dc8d128e971fc65ef83c947103a3282b4454e8d795f6", "symbol": "GEECEE", "raw_sha256": "576ea0508738afe482d9ad9793f33bf2d32897099c889117258aaea65ac98417", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-ad1e99fe3278d5c49da2de02cdda77e2af385a669bf7e420e6161d821b0fa6a7-2026-04-01-2026-09-30", "extraction_id": "35a2824fa66f8525c53f284c4a389762be7dd7b96e875f680d5702e8e5428238", "symbol": "GEECEE", "raw_sha256": "86954fb0a38866208ea45a94c1b67399171767c7d489b2a2ce81bbede61419b9", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-ad1e99fe3278d5c49da2de02cdda77e2af385a669bf7e420e6161d821b0fa6a7-2026-07-01-2026-09-30", "extraction_id": "38a8eafd60d9029332ba8fc0812ebea982f1140e84fb8105a64e553fbe4f74c9", "symbol": "GEECEE", "raw_sha256": "86954fb0a38866208ea45a94c1b67399171767c7d489b2a2ce81bbede61419b9", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-2b233c8f5f5b3b15729542149ca7590abdc23787f5e59b249978a25a9da78b93-2026-04-01-2026-09-30", "extraction_id": "8b63059fdc893152597fbaf164d69e83405010794d65e653f3e120fb49563e5a", "symbol": "SHANTIGOLD", "raw_sha256": "a1a6970a3fe989994a1cf6b06c25c068f08b2aae7e84b369250394149a4c2859", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-2b233c8f5f5b3b15729542149ca7590abdc23787f5e59b249978a25a9da78b93-2026-07-01-2026-09-30", "extraction_id": "94ecc95655fe364f885d3542202c3681cf9c6a08a8a574811ab364a62e771ada", "symbol": "SHANTIGOLD", "raw_sha256": "a1a6970a3fe989994a1cf6b06c25c068f08b2aae7e84b369250394149a4c2859", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-9295eefbd5ec34b46d9df1d0d2a8f184b8b2639eee9df7ac3faa9f316c9a6e9b-2026-04-01-2026-09-30", "extraction_id": "4fb061d41c698a2148bbb0edf02a7eeb356438267658f8ba51803a2394c9e995", "symbol": "SHANTIGOLD", "raw_sha256": "60452f78b404fdb51a907d87769fa1240fc8b27ae9b240e2dcc0c586d31490e5", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-9295eefbd5ec34b46d9df1d0d2a8f184b8b2639eee9df7ac3faa9f316c9a6e9b-2026-07-01-2026-09-30", "extraction_id": "759cb41019fdcb2093aa54555f0102b9894e036a7398d09b704eaaa73a8afa3e", "symbol": "SHANTIGOLD", "raw_sha256": "60452f78b404fdb51a907d87769fa1240fc8b27ae9b240e2dcc0c586d31490e5", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-d834ec14ff82be64b23f998cb4c98a411c9cc4d33ea14afcfb0a312d6752b435-2026-04-01-2026-09-30", "extraction_id": "3aee75c76515906587c8f3989e3d6b726788213dfe045b69452abcc62b53f712", "symbol": "LAXMIDENTL", "raw_sha256": "b37c1ee8f396597aef95a4d3e93e2aefc3e5cd7b4f0c3faec8cf5e29418ad72e", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-d834ec14ff82be64b23f998cb4c98a411c9cc4d33ea14afcfb0a312d6752b435-2026-07-01-2026-09-30", "extraction_id": "82038f4d22a6447cb73538c36e12a4a15ef65bb13961518ae5468ee37faa12f1", "symbol": "LAXMIDENTL", "raw_sha256": "b37c1ee8f396597aef95a4d3e93e2aefc3e5cd7b4f0c3faec8cf5e29418ad72e", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-55266c4b8cfffb69078c852e23455e87a759d907579ea50143a402d317f9615a-2026-04-01-2026-09-30", "extraction_id": "7e7fdb4600b7ef3b764d327115e19fa2234165e016768a9bece25089563a3ed6", "symbol": "LAXMIDENTL", "raw_sha256": "5e445e5c577da1e1a8cbeb6dd6e48d24bf6f275af1d90da6c28dc3fa9004dd65", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-55266c4b8cfffb69078c852e23455e87a759d907579ea50143a402d317f9615a-2026-07-01-2026-09-30", "extraction_id": "fb0792c00038b5b1c9e83649657b62d05ed5e9a3e639c532cec7b43d47cb8927", "symbol": "LAXMIDENTL", "raw_sha256": "5e445e5c577da1e1a8cbeb6dd6e48d24bf6f275af1d90da6c28dc3fa9004dd65", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-6e620c26d82f17005c7d606a998eaeef55dda8d9e13cb119a5ffd805143b4659-2026-04-01-2026-09-30", "extraction_id": "0b89d6e21afc67f43c795f53015b51ba79f47e7e7d7f48759ebd4cda2bf48ada", "symbol": "HALDER", "raw_sha256": "bc58a6efcefc1c0862a3049d5a6b6a07c685dd081926f4fc3f8a2d998fe7de9e", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-9e24b754c4ac1c1d2f63bdebae379b3f743d5751bb55cea628adb268569c2615-2026-04-01-2026-09-30", "extraction_id": "2796d806be61f9793dec9596001bcfe94d7e44771df9336415bd6f5652c49200", "symbol": "INDIANCARD", "raw_sha256": "1601b75cfb1b5bab2966a8666fc3cbcdaef3af78b291d4cd945f7d82a4050508", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-9e24b754c4ac1c1d2f63bdebae379b3f743d5751bb55cea628adb268569c2615-2026-07-01-2026-09-30", "extraction_id": "8c07ec89a2d2cb77ba5ad72f2307e018cae9cf4549f762ca260afa4dc40d9b20", "symbol": "INDIANCARD", "raw_sha256": "1601b75cfb1b5bab2966a8666fc3cbcdaef3af78b291d4cd945f7d82a4050508", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-d5b03ab68c81287f3de14a6dd7cacb86cc66825790a6d91bf3d9d904250fbe6a-2026-04-01-2026-09-30", "extraction_id": "7d733db6c8193efa0b6fca079dc403cb4570662aace076e6dfa421c80baa1a67", "symbol": "HALDER", "raw_sha256": "c6e0be2afc0dc92cbfe7565ee08dddeb91828e93f66030e7e53d349578679a83", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-b5619760caf0e5033cda33b126bd4b57ed5a3fd5bf95ba1cca8f402bc70ecb79-2026-04-01-2026-09-30", "extraction_id": "714443341d4fb9ea990a5179dc7449a3a5dac73a2af41cd22a8407800597d605", "symbol": "INDIANCARD", "raw_sha256": "18c713d7277844e1a4b010acf1c449456aa0a66ab9eb88ea8b11383869074e67", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-b5619760caf0e5033cda33b126bd4b57ed5a3fd5bf95ba1cca8f402bc70ecb79-2026-07-01-2026-09-30", "extraction_id": "6dd6b842ea4d64859cd8139ca7189b4c0b642fbd82072070b1a25dba58f375b0", "symbol": "INDIANCARD", "raw_sha256": "18c713d7277844e1a4b010acf1c449456aa0a66ab9eb88ea8b11383869074e67", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-63e303ef06a0c423b4f90bc8d87f85772326742cd40797d8a28e4c4365e47bce-2026-04-01-2026-09-30", "extraction_id": "a4517bff9065992cf4302b1d518566dd77219cf5f03d22e0a37f62311109e06a", "symbol": "EMBDL", "raw_sha256": "ae0d2ce06cf174ef4af6f7d59decf48cc72d0deefe2090369784137f43afe4e3", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-63e303ef06a0c423b4f90bc8d87f85772326742cd40797d8a28e4c4365e47bce-2026-07-01-2026-09-30", "extraction_id": "d1fe102e1377f6378556850595b924a590f91505f6852c78015a38ee96a968dd", "symbol": "EMBDL", "raw_sha256": "ae0d2ce06cf174ef4af6f7d59decf48cc72d0deefe2090369784137f43afe4e3", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-251c5a1b8ed7261a24dbe685f177f190b3ed91debbc6e20bfa3af536bf46a9f4-2026-04-01-2026-09-30", "extraction_id": "8718ab638178de794972332d02f6d7949f015f26cfe56c410aa25c2bdf9561b0", "symbol": "DALMIASUG", "raw_sha256": "f600e28fbe92f29d7c90b9071cd18582780ee604c12825caa5620ccfe1fb4185", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-251c5a1b8ed7261a24dbe685f177f190b3ed91debbc6e20bfa3af536bf46a9f4-2026-07-01-2026-09-30", "extraction_id": "b260b06eac7933e0786a43e10dfed2c9c7916b8761cdb450bffd378bb0380f8a", "symbol": "DALMIASUG", "raw_sha256": "f600e28fbe92f29d7c90b9071cd18582780ee604c12825caa5620ccfe1fb4185", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-49edf2b2ed1a89a6e57c9adad5b85283cbee80075c513cda01e2c5c4dcdf5832-2026-04-01-2026-09-30", "extraction_id": "55549b4347e89f061d85540b0b99ee504ae8bde2c821a2295e607e16d5200287", "symbol": "EMBDL", "raw_sha256": "be1027a290fa78219f5712f75c1c537880156a77cd90d32f931d5b39106a9fbb", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-49edf2b2ed1a89a6e57c9adad5b85283cbee80075c513cda01e2c5c4dcdf5832-2026-07-01-2026-09-30", "extraction_id": "f7619609f0941e997c50d0f4df11ebf030db75b0131a33eb9869cdc183fe844d", "symbol": "EMBDL", "raw_sha256": "be1027a290fa78219f5712f75c1c537880156a77cd90d32f931d5b39106a9fbb", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-8ffbbd0cdf606b9403ca4cdd6dcaa01f4c0b48b5abb184b0acae497e2d2c1fe6-2026-04-01-2026-09-30", "extraction_id": "d203f029dbf3a66b57baffc0851e9a1fd5c2ca0bd02cc07a82c0f33de1f64ee2", "symbol": "DALMIASUG", "raw_sha256": "6b655a7246f6a3d1026922feae69b61d25d1f0188ab96e33d86f767ac38ba36f", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-8ffbbd0cdf606b9403ca4cdd6dcaa01f4c0b48b5abb184b0acae497e2d2c1fe6-2026-07-01-2026-09-30", "extraction_id": "aa8e3cddb3d58467f80306222d4b90047eb5a9dfefb37860104292067674e898", "symbol": "DALMIASUG", "raw_sha256": "6b655a7246f6a3d1026922feae69b61d25d1f0188ab96e33d86f767ac38ba36f", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-ed41b3c517289e80f5a49bc8aef704f01c7bac949255e1a84d5ece3596cee591-2026-04-01-2026-09-30", "extraction_id": "3766ce424c860f8f9c5c7e5a516342173b1407ca1b45b6ecaa1bd61a3ac60790", "symbol": "GLASSWALL", "raw_sha256": "7ad6ce508e52ad509a0b855e2bfa45782212270cfdf95d3f19f7db65b4b1ee95", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-ed41b3c517289e80f5a49bc8aef704f01c7bac949255e1a84d5ece3596cee591-2026-07-01-2026-09-30", "extraction_id": "9ca06fb0a9b8d81ebf22c263445520576b5c8acb54698ce51ddc2c5cc41ae57a", "symbol": "GLASSWALL", "raw_sha256": "7ad6ce508e52ad509a0b855e2bfa45782212270cfdf95d3f19f7db65b4b1ee95", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-aa850c4dffa0a17b12a9032212fd33853e526e841b51d58a92d5ce64110f5c62-2026-04-01-2026-09-30", "extraction_id": "7ba0adbcc5451f3ecff73e159b9223f845175ebd3121b3d2463d41b2bf0b9f7f", "symbol": "FLUOROCHEM", "raw_sha256": "4b4475bc98c0bf7c362e671dfcb82a11093fef01b7195f5093696e856d6339b5", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-aa850c4dffa0a17b12a9032212fd33853e526e841b51d58a92d5ce64110f5c62-2026-07-01-2026-09-30", "extraction_id": "80bed458e6dab233e95e6ca4fc6a804d858433cae39b96569115601d91e60b6e", "symbol": "FLUOROCHEM", "raw_sha256": "4b4475bc98c0bf7c362e671dfcb82a11093fef01b7195f5093696e856d6339b5", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-4f08dd205fa4fe208f86a42bc3483ee2cd7f9e768e8f39bd0b054a00b6a10813-2026-04-01-2026-09-30", "extraction_id": "ed11b78be37a999230891daec76f61912527045a6b8415b44a2bcf046ca09a3b", "symbol": "SKFINDIA", "raw_sha256": "3cd47e0d57d8631cbdbf946ace7c48554796daca074c6a7cb76ad4bde941592a", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-4f08dd205fa4fe208f86a42bc3483ee2cd7f9e768e8f39bd0b054a00b6a10813-2026-07-01-2026-09-30", "extraction_id": "5eecda1c538069149de2bfd3d6a31d15d68ab564ffe98e4b3e94a3fc63ad34b5", "symbol": "SKFINDIA", "raw_sha256": "3cd47e0d57d8631cbdbf946ace7c48554796daca074c6a7cb76ad4bde941592a", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-7288d91d4816e85f7e7d5c76e6eda62f748e8bae1fc2a7d7d66993f6e22895f6-2026-04-01-2026-09-30", "extraction_id": "3daeea140ea46cd79e7e2bb503933ef2f86f9afd333a566442d13a108655d7c6", "symbol": "SKFINDIA", "raw_sha256": "859af25a321ba30477e5082b792b1316ffa34c7c58de582c2a7e78809d1dc293", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-7288d91d4816e85f7e7d5c76e6eda62f748e8bae1fc2a7d7d66993f6e22895f6-2026-07-01-2026-09-30", "extraction_id": "af842486bda07968fa28d4f35ea83c80d0a7cdaebd17df1a3a9686720f6cc0ef", "symbol": "SKFINDIA", "raw_sha256": "859af25a321ba30477e5082b792b1316ffa34c7c58de582c2a7e78809d1dc293", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-9d1b78f1405a1442c0b36cb7774357fc915b03b7c608f5f465668c8e101c4ab8-2026-04-01-2026-09-30", "extraction_id": "2f419cc9d4fff2c511785eae956a645cf76ad29f041b7a6e2f88ff087356a125", "symbol": "FLUOROCHEM", "raw_sha256": "6226953baaf95f0b741a3e7b740763cf949a13d2bd54f7092ba3058107f69666", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-9d1b78f1405a1442c0b36cb7774357fc915b03b7c608f5f465668c8e101c4ab8-2026-07-01-2026-09-30", "extraction_id": "ec95ccd014fc87df94135147282881a424fe91979f605c823eee6444bb6c7229", "symbol": "FLUOROCHEM", "raw_sha256": "6226953baaf95f0b741a3e7b740763cf949a13d2bd54f7092ba3058107f69666", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-c1aa944ad927d2cd22bf4cda914a4e28fc863b7bdeac5df1c21afa47308826ed-2026-04-01-2026-09-30", "extraction_id": "c01c89170e054bc9d2532caed2dcf266ad9841107907bf119da5709c1e196305", "symbol": "WINDMACHIN", "raw_sha256": "94db330f3330043b9a35c67c8210d5af0481ebfc40e0e77e35648fa914d8385e", "facts": 11, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-c1aa944ad927d2cd22bf4cda914a4e28fc863b7bdeac5df1c21afa47308826ed-2026-07-01-2026-09-30", "extraction_id": "fdb5c3b8938d3379c72c8fae8e31e24ec4f45108198d96d9e5c077d1b6d79fbc", "symbol": "WINDMACHIN", "raw_sha256": "94db330f3330043b9a35c67c8210d5af0481ebfc40e0e77e35648fa914d8385e", "facts": 11, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-6f03ef48ebe8d26944953a54e11c4edddcdf4493ef7a85d30ab8ffb9086ba666-2026-04-01-2026-09-30", "extraction_id": "7cac71231c53aba6662bb1e0138372876be7ef143f74dc328f2e471106e5c58c", "symbol": "WINDMACHIN", "raw_sha256": "53ace303839bce5be5c73b8eb39774ad259007f1fc8d183de2ef3c430cdcf330", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-6f03ef48ebe8d26944953a54e11c4edddcdf4493ef7a85d30ab8ffb9086ba666-2026-07-01-2026-09-30", "extraction_id": "9457d12519b1598bb8c5f7fed99fa7671b4a9d88735d578f011a78671ebb9cad", "symbol": "WINDMACHIN", "raw_sha256": "53ace303839bce5be5c73b8eb39774ad259007f1fc8d183de2ef3c430cdcf330", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-f6d1d087ab12547cf788e80fbd8faa3a56e5d0cb4d42a4f45a6e78e61b9a0c06-2026-04-01-2026-09-30", "extraction_id": "58facf9e4782ae0a15797fdcd0510a16ab0334ad1ea19237431574751878e8cf", "symbol": "GLASSWALL", "raw_sha256": "68e5afdd98778897f996137e91754a3b186763e2c7cfcda637e56221dd83357c", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-3b44f8b185375334ca11e3131ad33637a25118003002045062342bf2a3537718-2026-04-01-2026-09-30", "extraction_id": "a7a173890684414813c74d7e5e2f21125e63ba5f14c7c95c42294a1370a8147b", "symbol": "GLASSWALL", "raw_sha256": "f22ac02c85368cf1861da624075da19a7abfe2a77e8aff252230369ee4e3dff1", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-3b44f8b185375334ca11e3131ad33637a25118003002045062342bf2a3537718-2026-07-01-2026-09-30", "extraction_id": "2a234c7bc0c49991227bdceab837f36df3fe2c64cd248d35aaa344b5454249c7", "symbol": "GLASSWALL", "raw_sha256": "f22ac02c85368cf1861da624075da19a7abfe2a77e8aff252230369ee4e3dff1", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-79d199b80e81de29d0766bc351c1dba789d0259c88e29fe80e08df582d5e4c0a-2026-04-01-2026-09-30", "extraction_id": "2496f3d771a44c25bc85888fc1d130c3b81b9c104c470a32d4d77ec9ce53b558", "symbol": "GLASSWALL", "raw_sha256": "64230ba65e192a68a683b683b7e2592600e79679720daf500ae3dd2d7ef25302", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-8a8f2abfa1acfec8c2f8b979cb549fa0b3c2b4b543af89f6df5fc0ae4dff31d6-2026-04-01-2026-09-30", "extraction_id": "98cabb8039f4e6ccb8b7b6461e3c761e357fb406048bdf5471e9f89bde719ab0", "symbol": "DIGISPICE", "raw_sha256": "3e9cefd4ae1450395147c3243c085bc46577cfb6723dc293bf50b4f03e259c8f", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-8a8f2abfa1acfec8c2f8b979cb549fa0b3c2b4b543af89f6df5fc0ae4dff31d6-2026-07-01-2026-09-30", "extraction_id": "cfc679daac53cfae7441c2c208fe5eafdb5cd928f98a9cfa544bb372afea46c0", "symbol": "DIGISPICE", "raw_sha256": "3e9cefd4ae1450395147c3243c085bc46577cfb6723dc293bf50b4f03e259c8f", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-3dc7ebe7d7efb05744f01b4114643ed05e3e00763351f68452fa71a1b23080bd-2026-04-01-2026-09-30", "extraction_id": "fde50d2614d711df60f50e03646ea3147bb16fff447e40584fbd827b85f576c0", "symbol": "DIGISPICE", "raw_sha256": "cfa331bc09707fddd50aa16110b06a3e2dbc0150f2f1c6d9a7d7784a76e49bb9", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-3dc7ebe7d7efb05744f01b4114643ed05e3e00763351f68452fa71a1b23080bd-2026-07-01-2026-09-30", "extraction_id": "2340d3a3dd971719ac5b5e32962a4452825ccf9867a3ddbfc6d7e412235ebd54", "symbol": "DIGISPICE", "raw_sha256": "cfa331bc09707fddd50aa16110b06a3e2dbc0150f2f1c6d9a7d7784a76e49bb9", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-4a1c070117abc452f4bb66eb58ff4c9c39feecc0a011805b9ce5d5e2e8170358-2026-04-01-2026-09-30", "extraction_id": "e2eb74793497d40e7ee2ac19c55c8fc379b11fb9b5a3d542e73d5c2a0f5a0455", "symbol": "BAJAJFINSV", "raw_sha256": "498af9da0de66bcca6d40f317b8702832ee37ccd9498cca91181dd82c74cd213", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-4a1c070117abc452f4bb66eb58ff4c9c39feecc0a011805b9ce5d5e2e8170358-2026-07-01-2026-09-30", "extraction_id": "55d7b8a8334d8c91a9661956e5aeaf75e125fc08ffa967a74dc971512db9ed57", "symbol": "BAJAJFINSV", "raw_sha256": "498af9da0de66bcca6d40f317b8702832ee37ccd9498cca91181dd82c74cd213", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-8271aeb11e34591130b41f601f8e89ec12ee1a340bdd309bc5692c494934503b-2026-04-01-2026-09-30", "extraction_id": "6335ddef5d4a13413fa337a5a86950191d515b86ec670497ba2b03ab6b337846", "symbol": "BAJAJFINSV", "raw_sha256": "c4fe78ab4957e121c4b3ad25fbaeb99d01f8404c44470a38ea185eb3fdaa6577", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-8271aeb11e34591130b41f601f8e89ec12ee1a340bdd309bc5692c494934503b-2026-07-01-2026-09-30", "extraction_id": "c47f7e3ef6176d849694498aecb5563c44ccaae626d3c4b66e6c049e8bace7f7", "symbol": "BAJAJFINSV", "raw_sha256": "c4fe78ab4957e121c4b3ad25fbaeb99d01f8404c44470a38ea185eb3fdaa6577", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-73ce775ec8232ee76b41fb16f079e000d56fa4373227c2b361d06fb89d949f7f-2026-04-01-2026-09-30", "extraction_id": "d2fd9c1b0739baba5b4d087fc089ab6511da2d34ce6d3b195852c2d039c60ba8", "symbol": "KOLTEPATIL", "raw_sha256": "cc23763449171e542a6804f6c1e34920d9628f4aecf8715ac992f7e3ace3ca82", "facts": 12, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-73ce775ec8232ee76b41fb16f079e000d56fa4373227c2b361d06fb89d949f7f-2026-07-01-2026-09-30", "extraction_id": "0000e714f922b15d29206bb03c001df6f9f3b8c4e4c653fbe70ff83669ef7a0b", "symbol": "KOLTEPATIL", "raw_sha256": "cc23763449171e542a6804f6c1e34920d9628f4aecf8715ac992f7e3ace3ca82", "facts": 12, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "CONSOLIDATED"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-d87234080198cb82d9595d76c59f6747a51810aff5f9ca5d5df81250918085f3-2026-04-01-2026-09-30", "extraction_id": "d372d5e20355cd8f0a231ba89ae612396843ecbb93173bc3f127163f4df5e2f6", "symbol": "KOLTEPATIL", "raw_sha256": "0e3bce60023bb500e8ac293cce998e284159c91b6ec29fe4831e3a82be24509f", "facts": 10, "selector": {"period_start": "2026-04-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}, {"source_id": "xbrl-d87234080198cb82d9595d76c59f6747a51810aff5f9ca5d5df81250918085f3-2026-07-01-2026-09-30", "extraction_id": "3b308aca28c76829e6e616ecabc821f9638d58d4a95717c577598c1064a1756e", "symbol": "KOLTEPATIL", "raw_sha256": "0e3bce60023bb500e8ac293cce998e284159c91b6ec29fe4831e3a82be24509f", "facts": 10, "selector": {"period_start": "2026-07-01", "period_end": "2026-09-30", "scope": "STANDALONE"}, "origin": "HTTP_RESPONSE_BYTES"}], "failures": [{"source_id": "09ffed00330a26fac447049bf78c8d901f758a7bfadbfb9778b636d4185ce117", "symbol": "UTKARSHBNK", "reason": "ChangeError: no supported undimensioned XBRL financial context"}], "live_capital_allowed": false, "trained_predictor": false, "report_sha256": "bc9407c7570dc7922efb708f09e23ebe19b35278ee2fdc23574adb318af94131", "discovery": {"engine": "CC001-DISCOVERY-v1", "observed_at": "2026-12-13T20:32:45.242500+00:00", "requested_start": "2026-12-08", "requested_end": "2026-12-14", "security_master_sha256": "1e07ecc2cae21b51191cbe6f5ac1faafeac9e3989a0c551bae80bceeb67b1ee0", "current_eq_identities": 2428, "source_responses": [{"lane": "financials", "raw_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce", "observed_at": "2026-12-13T20:32:42.832243+00:00", "returned_rows": 123, "requested_page": 1, "source_total": 123, "response_keys": ["data", "page", "size", "totalCount"]}, {"lane": "announcements", "raw_sha256": "49cbb883ca03b0d3091ffbe70108385bf2fed7ad376dd0b38fc0e7af81e76906", "observed_at": "2026-12-13T20:32:45.137958+00:00", "returned_rows": 1785, "requested_page": 1, "source_total": null, "response_keys": []}], "accepted_distinct_rows": 1681, "errors": [], "coverage_class": "CURRENT_EXCHANGE_RESPONSE_NOT_CERTIFIED_CENSUS", "current_master_not_historical_membership": true, "live_capital_allowed": false, "receipt_sha256": "370c8f13e9a7962ff61b3acff02d48dedaeb5c946ba5c9233cb6671835210359"}, "artifacts": ["/home/runner/work/_temp/cc001-workspace/reports/bc9407c7570dc7922efb708f09e23ebe19b35278ee2fdc23574adb318af94131.json", "/home/runner/work/_temp/cc001-workspace/reports/bc9407c7570dc7922efb708f09e23ebe19b35278ee2fdc23574adb318af94131.html"]}
+2026-12-13T20:33:02.1661038Z ##[error]Process completed with exit code 1.
+2026-12-13T20:33:02.1711419Z ##[group]Run set -euo pipefail
+2026-12-13T20:33:02.1711920Z [36;1mset -euo pipefail[0m
+2026-12-13T20:33:02.1712413Z [36;1mtest -f "$CC_WORKSPACE/evidence.sqlite3"[0m
+2026-12-13T20:33:02.1713101Z [36;1mpython -m marketlab.company_change_app --workspace "$CC_WORKSPACE" --export "$CC_STATE/research-desk.html"[0m
+2026-12-13T20:33:02.1713559Z [36;1mcomparison_ok=true[0m
+2026-12-13T20:33:02.1714055Z [36;1mif ! python -m marketlab.company_change_comparisons --workspace "$CC_WORKSPACE" --output-prefix "$CC_STATE/business-changes"; then[0m
+2026-12-13T20:33:02.1714582Z [36;1m  comparison_ok=false[0m
+2026-12-13T20:33:02.1714831Z [36;1mfi[0m
+2026-12-13T20:33:02.1715114Z [36;1mexport CC_COMPARISON_OK="$comparison_ok"[0m
+2026-12-13T20:33:02.1715407Z [36;1munderwriting_ok=true[0m
+2026-12-13T20:33:02.1715894Z [36;1mif ! python -m marketlab.company_change_underwriting --workspace "$CC_WORKSPACE" --output-prefix "$CC_STATE/cash-underwriting"; then[0m
+2026-12-13T20:33:02.1716495Z [36;1m  underwriting_ok=false[0m
+2026-12-13T20:33:02.1716746Z [36;1mfi[0m
+2026-12-13T20:33:02.1717010Z [36;1mexport CC_UNDERWRITING_OK="$underwriting_ok"[0m
+2026-12-13T20:33:02.1717308Z [36;1mcontext_ok=true[0m
+2026-12-13T20:33:02.1718048Z [36;1mif ! python -m marketlab.company_change_context --workspace "$CC_WORKSPACE" --limit 3 --output-prefix "$CC_STATE/price-context"; then[0m
+2026-12-13T20:33:02.1718572Z [36;1m  context_ok=false[0m
+2026-12-13T20:33:02.1718888Z [36;1mfi[0m
+2026-12-13T20:33:02.1719122Z [36;1mexport CC_CONTEXT_OK="$context_ok"[0m
+2026-12-13T20:33:02.1719402Z [36;1mdecision_ok=true[0m
+2026-12-13T20:33:02.1719890Z [36;1mif ! python -m marketlab.company_change_decisions --workspace "$CC_WORKSPACE" --output-prefix "$CC_STATE/decision-context"; then[0m
+2026-12-13T20:33:02.1720382Z [36;1m  decision_ok=false[0m
+2026-12-13T20:33:02.1720605Z [36;1mfi[0m
+2026-12-13T20:33:02.1720875Z [36;1mexport CC_DECISION_OK="$decision_ok"[0m
+2026-12-13T20:33:02.1721151Z [36;1mnews_ok=true[0m
+2026-12-13T20:33:02.1721726Z [36;1mif ! python -m marketlab.company_change_news --workspace "$CC_WORKSPACE" --objects "$CC_STATE/source-objects" --limit 4 --output-prefix "$CC_STATE/news-inbox"; then[0m
+2026-12-13T20:33:02.1722285Z [36;1m  news_ok=false[0m
+2026-12-13T20:33:02.1722496Z [36;1mfi[0m
+2026-12-13T20:33:02.1722878Z [36;1mexport CC_NEWS_OK="$news_ok"[0m
+2026-12-13T20:33:02.1723416Z [36;1mpython -m marketlab.company_change_report_archive archive --workspace "$CC_WORKSPACE" --history "$CC_STATE/report-history"[0m
+2026-12-13T20:33:02.1724233Z [36;1mpython -m marketlab.company_change_checkpoint save --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" --objects "$CC_STATE/source-objects" > "$CC_STATE/checkpoint.json.tmp"[0m
+2026-12-13T20:33:02.1724979Z [36;1mmv "$CC_STATE/checkpoint.json.tmp" "$CC_STATE/checkpoint.json"[0m
+2026-12-13T20:33:02.1725298Z [36;1mpython - <<'PY'[0m
+2026-12-13T20:33:02.1725557Z [36;1mimport json, os[0m
+2026-12-13T20:33:02.1725804Z [36;1mfrom pathlib import Path[0m
+2026-12-13T20:33:02.1726121Z [36;1mfrom marketlab.company_change import timestamp[0m
+2026-12-13T20:33:02.1726485Z [36;1mfrom marketlab.company_change_discovery import coverage[0m
+2026-12-13T20:33:02.1726864Z [36;1mfrom marketlab.company_change_store import EvidenceStore[0m
+2026-12-13T20:33:02.1727456Z [36;1mbusiness = json.loads(Path(os.environ['CC_STATE'], 'business-changes.json').read_text()) if os.environ['CC_COMPARISON_OK'] == 'true' else None[0m
+2026-12-13T20:33:02.1728192Z [36;1munderwriting = json.loads(Path(os.environ['CC_STATE'], 'cash-underwriting.json').read_text()) if os.environ['CC_UNDERWRITING_OK'] == 'true' else None[0m
+2026-12-13T20:33:02.1728918Z [36;1mcontext = json.loads(Path(os.environ['CC_STATE'], 'price-context.json').read_text()) if os.environ['CC_CONTEXT_OK'] == 'true' else None[0m
+2026-12-13T20:33:02.1729758Z [36;1mdecision = json.loads(Path(os.environ['CC_STATE'], 'decision-context.json').read_text()) if os.environ['CC_DECISION_OK'] == 'true' else None[0m
+2026-12-13T20:33:02.1730424Z [36;1mnews = json.loads(Path(os.environ['CC_STATE'], 'news-inbox.json').read_text()) if os.environ['CC_NEWS_OK'] == 'true' else None[0m
+2026-12-13T20:33:02.1731035Z [36;1mwith EvidenceStore(Path(os.environ['CC_WORKSPACE'])) as store:[0m
+2026-12-13T20:33:02.1731393Z [36;1m    snapshot = store.snapshot()[0m
+2026-12-13T20:33:02.1731811Z [36;1m    capture_clocks = [timestamp(r[0]) for r in store.db.execute('SELECT captured_at FROM captures')][0m
+2026-12-13T20:33:02.1732310Z [36;1m    financial_source_clocks = [timestamp(r[0]) for r in store.db.execute([0m
+2026-12-13T20:33:02.1732940Z [36;1m        'SELECT DISTINCT c.captured_at FROM captures c JOIN extractions e ON e.capture_id = c.id')][0m
+2026-12-13T20:33:02.1733458Z [36;1m    extraction_clocks = [timestamp(r['known_at']) for r in snapshot['history']][0m
+2026-12-13T20:33:02.1733973Z [36;1m    latest = {'coverage': coverage(store), 'active_period_records': len(snapshot['active']),[0m
+2026-12-13T20:33:02.1734477Z [36;1m              'extraction_versions': len(snapshot['history']), 'recorded_at': snapshot['as_of'],[0m
+2026-12-13T20:33:02.1734894Z [36;1m              'capture_count': len(capture_clocks),[0m
+2026-12-13T20:33:02.1735286Z [36;1m              'last_capture_at': max(capture_clocks).isoformat() if capture_clocks else None,[0m
+2026-12-13T20:33:02.1735841Z [36;1m              'last_financial_source_capture_at': max(financial_source_clocks).isoformat() if financial_source_clocks else None,[0m
+2026-12-13T20:33:02.1736574Z [36;1m              'last_financial_extraction_at': max(extraction_clocks).isoformat() if extraction_clocks else None,[0m
+2026-12-13T20:33:02.1737062Z [36;1m              'intake_step_outcome': os.environ['CC_INTAKE_OUTCOME'],[0m
+2026-12-13T20:33:02.1737499Z [36;1m              'unreviewed': sum(r['review_status'] == 'UNREVIEWED' for r in snapshot['active']),[0m
+2026-12-13T20:33:02.1737943Z [36;1m              'business_change_status': 'SUCCESS' if business else 'FAILED',[0m
+2026-12-13T20:33:02.1738374Z [36;1m              'business_change_counts': business['counts'] if business else None,[0m
+2026-12-13T20:33:02.1738832Z [36;1m              'business_change_sha256': business['report_sha256'] if business else None,[0m
+2026-12-13T20:33:02.1739304Z [36;1m              'cash_underwriting_status': 'SUCCESS' if underwriting else 'FAILED',[0m
+2026-12-13T20:33:02.1739770Z [36;1m              'cash_underwriting_counts': underwriting['counts'] if underwriting else None,[0m
+2026-12-13T20:33:02.1740264Z [36;1m              'cash_underwriting_sha256': underwriting['report_sha256'] if underwriting else None,[0m
+2026-12-13T20:33:02.1740828Z [36;1m              'news_reader_status': 'SUCCESS' if news else 'FAILED',[0m
+2026-12-13T20:33:02.1741247Z [36;1m              'news_reader_coverage': news['coverage'] if news else None,[0m
+2026-12-13T20:33:02.1741635Z [36;1m              'news_reader_sha256': news['report_sha256'] if news else None,[0m
+2026-12-13T20:33:02.1742044Z [36;1m              'decision_context_status': 'SUCCESS' if decision else 'FAILED',[0m
+2026-12-13T20:33:02.1742476Z [36;1m              'decision_context_counts': decision['counts'] if decision else None,[0m
+2026-12-13T20:33:02.1743086Z [36;1m              'decision_context_sha256': decision['report_sha256'] if decision else None,[0m
+2026-12-13T20:33:02.1743525Z [36;1m              'price_context_status': 'SUCCESS' if context else 'FAILED',[0m
+2026-12-13T20:33:02.1743956Z [36;1m              'price_context_issuers': len(context['cards']) if context else None,[0m
+2026-12-13T20:33:02.1744385Z [36;1m              'price_context_sha256': context['report_sha256'] if context else None,[0m
+2026-12-13T20:33:02.1744946Z [36;1m              'run_url': os.environ['GITHUB_SERVER_URL'] + '/' + os.environ['GITHUB_REPOSITORY'] + '/actions/runs/' + os.environ['GITHUB_RUN_ID'],[0m
+2026-12-13T20:33:02.1745520Z [36;1m              'source_commit': os.environ['GITHUB_SHA'], 'live_capital_allowed': False,[0m
+2026-12-13T20:33:02.1746057Z [36;1m              'model_endpoint_configured': False, 'validated_predictive_edge': False}[0m
+2026-12-13T20:33:02.1746598Z [36;1mPath(os.environ['CC_STATE'], 'latest.json').write_text(json.dumps(latest, indent=2) + '\n')[0m
+2026-12-13T20:33:02.1747019Z [36;1mprint('CC001_OPERATIONS=' + json.dumps(latest))[0m
+2026-12-13T20:33:02.1747302Z [36;1mPY[0m
+2026-12-13T20:33:02.1747553Z [36;1mintelligence_status_ok=true[0m
+2026-12-13T20:33:02.1748110Z [36;1mif ! python scripts/build_intelligence_status.py --repo . --cc001-dir "$CC_STATE" --as-of "$(TZ=Asia/Kolkata date +%F)" --output "$CC_STATE/intelligence-status.json" \[0m
+2026-12-13T20:33:02.1748890Z [36;1m  --supplemental-forecasts research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json \[0m
+2026-12-13T20:33:02.1749675Z [36;1m  --entry-recovery research/integrated/intelligence-implementation-2026-12-13/recovery/seven_name_entry_recovery.json; then[0m
+2026-12-13T20:33:02.1750169Z [36;1m  intelligence_status_ok=false[0m
+2026-12-13T20:33:02.1750545Z [36;1m  # Preserve useful source state even if the read-only projection fails.[0m
+2026-12-13T20:33:02.1751037Z [36;1m  printf '%s\n' '{"status":"FAILED","reason":"STATUS_BUILD_FAILED"}' > "$CC_STATE/intelligence-status.json"[0m
+2026-12-13T20:33:02.1751421Z [36;1mfi[0m
+2026-12-13T20:33:02.1751728Z [36;1mgit -C "$CC_STATE" config user.name marketlab-research-bot[0m
+2026-12-13T20:33:02.1752222Z [36;1mgit -C "$CC_STATE" config user.email marketlab-research-bot@users.noreply.github.com[0m
+2026-12-13T20:33:02.1753043Z [36;1mgit -C "$CC_STATE" add STATE_FORMAT workspace.zip checkpoint.json latest.json research-desk.html intelligence-status.json[0m
+2026-12-13T20:33:02.1753553Z [36;1mif [ -d "$CC_STATE/source-objects" ]; then[0m
+2026-12-13T20:33:02.1753852Z [36;1m  git -C "$CC_STATE" add source-objects[0m
+2026-12-13T20:33:02.1754154Z [36;1mfi[0m
+2026-12-13T20:33:02.1754395Z [36;1mif [ -d "$CC_STATE/report-history" ]; then[0m
+2026-12-13T20:33:02.1754719Z [36;1m  git -C "$CC_STATE" add report-history[0m
+2026-12-13T20:33:02.1755007Z [36;1mfi[0m
+2026-12-13T20:33:02.1755369Z [36;1mif [ -f "$CC_STATE/business-changes.json" ] && [ -f "$CC_STATE/business-changes.html" ]; then[0m
+2026-12-13T20:33:02.1755864Z [36;1m  git -C "$CC_STATE" add business-changes.json business-changes.html[0m
+2026-12-13T20:33:02.1756207Z [36;1mfi[0m
+2026-12-13T20:33:02.1756543Z [36;1mif [ -f "$CC_STATE/cash-underwriting.json" ] && [ -f "$CC_STATE/cash-underwriting.html" ]; then[0m
+2026-12-13T20:33:02.1757019Z [36;1m  git -C "$CC_STATE" add cash-underwriting.json cash-underwriting.html[0m
+2026-12-13T20:33:02.1757348Z [36;1mfi[0m
+2026-12-13T20:33:02.1757670Z [36;1mif [ -f "$CC_STATE/price-context.json" ] && [ -f "$CC_STATE/price-context.html" ]; then[0m
+2026-12-13T20:33:02.1758133Z [36;1m  git -C "$CC_STATE" add price-context.json price-context.html[0m
+2026-12-13T20:33:02.1758440Z [36;1mfi[0m
+2026-12-13T20:33:02.1758781Z [36;1mif [ -f "$CC_STATE/decision-context.json" ] && [ -f "$CC_STATE/decision-context.html" ]; then[0m
+2026-12-13T20:33:02.1759234Z [36;1m  git -C "$CC_STATE" add decision-context.json decision-context.html[0m
+2026-12-13T20:33:02.1759561Z [36;1mfi[0m
+2026-12-13T20:33:02.1759875Z [36;1mif [ -f "$CC_STATE/news-inbox.json" ] && [ -f "$CC_STATE/news-inbox.html" ]; then[0m
+2026-12-13T20:33:02.1760305Z [36;1m  git -C "$CC_STATE" add news-inbox.json news-inbox.html[0m
+2026-12-13T20:33:02.1760606Z [36;1mfi[0m
+2026-12-13T20:33:02.1760921Z [36;1mif ! git -C "$CC_STATE" diff --cached --quiet; then[0m
+2026-12-13T20:33:02.1761344Z [36;1m  git -C "$CC_STATE" commit -m "CC001: persist bounded research workspace [skip ci]"[0m
+2026-12-13T20:33:02.1761785Z [36;1m  git -C "$CC_STATE" push origin HEAD:refs/heads/cc001-state[0m
+2026-12-13T20:33:02.1762084Z [36;1mfi[0m
+2026-12-13T20:33:02.1762342Z [36;1mtest "$comparison_ok" = true[0m
+2026-12-13T20:33:02.1762632Z [36;1mtest "$underwriting_ok" = true[0m
+2026-12-13T20:33:02.1763182Z [36;1mtest "$context_ok" = true[0m
+2026-12-13T20:33:02.1763480Z [36;1mtest "$decision_ok" = true[0m
+2026-12-13T20:33:02.1763810Z [36;1mtest "$news_ok" = true[0m
+2026-12-13T20:33:02.1764125Z [36;1mtest "$intelligence_status_ok" = true[0m
+2026-12-13T20:33:02.1783306Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-13T20:33:02.1783617Z env:
+2026-12-13T20:33:02.1783865Z   CC_WORKSPACE: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:33:02.1784210Z   CC_STATE: /home/runner/work/_temp/cc001-state
+2026-12-13T20:33:02.1784568Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:02.1784969Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T20:33:02.1785349Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:02.1785685Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:02.1786045Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:02.1786400Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T20:33:02.1786728Z   CC_INTAKE_OUTCOME: failure
+2026-12-13T20:33:02.1787202Z ##[endgroup]
+2026-12-13T20:33:02.7494199Z /home/runner/work/_temp/cc001-state/research-desk.html
+2026-12-13T20:33:03.3195771Z {"counts": {"issuers": 257, "scope_cards": 460, "attention": {"REPORTED_DETERIORATION_REVIEW": 125, "REPORTED_IMPROVEMENT_REVIEW": 148, "NO_THRESHOLD_CROSSED": 75, "MIXED_REPORTED_CHANGE": 48, "ACCOUNTING_REVIEW_REQUIRED": 40, "INSUFFICIENT_COMPARISON": 24}, "derived_quarters": 435}, "report_sha256": "39f5fb2061ec7f1f20eb3e58dff807b24c1467ce92bf73ad2a05bda05a3cbdad", "live_capital_allowed": false}
+2026-12-13T20:33:07.3656459Z {"counts": {"issuers": 257, "scope_cards": 460, "analyzed": 460, "failed": 0, "dispositions": {"REINVESTMENT_FUNDING_REVIEW": 59, "RECONCILE_SOURCE_FIRST": 129, "CASH_COVERED_SPECIFIED_CAPEX": 177, "CASH_CONSUMPTION_REVIEW": 88, "CASH_EVIDENCE_INCOMPLETE": 7}}, "report_sha256": "24919ee957a46b092e5b16bf9fab5b5c2b4d08746e4c457eb30468877250d710", "live_capital_allowed": false}
+2026-12-13T20:33:23.2112545Z CC001_CONTEXT={"hash": "5c09803a3b580ecdfd81c18a6ae49abbbf7daf942ac7a6a8de347d2c746e36f8", "failures": [], "cards": [{"identity": {"symbol": "AVL", "isin": "INE679V01027", "scope": "STANDALONE"}, "quote": {"price": 500.85, "currency": "INR", "quoted_at": null, "session_date": "2026-12-11", "timestamp_precision": "SESSION_DATE_ONLY_NO_INVENTED_INTRADAY_TIME", "observed_at": "2026-12-13T05:45:11.188837+00:00", "identity": {"symbol": "AVL", "isin": "INE679V01027", "scope": "STANDALONE"}, "price_type": "OFFICIAL_SESSION_CLOSE_NOT_EXECUTABLE_QUOTE", "stale": false, "raw_sha256": "563078caadcc1ac311e12255c3f67e21085b52fa9ffc6c07c1ccf24722a188f4", "csv_sha256": "256fe67e6bcacef30f2c3c8742519591b7141f785c633ca4b818e87d73d15547", "source_line": 139, "source_row": {"TradDt": "2026-12-11", "BizDt": "2026-12-11", "Sgmt": "CM", "Src": "NSE", "FinInstrmTp": "STK", "FinInstrmId": "25984", "ISIN": "INE679V01027", "TckrSymb": "AVL", "SctySrs": "EQ", "XpryDt": "", "FininstrmActlXpryDt": "", "StrkPric": "", "OptnTp": "", "FinInstrmNm": "ADITYA VISION LIMITED", "OpnPric": "517.30", "HghPric": "517.30", "LwPric": "495.55", "ClsPric": "500.85", "LastPric": "501.00", "PrvsClsgPric": "517.60", "UndrlygPric": "", "SttlmPric": "500.85", "OpnIntrst": "", "ChngInOpnIntrst": "", "TtlTradgVol": "303288", "TtlTrfVal": "151814655.05", "TtlNbOfTxsExctd": "16548", "SsnId": "F1", "NewBrdLotQty": "1", "Rmks": "", "Rsvd1": "", "Rsvd2": "", "Rsvd3": "", "Rsvd4": ""}, "live_capital_allowed": false, "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip", "archive_probes": [{"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}, {"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261213_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}, {"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261212_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}], "coverage": "MOST_RECENT_RETRIEVED_FILE_WITHIN_7_DAYS_NOT_VERIFIED_TRADING_CALENDAR", "primary_quote_endpoint_error": "NSE quote_equity failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/quote-equity?symbol=AVL"}, "reported_annual_diluted_eps": null, "price_over_reported_annual_eps": null, "blockers": ["No supported full-year financial period. Interim earnings were not annualized.", "Positive reported annual diluted EPS is missing."], "retrieval_errors": []}, {"identity": {"symbol": "AVONMORE", "isin": "INE323B01024", "scope": "CONSOLIDATED"}, "quote": {"price": 10.78, "currency": "INR", "quoted_at": null, "session_date": "2026-12-11", "timestamp_precision": "SESSION_DATE_ONLY_NO_INVENTED_INTRADAY_TIME", "observed_at": "2026-12-13T05:45:11.188837+00:00", "identity": {"symbol": "AVONMORE", "isin": "INE323B01024", "scope": "CONSOLIDATED"}, "price_type": "OFFICIAL_SESSION_CLOSE_NOT_EXECUTABLE_QUOTE", "stale": false, "raw_sha256": "563078caadcc1ac311e12255c3f67e21085b52fa9ffc6c07c1ccf24722a188f4", "csv_sha256": "256fe67e6bcacef30f2c3c8742519591b7141f785c633ca4b818e87d73d15547", "source_line": 403, "source_row": {"TradDt": "2026-12-11", "BizDt": "2026-12-11", "Sgmt": "CM", "Src": "NSE", "FinInstrmTp": "STK", "FinInstrmId": "13557", "ISIN": "INE323B01024", "TckrSymb": "AVONMORE", "SctySrs": "EQ", "XpryDt": "", "FininstrmActlXpryDt": "", "StrkPric": "", "OptnTp": "", "FinInstrmNm": "AVONMORE CAP&MGT SERV LTD", "OpnPric": "11.09", "HghPric": "11.10", "LwPric": "10.64", "ClsPric": "10.78", "LastPric": "10.76", "PrvsClsgPric": "10.76", "UndrlygPric": "", "SttlmPric": "10.78", "OpnIntrst": "", "ChngInOpnIntrst": "", "TtlTradgVol": "76605", "TtlTrfVal": "835910.08", "TtlNbOfTxsExctd": "194", "SsnId": "F1", "NewBrdLotQty": "1", "Rmks": "", "Rsvd1": "", "Rsvd2": "", "Rsvd3": "", "Rsvd4": ""}, "live_capital_allowed": false, "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip", "archive_probes": [{"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}, {"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261213_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}, {"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261212_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}], "coverage": "MOST_RECENT_RETRIEVED_FILE_WITHIN_7_DAYS_NOT_VERIFIED_TRADING_CALENDAR", "primary_quote_endpoint_error": "NSE quote_equity failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/quote-equity?symbol=AVONMORE"}, "reported_annual_diluted_eps": null, "price_over_reported_annual_eps": null, "blockers": ["No supported full-year financial period. Interim earnings were not annualized.", "Positive reported annual diluted EPS is missing."], "retrieval_errors": []}, {"identity": {"symbol": "AWFIS", "isin": "INE108V01019", "scope": "CONSOLIDATED"}, "quote": {"price": 273.45, "currency": "INR", "quoted_at": null, "session_date": "2026-12-11", "timestamp_precision": "SESSION_DATE_ONLY_NO_INVENTED_INTRADAY_TIME", "observed_at": "2026-12-13T05:45:11.188837+00:00", "identity": {"symbol": "AWFIS", "isin": "INE108V01019", "scope": "CONSOLIDATED"}, "price_type": "OFFICIAL_SESSION_CLOSE_NOT_EXECUTABLE_QUOTE", "stale": false, "raw_sha256": "563078caadcc1ac311e12255c3f67e21085b52fa9ffc6c07c1ccf24722a188f4", "csv_sha256": "256fe67e6bcacef30f2c3c8742519591b7141f785c633ca4b818e87d73d15547", "source_line": 407, "source_row": {"TradDt": "2026-12-11", "BizDt": "2026-12-11", "Sgmt": "CM", "Src": "NSE", "FinInstrmTp": "STK", "FinInstrmId": "23864", "ISIN": "INE108V01019", "TckrSymb": "AWFIS", "SctySrs": "EQ", "XpryDt": "", "FininstrmActlXpryDt": "", "StrkPric": "", "OptnTp": "", "FinInstrmNm": "AWFIS SPACE SOLUTIONS LTD", "OpnPric": "274.40", "HghPric": "276.70", "LwPric": "266.10", "ClsPric": "273.45", "LastPric": "274.15", "PrvsClsgPric": "274.50", "UndrlygPric": "", "SttlmPric": "273.47", "OpnIntrst": "", "ChngInOpnIntrst": "", "TtlTradgVol": "210449", "TtlTrfVal": "57168559.20", "TtlNbOfTxsExctd": "8566", "SsnId": "F1", "NewBrdLotQty": "1", "Rmks": "", "Rsvd1": "", "Rsvd2": "", "Rsvd3": "", "Rsvd4": ""}, "live_capital_allowed": false, "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip", "archive_probes": [{"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}, {"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261213_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}, {"url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261212_F_0000.csv.zip", "result": "source HTTP request failed (HTTPError, HTTP 404)"}], "coverage": "MOST_RECENT_RETRIEVED_FILE_WITHIN_7_DAYS_NOT_VERIFIED_TRADING_CALENDAR", "primary_quote_endpoint_error": "NSE quote_equity failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/quote-equity?symbol=AWFIS"}, "reported_annual_diluted_eps": null, "price_over_reported_annual_eps": null, "blockers": ["No supported full-year financial period. Interim earnings were not annualized.", "Positive reported annual diluted EPS is missing."], "retrieval_errors": []}]}
+2026-12-13T20:33:23.4093068Z {"counts": {"context_cards": 24, "issuers": 24, "categories": {"EVIDENCE_BLOCKED": 24}}, "report_sha256": "15395f75dae884262fe4d8e94e82ee642fce0ba3c3b1a190a2f18516dc033608", "live_capital_allowed": false}
+2026-12-13T20:33:26.5514702Z {"engine": "CC001-NEWS-v1", "as_of": "2026-12-13T20:33:26.538402+00:00", "recipe_sha256": "1723138f07a0fa83b5d0f01d7ae7126413c49e6d6a1e9a8eaf3abbf19df2571f", "triage_counts": {"ACQUISITION": 105, "PRESENTATION": 2056, "BUSINESS_UPDATE": 1671, "OTHER_DISCLOSURE": 1532, "ROUTINE": 1567, "GOVERNANCE": 515, "ORDER": 56, "FINANCING": 214, "CAPITAL_RETURN": 80, "RISK": 116, "CREDIT": 88, "CAPACITY": 32}, "coverage": {"announcements_in_received_queue": 8032, "original_attachments_read": 0, "distinct_document_hashes": 0, "identity_or_evidence_blocked": 1641, "readings_remaining": 8032, "verified_economic_events": 0, "coverage_class": "RECEIVED_QUEUE_NOT_MARKET_CENSUS"}, "planned_symbols": ["JINDALPOLY", "UNIDT", "EMIL", "ASIANENE"], "failures": [], "deferred": [{"candidate_id": "4df2a796fe60078b253c70e3d3989fb58c2f47bd14cb402a094f32756e1430cc", "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"}, {"candidate_id": "1be4f9faf621d858e6f36fc18871d102e1e74d5b9f549f4cd9ec442c19f4125c", "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"}, {"candidate_id": "2138d6b5c5d38cca714b6645a178bbb163cd695224fa20372379b4ea98afd4bd", "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"}, {"candidate_id": "6d8e2ce61a1691fc48e82a16fbfd13f68c574a0848a2cd6e6f59d373b08ae312", "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"}], "bytes_acquired": 0, "model_called": false, "validated_predictive_edge": false, "live_capital_allowed": false, "report_sha256": "edda62bce55fa86a16968a30470e0358021e0a32084ef6cd157a146cd957685e"}
+2026-12-13T20:33:26.8093249Z {"format": "CC001-GENERATED-REPORT-HISTORY-v1", "archived_reports": 4, "expanded_bytes": 16346634, "parts": [{"filename": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip", "sha256": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6", "expanded_bytes": 16346634, "file_count": 4}], "files": {"reports/bc9407c7570dc7922efb708f09e23ebe19b35278ee2fdc23574adb318af94131.html": {"sha256": "0687b6292cb47613cc3a3867e101ee398e1be5e64251718e31b67c2b76d92cb7", "size": 1623055, "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"}, "reports/bc9407c7570dc7922efb708f09e23ebe19b35278ee2fdc23574adb318af94131.json": {"sha256": "41d0be178ae39c01ecb2983907b16a9531f81c7a102b821eed5cbd94e6f52237", "size": 14636776, "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"}, "reports/context/5c09803a3b580ecdfd81c18a6ae49abbbf7daf942ac7a6a8de347d2c746e36f8.html": {"sha256": "73e4c97c166de4867bf8e927dd0c3183851481262e34648412b73529b6e49b08", "size": 6380, "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"}, "reports/context/5c09803a3b580ecdfd81c18a6ae49abbbf7daf942ac7a6a8de347d2c746e36f8.json": {"sha256": "4ebfbbac985530b13b1837e8a8666a5d5ea7b0a7f8411d3223c99a9bdce33d9f", "size": 80423, "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"}}, "source_blobs_moved": 0, "database_modified": false, "receipt_sha256": "92043f8c7ae771e8f05dd0e50b8f82b23c3f7161e2dd8782962575b5618bae1b"}
+2026-12-13T20:33:28.4596067Z CC001_OPERATIONS={"coverage": {"counts": {"EXTRACTED": 469, "FAILED": 4, "NEEDS_SEMANTIC_MAPPING": 8032, "PENDING": 1219}, "total_discovered": 9724, "last_discovery_at": "2026-12-13T20:32:45.242500+00:00", "unsupported_in_denominator": true, "live_capital_allowed": false}, "active_period_records": 903, "extraction_versions": 915, "recorded_at": "2026-12-13T20:33:28.139409+00:00", "capture_count": 1031, "last_capture_at": "2026-12-13T20:33:23.201760+00:00", "last_financial_source_capture_at": "2026-12-13T20:33:01.445571+00:00", "last_financial_extraction_at": "2026-12-13T20:33:01.446194+00:00", "intake_step_outcome": "failure", "unreviewed": 903, "business_change_status": "SUCCESS", "business_change_counts": {"issuers": 257, "scope_cards": 460, "attention": {"REPORTED_DETERIORATION_REVIEW": 125, "REPORTED_IMPROVEMENT_REVIEW": 148, "NO_THRESHOLD_CROSSED": 75, "MIXED_REPORTED_CHANGE": 48, "ACCOUNTING_REVIEW_REQUIRED": 40, "INSUFFICIENT_COMPARISON": 24}, "derived_quarters": 435}, "business_change_sha256": "39f5fb2061ec7f1f20eb3e58dff807b24c1467ce92bf73ad2a05bda05a3cbdad", "cash_underwriting_status": "SUCCESS", "cash_underwriting_counts": {"issuers": 257, "scope_cards": 460, "analyzed": 460, "failed": 0, "dispositions": {"REINVESTMENT_FUNDING_REVIEW": 59, "RECONCILE_SOURCE_FIRST": 129, "CASH_COVERED_SPECIFIED_CAPEX": 177, "CASH_CONSUMPTION_REVIEW": 88, "CASH_EVIDENCE_INCOMPLETE": 7}}, "cash_underwriting_sha256": "24919ee957a46b092e5b16bf9fab5b5c2b4d08746e4c457eb30468877250d710", "news_reader_status": "FAILED", "news_reader_coverage": null, "news_reader_sha256": null, "decision_context_status": "SUCCESS", "decision_context_counts": {"context_cards": 24, "issuers": 24, "categories": {"EVIDENCE_BLOCKED": 24}}, "decision_context_sha256": "15395f75dae884262fe4d8e94e82ee642fce0ba3c3b1a190a2f18516dc033608", "price_context_status": "SUCCESS", "price_context_issuers": 3, "price_context_sha256": "5c09803a3b580ecdfd81c18a6ae49abbbf7daf942ac7a6a8de347d2c746e36f8", "run_url": "https://github.com/roylkng/market-research/actions/runs/49160187783", "source_commit": "6973c831fc80d168ed55470ddeea528819330f82", "live_capital_allowed": false, "model_endpoint_configured": false, "validated_predictive_edge": false}
+2026-12-13T20:33:28.5981012Z /home/runner/work/_temp/cc001-state/intelligence-status.json
+2026-12-13T20:33:29.8283221Z [detached HEAD a624b15] CC001: persist bounded research workspace [skip ci]
+2026-12-13T20:33:29.8284144Z  62 files changed, 235645 insertions(+), 143211 deletions(-)
+2026-12-13T20:33:29.8284634Z  create mode 100644 report-history/92043f8c7ae771e8f05dd0e50b8f82b23c3f7161e2dd8782962575b5618bae1b.json
+2026-12-13T20:33:29.8285230Z  create mode 100644 report-history/9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip
+2026-12-13T20:33:29.8285829Z  create mode 100644 source-objects/0e/0e3bce60023bb500e8ac293cce998e284159c91b6ec29fe4831e3a82be24509f.gz
+2026-12-13T20:33:29.8286430Z  create mode 100644 source-objects/16/1601b75cfb1b5bab2966a8666fc3cbcdaef3af78b291d4cd945f7d82a4050508.gz
+2026-12-13T20:33:29.8287063Z  create mode 100644 source-objects/18/18c713d7277844e1a4b010acf1c449456aa0a66ab9eb88ea8b11383869074e67.gz
+2026-12-13T20:33:29.8287704Z  create mode 100644 source-objects/3c/3cd47e0d57d8631cbdbf946ace7c48554796daca074c6a7cb76ad4bde941592a.gz
+2026-12-13T20:33:29.8288810Z  create mode 100644 source-objects/3e/3e9cefd4ae1450395147c3243c085bc46577cfb6723dc293bf50b4f03e259c8f.gz
+2026-12-13T20:33:29.8289665Z  create mode 100644 source-objects/42/42044b846846bd58f465f67af587cee3c55f91339224b48d2fe8f2c720829401.gz
+2026-12-13T20:33:29.8290344Z  create mode 100644 source-objects/49/498af9da0de66bcca6d40f317b8702832ee37ccd9498cca91181dd82c74cd213.gz
+2026-12-13T20:33:29.8290924Z  create mode 100644 source-objects/49/49cbb883ca03b0d3091ffbe70108385bf2fed7ad376dd0b38fc0e7af81e76906.gz
+2026-12-13T20:33:29.8291505Z  create mode 100644 source-objects/4b/4b436b660fde36568ea439a142155f43c45ff5781c8594c37d53a0a9598f3065.gz
+2026-12-13T20:33:29.8292065Z  create mode 100644 source-objects/4b/4b4475bc98c0bf7c362e671dfcb82a11093fef01b7195f5093696e856d6339b5.gz
+2026-12-13T20:33:29.8292648Z  create mode 100644 source-objects/4e/4e124245855f80770ce85be9d80427354e38998d19ce6132436b47c890b9aac0.gz
+2026-12-13T20:33:29.8293371Z  create mode 100644 source-objects/50/500f0fe778a4d8ac7a2cae174e85319eacbce1cf26dd8d148d343c7609224f8a.gz
+2026-12-13T20:33:29.8293956Z  create mode 100644 source-objects/53/53ace303839bce5be5c73b8eb39774ad259007f1fc8d183de2ef3c430cdcf330.gz
+2026-12-13T20:33:29.8294522Z  create mode 100644 source-objects/54/54c41ea0afe64efa020fa7ef5d60aca40ee04a870284a5dea5d62dda3075be97.gz
+2026-12-13T20:33:29.8295109Z  create mode 100644 source-objects/57/576ea0508738afe482d9ad9793f33bf2d32897099c889117258aaea65ac98417.gz
+2026-12-13T20:33:29.8295692Z  create mode 100644 source-objects/5e/5e445e5c577da1e1a8cbeb6dd6e48d24bf6f275af1d90da6c28dc3fa9004dd65.gz
+2026-12-13T20:33:29.8296254Z  create mode 100644 source-objects/60/60452f78b404fdb51a907d87769fa1240fc8b27ae9b240e2dcc0c586d31490e5.gz
+2026-12-13T20:33:29.8296823Z  create mode 100644 source-objects/62/6226953baaf95f0b741a3e7b740763cf949a13d2bd54f7092ba3058107f69666.gz
+2026-12-13T20:33:29.8297370Z  create mode 100644 source-objects/64/64230ba65e192a68a683b683b7e2592600e79679720daf500ae3dd2d7ef25302.gz
+2026-12-13T20:33:29.8297911Z  create mode 100644 source-objects/68/68e5afdd98778897f996137e91754a3b186763e2c7cfcda637e56221dd83357c.gz
+2026-12-13T20:33:29.8298539Z  create mode 100644 source-objects/6b/6b655a7246f6a3d1026922feae69b61d25d1f0188ab96e33d86f767ac38ba36f.gz
+2026-12-13T20:33:29.8299092Z  create mode 100644 source-objects/7a/7ad6ce508e52ad509a0b855e2bfa45782212270cfdf95d3f19f7db65b4b1ee95.gz
+2026-12-13T20:33:29.8299674Z  create mode 100644 source-objects/7e/7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce.gz
+2026-12-13T20:33:29.8300232Z  create mode 100644 source-objects/85/859af25a321ba30477e5082b792b1316ffa34c7c58de582c2a7e78809d1dc293.gz
+2026-12-13T20:33:29.8300872Z  create mode 100644 source-objects/86/86954fb0a38866208ea45a94c1b67399171767c7d489b2a2ce81bbede61419b9.gz
+2026-12-13T20:33:29.8301473Z  create mode 100644 source-objects/87/8707ea7c754c5b4e0f935fadccdb768cc210787731a817563cb9879eb689c410.gz
+2026-12-13T20:33:29.8302063Z  create mode 100644 source-objects/8a/8ac5a8fa12d8388bc40b41b2eb817b7d67b519481667c99b07e961a62db7e6d6.gz
+2026-12-13T20:33:29.8302634Z  create mode 100644 source-objects/92/92980db549a95282e7d68acb758794f23cfe7d6ca3d6643bba40eb582ff88888.gz
+2026-12-13T20:33:29.8303342Z  create mode 100644 source-objects/94/94db330f3330043b9a35c67c8210d5af0481ebfc40e0e77e35648fa914d8385e.gz
+2026-12-13T20:33:29.8303881Z  create mode 100644 source-objects/96/9667f5382c16aa8584f68279a5e61ec09543a898b0d0a73e356d8d90eb4d9376.gz
+2026-12-13T20:33:29.8304479Z  create mode 100644 source-objects/98/98a2bbe58614d563955b407b3832d9945b4c6674815f3f48954698e195fa057f.gz
+2026-12-13T20:33:29.8305032Z  create mode 100644 source-objects/a1/a1a6970a3fe989994a1cf6b06c25c068f08b2aae7e84b369250394149a4c2859.gz
+2026-12-13T20:33:29.8305682Z  create mode 100644 source-objects/ae/ae0d2ce06cf174ef4af6f7d59decf48cc72d0deefe2090369784137f43afe4e3.gz
+2026-12-13T20:33:29.8306259Z  create mode 100644 source-objects/b3/b37c1ee8f396597aef95a4d3e93e2aefc3e5cd7b4f0c3faec8cf5e29418ad72e.gz
+2026-12-13T20:33:29.8306909Z  create mode 100644 source-objects/bc/bc58a6efcefc1c0862a3049d5a6b6a07c685dd081926f4fc3f8a2d998fe7de9e.gz
+2026-12-13T20:33:29.8307490Z  create mode 100644 source-objects/be/be1027a290fa78219f5712f75c1c537880156a77cd90d32f931d5b39106a9fbb.gz
+2026-12-13T20:33:29.8308093Z  create mode 100644 source-objects/c4/c4fe78ab4957e121c4b3ad25fbaeb99d01f8404c44470a38ea185eb3fdaa6577.gz
+2026-12-13T20:33:29.8308656Z  create mode 100644 source-objects/c6/c6e0be2afc0dc92cbfe7565ee08dddeb91828e93f66030e7e53d349578679a83.gz
+2026-12-13T20:33:29.8309286Z  create mode 100644 source-objects/c9/c98d3a2decbab84ff91506e3d33ae5ec1edd8f25acd0c3b6de2957b8a2a67169.gz
+2026-12-13T20:33:29.8309833Z  create mode 100644 source-objects/ca/caad3b478b82c8fa113e6a405aed0228f50892615f63e851055e59a020d02180.gz
+2026-12-13T20:33:29.8310407Z  create mode 100644 source-objects/cc/cc23763449171e542a6804f6c1e34920d9628f4aecf8715ac992f7e3ace3ca82.gz
+2026-12-13T20:33:29.8310968Z  create mode 100644 source-objects/cf/cfa331bc09707fddd50aa16110b06a3e2dbc0150f2f1c6d9a7d7784a76e49bb9.gz
+2026-12-13T20:33:29.8311529Z  create mode 100644 source-objects/f2/f22ac02c85368cf1861da624075da19a7abfe2a77e8aff252230369ee4e3dff1.gz
+2026-12-13T20:33:29.8312097Z  create mode 100644 source-objects/f3/f3ab879e75b60f08d8dc880da61c9f7b603e37a527cfd04e4ad55cf999b3364d.gz
+2026-12-13T20:33:29.8313085Z  create mode 100644 source-objects/f6/f600e28fbe92f29d7c90b9071cd18582780ee604c12825caa5620ccfe1fb4185.gz
+2026-12-13T20:33:33.7456744Z To https://github.com/roylkng/market-research
+2026-12-13T20:33:33.7457138Z    fa66970..a624b15  HEAD -> cc001-state
+2026-12-13T20:33:33.7500689Z ##[error]Process completed with exit code 1.
+2026-12-13T20:33:33.7571819Z ##[group]Run actions/upload-artifact@v4
+2026-12-13T20:33:33.7572102Z with:
+2026-12-13T20:33:33.7572350Z   name: cc001-daily-workspace
+2026-12-13T20:33:33.7575220Z   path: /home/runner/work/_temp/cc001-state/workspace.zip
+/home/runner/work/_temp/cc001-state/source-objects
+/home/runner/work/_temp/cc001-state/STATE_FORMAT
+/home/runner/work/_temp/cc001-state/checkpoint.json
+/home/runner/work/_temp/cc001-state/intelligence-status.json
+/home/runner/work/_temp/cc001-state/latest.json
+/home/runner/work/_temp/cc001-state/research-desk.html
+/home/runner/work/_temp/cc001-state/business-changes.json
+/home/runner/work/_temp/cc001-state/business-changes.html
+/home/runner/work/_temp/cc001-state/cash-underwriting.json
+/home/runner/work/_temp/cc001-state/cash-underwriting.html
+/home/runner/work/_temp/cc001-state/price-context.json
+/home/runner/work/_temp/cc001-state/price-context.html
+/home/runner/work/_temp/cc001-state/decision-context.json
+/home/runner/work/_temp/cc001-state/decision-context.html
+/home/runner/work/_temp/cc001-state/report-history
+/home/runner/work/_temp/cc001-state/news-inbox.json
+/home/runner/work/_temp/cc001-state/news-inbox.html
+
+2026-12-13T20:33:33.7577699Z   retention-days: 14
+2026-12-13T20:33:33.7577932Z   if-no-files-found: error
+2026-12-13T20:33:33.7578178Z   compression-level: 6
+2026-12-13T20:33:33.7578416Z   overwrite: false
+2026-12-13T20:33:33.7578663Z   include-hidden-files: false
+2026-12-13T20:33:33.7578936Z env:
+2026-12-13T20:33:33.7579179Z   CC_WORKSPACE: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:33:33.7579499Z   CC_STATE: /home/runner/work/_temp/cc001-state
+2026-12-13T20:33:33.7579838Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:33.7580217Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T20:33:33.7580614Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:33.7580963Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:33.7581338Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:33.7581690Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T20:33:33.7581990Z ##[endgroup]
+2026-12-13T20:33:33.8855670Z (node:2528) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T20:33:33.8856401Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T20:33:34.1666996Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T20:33:34.1670861Z The least common ancestor is /home/runner/work/_temp/cc001-state. This will be the root directory of the artifact
+2026-12-13T20:33:34.1671401Z With the provided path, there will be 736 files uploaded
+2026-12-13T20:33:34.1671985Z Artifact name is valid!
+2026-12-13T20:33:34.1672338Z Root directory input is valid!
+2026-12-13T20:33:34.5461503Z Beginning upload of artifact content to blob storage
+2026-12-13T20:33:34.8195325Z (node:2528) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-13T20:33:35.1020195Z Uploaded bytes 8388608
+2026-12-13T20:33:35.3463248Z Uploaded bytes 16777216
+2026-12-13T20:33:35.5034249Z Uploaded bytes 25165824
+2026-12-13T20:33:35.8624239Z Uploaded bytes 33554432
+2026-12-13T20:33:36.1520193Z Uploaded bytes 41943040
+2026-12-13T20:33:36.3371541Z Uploaded bytes 47049076
+2026-12-13T20:33:36.3684373Z Finished uploading artifact content to blob storage!
+2026-12-13T20:33:36.3685203Z SHA256 digest of uploaded artifact zip is 7afbb01c555b8a7bd7438afcec064fb19e7550786d133e4f9d5f6a7140b99acd
+2026-12-13T20:33:36.3686653Z Finalizing artifact upload
+2026-12-13T20:33:36.6853579Z Artifact cc001-daily-workspace.zip successfully finalized. Artifact ID 16695229465
+2026-12-13T20:33:36.6855032Z Artifact cc001-daily-workspace has been successfully uploaded! Final size is 47049076 bytes. Artifact ID is 16695229465
+2026-12-13T20:33:36.6860820Z Artifact download URL: https://github.com/roylkng/market-research/actions/runs/49160187783/artifacts/16695229465
+2026-12-13T20:33:36.7018866Z ##[group]Run actions/upload-artifact@v4
+2026-12-13T20:33:36.7019159Z with:
+2026-12-13T20:33:36.7019387Z   name: cc001-uncheckpointed-recovery
+2026-12-13T20:33:36.7019710Z   path: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:33:36.7020019Z   retention-days: 14
+2026-12-13T20:33:36.7020258Z   if-no-files-found: error
+2026-12-13T20:33:36.7020530Z   compression-level: 6
+2026-12-13T20:33:36.7020785Z   overwrite: false
+2026-12-13T20:33:36.7021021Z   include-hidden-files: false
+2026-12-13T20:33:36.7021289Z env:
+2026-12-13T20:33:36.7021544Z   CC_WORKSPACE: /home/runner/work/_temp/cc001-workspace
+2026-12-13T20:33:36.7021910Z   CC_STATE: /home/runner/work/_temp/cc001-state
+2026-12-13T20:33:36.7022244Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:36.7022636Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T20:33:36.7023344Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:36.7023960Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:36.7024312Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T20:33:36.7024669Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T20:33:36.7025008Z ##[endgroup]
+2026-12-13T20:33:36.8221850Z (node:2540) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T20:33:36.8222678Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T20:33:36.9059920Z With the provided path, there will be 645 files uploaded
+2026-12-13T20:33:36.9060364Z Artifact name is valid!
+2026-12-13T20:33:36.9060564Z Root directory input is valid!
+2026-12-13T20:33:37.0712309Z Beginning upload of artifact content to blob storage
+2026-12-13T20:33:37.8355178Z (node:2540) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-13T20:33:38.1621480Z Uploaded bytes 8388608
+2026-12-13T20:33:38.9895990Z Uploaded bytes 16777216
+2026-12-13T20:33:39.0780511Z Uploaded bytes 18617875
+2026-12-13T20:33:39.0971595Z Finished uploading artifact content to blob storage!
+2026-12-13T20:33:39.0973902Z SHA256 digest of uploaded artifact zip is 354210e4ae7b083c4222e6db2a15033eac19efcc19441d6d5a2c4b22ab41964e
+2026-12-13T20:33:39.0975431Z Finalizing artifact upload
+2026-12-13T20:33:39.3972160Z Artifact cc001-uncheckpointed-recovery.zip successfully finalized. Artifact ID 16695204266
+2026-12-13T20:33:39.3973186Z Artifact cc001-uncheckpointed-recovery has been successfully uploaded! Final size is 18617875 bytes. Artifact ID is 16695204266
+2026-12-13T20:33:39.3979626Z Artifact download URL: https://github.com/roylkng/market-research/actions/runs/49160187783/artifacts/16695204266
+2026-12-13T20:33:39.4168841Z Post job cleanup.
+2026-12-13T20:33:39.4804968Z [command]/usr/bin/git version
+2026-12-13T20:33:39.4839677Z git version 2.56.1
+2026-12-13T20:33:39.4870407Z Temporarily overriding HOME='/home/runner/work/_temp/8b66721e-0b9f-4f47-9397-fe787a940c4d' before making global git config changes
+2026-12-13T20:33:39.4871155Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T20:33:39.4875720Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/market-research/market-research
+2026-12-13T20:33:39.4907120Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T20:33:39.4931953Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T20:33:39.5151095Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T20:33:39.5176570Z http.https://github.com/.extraheader
+2026-12-13T20:33:39.5178257Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-13T20:33:39.5203193Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T20:33:39.5397549Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T20:33:39.5425693Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T20:33:39.5723439Z Cleaning up orphan processes
+2026-12-13T20:33:39.5948610Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

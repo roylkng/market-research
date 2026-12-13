@@ -1,0 +1,895 @@
+{
+  "schema_version": 1,
+  "review_date_ist": "2026-12-14",
+  "question_id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+  "event_ids": [
+    "E03",
+    "E04"
+  ],
+  "review_status": "COMPLETED_NO_FINITE_GATE_CHANGE",
+  "conclusion": "The selected consolidated cash, asset-spending, loan and receivable facts repeat the figures already used in the retained CMS case. These two XMLs do not supply the unresolved settlement, statutory-to-management capex or named-customer collection bridge.",
+  "novelty_classification": "NEWLY_ACQUIRED_PRIMARY_XML_BYTES_WITH_REPEATED_KEY_ECONOMIC_FACTS",
+  "revision_limit": "The exchange labels these Revision. No preceding same-scope XML version was acquired in this bounded review, so the exact revision delta and whether every field was reposted unchanged are not established. Standalone is not compared against consolidated as if it were a revision.",
+  "two_new_documents_only": true,
+  "cache_lookup": "No captures for either exact XML filename in the current after-evidence or restored evidence databases before acquisition.",
+  "acquisitions": [
+    {
+      "event_id": "E03",
+      "expected_scope": "STANDALONE",
+      "requested_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "tls_certificate_verification": {
+        "check_hostname": true,
+        "verify_mode": "2"
+      },
+      "started_at_utc": "2026-12-13T20:56:28.428351+00:00",
+      "source_event": {
+        "event_id": "E03",
+        "label": "unreviewed discovery cue",
+        "identity": {
+          "symbol": "CMSINFO",
+          "isin": "INE925R01014",
+          "issuer_name": "CMS Info Systems Limited",
+          "series": "EQ",
+          "master_csv_line": 500
+        },
+        "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+        "candidate_id": "9027cde1ed1c331cbc6e590b6968c238c6da5d8f03b58b69a60321e9a7cf1da5",
+        "published_at_utc": "2026-12-08T13:28:19+00:00",
+        "published_at_ist": "2026-12-08T18:58:19+05:30",
+        "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+        "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+        "candidate_state": "PENDING",
+        "attempts": 0,
+        "lane": "financials",
+        "scope": "STANDALONE",
+        "period_end": "2026-09-30",
+        "subject": "Integrated financials",
+        "existing_subject_family": "FINANCIALS",
+        "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+        "raw_row_sha256": "3b92c43e4956db4b29716e0a4375f55dc98350f598cbba256b50d8aeefe2760c",
+        "source_response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+        "source_response_observed_at": "2026-12-13T20:32:42.832243+00:00",
+        "source_row_index_zero_based": 75,
+        "source_row_cue_fields": {
+          "type": "Integrated Filing- Financials",
+          "type_Sub": "Revision",
+          "consolidated": "Standalone",
+          "qe_Date": "30-SEP-2026",
+          "creation_Date": "08-Dec-2026 18:58:19",
+          "revised_Date": "08-DEC-2026 18:58:06",
+          "revision_Remark": null
+        },
+        "question": {
+          "id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+          "question": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+          "isin": "INE925R01014",
+          "mechanisms": [
+            "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+            "WORKING_CAPITAL_TO_OWNER_CASH",
+            "CUSTOMER_PROGRAM_TO_CASH"
+          ],
+          "locator": "/rows/1"
+        },
+        "routing": {
+          "relevance": "POTENTIAL_QUESTION_EVIDENCE",
+          "cue_family": "FINANCIAL_REVISION",
+          "explicit_cues": [
+            "lane=financials",
+            "type_Sub=Revision",
+            "scope=STANDALONE",
+            "period_end=2026-09-30"
+          ],
+          "next_bounded_review": "Compare the revised filing with the retained filing for this same scope and period, then identify any changed cash-settlement, capital-creditor, advance, or collection input. No revised amount is asserted.",
+          "question_resolved": false
+        },
+        "original_attachment_reviewed_in_join": false,
+        "issuer_fact_accepted": false,
+        "decision_promoted": false,
+        "forecast_link_created": false
+      },
+      "xml_parse_ok": true,
+      "completed_at_utc": "2026-12-13T20:56:38.789038+00:00",
+      "final_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "http_status": 200,
+      "response_headers": {
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "etag": "W/\"129085-1796736506301\"",
+        "last-modified": "Tue, 08 Dec 2026 13:28:26 GMT",
+        "content-type": "application/xml",
+        "vary": "Accept-Encoding",
+        "date": "Sun, 13 Dec 2026 20:56:38 GMT",
+        "akamai-grn": "0.94f8da17.1797195398.66309a9",
+        "content-security-policy": "default-src 'self'; script-src 'strict-dynamic' 'nonce-MC4yMDg2Mzc3MzEw' 'unsafe-inline' http: https:; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.nse.co.in https://*.nseindia.in; font-src 'self'; frame-src 'self'; base-uri 'self'; frame-ancestors 'self'; connect-src 'self' https://*.nseindia.in https://c.go-mpulse.net https://stats.g.doubleclick.net https://*.akstat.io/ https://*.akamaihd.net",
+        "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
+        "x-envoy-upstream-service-time": "456",
+        "server": "envoy",
+        "connection": "close",
+        "transfer-encoding": "chunked"
+      },
+      "raw_sha256": "7d0a17e283a9f3c77ad6d41927e0bc966144e43ce3826d976058ba1f1fb86644",
+      "bytes": 129085,
+      "local_path": "/workspace/scratch/4d4aa62f3af6/publication_20261214/cms_revision_followthrough/INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "root_tag": "{http://www.xbrl.org/2003/instance}xbrl"
+    },
+    {
+      "event_id": "E04",
+      "expected_scope": "CONSOLIDATED",
+      "requested_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "tls_certificate_verification": {
+        "check_hostname": true,
+        "verify_mode": "2"
+      },
+      "started_at_utc": "2026-12-13T20:56:28.428655+00:00",
+      "source_event": {
+        "event_id": "E04",
+        "label": "unreviewed discovery cue",
+        "identity": {
+          "symbol": "CMSINFO",
+          "isin": "INE925R01014",
+          "issuer_name": "CMS Info Systems Limited",
+          "series": "EQ",
+          "master_csv_line": 500
+        },
+        "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+        "candidate_id": "f5e9a4870400cbfab347f42105b150855690f13044ef21b64003974958134fc7",
+        "published_at_utc": "2026-12-08T13:28:47+00:00",
+        "published_at_ist": "2026-12-08T18:58:47+05:30",
+        "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+        "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+        "candidate_state": "PENDING",
+        "attempts": 0,
+        "lane": "financials",
+        "scope": "CONSOLIDATED",
+        "period_end": "2026-09-30",
+        "subject": "Integrated financials",
+        "existing_subject_family": "FINANCIALS",
+        "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "raw_row_sha256": "0982823bd122d6bae1cad60f3f8b6afcac7c13f59a5a30d1852199a6d8091d54",
+        "source_response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+        "source_response_observed_at": "2026-12-13T20:32:42.832243+00:00",
+        "source_row_index_zero_based": 74,
+        "source_row_cue_fields": {
+          "type": "Integrated Filing- Financials",
+          "type_Sub": "Revision",
+          "consolidated": "Consolidated",
+          "qe_Date": "30-SEP-2026",
+          "creation_Date": "08-Dec-2026 18:58:47",
+          "revised_Date": "08-DEC-2026 18:58:09",
+          "revision_Remark": null
+        },
+        "question": {
+          "id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+          "question": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+          "isin": "INE925R01014",
+          "mechanisms": [
+            "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+            "WORKING_CAPITAL_TO_OWNER_CASH",
+            "CUSTOMER_PROGRAM_TO_CASH"
+          ],
+          "locator": "/rows/1"
+        },
+        "routing": {
+          "relevance": "POTENTIAL_QUESTION_EVIDENCE",
+          "cue_family": "FINANCIAL_REVISION",
+          "explicit_cues": [
+            "lane=financials",
+            "type_Sub=Revision",
+            "scope=CONSOLIDATED",
+            "period_end=2026-09-30"
+          ],
+          "next_bounded_review": "Compare the revised filing with the retained filing for this same scope and period, then identify any changed cash-settlement, capital-creditor, advance, or collection input. No revised amount is asserted.",
+          "question_resolved": false
+        },
+        "original_attachment_reviewed_in_join": false,
+        "issuer_fact_accepted": false,
+        "decision_promoted": false,
+        "forecast_link_created": false
+      },
+      "xml_parse_ok": true,
+      "completed_at_utc": "2026-12-13T20:56:38.651428+00:00",
+      "final_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "http_status": 200,
+      "response_headers": {
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "etag": "W/\"75861-1796736531997\"",
+        "last-modified": "Tue, 08 Dec 2026 13:28:51 GMT",
+        "content-type": "application/xml",
+        "vary": "Accept-Encoding",
+        "date": "Sun, 13 Dec 2026 20:56:38 GMT",
+        "akamai-grn": "0.f1d11102.1797195398.3f94d344",
+        "content-security-policy": "default-src 'self'; script-src 'strict-dynamic' 'nonce-MC4yMDg2Mzc3MzEw' 'unsafe-inline' http: https:; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.nse.co.in https://*.nseindia.in; font-src 'self'; frame-src 'self'; base-uri 'self'; frame-ancestors 'self'; connect-src 'self' https://*.nseindia.in https://c.go-mpulse.net https://stats.g.doubleclick.net https://*.akstat.io/ https://*.akamaihd.net",
+        "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
+        "x-envoy-upstream-service-time": "319",
+        "server": "envoy",
+        "connection": "close",
+        "transfer-encoding": "chunked"
+      },
+      "raw_sha256": "14a786221b77a9e03a8798cd44b2105b28a4b906b8761d49f1452bd08d446ab6",
+      "bytes": 75861,
+      "local_path": "/workspace/scratch/4d4aa62f3af6/publication_20261214/cms_revision_followthrough/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "root_tag": "{http://www.xbrl.org/2003/instance}xbrl"
+    }
+  ],
+  "discovery_provenance": {
+    "routing_file": "/workspace/scratch/4d4aa62f3af6/publication_20261214/event_routing/first-run-question-routing.json",
+    "routing_sha256": "ca147ce0bff7fb5148f0be8a6b9d7c9240afc78f8898fb7f629619bf93461509",
+    "retained_response": "/workspace/scratch/4d4aa62f3af6/publication_20261214/cms_revision_followthrough/financial-discovery-response.json",
+    "response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+    "events": [
+      {
+        "event_id": "E03",
+        "label": "unreviewed discovery cue",
+        "identity": {
+          "symbol": "CMSINFO",
+          "isin": "INE925R01014",
+          "issuer_name": "CMS Info Systems Limited",
+          "series": "EQ",
+          "master_csv_line": 500
+        },
+        "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+        "candidate_id": "9027cde1ed1c331cbc6e590b6968c238c6da5d8f03b58b69a60321e9a7cf1da5",
+        "published_at_utc": "2026-12-08T13:28:19+00:00",
+        "published_at_ist": "2026-12-08T18:58:19+05:30",
+        "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+        "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+        "candidate_state": "PENDING",
+        "attempts": 0,
+        "lane": "financials",
+        "scope": "STANDALONE",
+        "period_end": "2026-09-30",
+        "subject": "Integrated financials",
+        "existing_subject_family": "FINANCIALS",
+        "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+        "raw_row_sha256": "3b92c43e4956db4b29716e0a4375f55dc98350f598cbba256b50d8aeefe2760c",
+        "source_response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+        "source_response_observed_at": "2026-12-13T20:32:42.832243+00:00",
+        "source_row_index_zero_based": 75,
+        "source_row_cue_fields": {
+          "type": "Integrated Filing- Financials",
+          "type_Sub": "Revision",
+          "consolidated": "Standalone",
+          "qe_Date": "30-SEP-2026",
+          "creation_Date": "08-Dec-2026 18:58:19",
+          "revised_Date": "08-DEC-2026 18:58:06",
+          "revision_Remark": null
+        },
+        "question": {
+          "id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+          "question": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+          "isin": "INE925R01014",
+          "mechanisms": [
+            "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+            "WORKING_CAPITAL_TO_OWNER_CASH",
+            "CUSTOMER_PROGRAM_TO_CASH"
+          ],
+          "locator": "/rows/1"
+        },
+        "routing": {
+          "relevance": "POTENTIAL_QUESTION_EVIDENCE",
+          "cue_family": "FINANCIAL_REVISION",
+          "explicit_cues": [
+            "lane=financials",
+            "type_Sub=Revision",
+            "scope=STANDALONE",
+            "period_end=2026-09-30"
+          ],
+          "next_bounded_review": "Compare the revised filing with the retained filing for this same scope and period, then identify any changed cash-settlement, capital-creditor, advance, or collection input. No revised amount is asserted.",
+          "question_resolved": false
+        },
+        "original_attachment_reviewed_in_join": false,
+        "issuer_fact_accepted": false,
+        "decision_promoted": false,
+        "forecast_link_created": false
+      },
+      {
+        "event_id": "E04",
+        "label": "unreviewed discovery cue",
+        "identity": {
+          "symbol": "CMSINFO",
+          "isin": "INE925R01014",
+          "issuer_name": "CMS Info Systems Limited",
+          "series": "EQ",
+          "master_csv_line": 500
+        },
+        "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+        "candidate_id": "f5e9a4870400cbfab347f42105b150855690f13044ef21b64003974958134fc7",
+        "published_at_utc": "2026-12-08T13:28:47+00:00",
+        "published_at_ist": "2026-12-08T18:58:47+05:30",
+        "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+        "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+        "candidate_state": "PENDING",
+        "attempts": 0,
+        "lane": "financials",
+        "scope": "CONSOLIDATED",
+        "period_end": "2026-09-30",
+        "subject": "Integrated financials",
+        "existing_subject_family": "FINANCIALS",
+        "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "raw_row_sha256": "0982823bd122d6bae1cad60f3f8b6afcac7c13f59a5a30d1852199a6d8091d54",
+        "source_response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+        "source_response_observed_at": "2026-12-13T20:32:42.832243+00:00",
+        "source_row_index_zero_based": 74,
+        "source_row_cue_fields": {
+          "type": "Integrated Filing- Financials",
+          "type_Sub": "Revision",
+          "consolidated": "Consolidated",
+          "qe_Date": "30-SEP-2026",
+          "creation_Date": "08-Dec-2026 18:58:47",
+          "revised_Date": "08-DEC-2026 18:58:09",
+          "revision_Remark": null
+        },
+        "question": {
+          "id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+          "question": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+          "isin": "INE925R01014",
+          "mechanisms": [
+            "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+            "WORKING_CAPITAL_TO_OWNER_CASH",
+            "CUSTOMER_PROGRAM_TO_CASH"
+          ],
+          "locator": "/rows/1"
+        },
+        "routing": {
+          "relevance": "POTENTIAL_QUESTION_EVIDENCE",
+          "cue_family": "FINANCIAL_REVISION",
+          "explicit_cues": [
+            "lane=financials",
+            "type_Sub=Revision",
+            "scope=CONSOLIDATED",
+            "period_end=2026-09-30"
+          ],
+          "next_bounded_review": "Compare the revised filing with the retained filing for this same scope and period, then identify any changed cash-settlement, capital-creditor, advance, or collection input. No revised amount is asserted.",
+          "question_resolved": false
+        },
+        "original_attachment_reviewed_in_join": false,
+        "issuer_fact_accepted": false,
+        "decision_promoted": false,
+        "forecast_link_created": false
+      }
+    ]
+  },
+  "unit_and_period_rules": {
+    "monetary_xml_unit": "iso4217:INR",
+    "crore_conversion": "INR / 10,000,000",
+    "Q2_context": "OneD = 2026-07-01 through 2026-09-30",
+    "H1_context": "FourD = 2026-04-01 through 2026-09-30",
+    "balance_context": "OneI = 2026-09-30",
+    "cash_flow_period": "H1 only for values reported here. Quarterly filing label does not make them Q2 cash flows.",
+    "scope": "Standalone and consolidated retained separately."
+  },
+  "consolidated_comparisons": [
+    {
+      "label": "H1 revenue",
+      "new_fact": {
+        "name": "RevenueFromOperations",
+        "context": "FourD",
+        "period": {
+          "startDate": "2026-04-01",
+          "endDate": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "12843130000",
+        "value_crore": 1284.313,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/69",
+        "xml_locator": "*[local-name()='RevenueFromOperations'][@contextRef='FourD']"
+      },
+      "prior_value_crore": 1284.313,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/h1fy27/revenue",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "H1 operating cash flow",
+      "new_fact": {
+        "name": "CashFlowsFromUsedInOperatingActivities",
+        "context": "FourD",
+        "period": {
+          "startDate": "2026-04-01",
+          "endDate": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "1772550000",
+        "value_crore": 177.255,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/270",
+        "xml_locator": "*[local-name()='CashFlowsFromUsedInOperatingActivities'][@contextRef='FourD']"
+      },
+      "prior_value_crore": 177.255,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/h1fy27/cfo",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "H1 asset cash payments",
+      "new_fact": {
+        "name": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+        "context": "FourD",
+        "period": {
+          "startDate": "2026-04-01",
+          "endDate": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "1494420000",
+        "value_crore": 149.442,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/280",
+        "xml_locator": "*[local-name()='PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities'][@contextRef='FourD']"
+      },
+      "prior_value_crore": 149.442,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/h1fy27/cash_capex",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "H1 profit before tax",
+      "new_fact": {
+        "name": "ProfitBeforeTax",
+        "context": "FourD",
+        "period": {
+          "startDate": "2026-04-01",
+          "endDate": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "2083890000",
+        "value_crore": 208.389,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/82",
+        "xml_locator": "*[local-name()='ProfitBeforeTax'][@contextRef='FourD']"
+      },
+      "prior_value_crore": 208.389,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/h1fy27/pbt_before_exceptional",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "H1 finance cost",
+      "new_fact": {
+        "name": "FinanceCosts",
+        "context": "FourD",
+        "period": {
+          "startDate": "2026-04-01",
+          "endDate": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "123290000",
+        "value_crore": 12.329,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/76",
+        "xml_locator": "*[local-name()='FinanceCosts'][@contextRef='FourD']"
+      },
+      "prior_value_crore": 12.329,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/h1fy27/finance_cost",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "H1 depreciation",
+      "new_fact": {
+        "name": "DepreciationDepletionAndAmortisationExpense",
+        "context": "FourD",
+        "period": {
+          "startDate": "2026-04-01",
+          "endDate": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "1460280000",
+        "value_crore": 146.028,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/77",
+        "xml_locator": "*[local-name()='DepreciationDepletionAndAmortisationExpense'][@contextRef='FourD']"
+      },
+      "prior_value_crore": 146.028,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/h1fy27/depreciation",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "H1 profit for period",
+      "new_fact": {
+        "name": "ProfitLossForPeriod",
+        "context": "FourD",
+        "period": {
+          "startDate": "2026-04-01",
+          "endDate": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "1645730000",
+        "value_crore": 164.573,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/92",
+        "xml_locator": "*[local-name()='ProfitLossForPeriod'][@contextRef='FourD']"
+      },
+      "prior_value_crore": 164.573,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/h1fy27/owner_pat",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "30 Sep cash and equivalents",
+      "new_fact": {
+        "name": "CashAndCashEquivalents",
+        "context": "OneI",
+        "period": {
+          "instant": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "591020000",
+        "value_crore": 59.102,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/129",
+        "xml_locator": "*[local-name()='CashAndCashEquivalents'][@contextRef='OneI']"
+      },
+      "prior_value_crore": 59.102,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/cash_cr",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    },
+    {
+      "label": "30 Sep other bank balances",
+      "new_fact": {
+        "name": "BankBalanceOtherThanCashAndCashEquivalents",
+        "context": "OneI",
+        "period": {
+          "instant": "2026-09-30"
+        },
+        "scope": "CONSOLIDATED",
+        "value_inr": "447040000",
+        "value_crore": 44.704,
+        "unit": "INR",
+        "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+        "facts_pointer": "/facts/130",
+        "xml_locator": "*[local-name()='BankBalanceOtherThanCashAndCashEquivalents'][@contextRef='OneI']"
+      },
+      "prior_value_crore": 44.704,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_json_pointer": "/reported/excluded_other_bank_balance_cr",
+      "delta_crore": 0.0,
+      "result": "UNCHANGED_VS_RETAINED_10_DEC_INPUT"
+    }
+  ],
+  "scope_separated_selected_facts": [
+    {
+      "name": "CashFlowsFromUsedInOperatingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "1621590000",
+      "value_crore": 162.159,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/250",
+      "xml_locator": "*[local-name()='CashFlowsFromUsedInOperatingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "1470500000",
+      "value_crore": 147.05,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/260",
+      "xml_locator": "*[local-name()='PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "180000000",
+      "value_crore": 18.0,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/274",
+      "xml_locator": "*[local-name()='CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "CashReceiptsFromRepaymentOfAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "164710000",
+      "value_crore": 16.471,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/275",
+      "xml_locator": "*[local-name()='CashReceiptsFromRepaymentOfAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "TradeReceivablesCurrent",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "9032770000",
+      "value_crore": 903.277,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/132",
+      "xml_locator": "*[local-name()='TradeReceivablesCurrent'][@contextRef='OneI']"
+    },
+    {
+      "name": "LoansNoncurrent",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "377570000",
+      "value_crore": 37.757,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/124",
+      "xml_locator": "*[local-name()='LoansNoncurrent'][@contextRef='OneI']"
+    },
+    {
+      "name": "LoansCurrent",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "257920000",
+      "value_crore": 25.792,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/135",
+      "xml_locator": "*[local-name()='LoansCurrent'][@contextRef='OneI']"
+    },
+    {
+      "name": "CashAndCashEquivalents",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "STANDALONE",
+      "value_inr": "502600000",
+      "value_crore": 50.26,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "facts_pointer": "/facts/133",
+      "xml_locator": "*[local-name()='CashAndCashEquivalents'][@contextRef='OneI']"
+    },
+    {
+      "name": "CashFlowsFromUsedInOperatingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "1772550000",
+      "value_crore": 177.255,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/270",
+      "xml_locator": "*[local-name()='CashFlowsFromUsedInOperatingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "1494420000",
+      "value_crore": 149.442,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/280",
+      "xml_locator": "*[local-name()='PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "180000000",
+      "value_crore": 18.0,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/294",
+      "xml_locator": "*[local-name()='CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "CashReceiptsFromRepaymentOfAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities",
+      "context": "FourD",
+      "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "120710000",
+      "value_crore": 12.071,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/295",
+      "xml_locator": "*[local-name()='CashReceiptsFromRepaymentOfAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities'][@contextRef='FourD']"
+    },
+    {
+      "name": "TradeReceivablesCurrent",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "9708510000",
+      "value_crore": 970.851,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/128",
+      "xml_locator": "*[local-name()='TradeReceivablesCurrent'][@contextRef='OneI']"
+    },
+    {
+      "name": "LoansNoncurrent",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "377570000",
+      "value_crore": 37.757,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/121",
+      "xml_locator": "*[local-name()='LoansNoncurrent'][@contextRef='OneI']"
+    },
+    {
+      "name": "LoansCurrent",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "257920000",
+      "value_crore": 25.792,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/131",
+      "xml_locator": "*[local-name()='LoansCurrent'][@contextRef='OneI']"
+    },
+    {
+      "name": "CashAndCashEquivalents",
+      "context": "OneI",
+      "period": {
+        "instant": "2026-09-30"
+      },
+      "scope": "CONSOLIDATED",
+      "value_inr": "591020000",
+      "value_crore": 59.102,
+      "unit": "INR",
+      "source_file": "INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "facts_pointer": "/facts/129",
+      "xml_locator": "*[local-name()='CashAndCashEquivalents'][@contextRef='OneI']"
+    }
+  ],
+  "additional_continuity_checks": [
+    {
+      "metric": "Consolidated net loan/advance movement presented in investing",
+      "arithmetic_crore": "18.000 - 12.071 = 5.929",
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_pointer": "/reported/h1fy27/net_customer_financing",
+      "status": "UNCHANGED"
+    },
+    {
+      "metric": "Consolidated carrying loans, current plus noncurrent",
+      "arithmetic_crore": "37.757 + 25.792 = 63.549",
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "prior_pointer": "/reported/excluded_customer_loans_cr",
+      "status": "UNCHANGED"
+    },
+    {
+      "metric": "Consolidated September trade receivables",
+      "value_crore": 970.851,
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/decision-deepening-2026-11-28/cms.md",
+      "prior_line": 120,
+      "status": "UNCHANGED_970_851"
+    },
+    {
+      "metric": "Consolidated reported loan additions and repayments",
+      "value_crore": {
+        "additions": 18.0,
+        "repayments": 12.071
+      },
+      "prior_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/decision-deepening-2026-11-28/cms.md",
+      "prior_line": 124,
+      "status": "UNCHANGED"
+    }
+  ],
+  "gates": [
+    {
+      "gate": "FSS final settlement",
+      "changed": false,
+      "reason": "No FSS-named completion statement, cash-versus-receivable settlement schedule or remaining-consideration amount is provided in these XML facts."
+    },
+    {
+      "gate": "H1 statutory-to-management spending bridge",
+      "changed": false,
+      "reason": "The consolidated H1 asset cash line remains 149.442 crore. Generic balance-sheet and cash-flow totals do not allocate it to acquired assets, prior capital creditors, advances and current projects or reconcile the approximately 50 crore management measure."
+    },
+    {
+      "gate": "Named financed-customer collections",
+      "changed": false,
+      "reason": "The XML repeats aggregate 18 crore additions, 12.071 crore repayments and 63.549 crore carrying loans. It does not identify collections against the specific old receivable cohorts or resolve the prior 0.392 crore roll-forward residual."
+    },
+    {
+      "gate": "Recurring replacement economics",
+      "changed": false,
+      "reason": "These historical statement fields contain no equipment-age, useful-life, renewal-margin or customer-ownership bridge establishing a future recurring spending requirement. Future adequacy remains a scenario uncertainty."
+    }
+  ],
+  "prior_disposition": {
+    "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+    "json_pointer": "/research_disposition",
+    "literal": "ACTIVE_CONDITIONAL_CASH_CANDIDATE_NO_PROMOTION",
+    "status": "UNCHANGED_IMPORTED_PRIOR_DISPOSITION_NOT_NEW_RECOMMENDATION"
+  },
+  "prior_files": [
+    {
+      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/inputs.json",
+      "sha256": "477ae5d0dae778ab170da5b3f3e4260e01c9643cca8b2b0e6826f7baa1f66081"
+    },
+    {
+      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/decision-deepening-2026-11-28/cms.md",
+      "sha256": "b2f2c0a98df2225e6b8161f90df20d108fca60a66ed85995d647245bc2b69950"
+    },
+    {
+      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+      "sha256": "ba105349bba2a2dd417a426d628b18093ecca0e8b74a58a8f01937db078fd047"
+    },
+    {
+      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/cms/README.md",
+      "sha256": "25e335a1520da96442524617200a7e2b035666e11dd06dad4bafcf4442db8aca"
+    }
+  ],
+  "comparison_limits": [
+    "Comparison is to the retained primary-sourced case inputs and named earlier note lines. Prior PDF originals were not independently reopened in this two-document pass.",
+    "Aggregate loan repayment is not proof that a particular old receivable cohort was collected. Receivable conversion or financial-asset reclassification is not collected cash.",
+    "Selected core economic facts match. This is not a full taxonomy audit or a claim of byte-for-byte duplication of previous filings.",
+    "Generic XML taxonomy placements are retained as source facts and are not silently reclassified.",
+    "No valuation, forecast, probability, recommendation, runtime state or repository artifact was changed."
+  ],
+  "newly_reviewed_primary_documents": 2,
+  "questions_resolved": 0,
+  "decisions_promoted": 0,
+  "new_valuation_execution": false,
+  "new_recommendation": false,
+  "runtime_modified": false
+}

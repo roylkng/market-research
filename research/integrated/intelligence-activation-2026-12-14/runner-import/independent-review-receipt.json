@@ -1,0 +1,52 @@
+{
+  "status": "PASS_FOR_ONE_OFF_IMPORT",
+  "reviewed_script_git_blob_sha": "a38430a151dee9428d84675cf2fe78e809b720a9",
+  "reviewed_script_sha256": "8da749b2522623b8679a0ed19508b9ae209ae9c2392270cb1e7e267246e816ba",
+  "reviewed_workflow_git_blob_sha": "3b5fe596ed617f6f8e046e584ff47c839e6f7a70",
+  "reviewed_plan_sha256": "c9cfe617428d44a81684ae8ed4d8104b365521b90cf8a7a6563ae9175ed33ac1",
+  "plan_commits": 13,
+  "plan_unique_blobs": 758,
+  "plan_deletions": 0,
+  "review": "Independent read-only source review plus two bounded control-flow failure probes. Full source reconstruction is separately covered by root dry run. Probes mock every Git call and every blob read, and forbid actual subprocess execution. They do not establish remote blob availability.",
+  "checks": {
+    "token_sent_only_to_fixed_github_blob_endpoint": true,
+    "redirects_rejected": true,
+    "exact_blob_size_and_git_sha_verified_before_write": true,
+    "isolated_index_and_nul_safe_updates": true,
+    "parent_and_snapshot_tree_identity_checked": true,
+    "thirteen_commit_ancestry_checked": true,
+    "source_bytes_and_clocks_preserved_by_exact_trees": true,
+    "actual_creation_clock_used": true,
+    "target_ref_fixed_new_branch_non_force": true,
+    "active_state_and_main_not_written": true,
+    "workflow_scope_dedicated_push_branch_only": true,
+    "failure_and_ambiguous_publication_receipts_preserved": true
+  },
+  "probes": [
+    {
+      "name": "first_blob_failure_cancels_pending",
+      "status": "PASS",
+      "elapsed_seconds": 0.019791135000559734,
+      "effective_reads_started": 5,
+      "cancelled_futures": 753,
+      "pushes": 0,
+      "fetches_suppressed": 1,
+      "failure_receipt_saved": true,
+      "source_verification_simulated": true,
+      "remote_mutations": 0
+    },
+    {
+      "name": "fake_successful_push_failed_readback",
+      "status": "PASS",
+      "publication_attempted": true,
+      "push_returned_success": true,
+      "ref_readback_verified": false,
+      "published_confirmed": false,
+      "exact_target_ref": "refs/heads/recovery/cc001-failed-runs-20261214",
+      "force_used": false,
+      "source_verification_simulated": true,
+      "remote_mutations": 0
+    }
+  ],
+  "remaining_limit": "Runner must actually retrieve all pinned Git blobs. Any missing or inconsistent blob must stop publication. Successful helper publication is not active-state activation or fresh acquisition."
+}

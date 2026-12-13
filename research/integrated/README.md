@@ -1,6 +1,6 @@
 # Investment research: persistent handoff
 
-**Company underwriting through 10 December 2026, system integration and retrospective comparison updated 13 December.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
+**Company underwriting through 10 December 2026, system activation and retrospective accountability updated 14 December.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
 
 ## Resume here
 
@@ -10,6 +10,19 @@
 4. Write new assisted company updates using the [common decision record](../../docs/integrated-decision-record-v1.md). Preserve the old judgment, identify the material change and attach its next observable result.
 
 ## Work in progress
+
+### Source and method audit, 14 December 2026 IST
+
+**Status: `PERSISTENCE_AND_NEWS_VERIFIED_WITH_PARTIAL_INTAKE`.** PR647 and PR648 are merged with applicable CI passed. Thirteen recovered source snapshots are activated. First run 49160187783 retained 39 financial originals but deferred all news. Second run 49161868021 persisted `f01a0cc3` and acquired four recent news PDFs, 2,249,055 bytes, without news failures or deferrals. Three readings have quoted passages. EMIL requires manual review. All remain unreviewed, with zero verified economic events. UTKARSHBNK's unsupported context still makes the overall workflow fail.
+
+Financial acquisition is processing November backlog. Prior company dispositions are unchanged. Initial routing found seven cues across five watched issuers. Two CMS scopes and Tega's subsidiary update are potential review targets. Four cues have low relevance. No question was resolved at this triage stage.
+
+The later [CMS original-document review](intelligence-activation-2026-12-14/cms_revision_followthrough/cms-revision-followthrough.md) completed two reviews with an explicit no-change judgment. The checked historical cash figures repeat retained inputs and none of the missing settlement, spending or collection bridges is provided. No question was resolved or candidate promoted.
+
+Next: connect material reviewed evidence to a dated decision, identified forecast and eligible later outcome. Keep the broader 92-symbol, 128-episode audit separate from seven-name follow-through and dated 11 December quotes. Comprehensive current-market coverage and predictive edge remain unproven.
+
+
+[Full activation assessment, runtime receipts, broader company audit and shared evidence queue](intelligence-activation-2026-12-14/README.md).
 
 **13 December implementation:** The [persistence and feedback packet](intelligence-implementation-2026-12-13/README.md) repairs the source-storage format and connects all 27 named structured decision files, 78 dated primary records, 20 distinct assisted forecasts in the fixed 100 cohort and the seven recovered entry anchors. Four pilot forecasts remain separate. The daily workflow now builds the integrated status projection from explicit source and recovery inputs. Exact source-state commits and runtime receipts establish deployment, independently of code publication. Continue with high-impact disclosure review and full-identity links between company decisions and forecasts. Wider parsing and intact storage do not establish forecasting skill.
 
@@ -75,7 +88,7 @@ This table is navigation, not a fresh price review or a complete current company
 
 Connect customer need, competition, leadership, integrity, team depth, stakeholder preference, capital allocation, per-share cash, expectations and opportunity cost. A full case states decisive unknowns. Integrity and funding concerns retain separate gates. Publish supported company conclusions independently when another case is blocked.
 
-Facts, issuer claims, analyst inferences, scenario assumptions and unresolved questions remain distinct. No new portfolio allocation, broker action, frozen H/PF/HG/AE change, source-state mutation or schedule is created by this handoff. Research priority is not expected return, and a stock-specific WAIT is not an all-market cash recommendation.
+Facts, issuer claims, analyst inferences, scenario assumptions and unresolved questions remain distinct. The 14 December activation advanced the approved source-state branch and preserved its receipts. No new portfolio allocation, broker action, frozen H/PF/HG/AE change or schedule is created by this handoff. Research priority is not expected return, and a stock-specific WAIT is not an all-market cash recommendation.
 
 ## Historical record and maintenance
 

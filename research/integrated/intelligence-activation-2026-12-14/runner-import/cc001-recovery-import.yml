@@ -1,0 +1,39 @@
+name: One-off verified CC001 recovery import
+on:
+  push:
+    branches: [recovery/source-import-20261214]
+    paths:
+      - '.github/workflows/cc001-recovery-import.yml'
+      - 'research/recovery-import-20261214/import_recovery.py'
+      - 'research/recovery-import-20261214/recovery-publication-plan.json'
+permissions:
+  contents: write
+concurrency:
+  group: cc001-recovery-import-20261214
+  cancel-in-progress: false
+jobs:
+  reconstruct-and-publish-separate-recovery-branch:
+    if: github.repository == 'roylkng/market-research' && github.ref == 'refs/heads/recovery/source-import-20261214'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reconstruct exact reviewed source trees and publish only recovery ref
+        env:
+          RECOVERY_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >-
+          python research/recovery-import-20261214/import_recovery.py
+          --plan research/recovery-import-20261214/recovery-publication-plan.json
+          --receipt recovery-import-receipt.json
+          --allow-network --publish
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cc001-exact-recovery-import-receipt
+          path: recovery-import-receipt.json
+          if-no-files-found: error

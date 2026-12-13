@@ -1,0 +1,577 @@
+{
+  "schema": "CC001-RUNTIME-PACKET-PROVENANCE-v1",
+  "created_at_utc": "2026-12-13T21:04:17.967060+00:00",
+  "packet_path_basis": "All packet_path values are relative to activation_packet/. original_relative_path values preserve the unchanged source receipt namespace.",
+  "scope": "Runtime audit packaging only. No new source acquisition, runtime execution, or remote verification was performed during packaging.",
+  "status": "PERSISTENCE_AND_NEWS_VERIFIED_WITH_PARTIAL_FINANCIAL_INTAKE",
+  "run_directories": [
+    {
+      "tag": "first-run",
+      "id": 49160187783,
+      "state": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "before": "fa66970396fb06bcade1444a05eaed8d62047c24"
+    },
+    {
+      "tag": "repaired-run",
+      "id": 49161868021,
+      "state": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+      "before": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0"
+    }
+  ],
+  "original_verification_receipts_preserved": {
+    "runtime/first-run/verification-receipt.json": "eb8e46ceaa04151cd97de1656f1742342a8c2e7c8e6010e018cd12e199a3c631",
+    "runtime/repaired-run/verification-receipt.json": "aefa880b8378a258ab274e94500e3628da6aa19413272f6b8ee8d660e886890b"
+  },
+  "baseline_receipt_alias": {
+    "original_reference_from_repaired_receipt": "../run-49160187783/verification-receipt.json",
+    "packet_path": "runtime/first-run/verification-receipt.json",
+    "sha256": "eb8e46ceaa04151cd97de1656f1742342a8c2e7c8e6010e018cd12e199a3c631"
+  },
+  "source_path_aliases": [
+    {
+      "source_prefix": "publication_20261214/runtime_after/run-49160187783/",
+      "packet_prefix": "runtime/first-run/"
+    },
+    {
+      "source_prefix": "publication_20261214/runtime_after/run-49161868021/",
+      "packet_prefix": "runtime/repaired-run/"
+    },
+    {
+      "source_prefix": "publication_20261214/runtime_after/before/",
+      "packet_prefix": "runtime/recovered-baseline/"
+    },
+    {
+      "source_path": "publication_20261214/next-evidence-queue.json",
+      "packet_path": "next-evidence-queue.json"
+    }
+  ],
+  "records": [
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "daily-job.log",
+      "sha256": "3ee1011f1b25a20b70ba06c6e62a472c73461d0bdae0795eafec958bc02fbbf0",
+      "bytes": 109740,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/daily-job.log"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "final-run.json",
+      "sha256": "c1e50c81f0ee818d8143224679a79ff442d3e1605e66852c59cef2a6f7077e51",
+      "bytes": 13988,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/final-run.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "final-jobs.json",
+      "sha256": "dff67a0608d1bf15099c585ceb26e3373198afb978afe3995966dce818752d32",
+      "bytes": 2591,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/final-jobs.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "artifact-metadata.json",
+      "sha256": "c66ab50b31cbbd956842cfb2ec7514103b1909770f27816437939ad0319a050d",
+      "bytes": 1648,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/artifact-metadata.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "persisted-state-commit.json",
+      "sha256": "f080d13e2e5f2fef7b39715904a5509666fffe942a5441e0786324ca202def19",
+      "bytes": 1404,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/persisted-state-commit.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "persisted-state-tree.json",
+      "sha256": "7e13997ddacd3516311d98d53bcbcbf20008ed6c7507088398fcea2339a9a705",
+      "bytes": 334315,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/persisted-state-tree.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "checkpointed/latest.json",
+      "sha256": "37f94f00f7b8c7f8361b494f56421cb19163d88ebda30759924f1676b6afdf90",
+      "bytes": 2477,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/checkpointed/latest.json",
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "public_path": "latest.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/latest.json",
+      "git_blob_sha": "149c7e7deeaf6581fd39e3781af56b3ae0b7630c"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "checkpointed/checkpoint.json",
+      "sha256": "a22baa5b82829625512e4523ee680830dffd494059887474ffe9303389e6b59c",
+      "bytes": 479,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/checkpointed/checkpoint.json",
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "public_path": "checkpoint.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/checkpoint.json",
+      "git_blob_sha": "1e120a43e949ae2ad09a69edda0814d08bc50a3e"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "checkpointed/intelligence-status.json",
+      "sha256": "e77a3d1fa7253d24a4a554dd20d35edf35d1a5a0bd8bcbbddb29868fcad55b66",
+      "bytes": 983467,
+      "disposition": "INTENTIONALLY_OMITTED_REPEATED_STATUS_SERIALIZATION",
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "public_path": "intelligence-status.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/intelligence-status.json",
+      "public_sha256": "e77a3d1fa7253d24a4a554dd20d35edf35d1a5a0bd8bcbbddb29868fcad55b66",
+      "git_blob_sha": "a263ccd8a04efbe38aec6605a48d4274380fb3a9",
+      "serialization_equivalence": "EXACT_BYTES",
+      "packet_equivalent_path": "runtime/first-run/intelligence-status.json",
+      "note": "The full status embeds extensive prior research. A repeated copy is omitted. The pinned public document is the exact published snapshot."
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "latest-api-readback.json",
+      "sha256": "37f94f00f7b8c7f8361b494f56421cb19163d88ebda30759924f1676b6afdf90",
+      "bytes": 2477,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/latest-api-readback.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "checkpoint-api-readback.json",
+      "sha256": "2cb58a4cdfff0faa3e6ff8db6f20ffba7fa695140a4cb080d7d324f2e76b51e9",
+      "bytes": 507,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/checkpoint-api-readback.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "intelligence-status-api-readback.json",
+      "sha256": "9e9108d69a31c01d0b62b4d4eac8e784a2b22907b891346f0b859e9cedcec662",
+      "bytes": 982875,
+      "disposition": "INTENTIONALLY_OMITTED_REPEATED_STATUS_SERIALIZATION",
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "public_path": "intelligence-status.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/intelligence-status.json",
+      "public_sha256": "e77a3d1fa7253d24a4a554dd20d35edf35d1a5a0bd8bcbbddb29868fcad55b66",
+      "git_blob_sha": "a263ccd8a04efbe38aec6605a48d4274380fb3a9",
+      "serialization_equivalence": "PARSED_JSON_EQUAL_WITH_DIFFERENT_SERIALIZATION",
+      "packet_equivalent_path": "runtime/first-run/intelligence-status.json",
+      "note": "The full status embeds extensive prior research. A repeated copy is omitted. The pinned public document is the exact published snapshot."
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "database-verification.json",
+      "sha256": "3bad332d9a9de7e1d3814069ac89b6c09e184c7a7ba46dd1cbace373ff621a54",
+      "bytes": 3981,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/database-verification.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "artifact-persistence-verification.json",
+      "sha256": "7617c88d985c78269acf1755ed4f218ba2609c2b46e45f434630de73f6c740d7",
+      "bytes": 654,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/artifact-persistence-verification.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "processed-disclosure-dates.json",
+      "sha256": "caaafa34ad168d84ee1fe027fcc8c1586dea4c4518c2b8f15f78816b06f77e6d",
+      "bytes": 2985,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/processed-disclosure-dates.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "news-headroom-replay.json",
+      "sha256": "41813a873ad25b0d2dea4e0965fbb7b9f23980d0e956a540e1d6a60150accda3",
+      "bytes": 4642,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/news-headroom-replay.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "checkpointed-artifact-16695229465.zip",
+      "sha256": "7afbb01c555b8a7bd7438afcec064fb19e7550786d133e4f9d5f6a7140b99acd",
+      "bytes": 47049076,
+      "disposition": "INTENTIONALLY_OMITTED_LARGE_ACTIONS_ARTIFACT",
+      "artifact_id": 16695229465,
+      "artifact_url": "https://github.com/roylkng/market-research/actions/runs/49160187783/artifacts/16695229465",
+      "artifact_sha256": "7afbb01c555b8a7bd7438afcec064fb19e7550786d133e4f9d5f6a7140b99acd",
+      "artifact_expires_at": "2026-12-27T20:33:34Z",
+      "durable_checkpoint_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/workspace.zip",
+      "durable_source_objects_url": "https://github.com/roylkng/market-research/tree/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/source-objects",
+      "durable_state_url": "https://github.com/roylkng/market-research/tree/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "fallback_equivalence": "All checkpointed artifact member bytes match the pinned Git state. Git archive packaging is not the original Actions artifact ZIP."
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "uncheckpointed-artifact-16695204266.zip",
+      "sha256": "354210e4ae7b083c4222e6db2a15033eac19efcc19441d6d5a2c4b22ab41964e",
+      "bytes": 18617875,
+      "disposition": "INTENTIONALLY_OMITTED_LARGE_ACTIONS_ARTIFACT",
+      "artifact_id": 16695204266,
+      "artifact_url": "https://github.com/roylkng/market-research/actions/runs/49160187783/artifacts/16695204266",
+      "artifact_sha256": "354210e4ae7b083c4222e6db2a15033eac19efcc19441d6d5a2c4b22ab41964e",
+      "artifact_expires_at": "2026-12-27T20:33:36Z",
+      "durable_checkpoint_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/workspace.zip",
+      "durable_source_objects_url": "https://github.com/roylkng/market-research/tree/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/source-objects",
+      "durable_state_url": "https://github.com/roylkng/market-research/tree/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "fallback_equivalence": "Working database logical values and source bytes agree with the pinned checkpoint. SQLite serialization and Actions ZIP packaging are not claimed byte-identical."
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "audit_runtime_database.py",
+      "sha256": "000757db9f4c240cb0e7588df68adc182ff058cb3043b34c657af3712fbd770c",
+      "bytes": 5507,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/audit_runtime_database.py"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "discovery-report-from-log.json",
+      "sha256": "88bad939d63de8b71acb88fc7e05888127b506283ae8c1fe90378dd52b805eac",
+      "bytes": 41308,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/first-run/discovery-report-from-log.json"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "after-evidence.sqlite3",
+      "sha256": "119a820f05e3b4d27914deb9fec6fa2b3a0f7538a3bc7d78728da42199e4871f",
+      "bytes": 20467712,
+      "disposition": "INTENTIONALLY_OMITTED_DERIVABLE_DATABASE",
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "container_path": "workspace.zip",
+      "container_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/workspace.zip",
+      "container_sha256": "e8d458cf0b7b193e8c569ef1f69a6004a5386c9b6f1ac986d4696a357b9a8985",
+      "member": "evidence.sqlite3",
+      "source_objects_url": "https://github.com/roylkng/market-research/tree/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/source-objects",
+      "container_equivalence": "EXACT_MEMBER_BYTES"
+    },
+    {
+      "run_id": 49160187783,
+      "runtime_directory": "first-run",
+      "original_relative_path": "uncheckpointed/evidence.sqlite3",
+      "sha256": "3a91a849b41b11400cea95e138b472f20b865c9bb9634555013d7c0cfa61b673",
+      "bytes": 20467712,
+      "disposition": "INTENTIONALLY_OMITTED_DERIVABLE_DATABASE",
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "container_path": "workspace.zip",
+      "container_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/workspace.zip",
+      "container_sha256": "e8d458cf0b7b193e8c569ef1f69a6004a5386c9b6f1ac986d4696a357b9a8985",
+      "member": "evidence.sqlite3",
+      "source_objects_url": "https://github.com/roylkng/market-research/tree/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/source-objects",
+      "container_equivalence": "LOGICAL_DATABASE_VALUES_ONLY",
+      "exact_byte_artifact_id": 16695204266,
+      "exact_byte_artifact_url": "https://github.com/roylkng/market-research/actions/runs/49160187783/artifacts/16695204266",
+      "note": "The working SQLite file has different physical bytes from the SQLite backup. Exact working bytes are in the retained Actions artifact. Logical table values were verified equal."
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "daily-job.log",
+      "sha256": "5a9e75973be0e99de41e7e0245ebeb174324841d093340db8bdb116a03bbb22b",
+      "bytes": 109910,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/daily-job.log"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "final-run.json",
+      "sha256": "88d82b671a183ce846acbd40d2783191d34adb340baf10e203c46bcec0deeeee",
+      "bytes": 13908,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/final-run.json"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "final-jobs.json",
+      "sha256": "efd44bd66f912f39fface0e49e6a3f439a8480a89aa6da272c77f4381871ea8a",
+      "bytes": 2591,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/final-jobs.json"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "artifact-metadata.json",
+      "sha256": "34efcd02ce0d3a291fa8cf558ea7911ebb66300f8559cacda2c241ab151d7e27",
+      "bytes": 832,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/artifact-metadata.json"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "persisted-state-commit.json",
+      "sha256": "2ad16fa038eaa70659d3380742e4c5fe2e23cf7d809c7222ba51aed3cbe4cde7",
+      "bytes": 1404,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/persisted-state-commit.json"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "persisted-state-tree.json",
+      "sha256": "6a5154afff16965ac919e21ec88c314c0a0db4412b80a4c12dce82268067d615",
+      "bytes": 352607,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/persisted-state-tree.json"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "checkpointed/latest.json",
+      "sha256": "f973bb18602e3bb672e107abe369696e70b3cea6d85b95964cf5f72ba3849d01",
+      "bytes": 2823,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/checkpointed/latest.json",
+      "public_commit": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+      "public_path": "latest.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/latest.json",
+      "git_blob_sha": "886eee44a7701e12e42dba84648c22060bbc163d"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "checkpointed/checkpoint.json",
+      "sha256": "f04ef62e59dad60ac213bdf36e9d51ae2c60eccc6acb85161fd63601000b5b6b",
+      "bytes": 479,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/checkpointed/checkpoint.json",
+      "public_commit": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+      "public_path": "checkpoint.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/checkpoint.json",
+      "git_blob_sha": "aa934785ed23de15fa222a20f3f75db3f7a240f3"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "checkpointed/intelligence-status.json",
+      "sha256": "2819ff7d8c8357f7e93f2e32f981c33c0fe6296a0bdab479aa66b99f63ba12a6",
+      "bytes": 982818,
+      "disposition": "INTENTIONALLY_OMITTED_REPEATED_STATUS_SERIALIZATION",
+      "public_commit": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+      "public_path": "intelligence-status.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/intelligence-status.json",
+      "public_sha256": "2819ff7d8c8357f7e93f2e32f981c33c0fe6296a0bdab479aa66b99f63ba12a6",
+      "git_blob_sha": "1f7420b5adb7ffea90d300157a90939741ded232",
+      "serialization_equivalence": "EXACT_BYTES",
+      "packet_equivalent_path": null,
+      "note": "The full status embeds extensive prior research. A repeated copy is omitted. The pinned public document is the exact published snapshot."
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "database-and-persistence-verification.json",
+      "sha256": "67a74b0e219aa76a6d9e33d5525b36e5d7e96c8de34bfcb7bfb807bc694b9775",
+      "bytes": 8414,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/database-and-persistence-verification.json"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "checkpointed-artifact-16696411178.zip",
+      "sha256": "a63be62f7e73089fc2b46de1f909cd059e53aa9eb6c17756c47dc8f0aae89d5f",
+      "bytes": 50816049,
+      "disposition": "INTENTIONALLY_OMITTED_LARGE_ACTIONS_ARTIFACT",
+      "artifact_id": 16696411178,
+      "artifact_url": "https://github.com/roylkng/market-research/actions/runs/49161868021/artifacts/16696411178",
+      "artifact_sha256": "a63be62f7e73089fc2b46de1f909cd059e53aa9eb6c17756c47dc8f0aae89d5f",
+      "artifact_expires_at": "2026-12-27T20:49:20Z",
+      "durable_checkpoint_url": "https://github.com/roylkng/market-research/blob/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/workspace.zip",
+      "durable_source_objects_url": "https://github.com/roylkng/market-research/tree/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/source-objects",
+      "durable_state_url": "https://github.com/roylkng/market-research/tree/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+      "fallback_equivalence": "All checkpointed artifact member bytes match the pinned Git state. Git archive packaging is not the original Actions artifact ZIP."
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "intelligence-status-api-readback.json",
+      "sha256": "58c49d3dc909bb6c34a440af15354c30861fbc5507b7e0983fed2345cebbfda0",
+      "bytes": 982226,
+      "disposition": "INTENTIONALLY_OMITTED_REPEATED_STATUS_SERIALIZATION",
+      "public_commit": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+      "public_path": "intelligence-status.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/intelligence-status.json",
+      "public_sha256": "2819ff7d8c8357f7e93f2e32f981c33c0fe6296a0bdab479aa66b99f63ba12a6",
+      "git_blob_sha": "1f7420b5adb7ffea90d300157a90939741ded232",
+      "serialization_equivalence": "PARSED_JSON_EQUAL_WITH_DIFFERENT_SERIALIZATION",
+      "packet_equivalent_path": null,
+      "note": "The full status embeds extensive prior research. A repeated copy is omitted. The pinned public document is the exact published snapshot."
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "audit_second_runtime.py",
+      "sha256": "9d6df807ebe31e4dad0456b073f8806a746b81cb0b3cd6d92334fc91c0bf3fb2",
+      "bytes": 7274,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/audit_second_runtime.py"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "discovery-report-from-log.json",
+      "sha256": "141a0fe3c16022a0b8a028f361d7843d8654e51f78d0e64b7b4f2cfa6a2e1231",
+      "bytes": 43356,
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/repaired-run/discovery-report-from-log.json"
+    },
+    {
+      "run_id": 49161868021,
+      "runtime_directory": "repaired-run",
+      "original_relative_path": "after-evidence.sqlite3",
+      "sha256": "7a6d97e845f49bebec4a687b593f4d2e399268ef6c1dac8746648be4c9f477ac",
+      "bytes": 21327872,
+      "disposition": "INTENTIONALLY_OMITTED_DERIVABLE_DATABASE",
+      "public_commit": "f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe",
+      "container_path": "workspace.zip",
+      "container_url": "https://github.com/roylkng/market-research/blob/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/workspace.zip",
+      "container_sha256": "7efddbc73fe8df01474ab240482de2e3e11232d0a13eb69ae435e6245d5d4128",
+      "member": "evidence.sqlite3",
+      "source_objects_url": "https://github.com/roylkng/market-research/tree/f01a0cc3a7337a7d6095f1fbafeea433a3f04bfe/source-objects",
+      "container_equivalence": "EXACT_MEMBER_BYTES"
+    },
+    {
+      "runtime_directory": "recovered-baseline",
+      "original_relative_path": "before/latest.json",
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/recovered-baseline/latest.json",
+      "sha256": "046a7bbfe3ecf416f17d7b21f119aee78983c8879f10274fa2f3e5c7a588ebdc",
+      "bytes": 2318,
+      "public_commit": "fa66970396fb06bcade1444a05eaed8d62047c24",
+      "public_url": "https://github.com/roylkng/market-research/blob/fa66970396fb06bcade1444a05eaed8d62047c24/latest.json",
+      "note": "These JSON files are parsed API readback serializations. The pinned public file preserves the original publication serialization."
+    },
+    {
+      "runtime_directory": "recovered-baseline",
+      "original_relative_path": "before/checkpoint.json",
+      "disposition": "INCLUDED_EXACT_BYTES",
+      "packet_path": "runtime/recovered-baseline/checkpoint.json",
+      "sha256": "f2fe4c37aa0aaf760209cf71f6920887f0ab28c5c00ba6dd84b5738484bd1cb6",
+      "bytes": 507,
+      "public_commit": "fa66970396fb06bcade1444a05eaed8d62047c24",
+      "public_url": "https://github.com/roylkng/market-research/blob/fa66970396fb06bcade1444a05eaed8d62047c24/checkpoint.json",
+      "note": "These JSON files are parsed API readback serializations. The pinned public file preserves the original publication serialization."
+    },
+    {
+      "runtime_directory": "recovered-baseline",
+      "original_relative_path": "before/workspace.zip",
+      "disposition": "INTENTIONALLY_OMITTED_RECOVERY_BASELINE_BINARY",
+      "sha256": "8160ca872bdbd9907349dfd76405a47aa63a6f9a9e4a4184ad6f921e826e08c7",
+      "bytes": 3163483,
+      "public_commit": "fa66970396fb06bcade1444a05eaed8d62047c24",
+      "container_url": "https://github.com/roylkng/market-research/blob/fa66970396fb06bcade1444a05eaed8d62047c24/workspace.zip",
+      "container_sha256": "8160ca872bdbd9907349dfd76405a47aa63a6f9a9e4a4184ad6f921e826e08c7",
+      "member": null,
+      "source_objects_url": "https://github.com/roylkng/market-research/tree/fa66970396fb06bcade1444a05eaed8d62047c24/source-objects",
+      "equivalence": "EXACT_ARCHIVE_BYTES"
+    },
+    {
+      "runtime_directory": "recovered-baseline",
+      "original_relative_path": "before/evidence.sqlite3",
+      "disposition": "INTENTIONALLY_OMITTED_RECOVERY_BASELINE_BINARY",
+      "sha256": "b7578c861326c45b99e2b7d91fda93fe4aa9a8c7f358548cc2a47fbdc163745d",
+      "bytes": 18055168,
+      "public_commit": "fa66970396fb06bcade1444a05eaed8d62047c24",
+      "container_url": "https://github.com/roylkng/market-research/blob/fa66970396fb06bcade1444a05eaed8d62047c24/workspace.zip",
+      "container_sha256": "8160ca872bdbd9907349dfd76405a47aa63a6f9a9e4a4184ad6f921e826e08c7",
+      "member": "evidence.sqlite3",
+      "source_objects_url": "https://github.com/roylkng/market-research/tree/fa66970396fb06bcade1444a05eaed8d62047c24/source-objects",
+      "equivalence": "EXACT_MEMBER_BYTES"
+    },
+    {
+      "original_relative_path": "recovery-publication-plan.json",
+      "disposition": "INTENTIONALLY_OMITTED_REPEATED_RECOVERY_PLAN",
+      "sha256": "c9cfe617428d44a81684ae8ed4d8104b365521b90cf8a7a6563ae9175ed33ac1",
+      "bytes": 344010,
+      "public_commit": "9d6143d1c7f89254f4ac3f565ebab6f4197ca642",
+      "public_path": "research/recovery-import-20261214/recovery-publication-plan.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/9d6143d1c7f89254f4ac3f565ebab6f4197ca642/research/recovery-import-20261214/recovery-publication-plan.json",
+      "used_by": "runtime/first-run/replay_news_headroom.py"
+    },
+    {
+      "runtime_directory": "first-run",
+      "original_relative_path": "checkpointed/report-history/92043f8c7ae771e8f05dd0e50b8f82b23c3f7161e2dd8782962575b5618bae1b.json",
+      "disposition": "INTENTIONALLY_OMITTED_REPLAY_INPUT",
+      "sha256": "5aafe356fa6b1d52116ccdb695505d32b8a7a044239efb62288b44288a3eaf98",
+      "bytes": 1685,
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "public_path": "report-history/92043f8c7ae771e8f05dd0e50b8f82b23c3f7161e2dd8782962575b5618bae1b.json",
+      "public_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/report-history/92043f8c7ae771e8f05dd0e50b8f82b23c3f7161e2dd8782962575b5618bae1b.json",
+      "used_by": "runtime/first-run/replay_news_headroom.py"
+    },
+    {
+      "runtime_directory": "first-run",
+      "original_relative_path": "checkpointed/report-history/9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip",
+      "disposition": "INTENTIONALLY_OMITTED_REPLAY_INPUT",
+      "sha256": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6",
+      "bytes": 960222,
+      "public_commit": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+      "public_path": "report-history/9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip",
+      "public_url": "https://github.com/roylkng/market-research/blob/a624b15a7eb681dcdc975dc3f7d15cef895f0ee0/report-history/9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip",
+      "used_by": "runtime/first-run/replay_news_headroom.py"
+    }
+  ],
+  "packaging_limits": [
+    "Historical verification receipts remain byte-identical. Their retained_files paths describe the source audit workspace and resolve through this map in the packet.",
+    "Large Actions artifact ZIPs and SQLite databases are intentionally omitted. Exact public Git commit paths identify persistent source state. Actions artifact IDs, hashes, and expiry clocks identify original ZIP packaging.",
+    "Actions archives may expire. A pinned Git checkpoint can preserve exact source and checkpoint bytes without reproducing the same Actions ZIP container.",
+    "The first uncheckpointed working SQLite serialization differs from its checkpoint backup. Logical table equality was verified, not physical-byte equality.",
+    "Repeated status readback serializations are omitted. Exact published status snapshots are pinned by commit and hash.",
+    "Copied reproduction scripts retain original workspace paths. This map identifies their relocated or externally pinned inputs. The packet is not represented as a self-contained executable workspace."
+  ],
+  "small_files_copied": [
+    "runtime/first-run/daily-job.log",
+    "runtime/first-run/final-run.json",
+    "runtime/first-run/final-jobs.json",
+    "runtime/first-run/artifact-metadata.json",
+    "runtime/first-run/persisted-state-commit.json",
+    "runtime/first-run/persisted-state-tree.json",
+    "runtime/first-run/checkpointed/latest.json",
+    "runtime/first-run/checkpointed/checkpoint.json",
+    "runtime/first-run/latest-api-readback.json",
+    "runtime/first-run/checkpoint-api-readback.json",
+    "runtime/first-run/audit_runtime_database.py",
+    "runtime/first-run/discovery-report-from-log.json",
+    "runtime/repaired-run/persisted-state-tree.json",
+    "runtime/repaired-run/discovery-report-from-log.json",
+    "runtime/recovered-baseline/latest.json",
+    "runtime/recovered-baseline/checkpoint.json"
+  ],
+  "network_calls_during_packaging": 0,
+  "verification_receipts_modified": false
+}

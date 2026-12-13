@@ -1,0 +1,99 @@
+{
+  "event_id": "E04",
+  "expected_scope": "CONSOLIDATED",
+  "requested_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+  "tls_certificate_verification": {
+    "check_hostname": true,
+    "verify_mode": "2"
+  },
+  "started_at_utc": "2026-12-13T20:56:28.428655+00:00",
+  "source_event": {
+    "event_id": "E04",
+    "label": "unreviewed discovery cue",
+    "identity": {
+      "symbol": "CMSINFO",
+      "isin": "INE925R01014",
+      "issuer_name": "CMS Info Systems Limited",
+      "series": "EQ",
+      "master_csv_line": 500
+    },
+    "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+    "candidate_id": "f5e9a4870400cbfab347f42105b150855690f13044ef21b64003974958134fc7",
+    "published_at_utc": "2026-12-08T13:28:47+00:00",
+    "published_at_ist": "2026-12-08T18:58:47+05:30",
+    "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+    "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+    "candidate_state": "PENDING",
+    "attempts": 0,
+    "lane": "financials",
+    "scope": "CONSOLIDATED",
+    "period_end": "2026-09-30",
+    "subject": "Integrated financials",
+    "existing_subject_family": "FINANCIALS",
+    "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+    "raw_row_sha256": "0982823bd122d6bae1cad60f3f8b6afcac7c13f59a5a30d1852199a6d8091d54",
+    "source_response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+    "source_response_observed_at": "2026-12-13T20:32:42.832243+00:00",
+    "source_row_index_zero_based": 74,
+    "source_row_cue_fields": {
+      "type": "Integrated Filing- Financials",
+      "type_Sub": "Revision",
+      "consolidated": "Consolidated",
+      "qe_Date": "30-SEP-2026",
+      "creation_Date": "08-Dec-2026 18:58:47",
+      "revised_Date": "08-DEC-2026 18:58:09",
+      "revision_Remark": null
+    },
+    "question": {
+      "id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+      "question": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+      "isin": "INE925R01014",
+      "mechanisms": [
+        "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+        "WORKING_CAPITAL_TO_OWNER_CASH",
+        "CUSTOMER_PROGRAM_TO_CASH"
+      ],
+      "locator": "/rows/1"
+    },
+    "routing": {
+      "relevance": "POTENTIAL_QUESTION_EVIDENCE",
+      "cue_family": "FINANCIAL_REVISION",
+      "explicit_cues": [
+        "lane=financials",
+        "type_Sub=Revision",
+        "scope=CONSOLIDATED",
+        "period_end=2026-09-30"
+      ],
+      "next_bounded_review": "Compare the revised filing with the retained filing for this same scope and period, then identify any changed cash-settlement, capital-creditor, advance, or collection input. No revised amount is asserted.",
+      "question_resolved": false
+    },
+    "original_attachment_reviewed_in_join": false,
+    "issuer_fact_accepted": false,
+    "decision_promoted": false,
+    "forecast_link_created": false
+  },
+  "xml_parse_ok": true,
+  "completed_at_utc": "2026-12-13T20:56:38.651428+00:00",
+  "final_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+  "http_status": 200,
+  "response_headers": {
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "etag": "W/\"75861-1796736531997\"",
+    "last-modified": "Tue, 08 Dec 2026 13:28:51 GMT",
+    "content-type": "application/xml",
+    "vary": "Accept-Encoding",
+    "date": "Sun, 13 Dec 2026 20:56:38 GMT",
+    "akamai-grn": "0.f1d11102.1797195398.3f94d344",
+    "content-security-policy": "default-src 'self'; script-src 'strict-dynamic' 'nonce-MC4yMDg2Mzc3MzEw' 'unsafe-inline' http: https:; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.nse.co.in https://*.nseindia.in; font-src 'self'; frame-src 'self'; base-uri 'self'; frame-ancestors 'self'; connect-src 'self' https://*.nseindia.in https://c.go-mpulse.net https://stats.g.doubleclick.net https://*.akstat.io/ https://*.akamaihd.net",
+    "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
+    "x-envoy-upstream-service-time": "319",
+    "server": "envoy",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "raw_sha256": "14a786221b77a9e03a8798cd44b2105b28a4b906b8761d49f1452bd08d446ab6",
+  "bytes": 75861,
+  "local_path": "/workspace/scratch/4d4aa62f3af6/publication_20261214/cms_revision_followthrough/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+  "root_tag": "{http://www.xbrl.org/2003/instance}xbrl"
+}

@@ -1,0 +1,122 @@
+{
+  "repository": "roylkng/market-research",
+  "scope": "API object-construction observations. No branch/ref update.",
+  "flat_attempts": [
+    {
+      "entries": 606,
+      "base_tree": "ac8b7286c4b4316bc39263ef8456c843cc868d02",
+      "error": "GitHub API 422: tree.sha f0ede56b159d8cc9289ef0d133e7535a063c8d15 is not a valid blob"
+    },
+    {
+      "entries": 606,
+      "base_tree": "ac8b7286c4b4316bc39263ef8456c843cc868d02",
+      "error": "GitHub API 422: GitRPC::BadObjectState"
+    }
+  ],
+  "exact_object_diagnostic": {
+    "blob": "f0ede56b159d8cc9289ef0d133e7535a063c8d15",
+    "size": 2692,
+    "reupload_returned_same_sha": true,
+    "single_entry_tree_created": "7189819ad44c3a02151560eccd7c9e444e869c7d"
+  },
+  "partial_flat_trees": [
+    {
+      "offset": 0,
+      "count": 50,
+      "tree": "68507739f08b4ba304d051e66908670e1a13401f"
+    },
+    {
+      "offset": 50,
+      "count": 50,
+      "tree": "a57581813dc8187a94c321d21327b84764f782f0"
+    },
+    {
+      "offset": 100,
+      "count": 50,
+      "tree": "45bbefa79f48a370c1306bfbabbc71be6c4b28f8"
+    }
+  ],
+  "base_tree_reuse_failures": {
+    "tree": "45bbefa79f48a370c1306bfbabbc71be6c4b28f8",
+    "errors": 2,
+    "message": "base_tree is not a valid tree oid",
+    "readback_succeeded": true,
+    "readback_root_entries": 20
+  },
+  "failed_diagnostic_attachment": {
+    "content": [
+      {
+        "type": "text",
+        "text": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}"
+      }
+    ],
+    "structuredContent": {
+      "error": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}",
+      "error_code": "INVALID_ARGUMENT",
+      "error_data": {
+        "message": "Tree SHA does not exist",
+        "documentation_url": "https://docs.github.com/rest/git/commits#create-a-commit",
+        "status": "422"
+      }
+    },
+    "isError": true
+  },
+  "final_method": "Create each original directory tree from its immediate entries, without base_tree. Verify exact local tree SHA.",
+  "successful_diagnostic_commit": {
+    "sha": "ea92816decc6daedaf22d944740b0b313deb1f0f",
+    "tree_sha": "1202388a740c1b6ca6d4f9b6d85ff2860af1e35e",
+    "parent": "e39eb657820693887257664f8573b32c8671a4d2",
+    "excluded_from_final_ancestry": true,
+    "ref_created": false
+  },
+  "bottom_up_uncertain_responses": [
+    {
+      "stage": "bottom_up_tree",
+      "node": {
+        "tree_sha": "25b8e4893927db07e535e500010c84e0d5c53ccc",
+        "entries": [
+          {
+            "path": "2d0ea37297cd0f471e8917709f4d399681ac8a26b0fb04f5774fabb0e6824c8f.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "9e6767452a88a55b6e07a1809b8aec1cd6f37615"
+          },
+          {
+            "path": "2d5845ced254b260a18f14f276519f0526761292fa342a5f2db8596791aa4c3f.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "ba9bbade81254d4466e8f828669d2e57d0e1e7fe"
+          },
+          {
+            "path": "2da9e1873dd2388158fb0eeb60bfa3a6cf47da3312093585c1c9c4388638fad9.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "5bbecfb0cd4c4b9dfe073aea7d209a2de584bdec"
+          },
+          {
+            "path": "2dbe749a2ef8251496e5524d9b37fb6a9fb1bb2f811b0c9e11f7e0fe5ae7b206.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "8651d8fa4e4e5cb49326114e3140071eb1567c5a"
+          },
+          {
+            "path": "2dd52df80ad34af0514756d0ab69dc7e08fb5fc714b8cbf7d1f7b5a2c3e5cd72.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "0ddafdecb3ea9e31f2cd958c534db1ea00a68d84"
+          }
+        ]
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "tool call error: tool call failed for `codex_apps/github.create_tree`\n\nCaused by:\n    Mcp error: -32603: Internal error"
+          }
+        ],
+        "isError": true
+      }
+    }
+  ],
+  "source_bytes_modified": false
+}
