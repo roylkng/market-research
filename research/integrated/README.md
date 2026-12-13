@@ -10,6 +10,8 @@
 
 ## Work in progress
 
+**13 December process audit:** The [market intelligence approach audit](intelligence-approach-audit-2026-12-13/README.md) identifies a stalled source-persistence path and incomplete links between assisted cases, forecasts and outcomes. A bounded read-only reader now distinguishes stale lanes, immature targets and overdue entry evidence. This process increment does not refresh the company valuations below. Next priorities are source persistence, current-record reconciliation and closure of the seven-name entry evidence. Investment priority and research-question priority remain separate.
+
 **Current focus: Indian-listed businesses, including exporters.** The latest [10 December new-leads and funding packet](india-funding-and-discovery-2026-12-10/README.md) adds Sharda Motor, Stylam Industries and Shivalik Bimetal, completes Vintage's known ownership/funding bridge, and narrows the existing Pricol and CMS conditions. All six use verified completed 10 December closes. This is a bounded research expansion, not a whole-market selection or allocation.
 
 **Sharda is the first new name to deepen, at ₹1,143.80.** H1 revenue growth of 44% includes catalyst pass-through, while value-added sales grew 18%. Trailing selected cash of ₹370.11 crore includes ₹151.48 crore working-capital release. The ₹218.62 crore remainder is a historical diagnostic, not yet a funded growth forecast. A ten-year reverse illustration with 10% required return, 10% cash growth and ₹1,000 crore terminal treasury needs ₹239.80 crore starting fully funded cash at 16x exit with full annual payouts, or ₹255.97 crore with half retained. Treasury, investment commitments, distribution policy and a ₹200 crore annual investment-note reconciliation remain material.
