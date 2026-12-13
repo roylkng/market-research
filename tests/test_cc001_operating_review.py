@@ -88,6 +88,67 @@ def test_explicit_full_denominator_capacity_and_no_skill_claim():
     assert all(not c['buy_approved'] for c in report['next_diligence_batch'])
 
 
+def test_legacy_storage_health_retains_combined_expanded_limit():
+    value = inputs()
+    health = M['build'](value, [], NOW)['health']
+    assert health['checkpoint_expanded_bytes'] == 124451387
+    assert health['checkpoint_limit_bytes'] == 128 * 1024 * 1024
+    assert health['checkpoint_headroom_bytes'] == 9766341
+    assert health['news_storage_deferral_reasons'] == ['ACTIVE_STORAGE_HEADROOM_REQUIRED']
+    assert health['news_storage_blocked']
+    assert 'active_expanded_bytes' not in health
+    assert health['storage_admission_status'] == 'NOT_EVALUATED_FROM_RETAINED_CHECKPOINT'
+
+
+def test_v2_storage_health_separates_metadata_and_compressed_budget():
+    value = inputs()
+    value['checkpoint'] = {'format': 'CC001-PILOT-STATE-v2', 'expanded_bytes': 144828495,
+                           'active_expanded_bytes': 18055168, 'active_limit_bytes': 134217728,
+                           'storage_compressed_bytes': 25745927, 'compressed_limit_bytes': 83886080}
+    value['news-inbox']['deferred'] = [{'reason': 'BATCH_BYTE_BUDGET'}]
+    original = copy.deepcopy(links(value))
+    report = M['build'](value, [], NOW)
+    health = report['health']
+    assert value == original
+    assert health['checkpoint_expanded_bytes'] > 128 * 1024 * 1024
+    assert health['checkpoint_limit_bytes'] is None
+    assert health['checkpoint_headroom_bytes'] is None
+    assert health['active_expanded_bytes'] == 18055168
+    assert health['active_limit_bytes'] == 134217728
+    assert health['active_headroom_bytes'] == 116162560
+    assert health['storage_compressed_bytes'] == 25745927
+    assert health['compressed_limit_bytes'] == 83886080
+    assert health['compressed_headroom_bytes'] == 58140153
+    assert not health['news_storage_blocked']
+    assert health['news_storage_deferral_reasons'] == []
+    assert health['storage_admission_status'] == 'NOT_EVALUATED_FROM_RETAINED_CHECKPOINT'
+    assert report['next_diligence_batch'] == M['build'](inputs(), [], NOW)['next_diligence_batch']
+
+
+@pytest.mark.parametrize('reason', ['ACTIVE_METADATA_HEADROOM_REQUIRED', 'DURABLE_STORAGE_HEADROOM_REQUIRED',
+                                   'FREE_DISK_HEADROOM_REQUIRED',
+                                   'DURABLE_STORAGE_VERIFICATION_FAILED: missing or unsafe source object'])
+def test_v2_storage_deferrals_are_visible_without_accepting_news(reason):
+    value = inputs()
+    value['news-inbox']['deferred'] = [{'reason': reason}, {'reason': 'BATCH_BYTE_BUDGET'}, {'reason': reason}]
+    health = M['build'](links(value), [], NOW)['health']
+    assert health['news_storage_blocked']
+    assert health['news_storage_deferral_reasons'] == [reason]
+    assert health['news_status'] == 'FAILED'
+
+
+def test_incomplete_v2_receipt_does_not_invent_budget_headroom():
+    value = inputs()
+    value['checkpoint'] = {'format': 'CC001-PILOT-STATE-v2', 'expanded_bytes': 144828495,
+                           'active_expanded_bytes': 18055168}
+    health = M['build'](value, [], NOW)['health']
+    assert health['checkpoint_limit_bytes'] is None
+    assert health['active_limit_bytes'] is None
+    assert health['active_headroom_bytes'] is None
+    assert health['storage_compressed_bytes'] is None
+    assert health['compressed_headroom_bytes'] is None
+
+
 def test_selection_is_deterministic_and_not_input_order_dependent():
     value = inputs()
     first = M['build'](value, [], NOW)['next_diligence_batch']

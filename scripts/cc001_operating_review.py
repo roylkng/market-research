@@ -30,6 +30,8 @@ POLICY = {
     'order': 'NEVER_ENRICHED_THEN_OLDEST_CONTEXT_THEN_SOURCE_HASH',
 }
 EXCEPTION_FLAGS = {'PRETAX_EXCEPTIONAL_ITEM_PRESENT', 'OTHER_INCOME_AT_LEAST_REPORTED_PBT', 'REPORTED_PRETAX_LOSS'}
+STORAGE_DEFERRALS = {'ACTIVE_STORAGE_HEADROOM_REQUIRED', 'ACTIVE_METADATA_HEADROOM_REQUIRED',
+                     'DURABLE_STORAGE_HEADROOM_REQUIRED', 'FREE_DISK_HEADROOM_REQUIRED'}
 
 
 def checked_report(value, time_key, cutoff):
@@ -46,6 +48,28 @@ def positive(value):
 
 def identity(card):
     return card['symbol'], card['isin'], card['scope']
+
+
+def checkpoint_health(checkpoint):
+    """Display retained budgets without treating restored v2 originals as metadata."""
+    split = checkpoint.get('format') == 'CC001-PILOT-STATE-v2'
+    expanded = checkpoint['expanded_bytes']
+    legacy_limit = None if split else 128 * 1024 * 1024
+    result = {'checkpoint_format': checkpoint.get('format'),
+              'checkpoint_expanded_bytes': expanded, 'checkpoint_limit_bytes': legacy_limit,
+              'checkpoint_headroom_bytes': legacy_limit - expanded if legacy_limit is not None else None}
+    if split:
+        for key in ('active_expanded_bytes', 'active_limit_bytes',
+                    'storage_compressed_bytes', 'compressed_limit_bytes'):
+            result[key] = checkpoint.get(key)
+        for label, used, bound in (('active', 'active_expanded_bytes', 'active_limit_bytes'),
+                                   ('compressed', 'storage_compressed_bytes', 'compressed_limit_bytes')):
+            result[label + '_headroom_bytes'] = (
+                result[bound] - result[used] if result[bound] is not None and result[used] is not None else None)
+    result['checkpoint_budget_basis'] = ('V2_ACTIVE_METADATA_AND_TOTAL_COMPRESSED_STORAGE' if split else
+                                         'V1_COMBINED_EXPANDED_WORKSPACE')
+    result['storage_admission_status'] = 'NOT_EVALUATED_FROM_RETAINED_CHECKPOINT'
+    return result
 
 
 def build(inputs: dict, decisions: list, as_of: str) -> dict:
@@ -193,7 +217,9 @@ def build(inputs: dict, decisions: list, as_of: str) -> dict:
     selected += pool[:POLICY['exploration_slots']]
     counts = latest['coverage']['counts']
     news = reports['news-inbox']
-    blocked_storage = any(d.get('reason') == 'ACTIVE_STORAGE_HEADROOM_REQUIRED' for d in news['deferred'])
+    storage_reasons = sorted({reason for d in news['deferred'] if isinstance(reason := d.get('reason'), str)
+                              and (reason in STORAGE_DEFERRALS or
+                                   reason.startswith('DURABLE_STORAGE_VERIFICATION_FAILED:'))})
     age = (cutoff - timestamp(latest['recorded_at'])).total_seconds() / 3600
     selected_ids = {c['isin'] for c in selected}
     result = {
@@ -202,9 +228,9 @@ def build(inputs: dict, decisions: list, as_of: str) -> dict:
         'snapshot_recorded_at': latest['recorded_at'], 'snapshot_age_hours': age,
         'source_commit': latest['source_commit'], 'source_run_url': latest['run_url'],
         'health': {'snapshot_stale': age > POLICY['source_observation_stale_hours'],
-                   'news_status': latest['news_reader_status'], 'news_storage_blocked': blocked_storage,
-                   'checkpoint_expanded_bytes': checkpoint['expanded_bytes'],
-                   'checkpoint_limit_bytes': 128 * 1024 * 1024,
+                   'news_status': latest['news_reader_status'], 'news_storage_blocked': bool(storage_reasons),
+                   'news_storage_deferral_reasons': storage_reasons,
+                   **checkpoint_health(checkpoint),
                    'raw_source_deletion_or_limit_increase': False},
         'funnel': {'processed_financial_documents': counts.get('EXTRACTED', 0),
                    'pending_financial_documents': counts.get('PENDING', 0),
