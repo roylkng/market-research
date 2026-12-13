@@ -580,7 +580,16 @@ def build(repo: Path, cc001_dir: Path, as_of: date, followthrough: Path | None =
         cc[name] = read(path, "EXTERNAL_CC001_STATE_EXPORT")
     latest, checkpoint, news = cc["latest"], cc["checkpoint"], cc["news_inbox"]
     expanded = checkpoint.get("expanded_bytes")
-    cc_status = {"freshness": freshness(latest.get("recorded_at"), as_of),
+    cc_status = {"freshness": {**freshness(latest.get("recorded_at"), as_of),
+                              "basis": "STATE_EXPORT_CLOCK_ONLY",
+                              "establishes_fresh_acquisition": False},
+                 "evidence_freshness": {
+                     "last_capture": freshness(latest.get("last_capture_at"), as_of),
+                     "last_financial_source_capture": freshness(latest.get("last_financial_source_capture_at"), as_of),
+                     "last_financial_extraction": freshness(latest.get("last_financial_extraction_at"), as_of),
+                     "limits": "Capture clocks can include price or other context responses. Extraction clocks can reflect reprocessing. Neither proves complete market coverage or accepted facts."},
+                 "capture_count": latest.get("capture_count"),
+                 "intake_step_outcome": latest.get("intake_step_outcome"),
                  "coverage": latest.get("coverage"),
                  "unreviewed_period_records": latest.get("unreviewed"),
                  "active_period_records": latest.get("active_period_records"),
@@ -588,6 +597,7 @@ def build(repo: Path, cc001_dir: Path, as_of: date, followthrough: Path | None =
                  "news_status": latest.get("news_reader_status"),
                  "price_context_status": latest.get("price_context_status"),
                  "news_coverage": news.get("coverage"), "news_deferred": news.get("deferred"),
+                 "news_failures": news.get("failures"), "news_bytes_acquired": news.get("bytes_acquired"),
                  "expanded_bytes": expanded,
                  **checkpoint_budgets(checkpoint),
                  "source_commit": latest.get("source_commit"), "run_url": latest.get("run_url")}

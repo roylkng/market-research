@@ -82,6 +82,8 @@ jobs:
       - name: Export research desk and checkpoint durable state
         id: export_state
         if: always() && steps.state.outputs.ready == 'true'
+        env:
+          CC_INTAKE_OUTCOME: ${{ steps.intake.outcome }}
         shell: bash
         run: |
           set -euo pipefail
@@ -118,6 +120,7 @@ jobs:
           python - <<'PY'
           import json, os
           from pathlib import Path
+          from marketlab.company_change import timestamp
           from marketlab.company_change_discovery import coverage
           from marketlab.company_change_store import EvidenceStore
           business = json.loads(Path(os.environ['CC_STATE'], 'business-changes.json').read_text()) if os.environ['CC_COMPARISON_OK'] == 'true' else None
@@ -127,8 +130,17 @@ jobs:
           news = json.loads(Path(os.environ['CC_STATE'], 'news-inbox.json').read_text()) if os.environ['CC_NEWS_OK'] == 'true' else None
           with EvidenceStore(Path(os.environ['CC_WORKSPACE'])) as store:
               snapshot = store.snapshot()
+              capture_clocks = [timestamp(r[0]) for r in store.db.execute('SELECT captured_at FROM captures')]
+              financial_source_clocks = [timestamp(r[0]) for r in store.db.execute(
+                  'SELECT DISTINCT c.captured_at FROM captures c JOIN extractions e ON e.capture_id = c.id')]
+              extraction_clocks = [timestamp(r['known_at']) for r in snapshot['history']]
               latest = {'coverage': coverage(store), 'active_period_records': len(snapshot['active']),
                         'extraction_versions': len(snapshot['history']), 'recorded_at': snapshot['as_of'],
+                        'capture_count': len(capture_clocks),
+                        'last_capture_at': max(capture_clocks).isoformat() if capture_clocks else None,
+                        'last_financial_source_capture_at': max(financial_source_clocks).isoformat() if financial_source_clocks else None,
+                        'last_financial_extraction_at': max(extraction_clocks).isoformat() if extraction_clocks else None,
+                        'intake_step_outcome': os.environ['CC_INTAKE_OUTCOME'],
                         'unreviewed': sum(r['review_status'] == 'UNREVIEWED' for r in snapshot['active']),
                         'business_change_status': 'SUCCESS' if business else 'FAILED',
                         'business_change_counts': business['counts'] if business else None,

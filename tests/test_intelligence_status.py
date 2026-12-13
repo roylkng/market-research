@@ -76,6 +76,29 @@ def test_malformed_sources_are_retained_and_do_not_hide_independent_lanes(tmp_pa
     assert len(independent["cases"]["records"]) == 1
 
 
+def test_fresh_export_does_not_refresh_old_or_unknown_source_evidence(tmp_path):
+    repo, exports = tmp_path / "repo", tmp_path / "exports"
+    latest = {"recorded_at": "2026-12-13T10:00:00+00:00", "intake_step_outcome": "failure",
+              "last_capture_at": "2026-12-12T09:00:00+00:00",
+              "last_financial_source_capture_at": "2026-11-26T23:22:08+00:00",
+              "last_financial_extraction_at": "2026-12-13T09:30:00+00:00", "capture_count": 951}
+    put(exports, "latest.json", latest)
+    put(exports, "news-inbox.json", {"bytes_acquired": 0, "failures": [{"reason": "HTTP 403"}]})
+    cc = status.build(repo, exports, AS_OF)["cc001"]
+    assert cc["freshness"]["status"] == "WITHIN_ONE_CALENDAR_DAY"
+    assert cc["freshness"]["basis"] == "STATE_EXPORT_CLOCK_ONLY"
+    assert cc["freshness"]["establishes_fresh_acquisition"] is False
+    assert cc["evidence_freshness"]["last_financial_source_capture"]["status"] == "STALE"
+    assert cc["evidence_freshness"]["last_financial_extraction"]["status"] == "WITHIN_ONE_CALENDAR_DAY"
+    assert cc["capture_count"] == 951 and cc["intake_step_outcome"] == "failure"
+    assert cc["news_bytes_acquired"] == 0 and len(cc["news_failures"]) == 1
+    put(exports, "latest.json", {"recorded_at": latest["recorded_at"]})
+    old = status.build(repo, exports, AS_OF)["cc001"]
+    assert old["evidence_freshness"]["last_capture"]["status"] == "UNKNOWN"
+    assert old["evidence_freshness"]["last_financial_source_capture"]["status"] == "UNKNOWN"
+    assert old["capture_count"] is None
+
+
 def test_assisted_arms_do_not_silently_expand_the_fixed_cohort_or_merge_targets():
     a = {"symbol": "A", "isin": "ISIN_A", "scope": "CONSOLIDATED", "target": "OWNER_PAT"}
     b = {"symbol": "B", "isin": "ISIN_B", "scope": "STANDALONE", "target": "PAT"}
