@@ -1,0 +1,135 @@
+{
+  "routing_file": "publication_20261214/event_routing/first-run-question-routing.json",
+  "events": [
+    {
+      "event_id": "E03",
+      "label": "unreviewed discovery cue",
+      "identity": {
+        "symbol": "CMSINFO",
+        "isin": "INE925R01014",
+        "issuer_name": "CMS Info Systems Limited",
+        "series": "EQ",
+        "master_csv_line": 500
+      },
+      "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+      "candidate_id": "9027cde1ed1c331cbc6e590b6968c238c6da5d8f03b58b69a60321e9a7cf1da5",
+      "published_at_utc": "2026-12-08T13:28:19+00:00",
+      "published_at_ist": "2026-12-08T18:58:19+05:30",
+      "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+      "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+      "candidate_state": "PENDING",
+      "attempts": 0,
+      "lane": "financials",
+      "scope": "STANDALONE",
+      "period_end": "2026-09-30",
+      "subject": "Integrated financials",
+      "existing_subject_family": "FINANCIALS",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764218_08122026065818_WEB.xml",
+      "raw_row_sha256": "3b92c43e4956db4b29716e0a4375f55dc98350f598cbba256b50d8aeefe2760c",
+      "source_response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+      "source_response_observed_at": "2026-12-13T20:32:42.832243+00:00",
+      "source_row_index_zero_based": 75,
+      "source_row_cue_fields": {
+        "type": "Integrated Filing- Financials",
+        "type_Sub": "Revision",
+        "consolidated": "Standalone",
+        "qe_Date": "30-SEP-2026",
+        "creation_Date": "08-Dec-2026 18:58:19",
+        "revised_Date": "08-DEC-2026 18:58:06",
+        "revision_Remark": null
+      },
+      "question": {
+        "id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+        "question": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+        "isin": "INE925R01014",
+        "mechanisms": [
+          "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+          "WORKING_CAPITAL_TO_OWNER_CASH",
+          "CUSTOMER_PROGRAM_TO_CASH"
+        ],
+        "locator": "/rows/1"
+      },
+      "routing": {
+        "relevance": "POTENTIAL_QUESTION_EVIDENCE",
+        "cue_family": "FINANCIAL_REVISION",
+        "explicit_cues": [
+          "lane=financials",
+          "type_Sub=Revision",
+          "scope=STANDALONE",
+          "period_end=2026-09-30"
+        ],
+        "next_bounded_review": "Compare the revised filing with the retained filing for this same scope and period, then identify any changed cash-settlement, capital-creditor, advance, or collection input. No revised amount is asserted.",
+        "question_resolved": false
+      },
+      "original_attachment_reviewed_in_join": false,
+      "issuer_fact_accepted": false,
+      "decision_promoted": false,
+      "forecast_link_created": false
+    },
+    {
+      "event_id": "E04",
+      "label": "unreviewed discovery cue",
+      "identity": {
+        "symbol": "CMSINFO",
+        "isin": "INE925R01014",
+        "issuer_name": "CMS Info Systems Limited",
+        "series": "EQ",
+        "master_csv_line": 500
+      },
+      "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+      "candidate_id": "f5e9a4870400cbfab347f42105b150855690f13044ef21b64003974958134fc7",
+      "published_at_utc": "2026-12-08T13:28:47+00:00",
+      "published_at_ist": "2026-12-08T18:58:47+05:30",
+      "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+      "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+      "candidate_state": "PENDING",
+      "attempts": 0,
+      "lane": "financials",
+      "scope": "CONSOLIDATED",
+      "period_end": "2026-09-30",
+      "subject": "Integrated financials",
+      "existing_subject_family": "FINANCIALS",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764220_08122026065847_WEB.xml",
+      "raw_row_sha256": "0982823bd122d6bae1cad60f3f8b6afcac7c13f59a5a30d1852199a6d8091d54",
+      "source_response_sha256": "7e6b127e4e6c71e9414c141fcda8a83270f1247fe80b479accd9042178e828ce",
+      "source_response_observed_at": "2026-12-13T20:32:42.832243+00:00",
+      "source_row_index_zero_based": 74,
+      "source_row_cue_fields": {
+        "type": "Integrated Filing- Financials",
+        "type_Sub": "Revision",
+        "consolidated": "Consolidated",
+        "qe_Date": "30-SEP-2026",
+        "creation_Date": "08-Dec-2026 18:58:47",
+        "revised_Date": "08-DEC-2026 18:58:09",
+        "revision_Remark": null
+      },
+      "question": {
+        "id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+        "question": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+        "isin": "INE925R01014",
+        "mechanisms": [
+          "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+          "WORKING_CAPITAL_TO_OWNER_CASH",
+          "CUSTOMER_PROGRAM_TO_CASH"
+        ],
+        "locator": "/rows/1"
+      },
+      "routing": {
+        "relevance": "POTENTIAL_QUESTION_EVIDENCE",
+        "cue_family": "FINANCIAL_REVISION",
+        "explicit_cues": [
+          "lane=financials",
+          "type_Sub=Revision",
+          "scope=CONSOLIDATED",
+          "period_end=2026-09-30"
+        ],
+        "next_bounded_review": "Compare the revised filing with the retained filing for this same scope and period, then identify any changed cash-settlement, capital-creditor, advance, or collection input. No revised amount is asserted.",
+        "question_resolved": false
+      },
+      "original_attachment_reviewed_in_join": false,
+      "issuer_fact_accepted": false,
+      "decision_promoted": false,
+      "forecast_link_created": false
+    }
+  ]
+}

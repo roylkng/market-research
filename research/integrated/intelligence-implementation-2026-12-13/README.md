@@ -2,6 +2,8 @@
 
 **13 December 2026.** This packet implements the next bounded step after the [approach audit](../intelligence-approach-audit-2026-12-13/README.md). The objective is evidence that survives, decisions that can be traced, and outcomes that can change the method.
 
+**14 December status update:** Publication is now authorized and completed. PR647 and PR648 are merged, the 13-snapshot recovery is active, and the repaired run verifies recent news acquisition and persistence with partial financial intake. The dated 13 December blocker below remains historical. See the [14 December activation assessment and runtime receipts](../intelligence-activation-2026-12-14/README.md).
+
 ## What changed
 
 | Operating gap | Implemented change | What the result establishes |

@@ -1,0 +1,127 @@
+{
+  "before_state": "fa66970396fb06bcade1444a05eaed8d62047c24",
+  "after_state": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+  "before": {
+    "capture_count": 951,
+    "distinct_raw_hashes": 529,
+    "last_capture_at": "2026-12-13T05:45:19.056436+00:00",
+    "last_financial_source_capture_at": "2026-12-13T05:45:02.164539+00:00",
+    "last_financial_extraction_at": "2026-12-13T05:45:02.164872+00:00",
+    "extraction_versions": 841,
+    "active_period_event_keys": 831,
+    "discovered_rows": 8043,
+    "discovery_states": {
+      "EXTRACTED": 430,
+      "FAILED": 3,
+      "NEEDS_SEMANTIC_MAPPING": 6448,
+      "PENDING": 1162
+    },
+    "all_recipe_news_readings": 4,
+    "all_recipe_news_attempts": 4
+  },
+  "after": {
+    "capture_count": 1031,
+    "distinct_raw_hashes": 571,
+    "last_capture_at": "2026-12-13T20:33:23.201760+00:00",
+    "last_financial_source_capture_at": "2026-12-13T20:33:01.445571+00:00",
+    "last_financial_extraction_at": "2026-12-13T20:33:01.446194+00:00",
+    "extraction_versions": 915,
+    "active_period_event_keys": 903,
+    "discovered_rows": 9724,
+    "discovery_states": {
+      "EXTRACTED": 469,
+      "FAILED": 4,
+      "NEEDS_SEMANTIC_MAPPING": 8032,
+      "PENDING": 1219
+    },
+    "all_recipe_news_readings": 4,
+    "all_recipe_news_attempts": 4
+  },
+  "delta": {
+    "capture_count": 80,
+    "distinct_raw_hashes": 42,
+    "extraction_versions": 74,
+    "active_period_event_keys": 72,
+    "discovered_rows": 1681,
+    "all_recipe_news_readings": 0,
+    "all_recipe_news_attempts": 0
+  },
+  "preserved_immutable_tables": {
+    "captures": {
+      "before_count": 951,
+      "after_count": 1031,
+      "missing_count": 0,
+      "changed_count": 0
+    },
+    "extractions": {
+      "before_count": 841,
+      "after_count": 915,
+      "missing_count": 0,
+      "changed_count": 0
+    },
+    "cc_discovery_batches": {
+      "before_count": 11,
+      "after_count": 12,
+      "missing_count": 0,
+      "changed_count": 0
+    },
+    "cc_news_readings": {
+      "before_count": 4,
+      "after_count": 4,
+      "missing_count": 0,
+      "changed_count": 0
+    },
+    "cc_news_attempts": {
+      "before_count": 4,
+      "after_count": 4,
+      "missing_count": 0,
+      "changed_count": 0
+    },
+    "reviews": {
+      "before_count": 0,
+      "after_count": 0,
+      "missing_count": 0,
+      "changed_count": 0
+    },
+    "decisions": {
+      "before_count": 0,
+      "after_count": 0,
+      "missing_count": 0,
+      "changed_count": 0
+    }
+  },
+  "checkpoint_and_uncheckpointed_database_logical_values_identical": true,
+  "persisted_latest_fields_match_database": true,
+  "new_capture_count": 80,
+  "new_financial_capture_records": 74,
+  "new_financial_distinct_document_hashes": 39,
+  "new_capture_lanes": {
+    "FINANCIAL_RECIPE_CAPTURE": 74,
+    "CC001-CONTEXT-v1": 6
+  },
+  "new_capture_first_at": "2026-12-13T20:32:45.725265+00:00",
+  "new_capture_last_at": "2026-12-13T20:33:23.201760+00:00",
+  "current_news_recipe": "1723138f07a0fa83b5d0f01d7ae7126413c49e6d6a1e9a8eaf3abbf19df2571f",
+  "current_recipe_news_readings": 0,
+  "news_bytes_acquired": 0,
+  "news_failures": [],
+  "news_deferred": [
+    {
+      "candidate_id": "4df2a796fe60078b253c70e3d3989fb58c2f47bd14cb402a094f32756e1430cc",
+      "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+    },
+    {
+      "candidate_id": "1be4f9faf621d858e6f36fc18871d102e1e74d5b9f549f4cd9ec442c19f4125c",
+      "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+    },
+    {
+      "candidate_id": "2138d6b5c5d38cca714b6645a178bbb163cd695224fa20372379b4ea98afd4bd",
+      "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+    },
+    {
+      "candidate_id": "6d8e2ce61a1691fc48e82a16fbfd13f68c574a0848a2cd6e6f59d373b08ae312",
+      "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+    }
+  ],
+  "limits": "Source capture is distinct from fact review, economic event verification, and predictive validation. Existing four historical news readings remain in the database under their original recipe."
+}

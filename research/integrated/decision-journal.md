@@ -689,3 +689,23 @@ All 13 available failed-run snapshots are now preserved in a local chronological
 The complete current source store plus metadata uses 25,745,927 compressed bytes under the existing 83,886,080-byte active bound. Final restore and bounded news storage admission succeed locally. This does not demonstrate a fresh acquisition run or acceptance of the 831 unreviewed CC001 period records.
 
 Automatic approval review rejected the GitHub push because explicit permission to disclose the recovered research and source artifacts to the public `roylkng/market-research` destination was not established to its satisfaction. The code branch and recovery chain remain local. No workaround, PR, merge or remote CI run was attempted after that rejection. Remote main and cc001-state were checked unchanged. The exact approval needed is publication of these prepared code, company-research and source-history changes to that named public repository, followed by review and successful CI before merge and runtime verification.
+
+
+## 14 December 2026 IST: activation, retained failure and method correction
+
+The earlier publication blocker is superseded by verified publication, not erased. Thirteen source snapshots retain exact trees, source bytes and original clocks, with actual publication dates. Active state advanced from `e39eb657` to `fa669703`. PR647 merged as `6973c831` after 11 successful workflows.
+
+First run 49160187783 failed overall but persisted `a624b15a`, retaining 39 financial originals. Active period records rose from 831 to 903, all unreviewed. All four news candidates were deferred because conservative admission counted generated reports and uncheckpointed originals. UTKARSHBNK's unsupported context remained excluded.
+
+PR648 merged as `eae34a49` after successful CI. Existing lossless archiving and checkpoint saving now precede news admission while the final archive, checkpoint, budgets and acceptance rules remain. Retained-state replay reduced the estimate from 90,221,345 to 56,814,382 bytes under the unchanged 83,886,080-byte limit.
+
+Second run 49161868021 separately verified actual acquisition and persisted `f01a0cc3`. Four PDFs published on 12–13 December were captured around 02:19 IST on 14 December. Three readings have quoted passages, while EMIL requires manual review. All remain unreviewed. Another 39 financial originals and 78 extraction versions brought active periods to 979, all unreviewed. Financial documents were published on 3 November and first seen on 7 November. The unsupported-context failure still surfaces the overall partial-intake failure.
+
+The methodological correction is to count linked decisions and outcomes. The broader audit has 92 symbols and 128 episodes ending 10 December. Its earlier 98-symbol description remains unreconciled. Official 11 December quotes preserve original missing outcomes and prior statuses. Seven-name 20, 60 and 120-session outcomes remain immature.
+
+Initial routing matched seven cues across five watched issuers. Two CMS scopes and Tega's subsidiary update became three potential review targets, with four low-relevance cues retained. At this triage stage, all were unreviewed and resolved no question. The next gate is a dated source that changes or explicitly preserves a judgment, a linked forecast and a later eligible outcome. Neither the two 13 December reports nor this triage clears the existing company conditions.
+
+
+**Completed CMS review:** Two exact primary revisions published on 8 December were acquired on 14 December at about 02:26 IST. Standalone and consolidated scopes, H1 cash flows and Q2 results remain separate. Consolidated H1 operating cash of ₹177.255 crore and asset cash payments of ₹149.442 crore repeat retained case inputs. Neither source supplies the missing settlement, statutory-to-management asset-cash or named-cohort collection reconciliation. CMS retains ACTIVE_CONDITIONAL_CASH_CANDIDATE_NO_PROMOTION, with zero questions resolved. The exact whole-document revision delta remains unknown without preceding same-scope XMLs. This assisted no-change review does not rewrite automated review counts or create a forecast.
+
+[Activation, initial routing and later original-document review](intelligence-activation-2026-12-14/README.md).

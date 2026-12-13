@@ -1,0 +1,574 @@
+{
+  "schema": "cross-company-next-evidence-queue-v1",
+  "assessment_date_ist": "2026-12-14",
+  "generated_at_utc": "2026-12-13T19:51:33.262423+00:00",
+  "source_repository": "roylkng/market-research",
+  "inspected_local_commit": "7bebb34fbac0646b3e743055518a22a2cb2ad95e",
+  "purpose": "Prioritize reusable evidence work across existing company theses without producing new case studies or converting uncertainty into an indefinite veto.",
+  "scope": {
+    "companies": 5,
+    "market_wide_scan": false,
+    "current_price_review": false,
+    "latest_tracked_substantive_decision_date_located": "2026-12-10",
+    "source_scope_limit": "The latest substantive cases located for these five names in the inspected tracked checkout are dated 10 December. The 13 December persistence and followthrough packet does not supersede their investment theses. The two separately referenced 13 December chat research reports were not read for this synthesis, so this is not an assertion about the newest research in every location.",
+    "factual_claim_status": "IMPORTED_PRIOR_RESEARCH",
+    "new_source_or_semantic_validation": false,
+    "ranking_interpretation": "Research work order and event routing, not expected-return or stock ranking.",
+    "new_recommendation": false,
+    "portfolio_action": null,
+    "forecast_links_created": 0,
+    "review_dates": "Event-driven. No new event dates or deadlines inferred."
+  },
+  "shared_workstreams": [
+    {
+      "id": "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+      "question": "Which legal entity has which cash or drawable instrument, for which use and time, after commitments and restrictions?",
+      "companies": [
+        "SHARDAMOTR",
+        "CMSINFO",
+        "PRICOLLTD",
+        "VINCOFE"
+      ],
+      "reusable_evidence_fields": [
+        "legal_entity",
+        "as_of_date",
+        "cash_or_instrument",
+        "received_or_drawn",
+        "undrawn_amount",
+        "permitted_use",
+        "restrictions",
+        "committed_uses",
+        "repayment",
+        "source"
+      ],
+      "boundary": "A treasury balance, guarantee, fundraising authorization, group facility and eligible project funding are different facts."
+    },
+    {
+      "id": "WORKING_CAPITAL_TO_OWNER_CASH",
+      "question": "Does cash improvement come from repeat customer economics or timing, reclassification and supplier/customer financing?",
+      "companies": [
+        "SHARDAMOTR",
+        "CMSINFO",
+        "RATEGAIN"
+      ],
+      "reusable_evidence_fields": [
+        "reporting_perimeter",
+        "customer_collections",
+        "receivables",
+        "inventory",
+        "payables",
+        "cash_capex",
+        "lease_and_finance_cash",
+        "nonrecurring_movements"
+      ],
+      "boundary": "Reported profit and CFO are not automatically recurring cash available to owners."
+    },
+    {
+      "id": "CUSTOMER_PROGRAM_TO_CASH",
+      "question": "Which stage has been reached from announcement to commitment, funding, delivery, collection and repeat contribution?",
+      "companies": [
+        "SHARDAMOTR",
+        "CMSINFO",
+        "PRICOLLTD",
+        "VINCOFE",
+        "RATEGAIN"
+      ],
+      "reusable_evidence_fields": [
+        "customer_or_program",
+        "stage",
+        "volume_terms",
+        "price_or_margin_terms",
+        "required_investment",
+        "acceptance",
+        "collection",
+        "renewal"
+      ],
+      "boundary": "Treat stage changes as evidence. Future demand and margin remain scenarios, not missing historical facts."
+    },
+    {
+      "id": "PER_SHARE_CLAIMS",
+      "question": "What part of improving business cash reaches each existing shareholder after financing, dilution and employee claims?",
+      "companies": [
+        "VINCOFE",
+        "RATEGAIN"
+      ],
+      "reusable_evidence_fields": [
+        "issued_shares",
+        "contingent_issuance",
+        "actual_cash_received",
+        "financing_cost",
+        "employee_claims",
+        "use_of_proceeds"
+      ],
+      "boundary": "Optional issuance and promised proceeds are not current shares or collected cash."
+    }
+  ],
+  "execution_rule": {
+    "first_pass": "Reconcile finite reported facts across companies using the shared fields. Sharda remains the prior queue’s first new name to deepen. CMS and Pricol have bounded attribution and entity-allocation tasks. Vintage requires verification of the status of claimed funding commitments.",
+    "event_lane": "Route new original disclosures to the relevant unresolved question. RateGain primarily requires operating and cash delivery, not another financing announcement.",
+    "stop_rule": "If no new evidence changes a material fact or scenario range, retain the dated disposition and record no change. Do not manufacture a new valuation variant to simulate progress.",
+    "success_measure": "A new observation changes or narrows an explicitly identified assumption, with the old judgment preserved and the decision consequence recorded. Note count and artifact count are not the measure."
+  },
+  "rows": [
+    {
+      "queue_id": "SHARDA-CAPITAL-AVAILABILITY",
+      "company": "Sharda Motor Industries",
+      "symbol": "SHARDAMOTR",
+      "isin": "INE597I01028",
+      "prior_decision": {
+        "decision_date_ist": "2026-12-10",
+        "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/decisions.json",
+        "disposition_literal": "PRIORITIZE_FUNDED_CASH_AND_TREASURY_RECONCILIATION",
+        "disposition_locator": {
+          "json_pointer": "/companies/0/action"
+        },
+        "status": "IMPORTED_PRIOR_DISPOSITION_NOT_FRESHLY_ENDORSED"
+      },
+      "queue_lane": "RECONCILE_REPORTED_FACTS",
+      "material_economic_unknown": "How much treasury is realizable and uncommitted after known program, tooling, lease and working-capital obligations, and what operating cash survives reversal of supplier funding?",
+      "unknowns": [
+        {
+          "type": "RECOVERABLE_FACTUAL_GAP",
+          "description": "The same-period annual investment-note difference, holdings restrictions and already committed program cash can be investigated in existing original schedules or a sufficiently specific subsequent disclosure. Availability of a public resolution is not assumed."
+        },
+        {
+          "type": "FUTURE_SCENARIO_UNCERTAINTY",
+          "description": "Future OEM volumes, payable terms, program margins and returns from adjacent technologies remain uncertain. A license or lifetime award does not establish future cash."
+        }
+      ],
+      "next_observable_event": {
+        "event": "A reconciled issuer investment schedule and awarded-program spending disclosure identifying restrictions, committed uses, tooling payments and customer cash terms.",
+        "date": null,
+        "timing": "EVENT_DRIVEN_NO_DATE_ASSIGNED",
+        "public_document_targets": [
+          "Investment notes and fair-value hierarchy for the same reporting period",
+          "Current holdings and capital-commitment schedules",
+          "Program-level tooling, launch and working-capital disclosures"
+        ]
+      },
+      "decision_change": {
+        "if_supportive": "Replace the assumed treasury credit and historical cash diagnostic with an evidenced opening capital position, then progress the existing discovery to conditional full underwriting.",
+        "if_adverse": "Reduce treasury available to shareholders or revise the cash range when committed uses or payable normalization absorb it. Do not infer misconduct from the unresolved note difference."
+      },
+      "decision_boundary": "Resolve material present obligations and the accounting bridge. Future cash growth is modeled as a range, not required to be proven before a dated judgment. Cash used to fund growth cannot also receive a terminal treasury credit.",
+      "shared_mechanisms": [
+        "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+        "WORKING_CAPITAL_TO_OWNER_CASH",
+        "CUSTOMER_PROGRAM_TO_CASH"
+      ],
+      "evidence": [
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/decisions.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/companies/0"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/sharda-case.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Treasury, leases and the unresolved ₹200 crore disclosure bridge"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/sharda-case.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Cash bridge: the favorable number has a financing component"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/sharda-case.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "The next decision"
+        }
+      ],
+      "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+      "new_sources_acquired": false,
+      "new_recommendation": false,
+      "forecast_link": null
+    },
+    {
+      "queue_id": "CMS-SETTLEMENT-AND-REPLACEMENT",
+      "company": "CMS Info Systems",
+      "symbol": "CMSINFO",
+      "isin": "INE925R01014",
+      "prior_decision": {
+        "decision_date_ist": "2026-12-10",
+        "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+        "disposition_literal": "ACTIVE_CONDITIONAL_CASH_CANDIDATE_NO_PROMOTION",
+        "disposition_locator": {
+          "json_pointer": "/research_disposition"
+        },
+        "status": "IMPORTED_PRIOR_DISPOSITION_NOT_FRESHLY_ENDORSED"
+      },
+      "queue_lane": "RECONCILE_REPORTED_FACTS",
+      "material_economic_unknown": "Which cash payments belong to acquisition settlement, old capital creditors, advances and recurring equipment renewal, and how much financed-customer value has actually been collected?",
+      "unknowns": [
+        {
+          "type": "RECOVERABLE_FACTUAL_GAP",
+          "description": "Outstanding FSS consideration and its cash-versus-receivable offset, the H1 statutory-to-management capex bridge, and identified receivable-cohort collections are finite reconciliation questions."
+        },
+        {
+          "type": "FUTURE_SCENARIO_UNCERTAINTY",
+          "description": "Long-run replacement cost, equipment life, customer-funded ownership mix and renewal margins remain uncertain. One low spending year cannot establish a permanent maintenance budget."
+        }
+      ],
+      "next_observable_event": {
+        "event": "An issuer-origin FSS final-settlement statement or financial-note roll-forward that identifies cash paid, receivable offsets and remaining obligations, accompanied by renewal or equipment-cohort economics when available.",
+        "date": null,
+        "timing": "EVENT_DRIVEN_NO_CURRENT_COMPLETION_ASSUMED",
+        "public_document_targets": [
+          "Transaction completion and settlement filing",
+          "Capital-creditor, advance and fixed-asset cash reconciliation",
+          "Customer-financing roll-forward and actual collection disclosures"
+        ]
+      },
+      "decision_change": {
+        "if_supportive": "Remove a finite settlement reserve only when already settled or included elsewhere, then reassess the existing conditional cash thesis using evidence for recurring spending.",
+        "if_adverse": "Retain or increase remaining cash obligations and challenge low-capex upside if lower spending reduces renewal quality or collection fails."
+      },
+      "decision_boundary": "Operating integration, accounting accrual and legal closing are separate stages. Receivables converted to a secured loan are not collected cash. A future permanent replacement floor is a scenario assumption, not a fact that can be certified by another arbitrary valuation sensitivity.",
+      "shared_mechanisms": [
+        "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+        "WORKING_CAPITAL_TO_OWNER_CASH",
+        "CUSTOMER_PROGRAM_TO_CASH"
+      ],
+      "evidence": [
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/highest_value_next_evidence"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/known_unknowns"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "FSS: the unresolved item is cash attribution"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Replacement and collections: what was already known"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Completed incremental judgment"
+        }
+      ],
+      "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+      "new_sources_acquired": false,
+      "new_recommendation": false,
+      "forecast_link": null
+    },
+    {
+      "queue_id": "PRICOL-ENTITY-FUNDING",
+      "company": "Pricol",
+      "symbol": "PRICOLLTD",
+      "isin": "INE726V01018",
+      "prior_decision": {
+        "decision_date_ist": "2026-12-10",
+        "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/decision.json",
+        "disposition_literal": "ACTIVE_UNDERWRITING_CONDITIONAL_PURCHASE_CASE_RETAINED",
+        "disposition_locator": {
+          "json_pointer": "/research_disposition"
+        },
+        "status": "IMPORTED_PRIOR_DISPOSITION_NOT_FRESHLY_ENDORSED"
+      },
+      "queue_lane": "RECONCILE_REPORTED_FACTS",
+      "material_economic_unknown": "Which legal entity can use the cash and credit, with what security, guarantees and lender consent, while funding the customer programs retained or transferred under the separation?",
+      "unknowns": [
+        {
+          "type": "RECOVERABLE_FACTUAL_GAP",
+          "description": "Present undrawn facilities, assigned security, guarantee schedules and disclosed transfer rules are factual questions. Final opening balances are a future disclosure, so not all amounts are currently recoverable."
+        },
+        {
+          "type": "FUTURE_SCENARIO_UNCERTAINTY",
+          "description": "Future lender terms and the commercial effect of delaying technology or capacity spending remain uncertain even after existing support is established."
+        }
+      ],
+      "next_observable_event": {
+        "event": "An executed facility, sufficiently specific credit disclosure or scheme allocation schedule matching borrower, available amount, permitted use, repayment, security and consent to the relevant customer programs.",
+        "date": null,
+        "timing": "EVENT_DRIVEN_PARTIAL_FACTS_CAN_RESOLVE_BEFORE_EFFECTIVE_SEPARATION",
+        "public_document_targets": [
+          "Entity-level debt, cash, guarantee and security schedule",
+          "Lender consent and sanctioned-versus-drawn terms",
+          "Scheme allocation disclosures or effective-scheme opening statements"
+        ]
+      },
+      "decision_change": {
+        "if_supportive": "Replace hypothetical entity cash allocation and financing ceilings with observed terms and update the retained conditional purchase case.",
+        "if_adverse": "Model slower investment, explicit financing cost or dilution if the affected entity lacks usable funding. Change operating delivery together with the investment pace."
+      },
+      "decision_boundary": "Parent guarantee authorization, rated facilities, existing borrowings and unused drawable credit are different quantities. Missing the model’s exact synthetic facility does not prove an absence of financing. Existing group credit does not automatically finance either future entity or any particular project.",
+      "shared_mechanisms": [
+        "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+        "CUSTOMER_PROGRAM_TO_CASH"
+      ],
+      "evidence": [
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/decision.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/next_decisive_evidence"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/decision.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/unresolved"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Four amounts that must remain separate"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Where cash and debt were located in September"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "What would now change the decision"
+        }
+      ],
+      "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+      "new_sources_acquired": false,
+      "new_recommendation": false,
+      "forecast_link": null
+    },
+    {
+      "queue_id": "VINTAGE-DRAWABLE-CAPITAL-AND-CUSTOMERS",
+      "company": "Vintage Coffee and Beverages",
+      "symbol": "VINCOFE",
+      "isin": "INE498Q01014",
+      "prior_decision": {
+        "decision_date_ist": "2026-12-10",
+        "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/decision.json",
+        "disposition_literal": "WATCH_FUNDING_AND_COMPLIANCE_EVIDENCE",
+        "disposition_locator": {
+          "json_pointer": "/research_disposition"
+        },
+        "status": "IMPORTED_PRIOR_DISPOSITION_NOT_FRESHLY_ENDORSED"
+      },
+      "queue_lane": "VERIFY_CLAIMED_COMMITMENTS_AND_TRACK_EXECUTION",
+      "material_economic_unknown": "Whether the post-amalgamation borrower has usable capital matched to remaining first-line invoices and startup working capital, and whether customer terms leave adequate contribution after financing and dilution.",
+      "unknowns": [
+        {
+          "type": "RECOVERABLE_FACTUAL_GAP",
+          "description": "Any already executed sanctions, draw conditions, negative-pledge consent, payments and new allotments can be verified. The previously observed authorization and issuer financing statements do not themselves establish those facts."
+        },
+        {
+          "type": "FUTURE_SCENARIO_UNCERTAINTY",
+          "description": "Whether optional warrants convert on time, proposed new finance executes, commissioning succeeds and customer interest becomes profitable repeat collections remains uncertain."
+        }
+      ],
+      "next_observable_event": {
+        "event": "A borrower-specific financing or allotment disclosure matched to the first-line payment schedule and permitted borrowing, followed by a binding customer acceptance or order disclosure with payment terms.",
+        "date": null,
+        "timing": "EVENT_DRIVEN_NO_COMMISSIONING_OR_FINANCING_DATE_INVENTED",
+        "public_document_targets": [
+          "Post-amalgamation sanction and security disclosures",
+          "Actual draw, allotment, warrant-conversion and utilization notices",
+          "Remaining capital invoices and startup working-capital requirements",
+          "Customer contract or acceptance terms and subsequent collections"
+        ]
+      },
+      "decision_change": {
+        "if_supportive": "Move from an illustrative residual-financing budget toward a funded conditional operating case, using the actual resulting share count and financing costs.",
+        "if_adverse": "Revise the project pace, dilution and owner-cash range when capital or commercial terms make the expansion less attractive per original share."
+      },
+      "decision_boundary": "Already spent issue proceeds are not available cash. Warrant exercise and fundraising authorizations are not receipts. Historical group or predecessor facility figures are not automatically eligible project finance after amalgamation. A modeled financing residual is not an observed current cash deficit. Compliance remediation stays a separate factual follow-up.",
+      "shared_mechanisms": [
+        "CAPITAL_AVAILABLE_TO_SPECIFIC_USE",
+        "CUSTOMER_PROGRAM_TO_CASH",
+        "PER_SHARE_CLAIMS"
+      ],
+      "evidence": [
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/decision.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/funding_gate"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/decision.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/integrity_gate"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/decision.json",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "json_pointer": "/reopen_conditions"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "1. Capital belongs to a dated share and cash ledger"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "3. A project budget is not a financing commitment"
+        },
+        {
+          "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "5. Customer value, execution and alignment"
+        }
+      ],
+      "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+      "new_sources_acquired": false,
+      "new_recommendation": false,
+      "forecast_link": null
+    },
+    {
+      "queue_id": "RATEGAIN-COMPARABLE-CASH-DELIVERY",
+      "company": "RateGain Travel Technologies",
+      "symbol": "RATEGAIN",
+      "isin": "INE0CLI01024",
+      "prior_decision": {
+        "decision_date_ist": "2026-12-10",
+        "path": "research/integrated/india-customer-cash-2026-12-10/rategain/README.md",
+        "disposition_literal": "BUY_CANDIDATE_FOR_POLICY_REVIEW",
+        "disposition_locator": {
+          "section": "Decision"
+        },
+        "status": "IMPORTED_PRIOR_DISPOSITION_NOT_FRESHLY_ENDORSED"
+      },
+      "queue_lane": "TRACK_OPERATING_DELIVERY",
+      "material_economic_unknown": "Whether comparable-perimeter growth and customer retention become cash after media, commercial spending, development, financing and employee claims, with enough margin to support the retained conditional thesis.",
+      "unknowns": [
+        {
+          "type": "RECOVERABLE_FACTUAL_GAP",
+          "description": "A consistent acquisition-perimeter bridge, reported cash/debt movements and properly scoped retention measures can be reconciled when their disclosures exist. DaaS and Distribution retention cannot be labeled whole-group retention."
+        },
+        {
+          "type": "FUTURE_SCENARIO_UNCERTAINTY",
+          "description": "Future competitive spending, media costs, customer retention, growth and operating margin remain scenario uncertainties. Financing completion does not resolve value capture."
+        }
+      ],
+      "next_observable_event": {
+        "event": "The next sufficiently detailed operating and cash disclosure reconciles comparable-perimeter revenue and margins to media and service spending, collections, debt movement and employee claims.",
+        "date": null,
+        "timing": "EVENT_DRIVEN_DISCLOSURE_DATE_NOT_ESTABLISHED",
+        "public_document_targets": [
+          "Comparable-perimeter operating result and acquisition bridge",
+          "Cash-flow and debt roll-forward",
+          "Segment-scoped paid-use, retention and customer collection evidence"
+        ]
+      },
+      "decision_change": {
+        "if_supportive": "Support or revise the prior conditional candidate’s working operating path without recycling the already cleared financing-execution gate.",
+        "if_adverse": "Reweight the analysis toward lower-margin or weaker cash-conversion scenarios and reassess the existing conditional judgment at a separately verified price."
+      },
+      "decision_boundary": "The prior financing-execution and original-loan-repayment gate remains cleared within the imported record. An exact coupon or universal customer cohort is not made a permanent prerequisite. An announcement, adjusted profit and collected cash remain distinct. No current price or new investment recommendation is supplied here.",
+      "shared_mechanisms": [
+        "WORKING_CAPITAL_TO_OWNER_CASH",
+        "CUSTOMER_PROGRAM_TO_CASH",
+        "PER_SHARE_CLAIMS"
+      ],
+      "evidence": [
+        {
+          "path": "research/integrated/india-customer-cash-2026-12-10/rategain/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Decision"
+        },
+        {
+          "path": "research/integrated/india-customer-cash-2026-12-10/rategain/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Competitive evidence advances beyond an AI launch"
+        },
+        {
+          "path": "research/integrated/india-customer-cash-2026-12-10/rategain/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Are we being too conservative?"
+        },
+        {
+          "path": "research/integrated/india-customer-cash-2026-12-10/rategain/README.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "What closes the next decision"
+        },
+        {
+          "path": "research/integrated/india-capacity-and-value-2026-12-10/market-and-scope.md",
+          "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+          "section": "Reference prices and scope"
+        }
+      ],
+      "continuity_note": "The later 10 December market-and-scope file records a continuity observation only and explicitly retains the prior valuation’s original price convention. It is not a later operating decision.",
+      "evidence_status": "IMPORTED_PRIOR_RESEARCH",
+      "new_sources_acquired": false,
+      "new_recommendation": false,
+      "forecast_link": null
+    }
+  ],
+  "source_files": [
+    {
+      "path": "research/integrated/india-capacity-and-value-2026-12-10/market-and-scope.md",
+      "bytes": 3537,
+      "sha256": "2302aa600f6a36739797cce650a71433b67551124120f7540a9727cde20f1434",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-customer-cash-2026-12-10/rategain/README.md",
+      "bytes": 15028,
+      "sha256": "d24eddd38c1623ca6e3e82ffb2611a7c8b5039c948c38ebb17c0d1681a00b42b",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/README.md",
+      "bytes": 10802,
+      "sha256": "25e335a1520da96442524617200a7e2b035666e11dd06dad4bafcf4442db8aca",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+      "bytes": 2541,
+      "sha256": "ba105349bba2a2dd417a426d628b18093ecca0e8b74a58a8f01937db078fd047",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/decisions.json",
+      "bytes": 7171,
+      "sha256": "a025d0a3cfa0e5232f85b0afde00e1ca834d6d837d4a3742e3613849b49318ed",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/sharda-case.md",
+      "bytes": 18476,
+      "sha256": "cc347a7fc6ec43a7511db4a86a906598a23105c855fe14c87447e16477b65de9",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/README.md",
+      "bytes": 9950,
+      "sha256": "67571917da38b707a411e1d7e50a7532f64009684f0c81ba47ba2144b32f07f9",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/decision.json",
+      "bytes": 1553,
+      "sha256": "d4465073956307847bb6737e6d4430a5c0b3f4e1a6db0ce62051ff0dcf5a0d86",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/README.md",
+      "bytes": 21792,
+      "sha256": "85dc5818c63fb3086fe8aad7d6cc6b3f9693d24f14981b5ef2a3c798b39f6ea1",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    },
+    {
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/decision.json",
+      "bytes": 5476,
+      "sha256": "e6e855dabe43a4fb8f345e2919f928785b81bab109392c636f5294935eb10485",
+      "status": "TRACKED_RESEARCH_BYTES_READ_AND_HASHED_NOT_ORIGINAL_ISSUER_REVALIDATION"
+    }
+  ],
+  "validation": {
+    "paths_tracked_and_read": 10,
+    "all_json_pointers_resolved": true,
+    "all_section_headings_found": true,
+    "literal_prior_dispositions_matched": true,
+    "original_issuer_bytes_revalidated": false
+  }
+}

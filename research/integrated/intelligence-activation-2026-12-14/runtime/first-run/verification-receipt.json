@@ -1,0 +1,270 @@
+{
+  "schema": "CC001-RUNTIME-AUDIT-v1",
+  "finalized_at_utc": "2026-12-13T20:41:23Z",
+  "audit_status": "PARTIAL_INTAKE_AND_NEWS_FAILURE_WITH_FRESH_STATE_PERSISTED",
+  "repository": "roylkng/market-research",
+  "run_id": 49160187783,
+  "run_url": "https://github.com/roylkng/market-research/actions/runs/49160187783",
+  "job_id": 151226999990,
+  "job_url": "https://github.com/roylkng/market-research/actions/runs/49160187783/job/151226999990",
+  "source_commit": "6973c831fc80d168ed55470ddeea528819330f82",
+  "workflow_conclusion": "failure",
+  "run_created_at": "2026-12-13T20:32:01Z",
+  "run_updated_at": "2026-12-13T20:33:41Z",
+  "before_state": "fa66970396fb06bcade1444a05eaed8d62047c24",
+  "after_state": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+  "persisted_state_is_direct_child_of_recovery_baseline": true,
+  "push_completed_log_at_utc": "2026-12-13T20:33:33.7457138Z",
+  "post_push_failure_log_at_utc": "2026-12-13T20:33:33.7500689Z",
+  "persistence": {
+    "verified": true,
+    "artifact_files_matching_persisted_git_tree": 736,
+    "restored_workspace_files": 645,
+    "checkpoint_format": "CC001-PILOT-STATE-v2",
+    "checkpoint_sha256": "e8d458cf0b7b193e8c569ef1f69a6004a5386c9b6f1ac986d4696a357b9a8985",
+    "active_expanded_bytes": 20467712,
+    "source_expanded_bytes": 145014970,
+    "source_object_count_referenced_by_manifest": 644,
+    "compressed_storage_bytes": 27388671,
+    "active_limit_bytes": 134217728,
+    "compressed_limit_bytes": 83886080,
+    "latest_checkpoint_status_api_and_artifact_agree": true,
+    "checkpoint_and_uncheckpointed_database_logical_values_identical": true,
+    "baseline_capture_and_extraction_rows_preserved": true,
+    "limits": "Successful persistence does not convert partial intake or deferred news into a successful full run."
+  },
+  "source_freshness": {
+    "clocks": {
+      "last_capture_at": {
+        "before_utc": "2026-12-13T05:45:19.056436+00:00",
+        "after_utc": "2026-12-13T20:33:23.201760+00:00",
+        "after_ist": "2026-12-14T02:03:23.201760+05:30"
+      },
+      "last_financial_source_capture_at": {
+        "before_utc": "2026-12-13T05:45:02.164539+00:00",
+        "after_utc": "2026-12-13T20:33:01.445571+00:00",
+        "after_ist": "2026-12-14T02:03:01.445571+05:30"
+      },
+      "last_financial_extraction_at": {
+        "before_utc": "2026-12-13T05:45:02.164872+00:00",
+        "after_utc": "2026-12-13T20:33:01.446194+00:00",
+        "after_ist": "2026-12-14T02:03:01.446194+05:30"
+      }
+    },
+    "fresh_financial_original_retrieval_verified": true,
+    "financial_originals_successfully_read": 39,
+    "new_financial_capture_records": 74,
+    "new_total_capture_records": 80,
+    "source_capture_is_report_export_clock": false,
+    "newly_processed_disclosure_first_published_at": "2026-11-03T14:49:59+00:00",
+    "newly_processed_disclosure_last_published_at": "2026-11-03T15:41:54+00:00",
+    "processed_disclosures_first_seen_range": [
+      "2026-11-07T09:09:27.756880+00:00",
+      "2026-11-07T09:09:27.756880+00:00"
+    ],
+    "freshness_limit": "The 40 processed financial queue rows were published on 3 Nov 2026 and first seen on 7 Nov. Retrieval is fresh but this run processes old backlog. It does not establish timely processing of current filings.",
+    "status_projection_basis": "STATE_EXPORT_CLOCK_ONLY",
+    "status_projection_establishes_fresh_acquisition": false
+  },
+  "before_counts": {
+    "capture_count": 951,
+    "distinct_raw_hashes": 529,
+    "last_capture_at": "2026-12-13T05:45:19.056436+00:00",
+    "last_financial_source_capture_at": "2026-12-13T05:45:02.164539+00:00",
+    "last_financial_extraction_at": "2026-12-13T05:45:02.164872+00:00",
+    "extraction_versions": 841,
+    "active_period_event_keys": 831,
+    "discovered_rows": 8043,
+    "discovery_states": {
+      "EXTRACTED": 430,
+      "FAILED": 3,
+      "NEEDS_SEMANTIC_MAPPING": 6448,
+      "PENDING": 1162
+    },
+    "all_recipe_news_readings": 4,
+    "all_recipe_news_attempts": 4
+  },
+  "after_counts": {
+    "capture_count": 1031,
+    "distinct_raw_hashes": 571,
+    "last_capture_at": "2026-12-13T20:33:23.201760+00:00",
+    "last_financial_source_capture_at": "2026-12-13T20:33:01.445571+00:00",
+    "last_financial_extraction_at": "2026-12-13T20:33:01.446194+00:00",
+    "extraction_versions": 915,
+    "active_period_event_keys": 903,
+    "discovered_rows": 9724,
+    "discovery_states": {
+      "EXTRACTED": 469,
+      "FAILED": 4,
+      "NEEDS_SEMANTIC_MAPPING": 8032,
+      "PENDING": 1219
+    },
+    "all_recipe_news_readings": 4,
+    "all_recipe_news_attempts": 4
+  },
+  "count_deltas": {
+    "capture_count": 80,
+    "distinct_raw_hashes": 42,
+    "extraction_versions": 74,
+    "active_period_event_keys": 72,
+    "discovered_rows": 1681,
+    "all_recipe_news_readings": 0,
+    "all_recipe_news_attempts": 0
+  },
+  "discovery": {
+    "accepted_current_response_distinct_rows": 1681,
+    "attempted_documents": 40,
+    "successful_documents": 39,
+    "successful_extraction_versions": 74,
+    "failures": [
+      {
+        "source_id": "09ffed00330a26fac447049bf78c8d901f758a7bfadbfb9778b636d4185ce117",
+        "symbol": "UTKARSHBNK",
+        "reason": "ChangeError: no supported undimensioned XBRL financial context"
+      }
+    ],
+    "actual_step_outcome": "failure",
+    "github_step_conclusion_limit": "continue-on-error caused the API step conclusion to be success although command exit and steps.intake.outcome record failure."
+  },
+  "news": {
+    "status": "FAILED",
+    "bytes_acquired": 0,
+    "planned_symbols": [
+      "JINDALPOLY",
+      "UNIDT",
+      "EMIL",
+      "ASIANENE"
+    ],
+    "failures": [],
+    "deferred": [
+      {
+        "candidate_id": "4df2a796fe60078b253c70e3d3989fb58c2f47bd14cb402a094f32756e1430cc",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+      },
+      {
+        "candidate_id": "1be4f9faf621d858e6f36fc18871d102e1e74d5b9f549f4cd9ec442c19f4125c",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+      },
+      {
+        "candidate_id": "2138d6b5c5d38cca714b6645a178bbb163cd695224fa20372379b4ea98afd4bd",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+      },
+      {
+        "candidate_id": "6d8e2ce61a1691fc48e82a16fbfd13f68c574a0848a2cd6e6f59d373b08ae312",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+      }
+    ],
+    "current_recipe_readings": 0,
+    "all_recipe_retained_historical_readings": 4,
+    "reason": "Pre-network conservative storage admission deferred all four originals. No new news bytes or attempts were admitted."
+  },
+  "headroom_replay": {
+    "before_news": {
+      "format": "CC001-PILOT-STATE-v2",
+      "allowed": false,
+      "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED",
+      "active_expanded_bytes": 36814346,
+      "source_compressed_bytes": 22582444,
+      "pending_source_bytes": 18241643,
+      "admission_compressed_bytes": 90221345,
+      "active_limit_bytes": 134217728,
+      "compressed_limit_bytes": 83886080
+    },
+    "after_existing_lossless_report_archive": {
+      "format": "CC001-PILOT-STATE-v2",
+      "allowed": true,
+      "reason": null,
+      "active_expanded_bytes": 20467712,
+      "source_compressed_bytes": 22582444,
+      "pending_source_bytes": 18241643,
+      "admission_compressed_bytes": 73874711,
+      "active_limit_bytes": 134217728,
+      "compressed_limit_bytes": 83886080
+    },
+    "after_existing_checkpoint_persist": {
+      "format": "CC001-PILOT-STATE-v2",
+      "allowed": true,
+      "reason": null,
+      "active_expanded_bytes": 20467712,
+      "source_compressed_bytes": 23763758,
+      "pending_source_bytes": 0,
+      "admission_compressed_bytes": 56814382,
+      "active_limit_bytes": 134217728,
+      "compressed_limit_bytes": 83886080
+    },
+    "source_bytes_preserved": true,
+    "database_logical_values_preserved": true,
+    "network_called": false,
+    "budgets_changed": false,
+    "limit": "The pre-news replay uses the closed retained working database and excludes transient SQLite WAL allocation. It is a conservative lower-bound reconstruction, not a claim to have captured the original in-process filesystem."
+  },
+  "decision_limits": {
+    "active_period_records_unreviewed": 903,
+    "evidence_blocked_decision_cards": 24,
+    "verified_economic_events": 0,
+    "live_capital_allowed": false,
+    "validated_predictive_edge": false
+  },
+  "artifacts": [
+    {
+      "id": 16695229465,
+      "name": "cc001-daily-workspace",
+      "size_in_bytes": 47049076,
+      "url": "https://api.github.com/repos/roylkng/market-research/actions/artifacts/16695229465",
+      "archive_download_url": "https://api.github.com/repos/roylkng/market-research/actions/artifacts/16695229465/zip",
+      "expired": false,
+      "created_at": "2026-12-13T20:33:36Z",
+      "expires_at": "2026-12-27T20:33:34Z",
+      "updated_at": "2026-12-13T20:33:36Z",
+      "digest": "sha256:7afbb01c555b8a7bd7438afcec064fb19e7550786d133e4f9d5f6a7140b99acd",
+      "workflow_run": {
+        "id": 49160187783,
+        "repository_id": 1358855196,
+        "head_repository_id": 1358855196,
+        "head_branch": "main",
+        "head_sha": "6973c831fc80d168ed55470ddeea528819330f82"
+      }
+    },
+    {
+      "id": 16695204266,
+      "name": "cc001-uncheckpointed-recovery",
+      "size_in_bytes": 18617875,
+      "url": "https://api.github.com/repos/roylkng/market-research/actions/artifacts/16695204266",
+      "archive_download_url": "https://api.github.com/repos/roylkng/market-research/actions/artifacts/16695204266/zip",
+      "expired": false,
+      "created_at": "2026-12-13T20:33:39Z",
+      "expires_at": "2026-12-27T20:33:36Z",
+      "updated_at": "2026-12-13T20:33:39Z",
+      "digest": "sha256:354210e4ae7b083c4222e6db2a15033eac19efcc19441d6d5a2c4b22ab41964e",
+      "workflow_run": {
+        "id": 49160187783,
+        "repository_id": 1358855196,
+        "head_repository_id": 1358855196,
+        "head_branch": "main",
+        "head_sha": "6973c831fc80d168ed55470ddeea528819330f82"
+      }
+    }
+  ],
+  "retained_files": [
+    "daily-job.log",
+    "final-run.json",
+    "final-jobs.json",
+    "artifact-metadata.json",
+    "persisted-state-commit.json",
+    "persisted-state-tree.json",
+    "checkpointed/latest.json",
+    "checkpointed/checkpoint.json",
+    "checkpointed/intelligence-status.json",
+    "latest-api-readback.json",
+    "checkpoint-api-readback.json",
+    "intelligence-status-api-readback.json",
+    "database-verification.json",
+    "artifact-persistence-verification.json",
+    "processed-disclosure-dates.json",
+    "news-headroom-replay.json",
+    "checkpointed-artifact-16695229465.zip",
+    "uncheckpointed-artifact-16695204266.zip"
+  ],
+  "remote_mutations_by_auditor": false,
+  "failure_record_immutable": "This receipt describes the first deployed run. Later repairs and runs must retain this failed run as history and use separate receipts."
+}

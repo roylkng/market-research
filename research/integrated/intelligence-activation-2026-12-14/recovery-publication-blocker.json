@@ -1,0 +1,1799 @@
+{
+  "status": "BLOCKED_API_OBJECT_AVAILABILITY",
+  "repository": "roylkng/market-research",
+  "base": "e39eb657820693887257664f8573b32c8671a4d2",
+  "local_prepared_head": "dc5fc4fdab621c72b72bf31fb0001acce152c73c",
+  "published_snapshot_head": null,
+  "final_snapshot_commits_created": 0,
+  "requested_snapshot_count": 13,
+  "blob_create_acknowledgments": {
+    "count": 758,
+    "bytes": 78293427,
+    "all_returned_shas_match": true,
+    "all_required_objects_reachable": false
+  },
+  "bottom_up_tree_create_acknowledgments": {
+    "count": 237,
+    "total_required": 303,
+    "all_returned_shas_match": true,
+    "not_all_objects_available_to_subsequent_writes": true
+  },
+  "observations": {
+    "repository": "roylkng/market-research",
+    "scope": "API object-construction observations. No branch/ref update.",
+    "flat_attempts": [
+      {
+        "entries": 606,
+        "base_tree": "ac8b7286c4b4316bc39263ef8456c843cc868d02",
+        "error": "GitHub API 422: tree.sha f0ede56b159d8cc9289ef0d133e7535a063c8d15 is not a valid blob"
+      },
+      {
+        "entries": 606,
+        "base_tree": "ac8b7286c4b4316bc39263ef8456c843cc868d02",
+        "error": "GitHub API 422: GitRPC::BadObjectState"
+      }
+    ],
+    "exact_object_diagnostic": {
+      "blob": "f0ede56b159d8cc9289ef0d133e7535a063c8d15",
+      "size": 2692,
+      "reupload_returned_same_sha": true,
+      "single_entry_tree_created": "7189819ad44c3a02151560eccd7c9e444e869c7d"
+    },
+    "partial_flat_trees": [
+      {
+        "offset": 0,
+        "count": 50,
+        "tree": "68507739f08b4ba304d051e66908670e1a13401f"
+      },
+      {
+        "offset": 50,
+        "count": 50,
+        "tree": "a57581813dc8187a94c321d21327b84764f782f0"
+      },
+      {
+        "offset": 100,
+        "count": 50,
+        "tree": "45bbefa79f48a370c1306bfbabbc71be6c4b28f8"
+      }
+    ],
+    "base_tree_reuse_failures": {
+      "tree": "45bbefa79f48a370c1306bfbabbc71be6c4b28f8",
+      "errors": 2,
+      "message": "base_tree is not a valid tree oid",
+      "readback_succeeded": true,
+      "readback_root_entries": 20
+    },
+    "failed_diagnostic_attachment": {
+      "content": [
+        {
+          "type": "text",
+          "text": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}"
+        }
+      ],
+      "structuredContent": {
+        "error": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}",
+        "error_code": "INVALID_ARGUMENT",
+        "error_data": {
+          "message": "Tree SHA does not exist",
+          "documentation_url": "https://docs.github.com/rest/git/commits#create-a-commit",
+          "status": "422"
+        }
+      },
+      "isError": true
+    },
+    "final_method": "Create each original directory tree from its immediate entries, without base_tree. Verify exact local tree SHA.",
+    "successful_diagnostic_commit": {
+      "sha": "ea92816decc6daedaf22d944740b0b313deb1f0f",
+      "tree_sha": "1202388a740c1b6ca6d4f9b6d85ff2860af1e35e",
+      "parent": "e39eb657820693887257664f8573b32c8671a4d2",
+      "excluded_from_final_ancestry": true,
+      "ref_created": false
+    },
+    "bottom_up_uncertain_responses": [
+      {
+        "stage": "bottom_up_tree",
+        "node": {
+          "tree_sha": "25b8e4893927db07e535e500010c84e0d5c53ccc",
+          "entries": [
+            {
+              "path": "2d0ea37297cd0f471e8917709f4d399681ac8a26b0fb04f5774fabb0e6824c8f.gz",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9e6767452a88a55b6e07a1809b8aec1cd6f37615"
+            },
+            {
+              "path": "2d5845ced254b260a18f14f276519f0526761292fa342a5f2db8596791aa4c3f.gz",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ba9bbade81254d4466e8f828669d2e57d0e1e7fe"
+            },
+            {
+              "path": "2da9e1873dd2388158fb0eeb60bfa3a6cf47da3312093585c1c9c4388638fad9.gz",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5bbecfb0cd4c4b9dfe073aea7d209a2de584bdec"
+            },
+            {
+              "path": "2dbe749a2ef8251496e5524d9b37fb6a9fb1bb2f811b0c9e11f7e0fe5ae7b206.gz",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8651d8fa4e4e5cb49326114e3140071eb1567c5a"
+            },
+            {
+              "path": "2dd52df80ad34af0514756d0ab69dc7e08fb5fc714b8cbf7d1f7b5a2c3e5cd72.gz",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0ddafdecb3ea9e31f2cd958c534db1ea00a68d84"
+            }
+          ]
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "tool call error: tool call failed for `codex_apps/github.create_tree`\n\nCaused by:\n    Mcp error: -32603: Internal error"
+            }
+          ],
+          "isError": true
+        }
+      }
+    ],
+    "source_bytes_modified": false
+  },
+  "additional_bottom_up_errors": [
+    {
+      "stage": "bottom_up_tree",
+      "node": {
+        "tree_sha": "25b8e4893927db07e535e500010c84e0d5c53ccc",
+        "entries": [
+          {
+            "path": "2d0ea37297cd0f471e8917709f4d399681ac8a26b0fb04f5774fabb0e6824c8f.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "9e6767452a88a55b6e07a1809b8aec1cd6f37615"
+          },
+          {
+            "path": "2d5845ced254b260a18f14f276519f0526761292fa342a5f2db8596791aa4c3f.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "ba9bbade81254d4466e8f828669d2e57d0e1e7fe"
+          },
+          {
+            "path": "2da9e1873dd2388158fb0eeb60bfa3a6cf47da3312093585c1c9c4388638fad9.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "5bbecfb0cd4c4b9dfe073aea7d209a2de584bdec"
+          },
+          {
+            "path": "2dbe749a2ef8251496e5524d9b37fb6a9fb1bb2f811b0c9e11f7e0fe5ae7b206.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "8651d8fa4e4e5cb49326114e3140071eb1567c5a"
+          },
+          {
+            "path": "2dd52df80ad34af0514756d0ab69dc7e08fb5fc714b8cbf7d1f7b5a2c3e5cd72.gz",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "0ddafdecb3ea9e31f2cd958c534db1ea00a68d84"
+          }
+        ]
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "tool call error: tool call failed for `codex_apps/github.create_tree`\n\nCaused by:\n    Mcp error: -32603: Internal error"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "stage": "bottom_up_tree",
+      "node": {
+        "tree_sha": "6b05192077dd2cdd805e8bda46731818e8a0a491",
+        "entries": [
+          {
+            "path": "00",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1202388a740c1b6ca6d4f9b6d85ff2860af1e35e"
+          },
+          {
+            "path": "01",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "48fb47c6ea9563663bf19d3c4cabd841a7e3d523"
+          },
+          {
+            "path": "02",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "de20e61a03067c5474b42fb617195cfc5a7b8415"
+          },
+          {
+            "path": "03",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "65a272df501327a6a4b40f8f228c7817e8cc698a"
+          },
+          {
+            "path": "05",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a0a306e385cba939cfada82c758f2d155cd34150"
+          },
+          {
+            "path": "06",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "4207a5127d39cb827355c6ad3f789490e5d2d918"
+          },
+          {
+            "path": "07",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0f4fc6ba02971c6e23d5a8315cb7ffbbe46a8eb4"
+          },
+          {
+            "path": "09",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "97b2539d5c54a9b2ec0ba54803daeea2c368dc74"
+          },
+          {
+            "path": "0a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "c1ec235420b671c5e73acf5b73bdd5256fe1b27b"
+          },
+          {
+            "path": "0c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "54741736f05c93da774a858a57876d32f854e535"
+          },
+          {
+            "path": "0d",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5d59c3ec58c0905e262b0a7acf9b1af1003fad59"
+          },
+          {
+            "path": "0e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ef445edfcf0e50a28215911761fe8a2e892f7510"
+          },
+          {
+            "path": "0f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d8f8a3f23e81a4ad4c2fca002a5e7d28cf69e558"
+          },
+          {
+            "path": "10",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "36aeacf9b96a9f0272e72cbba185939fc97e1d45"
+          },
+          {
+            "path": "11",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3251aa5bb67946ae632e30176627009a845500a1"
+          },
+          {
+            "path": "12",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "357445472873cae26413a34ae02cc4e7d7db2424"
+          },
+          {
+            "path": "13",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0343120d20d140061c333e3c9d3ac1416552f6df"
+          },
+          {
+            "path": "14",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5fc75d044daa0ff205f2d5f7489cc721c6718365"
+          },
+          {
+            "path": "16",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a767220ac76cfc7cc3a3f4dd91784cd0d135b091"
+          },
+          {
+            "path": "17",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1460270e85dcd2feb24ffdbc68a4bdea0fe096eb"
+          },
+          {
+            "path": "18",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "6ffaf2875d58d76e791451b007b846c3634d021f"
+          },
+          {
+            "path": "1a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ee97d2c3eebc8cf62f51fc415564d9c9c490745a"
+          },
+          {
+            "path": "1b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d489a9e70ea8f1d4910c4a9d41fbd6c02f90c5b0"
+          },
+          {
+            "path": "1c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "fd537be12fa270aa4dec4d490465cdf1e637feda"
+          },
+          {
+            "path": "1e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "2ff79f09915b56b944439c7c928778e564d0bf5a"
+          },
+          {
+            "path": "1f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e2d6b49358b687787d40948778997239dfef90db"
+          },
+          {
+            "path": "20",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "533dc69d44771acfc3301f8c3e136a798be57120"
+          },
+          {
+            "path": "21",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3b630e7267a284260bc8399d68e987ef671dfa6d"
+          },
+          {
+            "path": "22",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1eee2bb8427b6dd55905d296e10be6bd4e63cdee"
+          },
+          {
+            "path": "23",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "11df262394d0c6b53c50822e8845b3f1a2488989"
+          },
+          {
+            "path": "24",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "9399d7760b1351cdfc2684adc94f40c684e28760"
+          },
+          {
+            "path": "26",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "de869c993dcfab0aad4a5b8c40a383e19dd6672d"
+          },
+          {
+            "path": "27",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "eee7eccdbe849a15cf9c4cba653d511bf2e02bdc"
+          },
+          {
+            "path": "28",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e91e97846b618424cbcd41baa81b1778465f7e5a"
+          },
+          {
+            "path": "29",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "af0a34418d63de0481f76d9c9e80f0e737b45bcb"
+          },
+          {
+            "path": "2a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b82aa71d01c67352bfa56773fd4875b0c887cf6e"
+          },
+          {
+            "path": "2b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "27239c7b9656273f98230e985ebba9d3f9ed18b0"
+          },
+          {
+            "path": "2c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1ab095e8ef7d5130fda648aa34effc3fee4bf5c1"
+          },
+          {
+            "path": "2d",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "25b8e4893927db07e535e500010c84e0d5c53ccc"
+          },
+          {
+            "path": "2e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "bea3d1bd4e6a0423a3b88ae2c8cc00a7271d6f6b"
+          },
+          {
+            "path": "2f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "23cd2d51464b3399b9bc13a6279d339ccb6a414a"
+          },
+          {
+            "path": "30",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "8792fd97a89b2f18405aa28a77f446ea409b8f54"
+          },
+          {
+            "path": "31",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "8e14f670f009f3cffd7ae44a2bd66522ac993e03"
+          },
+          {
+            "path": "32",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e562949e9b7b8458eeba563b86e5d28d51d1e6b1"
+          },
+          {
+            "path": "33",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d1f830b20bfcc010f02ae1c0236dfafdb2560d8a"
+          },
+          {
+            "path": "34",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "08a97a3423d93b3d4ebd2691c6ab61c58dbe6184"
+          },
+          {
+            "path": "35",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7274d6b616fae4e7b3dd5ac9923c1f785848aadb"
+          },
+          {
+            "path": "36",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "abd85b58c76aeeb69e1289df14c9a34d430b565c"
+          },
+          {
+            "path": "37",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "de98be48834fa6fd7b6f72aed46f46edd9ca02fa"
+          },
+          {
+            "path": "38",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d0a13679025c6ad976800d6a67d65ca8082cb4f2"
+          },
+          {
+            "path": "39",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "79eff8f5965f67ad500389ee00d350f0f2885fed"
+          },
+          {
+            "path": "3a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "00683bd25a39f0f23388ccad68f2a74a3d8807a1"
+          },
+          {
+            "path": "3b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "547481e6dc41cc657ccc6c7491bce95b787a14c3"
+          },
+          {
+            "path": "3c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "aab68d9489904913e1a7031d5d4e2c52efe43ee5"
+          },
+          {
+            "path": "3d",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "c9584ea9098ea513e3615b0fe66784c10837ea95"
+          },
+          {
+            "path": "3e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5db30cc62de6b70c31c7f983243b5213c34b104d"
+          },
+          {
+            "path": "3f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d26a68c4b665950de68c6ee6e8c46f952b00103c"
+          },
+          {
+            "path": "41",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3100e86e9d45b2bf85c10ef6a2c7456b524c1d55"
+          },
+          {
+            "path": "42",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a63eea8fd06845c5c454d3019011866a64a6a78e"
+          },
+          {
+            "path": "43",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "98bd45c4582055a55424b795c9e7da361aca24ef"
+          },
+          {
+            "path": "45",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "6b5c72427717a5a1f2097828df214ee33e5539d8"
+          },
+          {
+            "path": "46",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d8eb677772a938fc3c0443f6fc0b04f80955d654"
+          },
+          {
+            "path": "47",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "6770b0e9747be1e5c6480ce92e1bc4bd6ceb70e6"
+          },
+          {
+            "path": "48",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "6e682fe6f430f3f40997ef09ba920e6ae8d15523"
+          },
+          {
+            "path": "49",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "6e8bd25a958abb2e53cef911a058b9c0548e342f"
+          },
+          {
+            "path": "4a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "bf6ad6dc33290e3da6b8bbc3ae4d4fdb2bdf01d0"
+          },
+          {
+            "path": "4b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "4c7038c3b282da47ba80c1e742ecd49bc3607e5e"
+          },
+          {
+            "path": "4c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "78d6d214b3c8d259e04e729a683c70eeac481de5"
+          },
+          {
+            "path": "4d",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "93b5157cadaf4cd4f3b6bc7f068895f96d2bdbe4"
+          },
+          {
+            "path": "4e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5ebadce3d6700a4592926e077f2528b009d5c7ca"
+          },
+          {
+            "path": "4f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b97bdebc8256d8a2388a4154c6b476d1d56e8460"
+          },
+          {
+            "path": "50",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ebe820ae74feb8442c615019f4d2d7d58308e665"
+          },
+          {
+            "path": "51",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b76f1b8f5a7116fc4bd61c66a3cf789cb1ab8817"
+          },
+          {
+            "path": "52",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0ef76e053e694c00b56e84b58df916dc43d7fc01"
+          },
+          {
+            "path": "53",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "85863dd3ef0713313d87a50814bcdfc1480c436b"
+          },
+          {
+            "path": "54",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3fac45bfe6e1932e22d4886879db673c08ce751d"
+          },
+          {
+            "path": "55",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "bd9284614ad16f6d1458b873651002bb2a6de7ca"
+          },
+          {
+            "path": "56",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a7a4692fcdb6385bbb9a60cf6361e8df901e01d2"
+          },
+          {
+            "path": "57",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3c1f7727d166d25c41ec0d9163603dd961a23fe8"
+          },
+          {
+            "path": "58",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "fd3041b940f1e703299ec99a3b923091584d3109"
+          },
+          {
+            "path": "59",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e2c8c44b165b94bed97bfa93f06e009e4e4222f9"
+          },
+          {
+            "path": "5a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "76c1795a3f03c3a9bcaa686bb2e2dd13c76f8642"
+          },
+          {
+            "path": "5b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b72d728434570e9a9a6e2df825251a064e7eed0e"
+          },
+          {
+            "path": "5c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "75062ac064b14e38bdd08df4c13db9b0e88ac4cb"
+          },
+          {
+            "path": "5d",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b2f2e2965977b575167d2f88a3adcb37b6f6a9a3"
+          },
+          {
+            "path": "5e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d06ffd9974155455057c3d3a700c4f519cda78b9"
+          },
+          {
+            "path": "5f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "8c7ede61519c3cc8e129d71c3038510f8eb9ff90"
+          },
+          {
+            "path": "60",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "54c0fce444202fa09feda79cf7c8ccea20b23d7b"
+          },
+          {
+            "path": "61",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "168ddd8636ec5d2125adab40fddccd8d1383b4b5"
+          },
+          {
+            "path": "62",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "4e55ebab3559ee51039577dee751cc11827d02ca"
+          },
+          {
+            "path": "63",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "df3ab33d9bb81d040d325b3c50f736a13f249fe4"
+          },
+          {
+            "path": "64",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3e912ae0d2f5326a8871467ef4a0db22f1fd8723"
+          },
+          {
+            "path": "65",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "f5309592e742a90d131873f8942441b02e3fb79d"
+          },
+          {
+            "path": "66",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "50db166b2f2b7c59987f394a9dc0d9fa48e26468"
+          },
+          {
+            "path": "67",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "f20c30995d0cb726278de4ad709dedc3fd98f802"
+          },
+          {
+            "path": "68",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b16dcf05f0317deabb6aa40333ce82dc4839b77e"
+          },
+          {
+            "path": "69",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7a788869794600e0b33e43066ed26403b570a93f"
+          },
+          {
+            "path": "6a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "9f2d84f496b6193aac001b441696313e642ed278"
+          },
+          {
+            "path": "6b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "486eabff5063f5df1a233e2b59978e9ff48751e3"
+          },
+          {
+            "path": "6c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "2283dd69cabef944364f4fc365beb3c0a3361ac1"
+          },
+          {
+            "path": "6e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "fc5a8ee5e239faf342e59db3f8ac9e8a592f053a"
+          },
+          {
+            "path": "6f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e0e36c52879f8c624b55c55f85d206f02fc5e47e"
+          },
+          {
+            "path": "70",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7cb9d17c6bc2a8295e5a3da4513fc2e51aadd857"
+          },
+          {
+            "path": "71",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "eaf77fa1b21982807b2f42aef36c895293988139"
+          },
+          {
+            "path": "72",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "fd6ed950421580c1bdc0953e0eb9e50c3aea26b7"
+          },
+          {
+            "path": "73",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5b015c5b159dc7469a16478e170929a4eb6bed46"
+          },
+          {
+            "path": "74",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "45209883e94ba00fbaaddd6bad99011f84511b79"
+          },
+          {
+            "path": "75",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "44a97d2d9f4446956b7bc73ee99e5c964d697cc2"
+          },
+          {
+            "path": "76",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5796fe2834da4f14341b9b66d3aff642d7fe5c43"
+          },
+          {
+            "path": "77",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "27f9d107d7efd04ac1a71c4dee8f5e0203b00ccc"
+          },
+          {
+            "path": "78",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "bd19a8d20b9cdf14d782fe97c97ffd861a4018d5"
+          },
+          {
+            "path": "79",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b24bdfaaeeb9a265c508c94f67f4b8a8b85e8bd3"
+          },
+          {
+            "path": "7a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "f88ebe413dbfe964d6ae75d34622d0eba5c684dd"
+          },
+          {
+            "path": "7b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "051fce2853fc8816e3909b2d34ecc997bb1033f9"
+          },
+          {
+            "path": "7e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "8b6f206ec5ffeef87c5b605d1fc6e7931125a4b4"
+          },
+          {
+            "path": "7f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e2d13b3f7248191613d6ad0b90fd73fa832638cb"
+          },
+          {
+            "path": "80",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "c3eb7e61048aaf18ce7715cbd67f0a29ff349ec6"
+          },
+          {
+            "path": "81",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "2676e5299739362751d0fe05d4245dcb158f8ad0"
+          },
+          {
+            "path": "82",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "9d8d8bfab223260a03ef56eac2fdde2876447209"
+          },
+          {
+            "path": "83",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "910bfc73b1659f674499a6b0c59e967aaacf8bdd"
+          },
+          {
+            "path": "84",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "91c1ba7cf540864a5d1adf22f179c7984ea92dbe"
+          },
+          {
+            "path": "86",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1d1c3a2f64829cf86565ff1a26eddc105da5bc29"
+          },
+          {
+            "path": "87",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3cea57deae5f9e40ef899af8895a155fc57b1498"
+          },
+          {
+            "path": "89",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a2a202f1e35a5ed32dee08a04dd2701d5110fe7e"
+          },
+          {
+            "path": "8a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "04609971b52352c674d6d4ce9455bd794fb47873"
+          },
+          {
+            "path": "8b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b3da47adf51a46c2b5b4350e3c69584f55481bda"
+          },
+          {
+            "path": "8c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3a9057ec83ec01476df3fadb081965918285e1e6"
+          },
+          {
+            "path": "8d",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "44f36b14530916a960cd04183a8c1bffd4813b3f"
+          },
+          {
+            "path": "8e",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0aa7e88cd2be3369b3a3262f88d61a2a05f4b7eb"
+          },
+          {
+            "path": "8f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "9045d3c2f301daf00b9f3e3ae0f08f2c092856fc"
+          },
+          {
+            "path": "90",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "2024ef2a3b2d809cf652b9eedb91b6d28babad1f"
+          },
+          {
+            "path": "91",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "722298778d6c1bade4a78e47641ed84a62069d57"
+          },
+          {
+            "path": "92",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "fea76ba8dc4cd417bfa8a83c89899b09339024ba"
+          },
+          {
+            "path": "93",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a3ca3b5d0d497c859d750a58b2a8babc41610aa9"
+          },
+          {
+            "path": "94",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "13a22b9b6dcdd68aab007c0f9431a3602ce28578"
+          },
+          {
+            "path": "95",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "8debeeddf590aa7058b23b86becb9aa3800387c0"
+          },
+          {
+            "path": "96",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "178a903a33a634cb09c8d087a568db1f3bd580aa"
+          },
+          {
+            "path": "97",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "373f0c22c86f65fe579eb0c5c81f78507362d566"
+          },
+          {
+            "path": "98",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "99254d7c8c0d802627a769fa71798345322ba0b0"
+          },
+          {
+            "path": "99",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ae947577bda721caf3dfbca77d2a9f0af21e21e6"
+          },
+          {
+            "path": "9a",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "36f8f352e171e712e3aba09e7a5a1c5db1c419a8"
+          },
+          {
+            "path": "9b",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "78a01e65bc480dc2296bb3c2d3eb3e58f5c20518"
+          },
+          {
+            "path": "9c",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "08b4cfb05de66fa52474679506f8641b4df43d3c"
+          },
+          {
+            "path": "9d",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "c7938b936882a103af23e8aeba27c4eda8e07bd8"
+          },
+          {
+            "path": "9f",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5e3f9d03c6805b372f6b5c61084f4afae5bb6f50"
+          },
+          {
+            "path": "a0",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0af99fbb13e37f367c7abfe050476a2fecafefee"
+          },
+          {
+            "path": "a1",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "95c6086541bd38698420ad83ef5ab194095d9f2c"
+          },
+          {
+            "path": "a2",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "af5b82a6dfa957f6ef0f2c5cda7f06023824d884"
+          },
+          {
+            "path": "a4",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0c17f3f0a665c51fc46f58559e5aff9231f13a3c"
+          },
+          {
+            "path": "a5",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ff4a8c17603f516ae0a60d234f16275d454afd86"
+          },
+          {
+            "path": "a6",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "eb6b378bbc10eb716f9964779a16465986ddf16f"
+          },
+          {
+            "path": "a7",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "713a3ff79038ee59f8ff561a3a5de259b4e6b59d"
+          },
+          {
+            "path": "a8",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "405b73ac87114ccc7512de664b3319049edd047f"
+          },
+          {
+            "path": "a9",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e9ae892160b19481aa268c0a0011e50acb44f9ae"
+          },
+          {
+            "path": "aa",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "55bf70c646719332db5c355bdd71e44b5dcb836d"
+          },
+          {
+            "path": "ab",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "f1e2c22aca381276cda8e31874668bd10b976f91"
+          },
+          {
+            "path": "ac",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1baf6bb65eb49b852aef2d3e7f24caf358add943"
+          },
+          {
+            "path": "ad",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ba72c26641d734deb7a73c91f98a1d59c840aa7d"
+          },
+          {
+            "path": "ae",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "464786697f3080b82be2bd226f35f277bd9ae510"
+          },
+          {
+            "path": "af",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "27a56b0c760f46951b317f2a543639c06934354c"
+          },
+          {
+            "path": "b0",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "639752c41d76581736c38c54d39d700e127e9671"
+          },
+          {
+            "path": "b1",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "c36685f641e460ba8df0cf6246b76ba56458282a"
+          },
+          {
+            "path": "b2",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0967fae072179206cf1db551fa2018acf6656da1"
+          },
+          {
+            "path": "b3",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b1215e69323be8e4116611ccfa93b4b01210a801"
+          },
+          {
+            "path": "b4",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "245e5a682f0c8c22b200fe1b2ef9e30a3166a96f"
+          },
+          {
+            "path": "b5",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5c522e92c7834fdbd31a2f622cabadecf8dd5cf9"
+          },
+          {
+            "path": "b6",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "063dc2a8c69d5bc71e4d0d97170968a30ef393cf"
+          },
+          {
+            "path": "b7",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3d038de3010f6f1919946448314c030460e54b98"
+          },
+          {
+            "path": "b8",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "469f18e0891e2f92dd3b76f77cb8806a3906cbfe"
+          },
+          {
+            "path": "b9",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "f4c2395a2e17b2dd8a48ff84826f46bbfb725699"
+          },
+          {
+            "path": "ba",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b398173c253a27e5332dea44b73be13a806437e2"
+          },
+          {
+            "path": "bb",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "4b073678a70bfadf73b2142465d3a62c6b39b3cd"
+          },
+          {
+            "path": "bc",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a3cbb507a9f2366426b750221468ea6c701dd51e"
+          },
+          {
+            "path": "bd",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "46622dc266556cc8cd6bd4928a1a36a9538689c4"
+          },
+          {
+            "path": "be",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7523ac2cc18bf986a2cfdb2920225989e252ef36"
+          },
+          {
+            "path": "bf",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1385ea9217fb36d679c24017563e03a85e88caf4"
+          },
+          {
+            "path": "c0",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "27bc6f984c2fc6cff39d4180e036d04cc00fe44c"
+          },
+          {
+            "path": "c1",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7aedfce95b03d9b034195720f0fc8d1b7dc79d08"
+          },
+          {
+            "path": "c2",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e3c859520aa529506350bfbfe153310c7b7fa5ec"
+          },
+          {
+            "path": "c3",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "cdcaa78d6ad3789f7130ec61a9f0bf5dc585101a"
+          },
+          {
+            "path": "c4",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "def1862b89d751cb0b9819cd861604cb370eee6e"
+          },
+          {
+            "path": "c5",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "9ea1097e0f62365ea51194470bac118a46f7035c"
+          },
+          {
+            "path": "c7",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "44f1cbf2a7ff12ccbd216eaec641fa698de5a1ba"
+          },
+          {
+            "path": "c8",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "8902883ad479070909ad3317ee40c5a76b2c759b"
+          },
+          {
+            "path": "c9",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "097ac2e56cea27807d27d9139bbfb681131b7ffa"
+          },
+          {
+            "path": "ca",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3ad66cb9969a3d847b31640240a29c7b92e44c0b"
+          },
+          {
+            "path": "cb",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3d5be4a599082d538fd008e486d508c6d3e9ca12"
+          },
+          {
+            "path": "cc",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "23eaa0e9ff794b305589bd216d9aa73195bc10c9"
+          },
+          {
+            "path": "cd",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "02163f6c574ad189704650881b27b38825f89571"
+          },
+          {
+            "path": "ce",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ad1d70d67a11b8745e28efe609bfa03ccd8f5e1d"
+          },
+          {
+            "path": "cf",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "45bd74fe0d3cb7acd799d8cee467c081cb9a6417"
+          },
+          {
+            "path": "d0",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "37d1b06542718e4e45354c5f020a7b8403a84b52"
+          },
+          {
+            "path": "d1",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3d6ed6532260f72854d3dc2abda277fc317272e6"
+          },
+          {
+            "path": "d2",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0a3fd0d61a86ef7e290b67dddcc9379b1ee306d4"
+          },
+          {
+            "path": "d3",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "86a1fb26323d94e4620937f21a25d452397e518e"
+          },
+          {
+            "path": "d4",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a3026a369ebd0b20bc3a2e7bac6f3afb627abb20"
+          },
+          {
+            "path": "d5",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d8c87da42b06a063033e2594815ba6860cfcfc62"
+          },
+          {
+            "path": "d6",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "875bca98e2f9897000a435ead2f3dc83a7b546a9"
+          },
+          {
+            "path": "d7",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "dce4ef260299423ef349b4ec1ec8ba41fcd6f7fa"
+          },
+          {
+            "path": "d8",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "5a786bfd03cf36592852ae9e54a9d9b0a7d2903d"
+          },
+          {
+            "path": "d9",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "4989ea21e7b669b27e3b01411f3e5259a012006b"
+          },
+          {
+            "path": "da",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d10be4fd90253010fb8f5be7d1967734d194cdd2"
+          },
+          {
+            "path": "db",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "36e2a4b6f452596e0f7fd96956b12657f5dfc21f"
+          },
+          {
+            "path": "dc",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7a8e5affa285a67e5060ce99cfb386dbee47f297"
+          },
+          {
+            "path": "dd",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a1990b4ff531764e737920a50f52ea4f7788a809"
+          },
+          {
+            "path": "de",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "75007c4b40be2ecb2cac5e4524d22cc75f1d8ab6"
+          },
+          {
+            "path": "df",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "340da4aaf7fbef2352f691e41d40cd884cb1f3e0"
+          },
+          {
+            "path": "e0",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "01a44dab53516c393c6fedb361ec4a1202bfce21"
+          },
+          {
+            "path": "e1",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "503b57ff66061d1c326d895e59d084514187f065"
+          },
+          {
+            "path": "e2",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "04140ef6e6a02fec30a5d173432e84ae155fbf1a"
+          },
+          {
+            "path": "e3",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "501fe18cbfebb1525ad4b6cff70247a765176247"
+          },
+          {
+            "path": "e4",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "46c7f8e9b0f6002763f0e54ee3c693fa7cce217f"
+          },
+          {
+            "path": "e5",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "078a43783f6fd1770d36462cc0006b414209b2d2"
+          },
+          {
+            "path": "e6",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a4e3447aee63373e7e587e4ba153d3a0b475b822"
+          },
+          {
+            "path": "e7",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "bc042c17e883eee0fd69d214a062b866b1f66d93"
+          },
+          {
+            "path": "e8",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7264ba79f0ece007f30cb201f7a2ffc929662880"
+          },
+          {
+            "path": "e9",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "645d4d429e849da0936c9e5a7cd1aafb6ca0359d"
+          },
+          {
+            "path": "ea",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ee3073eb2d657ae9ff0b02fabe5c88d4354d64ec"
+          },
+          {
+            "path": "ec",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "624edf464d4f3dd1c26de75a829fbe4ca0ca0ec2"
+          },
+          {
+            "path": "ed",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "b9b79b89ecfab1cc2b348626350a87f8fdd3c58d"
+          },
+          {
+            "path": "ee",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "91f395b33addcb3edcae389ad5fd357e40b535b1"
+          },
+          {
+            "path": "ef",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "6e045c8c4d8e14a07ed54ef42cf9ca505c9838b6"
+          },
+          {
+            "path": "f1",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "19a9009ee02e43af26d469f60a82d06b0da19344"
+          },
+          {
+            "path": "f2",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "6ffb5959f85098406cd815a8f2411336bc94c9e5"
+          },
+          {
+            "path": "f3",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "76bc3c0141bf1948161bec1d54d56c8cb77e999b"
+          },
+          {
+            "path": "f4",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "776209f7d22392092d7fb81f5e6bb9e6a6281b33"
+          },
+          {
+            "path": "f5",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e7037705923fc078e8afb9fb440c21d0f529c5d2"
+          },
+          {
+            "path": "f6",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "45185b876e9e61371e0794be00ab4c1e17daac9e"
+          },
+          {
+            "path": "f7",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a76cda302e2060fe052d7e82ed02c88d48d26d32"
+          },
+          {
+            "path": "f8",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1e33c1b67647a33b98449c225eb30552e91dfb0e"
+          },
+          {
+            "path": "fa",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "1ae1de66cb5c3ec8d524af7c9e62621fd540e907"
+          },
+          {
+            "path": "fb",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "748a3dee4bd48398d369e2388c32421f1be057b4"
+          },
+          {
+            "path": "fc",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "d326a88b0201e95e2d70be5e6eef5d8d363f5338"
+          },
+          {
+            "path": "fd",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "edc4daa2797bbe90af734c52cf273b0cfa6b04b4"
+          },
+          {
+            "path": "fe",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "ff7b2076fc8b4b0088acdc3c427b03c5be5b6358"
+          },
+          {
+            "path": "ff",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "44600dfff061613fc8160204a7ca20e571519644"
+          }
+        ]
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GitHub API error 422: {\"message\":\"tree.sha 1ab095e8ef7d5130fda648aa34effc3fee4bf5c1 is not a valid tree\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#create-a-tree\",\"status\":\"422\"}"
+          }
+        ],
+        "structuredContent": {
+          "error": "GitHub API error 422: {\"message\":\"tree.sha 1ab095e8ef7d5130fda648aa34effc3fee4bf5c1 is not a valid tree\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#create-a-tree\",\"status\":\"422\"}",
+          "error_code": "INVALID_ARGUMENT",
+          "error_data": {
+            "message": "tree.sha 1ab095e8ef7d5130fda648aa34effc3fee4bf5c1 is not a valid tree",
+            "documentation_url": "https://docs.github.com/rest/git/trees#create-a-tree",
+            "status": "422"
+          }
+        },
+        "isError": true
+      }
+    }
+  ],
+  "child_tree_recreation_diagnostic": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "sha": "883447905f95a4c2615c634bb43453a7048b5e0d"
+    },
+    "isError": false
+  },
+  "source_parent_diagnostic_failure": {
+    "content": [
+      {
+        "type": "text",
+        "text": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}"
+      }
+    ],
+    "structuredContent": {
+      "error": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}",
+      "error_code": "INVALID_ARGUMENT",
+      "error_data": {
+        "message": "Tree SHA does not exist",
+        "documentation_url": "https://docs.github.com/rest/git/commits#create-a-commit",
+        "status": "422"
+      }
+    },
+    "isError": true
+  },
+  "delayed_source_parent_readback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#get-a-tree\",\"status\":\"404\"}"
+      }
+    ],
+    "structuredContent": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#get-a-tree\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/git/trees#get-a-tree",
+        "status": "404"
+      }
+    },
+    "isError": true
+  },
+  "wide_prefix_tree": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "sha": "e89df9e4cfe7ae437aff2bacecd03077eca557c3"
+    },
+    "isError": false
+  },
+  "wide_prefix_diagnostic_commit": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "sha": "e2d2262fbf15de397f3298d2acc52c3639b9f541"
+    },
+    "isError": false
+  },
+  "authorized_staging_branch": "recovery/api-object-staging-20261214",
+  "staging_commits": [
+    {
+      "count": 30,
+      "tree_sha": "00a3f0b8e0445e511cc4989ba2f5e3f91604d501",
+      "commit_sha": "468873e139dc7f55a7e10b4b6f3ed86247a9e13b",
+      "parent_sha": "e39eb657820693887257664f8573b32c8671a4d2",
+      "branch": "recovery/api-object-staging-20261214",
+      "ref_readback_verified": true,
+      "force": false
+    }
+  ],
+  "final_staging_error": {
+    "stage": "commit",
+    "part": 60,
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}"
+        }
+      ],
+      "structuredContent": {
+        "error": "GitHub API error 422: {\"message\":\"Tree SHA does not exist\",\"documentation_url\":\"https://docs.github.com/rest/git/commits#create-a-commit\",\"status\":\"422\"}",
+        "error_code": "INVALID_ARGUMENT",
+        "error_data": {
+          "message": "Tree SHA does not exist",
+          "documentation_url": "https://docs.github.com/rest/git/commits#create-a-commit",
+          "status": "422"
+        }
+      },
+      "isError": true
+    }
+  },
+  "verified_60_entry_tree": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "content": "{\"sha\":\"09de70ef536ee0ef0bee9819aaa8b791ae516428\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/09de70ef536ee0ef0bee9819aaa8b791ae516428\",\"tree\":[{\"path\":\"00\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1202388a740c1b6ca6d4f9b6d85ff2860af1e35e\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1202388a740c1b6ca6d4f9b6d85ff2860af1e35e\"},{\"path\":\"01\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"48fb47c6ea9563663bf19d3c4cabd841a7e3d523\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/48fb47c6ea9563663bf19d3c4cabd841a7e3d523\"},{\"path\":\"02\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"de20e61a03067c5474b42fb617195cfc5a7b8415\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/de20e61a03067c5474b42fb617195cfc5a7b8415\"},{\"path\":\"03\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"65a272df501327a6a4b40f8f228c7817e8cc698a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/65a272df501327a6a4b40f8f228c7817e8cc698a\"},{\"path\":\"05\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"a0a306e385cba939cfada82c758f2d155cd34150\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/a0a306e385cba939cfada82c758f2d155cd34150\"},{\"path\":\"06\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"4207a5127d39cb827355c6ad3f789490e5d2d918\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/4207a5127d39cb827355c6ad3f789490e5d2d918\"},{\"path\":\"07\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"0f4fc6ba02971c6e23d5a8315cb7ffbbe46a8eb4\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/0f4fc6ba02971c6e23d5a8315cb7ffbbe46a8eb4\"},{\"path\":\"09\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"97b2539d5c54a9b2ec0ba54803daeea2c368dc74\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/97b2539d5c54a9b2ec0ba54803daeea2c368dc74\"},{\"path\":\"0a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"c1ec235420b671c5e73acf5b73bdd5256fe1b27b\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/c1ec235420b671c5e73acf5b73bdd5256fe1b27b\"},{\"path\":\"0c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"54741736f05c93da774a858a57876d32f854e535\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/54741736f05c93da774a858a57876d32f854e535\"},{\"path\":\"0d\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"5d59c3ec58c0905e262b0a7acf9b1af1003fad59\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/5d59c3ec58c0905e262b0a7acf9b1af1003fad59\"},{\"path\":\"0e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"ef445edfcf0e50a28215911761fe8a2e892f7510\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/ef445edfcf0e50a28215911761fe8a2e892f7510\"},{\"path\":\"0f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d8f8a3f23e81a4ad4c2fca002a5e7d28cf69e558\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d8f8a3f23e81a4ad4c2fca002a5e7d28cf69e558\"},{\"path\":\"10\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"36aeacf9b96a9f0272e72cbba185939fc97e1d45\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/36aeacf9b96a9f0272e72cbba185939fc97e1d45\"},{\"path\":\"11\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"3251aa5bb67946ae632e30176627009a845500a1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/3251aa5bb67946ae632e30176627009a845500a1\"},{\"path\":\"12\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"357445472873cae26413a34ae02cc4e7d7db2424\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/357445472873cae26413a34ae02cc4e7d7db2424\"},{\"path\":\"13\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"0343120d20d140061c333e3c9d3ac1416552f6df\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/0343120d20d140061c333e3c9d3ac1416552f6df\"},{\"path\":\"14\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"5fc75d044daa0ff205f2d5f7489cc721c6718365\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/5fc75d044daa0ff205f2d5f7489cc721c6718365\"},{\"path\":\"16\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"a767220ac76cfc7cc3a3f4dd91784cd0d135b091\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/a767220ac76cfc7cc3a3f4dd91784cd0d135b091\"},{\"path\":\"17\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1460270e85dcd2feb24ffdbc68a4bdea0fe096eb\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1460270e85dcd2feb24ffdbc68a4bdea0fe096eb\"},{\"path\":\"18\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"6ffaf2875d58d76e791451b007b846c3634d021f\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/6ffaf2875d58d76e791451b007b846c3634d021f\"},{\"path\":\"1a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"ee97d2c3eebc8cf62f51fc415564d9c9c490745a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/ee97d2c3eebc8cf62f51fc415564d9c9c490745a\"},{\"path\":\"1b\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d489a9e70ea8f1d4910c4a9d41fbd6c02f90c5b0\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d489a9e70ea8f1d4910c4a9d41fbd6c02f90c5b0\"},{\"path\":\"1c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"fd537be12fa270aa4dec4d490465cdf1e637feda\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/fd537be12fa270aa4dec4d490465cdf1e637feda\"},{\"path\":\"1e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"2ff79f09915b56b944439c7c928778e564d0bf5a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/2ff79f09915b56b944439c7c928778e564d0bf5a\"},{\"path\":\"1f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"e2d6b49358b687787d40948778997239dfef90db\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/e2d6b49358b687787d40948778997239dfef90db\"},{\"path\":\"20\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"533dc69d44771acfc3301f8c3e136a798be57120\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/533dc69d44771acfc3301f8c3e136a798be57120\"},{\"path\":\"21\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"3b630e7267a284260bc8399d68e987ef671dfa6d\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/3b630e7267a284260bc8399d68e987ef671dfa6d\"},{\"path\":\"22\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1eee2bb8427b6dd55905d296e10be6bd4e63cdee\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1eee2bb8427b6dd55905d296e10be6bd4e63cdee\"},{\"path\":\"23\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"11df262394d0c6b53c50822e8845b3f1a2488989\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/11df262394d0c6b53c50822e8845b3f1a2488989\"},{\"path\":\"24\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"9399d7760b1351cdfc2684adc94f40c684e28760\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/9399d7760b1351cdfc2684adc94f40c684e28760\"},{\"path\":\"26\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"de869c993dcfab0aad4a5b8c40a383e19dd6672d\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/de869c993dcfab0aad4a5b8c40a383e19dd6672d\"},{\"path\":\"27\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"eee7eccdbe849a15cf9c4cba653d511bf2e02bdc\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/eee7eccdbe849a15cf9c4cba653d511bf2e02bdc\"},{\"path\":\"28\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"e91e97846b618424cbcd41baa81b1778465f7e5a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/e91e97846b618424cbcd41baa81b1778465f7e5a\"},{\"path\":\"29\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"af0a34418d63de0481f76d9c9e80f0e737b45bcb\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/af0a34418d63de0481f76d9c9e80f0e737b45bcb\"},{\"path\":\"2a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"b82aa71d01c67352bfa56773fd4875b0c887cf6e\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/b82aa71d01c67352bfa56773fd4875b0c887cf6e\"},{\"path\":\"2b\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"27239c7b9656273f98230e985ebba9d3f9ed18b0\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/27239c7b9656273f98230e985ebba9d3f9ed18b0\"},{\"path\":\"2c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1ab095e8ef7d5130fda648aa34effc3fee4bf5c1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1ab095e8ef7d5130fda648aa34effc3fee4bf5c1\"},{\"path\":\"2d\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"25b8e4893927db07e535e500010c84e0d5c53ccc\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/25b8e4893927db07e535e500010c84e0d5c53ccc\"},{\"path\":\"2e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"bea3d1bd4e6a0423a3b88ae2c8cc00a7271d6f6b\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/bea3d1bd4e6a0423a3b88ae2c8cc00a7271d6f6b\"},{\"path\":\"2f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"23cd2d51464b3399b9bc13a6279d339ccb6a414a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/23cd2d51464b3399b9bc13a6279d339ccb6a414a\"},{\"path\":\"30\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"8792fd97a89b2f18405aa28a77f446ea409b8f54\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/8792fd97a89b2f18405aa28a77f446ea409b8f54\"},{\"path\":\"31\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"8e14f670f009f3cffd7ae44a2bd66522ac993e03\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/8e14f670f009f3cffd7ae44a2bd66522ac993e03\"},{\"path\":\"32\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"e562949e9b7b8458eeba563b86e5d28d51d1e6b1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/e562949e9b7b8458eeba563b86e5d28d51d1e6b1\"},{\"path\":\"33\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d1f830b20bfcc010f02ae1c0236dfafdb2560d8a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d1f830b20bfcc010f02ae1c0236dfafdb2560d8a\"},{\"path\":\"34\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"08a97a3423d93b3d4ebd2691c6ab61c58dbe6184\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/08a97a3423d93b3d4ebd2691c6ab61c58dbe6184\"},{\"path\":\"35\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"7274d6b616fae4e7b3dd5ac9923c1f785848aadb\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/7274d6b616fae4e7b3dd5ac9923c1f785848aadb\"},{\"path\":\"36\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"abd85b58c76aeeb69e1289df14c9a34d430b565c\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/abd85b58c76aeeb69e1289df14c9a34d430b565c\"},{\"path\":\"37\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"de98be48834fa6fd7b6f72aed46f46edd9ca02fa\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/de98be48834fa6fd7b6f72aed46f46edd9ca02fa\"},{\"path\":\"38\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d0a13679025c6ad976800d6a67d65ca8082cb4f2\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d0a13679025c6ad976800d6a67d65ca8082cb4f2\"},{\"path\":\"39\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"79eff8f5965f67ad500389ee00d350f0f2885fed\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/79eff8f5965f67ad500389ee00d350f0f2885fed\"},{\"path\":\"3a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"00683bd25a39f0f23388ccad68f2a74a3d8807a1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/00683bd25a39f0f23388ccad68f2a74a3d8807a1\"},{\"path\":\"3b\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"547481e6dc41cc657ccc6c7491bce95b787a14c3\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/547481e6dc41cc657ccc6c7491bce95b787a14c3\"},{\"path\":\"3c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"aab68d9489904913e1a7031d5d4e2c52efe43ee5\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/aab68d9489904913e1a7031d5d4e2c52efe43ee5\"},{\"path\":\"3d\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"c9584ea9098ea513e3615b0fe66784c10837ea95\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/c9584ea9098ea513e3615b0fe66784c10837ea95\"},{\"path\":\"3e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"5db30cc62de6b70c31c7f983243b5213c34b104d\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/5db30cc62de6b70c31c7f983243b5213c34b104d\"},{\"path\":\"3f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d26a68c4b665950de68c6ee6e8c46f952b00103c\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d26a68c4b665950de68c6ee6e8c46f952b00103c\"},{\"path\":\"41\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"3100e86e9d45b2bf85c10ef6a2c7456b524c1d55\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/3100e86e9d45b2bf85c10ef6a2c7456b524c1d55\"},{\"path\":\"42\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"a63eea8fd06845c5c454d3019011866a64a6a78e\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/a63eea8fd06845c5c454d3019011866a64a6a78e\"},{\"path\":\"43\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"98bd45c4582055a55424b795c9e7da361aca24ef\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/98bd45c4582055a55424b795c9e7da361aca24ef\"}],\"truncated\":false}",
+      "title": "09de70ef536ee0ef0bee9819aaa8b791ae516428",
+      "modified_date": null,
+      "url": "https://api.github.com/repos/roylkng/market-research/git/trees/09de70ef536ee0ef0bee9819aaa8b791ae516428",
+      "display_url": "https://api.github.com/repos/roylkng/market-research/git/trees/09de70ef536ee0ef0bee9819aaa8b791ae516428",
+      "display_title": "09de70ef536ee0ef0bee9819aaa8b791ae516428",
+      "structuredContent": {
+        "title": "09de70ef536ee0ef0bee9819aaa8b791ae516428",
+        "content": "{\"sha\":\"09de70ef536ee0ef0bee9819aaa8b791ae516428\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/09de70ef536ee0ef0bee9819aaa8b791ae516428\",\"tree\":[{\"path\":\"00\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1202388a740c1b6ca6d4f9b6d85ff2860af1e35e\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1202388a740c1b6ca6d4f9b6d85ff2860af1e35e\"},{\"path\":\"01\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"48fb47c6ea9563663bf19d3c4cabd841a7e3d523\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/48fb47c6ea9563663bf19d3c4cabd841a7e3d523\"},{\"path\":\"02\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"de20e61a03067c5474b42fb617195cfc5a7b8415\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/de20e61a03067c5474b42fb617195cfc5a7b8415\"},{\"path\":\"03\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"65a272df501327a6a4b40f8f228c7817e8cc698a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/65a272df501327a6a4b40f8f228c7817e8cc698a\"},{\"path\":\"05\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"a0a306e385cba939cfada82c758f2d155cd34150\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/a0a306e385cba939cfada82c758f2d155cd34150\"},{\"path\":\"06\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"4207a5127d39cb827355c6ad3f789490e5d2d918\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/4207a5127d39cb827355c6ad3f789490e5d2d918\"},{\"path\":\"07\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"0f4fc6ba02971c6e23d5a8315cb7ffbbe46a8eb4\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/0f4fc6ba02971c6e23d5a8315cb7ffbbe46a8eb4\"},{\"path\":\"09\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"97b2539d5c54a9b2ec0ba54803daeea2c368dc74\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/97b2539d5c54a9b2ec0ba54803daeea2c368dc74\"},{\"path\":\"0a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"c1ec235420b671c5e73acf5b73bdd5256fe1b27b\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/c1ec235420b671c5e73acf5b73bdd5256fe1b27b\"},{\"path\":\"0c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"54741736f05c93da774a858a57876d32f854e535\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/54741736f05c93da774a858a57876d32f854e535\"},{\"path\":\"0d\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"5d59c3ec58c0905e262b0a7acf9b1af1003fad59\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/5d59c3ec58c0905e262b0a7acf9b1af1003fad59\"},{\"path\":\"0e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"ef445edfcf0e50a28215911761fe8a2e892f7510\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/ef445edfcf0e50a28215911761fe8a2e892f7510\"},{\"path\":\"0f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d8f8a3f23e81a4ad4c2fca002a5e7d28cf69e558\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d8f8a3f23e81a4ad4c2fca002a5e7d28cf69e558\"},{\"path\":\"10\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"36aeacf9b96a9f0272e72cbba185939fc97e1d45\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/36aeacf9b96a9f0272e72cbba185939fc97e1d45\"},{\"path\":\"11\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"3251aa5bb67946ae632e30176627009a845500a1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/3251aa5bb67946ae632e30176627009a845500a1\"},{\"path\":\"12\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"357445472873cae26413a34ae02cc4e7d7db2424\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/357445472873cae26413a34ae02cc4e7d7db2424\"},{\"path\":\"13\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"0343120d20d140061c333e3c9d3ac1416552f6df\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/0343120d20d140061c333e3c9d3ac1416552f6df\"},{\"path\":\"14\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"5fc75d044daa0ff205f2d5f7489cc721c6718365\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/5fc75d044daa0ff205f2d5f7489cc721c6718365\"},{\"path\":\"16\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"a767220ac76cfc7cc3a3f4dd91784cd0d135b091\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/a767220ac76cfc7cc3a3f4dd91784cd0d135b091\"},{\"path\":\"17\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1460270e85dcd2feb24ffdbc68a4bdea0fe096eb\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1460270e85dcd2feb24ffdbc68a4bdea0fe096eb\"},{\"path\":\"18\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"6ffaf2875d58d76e791451b007b846c3634d021f\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/6ffaf2875d58d76e791451b007b846c3634d021f\"},{\"path\":\"1a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"ee97d2c3eebc8cf62f51fc415564d9c9c490745a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/ee97d2c3eebc8cf62f51fc415564d9c9c490745a\"},{\"path\":\"1b\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d489a9e70ea8f1d4910c4a9d41fbd6c02f90c5b0\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d489a9e70ea8f1d4910c4a9d41fbd6c02f90c5b0\"},{\"path\":\"1c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"fd537be12fa270aa4dec4d490465cdf1e637feda\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/fd537be12fa270aa4dec4d490465cdf1e637feda\"},{\"path\":\"1e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"2ff79f09915b56b944439c7c928778e564d0bf5a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/2ff79f09915b56b944439c7c928778e564d0bf5a\"},{\"path\":\"1f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"e2d6b49358b687787d40948778997239dfef90db\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/e2d6b49358b687787d40948778997239dfef90db\"},{\"path\":\"20\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"533dc69d44771acfc3301f8c3e136a798be57120\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/533dc69d44771acfc3301f8c3e136a798be57120\"},{\"path\":\"21\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"3b630e7267a284260bc8399d68e987ef671dfa6d\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/3b630e7267a284260bc8399d68e987ef671dfa6d\"},{\"path\":\"22\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1eee2bb8427b6dd55905d296e10be6bd4e63cdee\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1eee2bb8427b6dd55905d296e10be6bd4e63cdee\"},{\"path\":\"23\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"11df262394d0c6b53c50822e8845b3f1a2488989\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/11df262394d0c6b53c50822e8845b3f1a2488989\"},{\"path\":\"24\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"9399d7760b1351cdfc2684adc94f40c684e28760\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/9399d7760b1351cdfc2684adc94f40c684e28760\"},{\"path\":\"26\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"de869c993dcfab0aad4a5b8c40a383e19dd6672d\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/de869c993dcfab0aad4a5b8c40a383e19dd6672d\"},{\"path\":\"27\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"eee7eccdbe849a15cf9c4cba653d511bf2e02bdc\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/eee7eccdbe849a15cf9c4cba653d511bf2e02bdc\"},{\"path\":\"28\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"e91e97846b618424cbcd41baa81b1778465f7e5a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/e91e97846b618424cbcd41baa81b1778465f7e5a\"},{\"path\":\"29\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"af0a34418d63de0481f76d9c9e80f0e737b45bcb\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/af0a34418d63de0481f76d9c9e80f0e737b45bcb\"},{\"path\":\"2a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"b82aa71d01c67352bfa56773fd4875b0c887cf6e\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/b82aa71d01c67352bfa56773fd4875b0c887cf6e\"},{\"path\":\"2b\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"27239c7b9656273f98230e985ebba9d3f9ed18b0\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/27239c7b9656273f98230e985ebba9d3f9ed18b0\"},{\"path\":\"2c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"1ab095e8ef7d5130fda648aa34effc3fee4bf5c1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/1ab095e8ef7d5130fda648aa34effc3fee4bf5c1\"},{\"path\":\"2d\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"25b8e4893927db07e535e500010c84e0d5c53ccc\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/25b8e4893927db07e535e500010c84e0d5c53ccc\"},{\"path\":\"2e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"bea3d1bd4e6a0423a3b88ae2c8cc00a7271d6f6b\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/bea3d1bd4e6a0423a3b88ae2c8cc00a7271d6f6b\"},{\"path\":\"2f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"23cd2d51464b3399b9bc13a6279d339ccb6a414a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/23cd2d51464b3399b9bc13a6279d339ccb6a414a\"},{\"path\":\"30\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"8792fd97a89b2f18405aa28a77f446ea409b8f54\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/8792fd97a89b2f18405aa28a77f446ea409b8f54\"},{\"path\":\"31\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"8e14f670f009f3cffd7ae44a2bd66522ac993e03\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/8e14f670f009f3cffd7ae44a2bd66522ac993e03\"},{\"path\":\"32\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"e562949e9b7b8458eeba563b86e5d28d51d1e6b1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/e562949e9b7b8458eeba563b86e5d28d51d1e6b1\"},{\"path\":\"33\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d1f830b20bfcc010f02ae1c0236dfafdb2560d8a\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d1f830b20bfcc010f02ae1c0236dfafdb2560d8a\"},{\"path\":\"34\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"08a97a3423d93b3d4ebd2691c6ab61c58dbe6184\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/08a97a3423d93b3d4ebd2691c6ab61c58dbe6184\"},{\"path\":\"35\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"7274d6b616fae4e7b3dd5ac9923c1f785848aadb\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/7274d6b616fae4e7b3dd5ac9923c1f785848aadb\"},{\"path\":\"36\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"abd85b58c76aeeb69e1289df14c9a34d430b565c\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/abd85b58c76aeeb69e1289df14c9a34d430b565c\"},{\"path\":\"37\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"de98be48834fa6fd7b6f72aed46f46edd9ca02fa\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/de98be48834fa6fd7b6f72aed46f46edd9ca02fa\"},{\"path\":\"38\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d0a13679025c6ad976800d6a67d65ca8082cb4f2\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d0a13679025c6ad976800d6a67d65ca8082cb4f2\"},{\"path\":\"39\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"79eff8f5965f67ad500389ee00d350f0f2885fed\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/79eff8f5965f67ad500389ee00d350f0f2885fed\"},{\"path\":\"3a\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"00683bd25a39f0f23388ccad68f2a74a3d8807a1\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/00683bd25a39f0f23388ccad68f2a74a3d8807a1\"},{\"path\":\"3b\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"547481e6dc41cc657ccc6c7491bce95b787a14c3\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/547481e6dc41cc657ccc6c7491bce95b787a14c3\"},{\"path\":\"3c\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"aab68d9489904913e1a7031d5d4e2c52efe43ee5\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/aab68d9489904913e1a7031d5d4e2c52efe43ee5\"},{\"path\":\"3d\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"c9584ea9098ea513e3615b0fe66784c10837ea95\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/c9584ea9098ea513e3615b0fe66784c10837ea95\"},{\"path\":\"3e\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"5db30cc62de6b70c31c7f983243b5213c34b104d\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/5db30cc62de6b70c31c7f983243b5213c34b104d\"},{\"path\":\"3f\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"d26a68c4b665950de68c6ee6e8c46f952b00103c\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/d26a68c4b665950de68c6ee6e8c46f952b00103c\"},{\"path\":\"41\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"3100e86e9d45b2bf85c10ef6a2c7456b524c1d55\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/3100e86e9d45b2bf85c10ef6a2c7456b524c1d55\"},{\"path\":\"42\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"a63eea8fd06845c5c454d3019011866a64a6a78e\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/a63eea8fd06845c5c454d3019011866a64a6a78e\"},{\"path\":\"43\",\"mode\":\"040000\",\"type\":\"tree\",\"sha\":\"98bd45c4582055a55424b795c9e7da361aca24ef\",\"url\":\"https://api.github.com/repos/roylkng/market-research/git/trees/98bd45c4582055a55424b795c9e7da361aca24ef\"}],\"truncated\":false}",
+        "display_url": "https://api.github.com/repos/roylkng/market-research/git/trees/09de70ef536ee0ef0bee9819aaa8b791ae516428"
+      }
+    },
+    "isError": false
+  },
+  "final_refs": [
+    {
+      "name": "recovery/api-object-staging-20261214",
+      "sha": "468873e139dc7f55a7e10b4b6f3ed86247a9e13b",
+      "isError": false
+    },
+    {
+      "name": "cc001-state",
+      "sha": "e39eb657820693887257664f8573b32c8671a4d2",
+      "isError": false
+    }
+  ],
+  "production_state_ref_modified_by_this_agent": false,
+  "final_recovery_ref_created_by_this_agent": false,
+  "original_source_or_database_bytes_modified": false,
+  "diagnostic_commits_excluded_from_final_snapshot_ancestry": true,
+  "approval_denial_observed": false,
+  "detail": "Acknowledge responses are preserved as responses, not as proof of complete publication. Exact60-entry tree readback succeeded while create_commit rejected its availability. Mutations stopped after bounded staging failed to resolve this inconsistency.",
+  "independent_git_remote_ref_readback": {
+    "observed_at_utc": "2026-12-13T20:21:42.318520+00:00",
+    "method": "git ls-remote over ordinary Git transport",
+    "refs": {
+      "refs/heads/cc001-state": "e39eb657820693887257664f8573b32c8671a4d2",
+      "refs/heads/recovery/api-object-staging-20261214": "468873e139dc7f55a7e10b4b6f3ed86247a9e13b"
+    }
+  },
+  "exact_runner_plan": {
+    "path": "recovery-publication-plan.json",
+    "bytes": 344010,
+    "sha256": "c9cfe617428d44a81684ae8ed4d8104b365521b90cf8a7a6563ae9175ed33ac1",
+    "upserts": 758,
+    "deletions": 0,
+    "unique_blob_identities": 758,
+    "snapshot_count": 13,
+    "all_changed_file_modes": "100644"
+  },
+  "continuation_note": "Root will separately prepare and review a one-off GitHub Actions import using ordinary Git plumbing. This receipt stops at the connector API failure and does not claim that import has run."
+}
