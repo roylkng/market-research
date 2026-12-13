@@ -1,16 +1,19 @@
 # Investment research: persistent handoff
 
-**Published conclusions through 10 December 2026.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
+**Company underwriting through 10 December 2026, system integration and retrospective comparison updated 13 December.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
 
 ## Resume here
 
 1. Read the [integrated investment framework](../../docs/integrated-investment-framework-v1.md), the latest relevant case and any later [decision-journal correction](decision-journal.md).
 2. Resolve the case's highest-value missing evidence before extending its valuation. Verify changing facts before describing them as current.
 3. Preserve the [analyst and fund-manager contract](../../docs/analyst-fund-manager-operating-system-v1.md), the [decision-first review](../../docs/investment-approach-review-2026-11-10.md), frozen experiments and existing capital restrictions.
+4. Write new assisted company updates using the [common decision record](../../docs/integrated-decision-record-v1.md). Preserve the old judgment, identify the material change and attach its next observable result.
 
 ## Work in progress
 
-**13 December process audit:** The [market intelligence approach audit](intelligence-approach-audit-2026-12-13/README.md) identifies a stalled source-persistence path and incomplete links between assisted cases, forecasts and outcomes. A bounded read-only reader now distinguishes stale lanes, immature targets and overdue entry evidence. This process increment does not refresh the company valuations below. Next priorities are source persistence, current-record reconciliation and closure of the seven-name entry evidence. Investment priority and research-question priority remain separate.
+**13 December implementation:** The [persistence and feedback packet](intelligence-implementation-2026-12-13/README.md) repairs the source-storage format and connects all 27 named structured decision files, 78 dated primary records, 20 distinct assisted forecasts in the fixed 100 cohort and the seven recovered entry anchors. Four pilot forecasts remain separate. The daily workflow now builds the integrated status projection from explicit source and recovery inputs. Exact source-state commits and runtime receipts establish deployment, independently of code publication. Continue with high-impact disclosure review and full-identity links between company decisions and forecasts. Wider parsing and intact storage do not establish forecasting skill.
+
+**Historical diagnosis from earlier on 13 December:** The [market intelligence approach audit](intelligence-approach-audit-2026-12-13/README.md) identified stalled persistence, incomplete current-record links and overdue entry evidence. The later implementation packet records the concrete corrections and their limits. Neither packet refreshes the company valuations below. Investment priority and research-question priority remain separate.
 
 **Current focus: Indian-listed businesses, including exporters.** The latest [10 December new-leads and funding packet](india-funding-and-discovery-2026-12-10/README.md) adds Sharda Motor, Stylam Industries and Shivalik Bimetal, completes Vintage's known ownership/funding bridge, and narrows the existing Pricol and CMS conditions. All six use verified completed 10 December closes. This is a bounded research expansion, not a whole-market selection or allocation.
 

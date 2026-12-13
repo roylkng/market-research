@@ -1,0 +1,41 @@
+{
+  "schema_version": "independent-persistence-review-v1",
+  "reviewed_at_utc": "2026-12-13T11:54:05.100557+00:00",
+  "result": "NO_BLOCKING_ORIGINAL_SOURCE_OR_DATABASE_LOSS_DEFECT_IDENTIFIED",
+  "review_scope": [
+    "immutable original-object publication",
+    "metadata and original-reference consistency",
+    "staged empty-destination restore",
+    "same-commit restore consumers",
+    "exact-parent non-force migration and old-writer concurrency",
+    "failed-run report-history preservation"
+  ],
+  "verified_source_hashes": {
+    "src/marketlab/company_change_checkpoint.py": "90b035659d2141f7cedf8c5326a6a2f31162b4c7679680893d69a2bef32e238f",
+    "src/marketlab/company_change_news.py": "080b134248b0d21a62d81c3a564192ad6c253fd43161969725662f3ac31d4be9",
+    ".github/workflows/cc001-daily-operations.yml": "5556d77bbeb9d91c2bd02c09543f005242be1bfdd08686ca42771a7fcbd7eb53",
+    "docs/company-change-persistence-v2.md": "0a8087e4606ceaf6917e44b1bcdaddd0730dc7b68e6a9a288e6017d2da65ad07"
+  },
+  "evidence": {
+    "migration_receipt": "approach_audit_20261213/persistence/recovery_v2/verification.json",
+    "recovery_bundle": "approach_audit_20261213/persistence/recovery_v2/state",
+    "receipt_reports_all_original_hashes_and_ordered_database_rows_preserved": true,
+    "independent_review_mode": "Code and receipt inspection. Existing focused tests reviewed, not claimed rerun by this review."
+  },
+  "findings": [
+    {
+      "id": "RECOVERY_DERIVED_HISTORY_COMPLETENESS",
+      "severity": "DEPLOYMENT_COMPLETENESS_CHECK",
+      "observation": "Core recovery bundle contains four items. Failed workflow archives reports before final checkpoint, so newer generated history can be present only in the daily export artifact.",
+      "required_handling": "Preserve all existing state-branch files. Import exact failed-run history delta after index/member verification or explicitly retain its gap.",
+      "owner_response": "system_audit confirms exact Dec12 export.zip is retained and is comparing history to the state head, preparing a separate verified delta."
+    }
+  ],
+  "concurrency_conclusion": "A migration commit made directly from the refreshed exact state head and pushed without force cannot overwrite a sibling writer update. Old writers fail format checks on the new state or have stale sibling pushes rejected. Compatibility merge must follow promptly, and actual daily success must be observed.",
+  "remaining_limits": [
+    "Finite compressed budget remains. This migration does not guarantee indefinite acquisition.",
+    "Financial-source review, forecast skill and economic-return certification are unchanged."
+  ],
+  "remote_writes_performed": false,
+  "cross_owned_files_edited": false
+}

@@ -20,11 +20,17 @@ jobs:
       - run: python -m pip install -e '.[dev]'
       - name: Restore copy of existing research state
         run: |
+          set -euo pipefail
           git fetch --depth=1 origin cc001-state
+          mkdir -p /tmp/cc001-news-state
+          if git cat-file -e FETCH_HEAD:source-objects 2>/dev/null; then
+            git archive FETCH_HEAD source-objects | tar -x -C /tmp/cc001-news-state
+          fi
           git show FETCH_HEAD:workspace.zip > /tmp/cc001-news-input.zip
-          python -m marketlab.company_change_checkpoint restore --workspace /tmp/cc001-news --archive /tmp/cc001-news-input.zip
+          python -m marketlab.company_change_checkpoint restore --workspace /tmp/cc001-news --archive /tmp/cc001-news-input.zip --objects /tmp/cc001-news-state/source-objects
+          python -m marketlab.company_change_checkpoint save --workspace /tmp/cc001-news --archive /tmp/cc001-news-state/workspace.zip --objects /tmp/cc001-news-state/source-objects
       - name: Read bounded originals across disclosure families
-        run: python -m marketlab.company_change_news --workspace /tmp/cc001-news --limit 7 --output-prefix /tmp/cc001-news/reports/news-inbox
+        run: python -m marketlab.company_change_news --workspace /tmp/cc001-news --objects /tmp/cc001-news-state/source-objects --limit 7 --output-prefix /tmp/cc001-news/reports/news-inbox
       - name: Replay four source-bound assisted development reviews
         run: python -m marketlab.company_change_news_review --workspace /tmp/cc001-news --package data/fixtures/company_change_news_development_reviews.json --reviewer assistant-source-review --output /tmp/cc001-news/reports/reviewed-events.json
       - name: Connect the newly read SEAMEC award to dated financial and price evidence

@@ -18,6 +18,8 @@ on:
       - 'src/marketlab/company_change_decisions.py'
       - 'src/marketlab/company_change_report_archive.py'
       - 'src/marketlab/company_change_news.py'
+      - 'src/marketlab/company_change_checkpoint.py'
+      - 'scripts/build_intelligence_status.py'
 permissions:
   contents: write
 concurrency:
@@ -51,18 +53,27 @@ jobs:
           if [ "$status" -eq 0 ]; then
             git fetch --depth=1 origin cc001-state
             git worktree add --detach "$CC_STATE" FETCH_HEAD
-            test "$(cat "$CC_STATE/STATE_FORMAT")" = 'CC001-PILOT-STATE-v1'
-            python -m marketlab.company_change_checkpoint restore --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip"
+            case "$(cat "$CC_STATE/STATE_FORMAT")" in
+              CC001-PILOT-STATE-v1|CC001-PILOT-STATE-v2) ;;
+              *) echo 'Unsupported pilot state format.' >&2; exit 1 ;;
+            esac
+            python -m marketlab.company_change_checkpoint restore --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" --objects "$CC_STATE/source-objects"
           elif [ "$status" -eq 2 ]; then
             git worktree add --detach "$CC_STATE" HEAD
             git -C "$CC_STATE" checkout --orphan cc001-state
             git -C "$CC_STATE" rm -rf .
-            printf '%s\n' 'CC001-PILOT-STATE-v1' > "$CC_STATE/STATE_FORMAT"
             mkdir -p "$CC_WORKSPACE"
           else
             echo 'Unable to read state branch. Refusing to reinitialize an unknown workspace.' >&2
             exit 1
           fi
+          # Prepare verified immutable originals before any new source admission.
+          # This is a local migration. State is published only in the final commit.
+          if [ -f "$CC_WORKSPACE/evidence.sqlite3" ]; then
+            python -m marketlab.company_change_checkpoint save --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" --objects "$CC_STATE/source-objects" > "$CC_STATE/checkpoint.json.tmp"
+            mv "$CC_STATE/checkpoint.json.tmp" "$CC_STATE/checkpoint.json"
+          fi
+          printf '%s\n' 'CC001-PILOT-STATE-v2' > "$CC_STATE/STATE_FORMAT"
           echo 'ready=true' >> "$GITHUB_OUTPUT"
       - name: Discover and process a bounded batch of original disclosures
         id: intake
@@ -97,12 +108,12 @@ jobs:
           fi
           export CC_DECISION_OK="$decision_ok"
           news_ok=true
-          if ! python -m marketlab.company_change_news --workspace "$CC_WORKSPACE" --limit 4 --output-prefix "$CC_STATE/news-inbox"; then
+          if ! python -m marketlab.company_change_news --workspace "$CC_WORKSPACE" --objects "$CC_STATE/source-objects" --limit 4 --output-prefix "$CC_STATE/news-inbox"; then
             news_ok=false
           fi
           export CC_NEWS_OK="$news_ok"
           python -m marketlab.company_change_report_archive archive --workspace "$CC_WORKSPACE" --history "$CC_STATE/report-history"
-          python -m marketlab.company_change_checkpoint save --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" > "$CC_STATE/checkpoint.json.tmp"
+          python -m marketlab.company_change_checkpoint save --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" --objects "$CC_STATE/source-objects" > "$CC_STATE/checkpoint.json.tmp"
           mv "$CC_STATE/checkpoint.json.tmp" "$CC_STATE/checkpoint.json"
           python - <<'PY'
           import json, os
@@ -140,9 +151,20 @@ jobs:
           Path(os.environ['CC_STATE'], 'latest.json').write_text(json.dumps(latest, indent=2) + '\n')
           print('CC001_OPERATIONS=' + json.dumps(latest))
           PY
+          intelligence_status_ok=true
+          if ! python scripts/build_intelligence_status.py --repo . --cc001-dir "$CC_STATE" --as-of "$(TZ=Asia/Kolkata date +%F)" --output "$CC_STATE/intelligence-status.json" \
+            --supplemental-forecasts research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json \
+            --entry-recovery research/integrated/intelligence-implementation-2026-12-13/recovery/seven_name_entry_recovery.json; then
+            intelligence_status_ok=false
+            # Preserve useful source state even if the read-only projection fails.
+            printf '%s\n' '{"status":"FAILED","reason":"STATUS_BUILD_FAILED"}' > "$CC_STATE/intelligence-status.json"
+          fi
           git -C "$CC_STATE" config user.name marketlab-research-bot
           git -C "$CC_STATE" config user.email marketlab-research-bot@users.noreply.github.com
-          git -C "$CC_STATE" add STATE_FORMAT workspace.zip checkpoint.json latest.json research-desk.html
+          git -C "$CC_STATE" add STATE_FORMAT workspace.zip checkpoint.json latest.json research-desk.html intelligence-status.json
+          if [ -d "$CC_STATE/source-objects" ]; then
+            git -C "$CC_STATE" add source-objects
+          fi
           if [ -d "$CC_STATE/report-history" ]; then
             git -C "$CC_STATE" add report-history
           fi
@@ -170,13 +192,17 @@ jobs:
           test "$context_ok" = true
           test "$decision_ok" = true
           test "$news_ok" = true
+          test "$intelligence_status_ok" = true
       - uses: actions/upload-artifact@v4
         if: always() && steps.state.outputs.ready == 'true'
         with:
           name: cc001-daily-workspace
           path: |
             ${{ runner.temp }}/cc001-state/workspace.zip
+            ${{ runner.temp }}/cc001-state/source-objects
+            ${{ runner.temp }}/cc001-state/STATE_FORMAT
             ${{ runner.temp }}/cc001-state/checkpoint.json
+            ${{ runner.temp }}/cc001-state/intelligence-status.json
             ${{ runner.temp }}/cc001-state/latest.json
             ${{ runner.temp }}/cc001-state/research-desk.html
             ${{ runner.temp }}/cc001-state/business-changes.json

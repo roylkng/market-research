@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from marketlab.company_change import ChangeError, canonical_hash, timestamp
+from marketlab.company_change_checkpoint import storage_headroom
 from marketlab.company_change_discovery import ARCHIVE_HOSTS, setup_queue
 from marketlab.company_change_pipeline import check_url, document_text, fetch_original
 from marketlab.company_change_store import EvidenceStore, loads_unique, writable_workspace
@@ -22,7 +23,8 @@ from marketlab.company_change_store import EvidenceStore, loads_unique, writable
 VERSION = "CC001-NEWS-v1"
 MAX_DOCUMENT_BYTES = 4 * 1024 * 1024
 MAX_BATCH_BYTES = 12 * 1024 * 1024
-# Existing checkpoint limit is not increased by the new lane.
+# Legacy admission remains available. The v2 lane uses the same compressed
+# persistence budget and checks active metadata separately from original bytes.
 RESERVE_BYTES = 8 * 1024 * 1024
 MAX_ACTIVE_BYTES = 128 * 1024 * 1024
 FAMILIES = {
@@ -258,7 +260,8 @@ def active_size(store: EvidenceStore) -> int:
         p.stat().st_size for p in (store.root / "blobs").rglob("*") if p.is_file())
 
 
-def run(store: EvidenceStore, *, limit: int = 4, fetcher=fetch_original) -> dict:
+def run(store: EvidenceStore, *, limit: int = 4, fetcher=fetch_original,
+        objects: Path | None = None) -> dict:
     if type(limit) is not int or not 1 <= limit <= 20:
         raise ChangeError("news document budget must be 1..20")
     setup(store)
@@ -268,8 +271,17 @@ def run(store: EvidenceStore, *, limit: int = 4, fetcher=fetch_original) -> dict
     failures, acquired_bytes, deferred = [], 0, []
     for routed in plan:
         item = routed["candidate"]
-        if active_size(store) + MAX_DOCUMENT_BYTES + RESERVE_BYTES > MAX_ACTIVE_BYTES:
-            deferred.append({"candidate_id": item["id"], "reason": "ACTIVE_STORAGE_HEADROOM_REQUIRED"})
+        if objects is None:
+            reason = ("ACTIVE_STORAGE_HEADROOM_REQUIRED" if
+                      active_size(store) + MAX_DOCUMENT_BYTES + RESERVE_BYTES > MAX_ACTIVE_BYTES else None)
+        else:
+            try:
+                reason = storage_headroom(store.root, objects, additional_source_bytes=MAX_DOCUMENT_BYTES,
+                                          reserve_bytes=RESERVE_BYTES)["reason"]
+            except (ChangeError, OSError) as exc:
+                reason = f"DURABLE_STORAGE_VERIFICATION_FAILED: {exc}"
+        if reason:
+            deferred.append({"candidate_id": item["id"], "reason": reason})
             continue
         if acquired_bytes + MAX_DOCUMENT_BYTES > MAX_BATCH_BYTES:
             deferred.append({"candidate_id": item["id"], "reason": "BATCH_BYTE_BUDGET"})
@@ -340,10 +352,11 @@ def main(argv=None) -> int:
     parser.add_argument("--workspace", type=Path, required=True)
     parser.add_argument("--output-prefix", type=Path, required=True)
     parser.add_argument("--limit", type=int, default=4)
+    parser.add_argument("--objects", type=Path, help="verified v2 source-object store for storage admission")
     args = parser.parse_args(argv)
     writable_workspace(args.output_prefix.parent)
     with EvidenceStore(args.workspace) as store:
-        report = run(store, limit=args.limit)
+        report = run(store, limit=args.limit, objects=args.objects)
     args.output_prefix.with_suffix(".json").write_text(json.dumps(report, indent=2, allow_nan=False), encoding="utf-8")
     args.output_prefix.with_suffix(".html").write_text(render(report), encoding="utf-8")
     print(json.dumps({k: v for k, v in report.items() if k != "readings"}))

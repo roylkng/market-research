@@ -252,3 +252,36 @@ def test_workflow_bounds_and_source_preservation():
     assert "--limit 7" in text_
     assert "push origin" not in text_
     assert "CC001_MODEL_API_KEY" not in text_
+
+
+def test_split_storage_admission_reads_above_legacy_active_bound(tmp_path, monkeypatch):
+    import marketlab.company_change_checkpoint as checkpoint_module
+    import marketlab.company_change_news as module
+
+    monkeypatch.setattr(module, 'document_text', lambda raw, format_name: text())
+    monkeypatch.setattr(module, 'active_size', lambda store: module.MAX_ACTIVE_BYTES)
+    objects = tmp_path / 'state' / 'source-objects'
+    with EvidenceStore(tmp_path / 'workspace', clock=lambda: NOW) as store:
+        populate(store)
+        checkpoint_module.checkpoint(store.root, tmp_path / 'state' / 'workspace.zip', objects)
+        report = run(store, objects=objects, fetcher=lambda url, hosts: (b'original', url))
+        assert len(report['readings']) == 1
+        assert report['deferred'] == []
+        assert store.db.execute('SELECT COUNT(*) FROM extractions').fetchone()[0] == 0
+
+
+def test_split_storage_budget_or_corruption_blocks_before_network(tmp_path, monkeypatch):
+    import marketlab.company_change_checkpoint as checkpoint_module
+
+    objects = tmp_path / 'state' / 'source-objects'
+    with EvidenceStore(tmp_path / 'workspace', clock=lambda: NOW) as store:
+        populate(store)
+        checkpoint_module.checkpoint(store.root, tmp_path / 'state' / 'workspace.zip', objects)
+        monkeypatch.setattr(checkpoint_module, 'MAX_COMPRESSED', 1024 * 1024)
+        report = run(store, objects=objects, fetcher=lambda *args: pytest.fail('must defer before network'))
+        assert report['deferred'][0]['reason'] == 'DURABLE_STORAGE_HEADROOM_REQUIRED'
+        monkeypatch.setattr(checkpoint_module, 'MAX_COMPRESSED', 80 * 1024 * 1024)
+        next(objects.glob('*/*.gz')).write_bytes(b'corrupt')
+        report = run(store, objects=objects, fetcher=lambda *args: pytest.fail('must reject corrupt state'))
+        assert report['deferred'][0]['reason'].startswith('DURABLE_STORAGE_VERIFICATION_FAILED')
+        assert store.db.execute('SELECT COUNT(*) FROM cc_news_attempts').fetchone()[0] == 0

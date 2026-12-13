@@ -1,0 +1,83 @@
+{
+  "classification": "DATED_SUPPLEMENT_NOT_ALPHA",
+  "cutoff_ist_date": "2026-12-10",
+  "cutoff_note": "Date-level publication cutoff; issuer financial results dated 3 Nov 2026 and 9 Feb 2026, before this research date; exact intraday freeze not asserted. No later data used.",
+  "symbol": "PFIZER",
+  "isin": "INE182A01018",
+  "scope": "STANDALONE",
+  "target": "STANDALONE_PAT",
+  "target_period_end": "2026-12-31",
+  "unit": "INR_CRORE",
+  "frozen_register_blob": "baaf66ffe9a07933cfc46d51a0918dff535741a8",
+  "scale_cr": 313.25,
+  "history": {
+    "q1_2026": {
+      "revenue": 653.17,
+      "pbt": 276.68,
+      "tax": 72.21,
+      "reported_pat": 204.47,
+      "exceptional": 0
+    },
+    "q2_2026": {
+      "revenue": 726.86,
+      "pbt": 422.83,
+      "pre_exception_pbt": 290.77,
+      "other_income": 47.33,
+      "tax": 109.58,
+      "reported_pat": 313.25,
+      "exceptional_gain": 132.06,
+      "adjusted_eps": 47.09
+    },
+    "q2_2025": {
+      "revenue": 642.34,
+      "pbt": 255.37,
+      "other_income": 41.85,
+      "tax": 66.35,
+      "reported_pat": 189.02,
+      "exceptional": 0
+    },
+    "q3_2025": {
+      "revenue": 645.03,
+      "pbt": 191.95,
+      "pre_exception_pbt": 250.15,
+      "other_income": 38.21,
+      "tax": 50.11,
+      "reported_pat": 141.84,
+      "exceptional_cost": 58.2,
+      "adjusted_eps": 40.42
+    }
+  },
+  "sources": [
+    "https://www.pfizerltd.co.in/files/Pfizer_Limited_-_Stock_Exchange_intimation_outcome_of_the_Board_Meeting_03112026.pdf",
+    "https://www.pfizerltd.co.in/files/Stock-Exchange-Intimation-Outcome-of-the-Board-Meeting-09022026.pdf"
+  ],
+  "source_status": "Both original issuer financial tables and notes visually inspected (zero-based pages 2,5 and 2,3 respectively); no original byte archival or exhaustive disclosure review. Q1/Q2 PAT matches frozen register to rounding. Standalone issuer states no subsidiaries, associates or JVs.",
+  "normalization": "Current Sep exceptional gain 132.06cr net related expenses: nonrecurring parent-company Minipress XL discontinuation compensation, product stopped 7 Sep 2026. Prior Dec exceptional cost 58.20cr = 39.58 personnel separation (Cipla distribution arrangement and support functions) + 18.62 labour code. Normalize pre-exception PBT at pooled normal quarter effective tax 26.042665%; no item-level tax assumed verified. Full standalone ownership; no NCI. Issuer adjusted EPS 47.09 and 40.42 corroborate approximate normalized PAT using rounded 4.575cr shares (215.44 and 184.92). No new exceptional assumed for reported target; no assumption that lost product revenue is separately recovered.",
+  "drivers": {
+    "sales": 729.9039539807578,
+    "core_pbt_margin": 0.33108430461940014,
+    "other_income": 43.21336439665472,
+    "tax_rate": 0.2604266516304859,
+    "forecast_pbt": 284.87310743932454
+  },
+  "assumptions": "Apply prior Sep-Dec sales ratio to current sales; apply prior seasonal change in pre-exception PBT margin excluding other income (additive percentage-point change) to latest core margin; scale other income by prior seasonal ratio. This uses actual line items and removes compensation; lacks standalone Minipress XL sales and future Cipla fee effects, so no invented incremental sales or savings. Forecast current mix continues; sensitivity on core margin captures unresolved change, not a confidence interval.",
+  "forecasts": {
+    "latest_quarter": 313.25,
+    "two_quarter_mean": 258.86,
+    "damped_sequential": 340.445,
+    "accounting_driver": null,
+    "seasonal_naive": 141.84,
+    "seasonal_additive": 266.07000000000005,
+    "raw_yoy_trend": 235.06179240292033,
+    "adjusted_seasonal_additive": 211.03001560003756,
+    "adjusted_yoy_trend": 210.4770991128347,
+    "assisted_driver": 210.6845579293296
+  },
+  "sensitivity": {
+    "core_margin_minus_2pp": 199.88820770465566,
+    "core_margin_plus_2pp": 221.48090815400354
+  },
+  "actual_pat_cr": null,
+  "errors": null,
+  "coverage": "19/100 across 3 initial + 12 Nov28 + Marico + AIAENG + ITC + PFIZER; 81 missing assisted. 38 frozen accounting-driver rows unchanged; PFIZER abstains under frozen exceptional item rule. Common subset of all available PFIZER methods is this one fixed row; all errors null pending first-release original actuals. Separate four-name pilot denominator unchanged."
+}

@@ -1,5 +1,7 @@
 # CC001: lossless generated-report history and checkpoint recovery
 
+**13 December 2026 persistence update:** Archiving generated reports remained insufficient once original documents plus the database exceeded 128 MiB. [Persistence v2](company-change-persistence-v2.md) separates those originals from active metadata on the existing state branch. The history format and separate 256 MiB history limit described here remain unchanged. The combined source-plus-database limit below describes the earlier format.
+
 ## Actual incident
 
 The first merged P008 daily run generated its research outputs, but its existing

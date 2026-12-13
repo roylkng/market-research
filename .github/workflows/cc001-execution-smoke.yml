@@ -23,9 +23,14 @@ jobs:
       - run: python -m pip install -e '.[dev]'
       - name: Restore isolated research workspace
         run: |
+          set -euo pipefail
           git fetch --depth=1 origin cc001-state
+          mkdir -p /tmp/cc001-execution-state
+          if git cat-file -e FETCH_HEAD:source-objects 2>/dev/null; then
+            git archive FETCH_HEAD source-objects | tar -x -C /tmp/cc001-execution-state
+          fi
           git show FETCH_HEAD:workspace.zip > /tmp/cc001-execution-input.zip
-          python -m marketlab.company_change_checkpoint restore --workspace /tmp/cc001-execution --archive /tmp/cc001-execution-input.zip
+          python -m marketlab.company_change_checkpoint restore --workspace /tmp/cc001-execution --archive /tmp/cc001-execution-input.zip --objects /tmp/cc001-execution-state/source-objects
       - name: Verify four original development disclosures and source-bound reviews
         run: python scripts/cc001_execution_replay.py --workspace /tmp/cc001-execution --package data/fixtures/company_change_news_development_reviews.json
       - name: Prepare semantic requests without external model inference

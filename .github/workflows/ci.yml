@@ -154,6 +154,38 @@ jobs:
           PY
       - name: Test
         run: pytest -q
+      - name: Verify recovered evidence and integrated decision coverage
+        run: |
+          python research/integrated/intelligence-implementation-2026-12-13/recovery/verify_recovery.py --repo .
+          python scripts/build_intelligence_status.py \
+            --repo . \
+            --cc001-dir "$RUNNER_TEMP/cc001-intentionally-absent" \
+            --as-of 2026-12-13 \
+            --supplemental-forecasts research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json \
+            --entry-recovery research/integrated/intelligence-implementation-2026-12-13/recovery/seven_name_entry_recovery.json \
+            --output "$RUNNER_TEMP/intelligence-status-regression.json"
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          report = json.loads((Path(os.environ["RUNNER_TEMP"]) / "intelligence-status-regression.json").read_text())
+          counts = report["cases"]["counts"]
+          assert counts["fully_parsed_files"] == counts["named_files_enumerated"], counts
+          assert counts["parse_errors"] == 0, counts
+          forecasts = report["forecasts"]
+          assert forecasts["fixed_baseline_count"] == 100, forecasts["fixed_baseline_count"]
+          assert forecasts["separate_pilot_count"] == 4, forecasts["separate_pilot_count"]
+          supplements = forecasts["dated_supplement_manifest"]
+          assert supplements["status"] == "LOADED", supplements
+          assert supplements["entry_count"] == supplements["loaded_entry_count"] == 5, supplements
+          forward = report["forward_comparison"]
+          assert forward["entry_recovery"]["verification_status"] == "VERIFIED", forward
+          assert len(forward["recovered_entry_marks"]) == 7, forward
+          assert forward["entry_marks"] is None, "Historical unresolved entry must remain unchanged"
+          assert report["cc001"]["freshness"]["status"] == "UNKNOWN", "CI has no live source-state export"
+          print("Retained recovery evidence and all named decision formats verified")
+          PY
       - name: Verify frozen H021 EPS sign semantics and report denominator anomalies
         run: python scripts/audit_h021_eps_sign.py --out /tmp/h021-eps-sign-audit.json
 

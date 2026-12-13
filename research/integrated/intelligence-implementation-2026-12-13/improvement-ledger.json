@@ -1,0 +1,37 @@
+{
+  "schema": "intelligence-improvement-ledger-v1",
+  "recorded_date_ist": "2026-12-13",
+  "investment_edge_established": false,
+  "rules": [
+    {
+      "id": "IL001",
+      "problem": "New reports could exist while the durable source checkpoint remained old.",
+      "implemented_change": "Keep source objects and metadata in one verified state commit. Report checkpoint freshness independently from each derived lane.",
+      "application_scope": "CC001 persistence and daily intelligence projection",
+      "measured_result": "The retained 12 December workspace round-trips every database row and 596 original source blobs without changing review flags.",
+      "evidence": "persistence/verification-2026-12-12.json",
+      "technical_effect_verified": true,
+      "prediction_effect": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "IL002",
+      "problem": "Missing entry evidence prevented honest followthrough, while earlier reference prices could imply a return unavailable after the decision.",
+      "implemented_change": "Use the original first eligible official close rule and exact identity rows. Preserve source capture and later recovery clocks separately.",
+      "application_scope": "All seven names in the original 27 November comparison",
+      "measured_result": "Seven original 30 November entry closes and seven 11 December interim closes are now verified. Old nulls remain in the frozen register.",
+      "evidence": "recovery/seven_name_entry_recovery.json",
+      "technical_effect_verified": true,
+      "prediction_effect": "UNRESOLVED_HORIZONS_IMMATURE"
+    },
+    {
+      "id": "IL003",
+      "problem": "Forecast counts differed across main, an open PR and a separate pilot.",
+      "implemented_change": "Count complete ISIN, accounting scope, target and period identities, preserve dated supplement arms and exclude the separate pilot.",
+      "application_scope": "Original fixed 100 company-quarter cohort",
+      "measured_result": "20 distinct assisted records reconcile as 3 original plus 12 November supplements plus 5 dated recoveries. Four pilot records remain separate.",
+      "evidence": "recovery/forecast_supplement_manifest.json",
+      "technical_effect_verified": true,
+      "prediction_effect": "UNRESOLVED_TARGET_PERIOD_NOT_ENDED"
+    }
+  ]
+}
