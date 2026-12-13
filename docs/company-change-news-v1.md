@@ -1,5 +1,7 @@
 # CC001 P009: original-announcement reading, without invented economics
 
+**13 December 2026 persistence update:** The daily lane now uses the [v2 storage layout and admission checks](company-change-persistence-v2.md). Verified compressed originals, active metadata and free disk replace the old combined raw-size headroom calculation when `--objects` is provided. The document and batch budgets, routing and fact-review rules below are unchanged. Without `--objects`, legacy admission remains available.
+
 ## Missing path addressed
 
 The existing queue retained financial announcements but had no automatic reader

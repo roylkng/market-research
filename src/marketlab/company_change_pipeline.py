@@ -37,7 +37,8 @@ from marketlab.company_change_tables import META, METRICS, PERIOD, clean, extrac
 VERSION = "CC001-PIPELINE-v1"
 MAX_BYTES = 16 * 1024 * 1024
 MAX_TEXT = 120_000
-DEFAULT_HOSTS = {"nsearchives.nseindia.com", "archives.nseindia.com", "www.nseindia.com"}
+DEFAULT_HOSTS = {"nsearchives.nseindia.com", "archives.nseindia.com", "www.nseindia.com",
+                 "nsearchives.nseindia.in"}
 
 
 def code_fingerprint() -> str:
@@ -92,7 +93,11 @@ def fetch_original(url: str, hosts: set[str], *, session=None, resolve: bool = T
         raise ChangeError("too many source redirects")
     except requests.RequestException as exc:
         # Response bodies and headers may contain sensitive service details.
-        raise ChangeError(f"source HTTP request failed ({type(exc).__name__})") from exc
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+        detail = type(exc).__name__
+        if type(status) is int and 100 <= status <= 599:
+            detail += f", HTTP {status}"
+        raise ChangeError(f"source HTTP request failed ({detail})") from exc
     finally:
         if owned:
             client.close()

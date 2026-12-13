@@ -47,9 +47,14 @@ jobs:
       - name: Restore isolated evidence and replay only the four declared development sources
         run: |
           BASE="$RUNNER_TEMP/cc001-open-model"
+          set -euo pipefail
           git fetch --depth=1 origin cc001-state
+          mkdir -p "$BASE"
+          if git cat-file -e FETCH_HEAD:source-objects 2>/dev/null; then
+            git archive FETCH_HEAD source-objects | tar -x -C "$BASE"
+          fi
           git show FETCH_HEAD:workspace.zip > "$BASE/input.zip"
-          python -m marketlab.company_change_checkpoint restore --workspace "$BASE/evidence" --archive "$BASE/input.zip"
+          python -m marketlab.company_change_checkpoint restore --workspace "$BASE/evidence" --archive "$BASE/input.zip" --objects "$BASE/source-objects"
           python scripts/cc001_execution_replay.py --workspace "$BASE/evidence" --package data/fixtures/company_change_news_development_reviews.json
       - name: Execute four real model requests and retain failures without automatic repair
         timeout-minutes: 12

@@ -1,0 +1,757 @@
+{
+  "schema_version": "independent-recovery-chain-review-v1",
+  "reviewed_at_utc": "2026-12-13T12:15:19.204813+00:00",
+  "status": "PASS",
+  "chain_receipt_sha256": "5d7cc3f8c528a4bd89cf19775d10f5455ee3360ad6f20dbe44ae328888fb3503",
+  "starting_state_commit": "e39eb657820693887257664f8573b32c8671a4d2",
+  "head_state_commit": "dc5fc4fdab621c72b72bf31fb0001acce152c73c",
+  "all_13_original_snapshots_logically_verified": true,
+  "all_13_commit_parents_and_actual_recovery_dates_verified": true,
+  "all_638_cumulative_original_objects_verified": true,
+  "full_original_core_variant_coverage": {
+    "captures": {
+      "distinct_ids": 991,
+      "exact_row_variants": 1973,
+      "all_accessible_in_chain": true
+    },
+    "extractions": {
+      "distinct_ids": 841,
+      "exact_row_variants": 1789,
+      "all_accessible_in_chain": true
+    },
+    "reviews": {
+      "distinct_ids": 0,
+      "exact_row_variants": 0,
+      "all_accessible_in_chain": true
+    },
+    "decisions": {
+      "distinct_ids": 0,
+      "exact_row_variants": 0,
+      "all_accessible_in_chain": true
+    }
+  },
+  "older_capture_ids_absent_from_latest_but_retained_in_history": 40,
+  "older_capture_variants_absent_from_latest_but_retained_in_history": 1022,
+  "older_extraction_variants_absent_from_latest_but_retained_in_history": 948,
+  "all_35_report_history_members_and_13_recovery_receipts_verified_at_head": true,
+  "snapshots": [
+    {
+      "artifact_id": 15331072599,
+      "state_commit": "0aee3a5b21c3fa9fb0f25c8df375d4c589d34178",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "6413451d450e368900c03590429e569c7017604fefaf4a6187e74ca8c32b8b51"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "5fc187c38c033d71314b0521453c7c4a5f743c91b88b4aaeae41efe40dc821a6"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "7c6d26f7bc526570750fc154794f1700a0dd0f3ad4873b946981ffc517cac442"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "775390a06c03db0cd3eac331a37f72c9f854cc27917fd8a169f9a9240684c4bd"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "0ec25d358f3d478be3012aa071034f4a1bb6c1dbb0072b79ae5ee3c708993efe"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 599
+    },
+    {
+      "artifact_id": 15455266787,
+      "state_commit": "661115f40489f3ab2ecb6ec490989ec45a7c9727",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "164ef7fe48b22d1e403054d6015bc939cf9097d6076031141fbd22214ee26901"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "4fca7057a52728ba3b92b61b64ccee3cbe1ed8acee37f0d86724b7d882f11384"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "da2dc9a9ca52bfe4924afdda1f378273bca890416b2a247700bb6707f8e56ee7"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "e3a3374e21b67d08c94aef90649aaaf34a6b14759c86a947546a3f6f17862d19"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "0e8feb11491da4d1fe4f2d0b660f366d778007d4183a665d9cee68c7cddeb4f0"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 603
+    },
+    {
+      "artifact_id": 15604042500,
+      "state_commit": "cdff3ab7192c7615e7590b0fe212eb9f535944a5",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "f6200536a767f886fd3abb6e4bc7b4d31f6a932603b723979af40f91aa6ffd81"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "1658e2f5ad9bf19948406011c0e70bbaae4197d362f877c111ae4032acbeebae"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "2eb4393850d2783786ad91b46adb047f4ac15048a1c7a64c3b6dc30d4c4ae22a"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "30d9e0bd23195f345aa82f20f2f56f5fcae825ab56d3fa84e2dc5984c59beaa6"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "45127d6f27ad781a2419f8e626fdbf76d0c608c402b088f378da705696d3e32e"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 607
+    },
+    {
+      "artifact_id": 15749984518,
+      "state_commit": "24915e1a8a48d30bd7067e03903d4ec09a16aced",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 945,
+          "row_content_sha256": "a4a12c735043dcf0727679018834fe498df027797334f6634b5f3582e7a7f3f4"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "82ebba0ff0b62ca99b1edcaec5107db0ae96e48e8e91968c154b08ed504c1b95"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "b13fd45851b6fd9b4dafe3dcfed1bc5dad65666311bab0b8c86a9745c7249208"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "96042548a18e5bc902b45b55fbe9501eeca8433cbe90fe2a394b265d46aea9bd"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "ce30eb144d11e132d287369aba76ba297b2f2112bc72a57a94d6aa3efeead78d"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 593,
+      "cumulative_sources": 609
+    },
+    {
+      "artifact_id": 15894197217,
+      "state_commit": "36db17802b4ff76594859f5095b72a5c74a78e7d",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "950f689a9159001ad497d8b0784ff3d9bac7a411e1a32b346a8bcb4031c3f2b8"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "4d2764ca784e057ecf76f97e37067d5db979d3a5e8155150e55f9eeb8125dd74"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "7254d05bc2dd0b666ee6390c7399efe65603c98008dab8210d7358a3fd2609fd"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "9913dad7f1c43ddf407a03a5b2a8594fb724271edcfcc2c4385e724aee9babb5"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "c218f66f6d5ae59f7524c8776c1ab455a345fd085bccd7260d0d501779d75524"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 612
+    },
+    {
+      "artifact_id": 15956011280,
+      "state_commit": "645978281cb3846b1816a31bf6e86f602c63fd2a",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "fc2390914046c35548dbb6fab9f5bb9bdadd42cabe969c3f8bdb480b79fac981"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "cd10d7be32f965b5f5608c12c45c8f61abba3541c1e73641ba1a380083d1e79f"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "d0312476734aac13b44189a060517854cca9b66a12cd069d401f8d96eec9526c"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "8be1e2f8b7634cf011d8faf3e8358b90b6f3cf6b8c134161172cd939e27ecccc"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "5f3f26b58ead193a3cc8fb7c44a6da650928a729cc3fc38dda4b3b86b5d80a92"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 615
+    },
+    {
+      "artifact_id": 16012271476,
+      "state_commit": "040b9b936d4656400434f51d4ee660bec5d2e261",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "514ba95e139c0ee9cd26218b6014f40a6e1ec7aaea5ff15f1f9508cfb4467aaf"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "c2f77f9839b63fd5869bdac9dcfe823708d1deed9e8e2816195acb0d812c70ae"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "663e5dc71b01c392467c3e084df4e8ee749d46c68122753f0e977dcc08b786d6"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "91cbf81287c4bebcd5ca95cd26f807c4ce9cb81a2ccc379e7090d3694080ce2d"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "4a6a9d11ae329a50287d948bd1b64021ba844caf2924a30d27e47a83f1be8743"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 618
+    },
+    {
+      "artifact_id": 16132758472,
+      "state_commit": "d9b3a6406645783b1c2a361eb5a25a8127b020aa",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "53b700565136067fb1db1655158b4ce705939244bdc85e3796f7ddc6e43b6bac"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "0e4c42102d0426c1ebbd442450ab2c671abf8f6a01b11d94dd19c1ebca940f6e"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "32232c061742cb011fd1b1f8d1d575585320788fb66ac7c162bdfe3360087667"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "bb067865f81373f0bede83aa4389ba92e26d48b3e5fe506e4185e46bd65abc64"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "95a204e30d619969ae99381f7cd6ab552cd7b588806af64483a629c1e09b9a2f"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 622
+    },
+    {
+      "artifact_id": 16236063929,
+      "state_commit": "224964566f4bba3515443a919d1a9a332362e445",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "7557c9ce44c46834f7b8248a9c90eec8c1a1ebc5f9f1f587201dee9951c534e2"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "663f9033020b45b0f4709b7cc48e6aa484e81ebeb5113e6c8c794f859860849b"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "254f7b57f88705be11338f3a8e78723c88f35dc450f4fce115b510254d3da7a4"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "f9f1f334efa108b794098219c5d5cec3b75041630eee01936b77666fdea26f95"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "a0248155a41c11b5742cd41f8413bebfc02848b0f6c3b194fcda1e14ab069d84"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 626
+    },
+    {
+      "artifact_id": 16368723108,
+      "state_commit": "5618534faf541721fa1876042d97c65bad27461c",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "7dd41177d3edc5c37ac64eea702d3e7f290122e746f70cb256047392fd7ff830"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "a211d81b6e64bed1a649fcd89179a9f62f22426a6e9ce70c117e1b27e3507cae"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "dc656444b873a550c5398558513572dc09730d70910d46a03333e376b883103c"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "7e3fb6dbb265286669d993dda538af9e7716b4ef7fa6791b70c35977ef9213c0"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "474654fe97e62b07b6455e7179108831111eb4ced3f69954b8ede22b4012bb36"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 630
+    },
+    {
+      "artifact_id": 16497125022,
+      "state_commit": "4cf98466a7167f3f3bf34966c8544c3c324c4e42",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "108244ce0a64768fe2f7cce0fec6e8533b0260139a6e7deafe091374f99d2203"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "b86308ff2ce1178365d30eae22eb3ad485b24f2472fe88303ebd9cd8eb9db5b3"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "6b8a5a37f356cbd21a1736e966e39c83ef764abe41325330b7f36d0b4182166a"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "ff46e85d96e18397c2c8cd9cd4e6c11e6dcfa3ed3397919f0f611f7a81f3e80f"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "d917769d6837342497dfc53f835f5663372809558e2ddb71a087c58e1204eb55"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 634
+    },
+    {
+      "artifact_id": 16604810642,
+      "state_commit": "d2394091506666fd98613c2059dd00d7fffb5bde",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 947,
+          "row_content_sha256": "7db6218f3c653d49fdb676297e69f898e6743426fe0d7454c5f1a8cd760f27d9"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "c79666a93de5f1ff299945caa3c3d6f2f32a00943fa75a17a989f692ee6b2eca"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "169dff8f450515763ce987c75936c84ceece59032c6a62311b615ed78d545ddf"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "5558ee1010f1d96c123c36bc6fe119e9fa58fb9729fe57f11abb819725ef4b83"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "a516ea6ae6b12e2e81af133ba58af2fe1d3a213a8fbe62a898963c862ac51820"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 596,
+      "cumulative_sources": 636
+    },
+    {
+      "artifact_id": 16659126374,
+      "state_commit": "dc5fc4fdab621c72b72bf31fb0001acce152c73c",
+      "parent_verified": true,
+      "actual_recovery_date_verified": true,
+      "all_sql_tables_and_schema_equal_original": true,
+      "sql_tables": {
+        "attempts": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "captures": {
+          "count": 951,
+          "row_content_sha256": "a3f0821ecb7ec6480ffa3bafc7c5c2a9b38cdeeb4e4520f83daea7fc8a3d5f50"
+        },
+        "cc_context_runs": {
+          "count": 21,
+          "row_content_sha256": "19696fd4b42fa819af5edc82921b2478c41f423690e57cb77f8f4b04a2d921a9"
+        },
+        "cc_discovery_batches": {
+          "count": 11,
+          "row_content_sha256": "0357ad8aaabf6a6aacb7224f360d560501c6e2a034f17281d6e58d8cd9c6749f"
+        },
+        "cc_discovery_queue": {
+          "count": 8043,
+          "row_content_sha256": "0529d20904944ee5b88c56e4d58999561dff039e95f13623e4c0332fd153a37b"
+        },
+        "cc_news_attempts": {
+          "count": 4,
+          "row_content_sha256": "31c095291994c35346dc542d41ce1bb74ff544367838aab1418e4b0dc25f03a1"
+        },
+        "cc_news_readings": {
+          "count": 4,
+          "row_content_sha256": "bb8773f8b06b7efdec78fb78492c084d063c58c898850ab2db657867e84a9a38"
+        },
+        "decisions": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "extractions": {
+          "count": 841,
+          "row_content_sha256": "102124914f7d353b0e38e828bf09d2bd45c11777d895e90e11f385c7e30c3ced"
+        },
+        "meta": {
+          "count": 1,
+          "row_content_sha256": "2599dc67fd634421597f394c4f70522efd66b547c892a8be8fb956c40f2f453f"
+        },
+        "reviews": {
+          "count": 0,
+          "row_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot_sources": 599,
+      "cumulative_sources": 638
+    }
+  ],
+  "database_union_or_clock_edit_performed": false,
+  "remote_mutations_performed": false,
+  "publication_or_live_operations_proven": false
+}

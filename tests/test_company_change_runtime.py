@@ -8,10 +8,12 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import pytest
+import requests
 
 from marketlab.company_change import ChangeError, SourceDocument
 from marketlab.company_change_evaluation import score_extraction, validate_dataset
 from marketlab.company_change_pipeline import (
+    DEFAULT_HOSTS,
     call_extractor,
     check_url,
     document_text,
@@ -183,6 +185,21 @@ def test_source_url_restrictions(url):
         check_url(url, {'nsearchives.nseindia.com'}, resolve=False)
 
 
+@pytest.mark.parametrize('url', [
+    'https://nsearchives.nseindia.in.evil.test/a',
+    'https://nsearchives.nseindia-in.test/a',
+    'https://archives.nseindia.in/a',
+    'http://nsearchives.nseindia.in/a',
+    'https://user:pass@nsearchives.nseindia.in/a',
+    'https://nsearchives.nseindia.in:444/a',
+    'https://nsearchives.nseindia.in/a?token=secret',
+    'https://nsearchives.nseindia.in/a#fragment',
+])
+def test_default_source_hosts_keep_exact_url_guards(url):
+    with pytest.raises(ChangeError):
+        check_url(url, DEFAULT_HOSTS, resolve=False)
+
+
 class Response:
     def __init__(self, raw=b'', status=200, headers=None):
         self.raw, self.status_code, self.headers = raw, status, headers or {}
@@ -206,6 +223,54 @@ class Transport:
     def post(self, url, **kwargs):
         self.calls.append((url, kwargs))
         return self.responses.pop(0)
+
+
+def test_new_archive_host_fetch_preserves_exact_response_url():
+    url = 'https://nsearchives.nseindia.in/corporate/xbrl/source.xml'
+    client = Transport([Response(raw=b'exact original source bytes')])
+    assert fetch_original(url, DEFAULT_HOSTS, session=client, resolve=False) == (
+        b'exact original source bytes', url)
+    assert client.calls[0][0] == url
+    assert client.calls[0][1]['allow_redirects'] is False
+
+
+@pytest.mark.parametrize('redirect', [
+    'https://nsearchives.nseindia.in.evil.test/steal',
+    'https://nsearchives.nseindia-in.test/steal',
+    'https://archives.nseindia.in/steal',
+    'https://nsearchives.nseindia.in/a?token=secret',
+])
+def test_new_archive_host_cannot_redirect_beyond_exact_allowlist(redirect):
+    client = Transport([Response(status=302, headers={'Location': redirect})])
+    with pytest.raises(ChangeError):
+        fetch_original('https://nsearchives.nseindia.in/a', DEFAULT_HOSTS,
+                       session=client, resolve=False)
+    assert len(client.calls) == 1
+
+
+@pytest.mark.parametrize('status', [403, 404, 429, 500])
+def test_source_http_error_exposes_only_numeric_status(status):
+    response = requests.Response()
+    response.status_code = status
+    response.url = 'https://nsearchives.nseindia.in/a?private-detail=secret'
+    response.headers['X-Private'] = 'private-header'
+    response._content = b'private response body'
+    response._content_consumed = True
+    client = Transport([response])
+    with pytest.raises(ChangeError) as caught:
+        fetch_original('https://nsearchives.nseindia.in/a', DEFAULT_HOSTS,
+                       session=client, resolve=False)
+    assert str(caught.value) == f'source HTTP request failed (HTTPError, HTTP {status})'
+
+
+def test_source_network_error_does_not_invent_status_or_expose_detail():
+    class BrokenTransport:
+        def get(self, *args, **kwargs):
+            raise requests.Timeout('private transport detail')
+    with pytest.raises(ChangeError) as caught:
+        fetch_original('https://nsearchives.nseindia.in/a', DEFAULT_HOSTS,
+                       session=BrokenTransport(), resolve=False)
+    assert str(caught.value) == 'source HTTP request failed (Timeout)'
 
 
 def test_unsafe_redirect_not_followed():

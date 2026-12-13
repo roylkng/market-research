@@ -1,0 +1,113 @@
+{
+  "classification": "DATED_SUPPLEMENT_NOT_ALPHA",
+  "cutoff_ist": "2026-12-09T19:48:24+05:30",
+  "symbol": "ITC",
+  "isin": "INE154A01025",
+  "scope": "CONSOLIDATED",
+  "target": "PAT_ATTRIBUTABLE_TO_OWNERS",
+  "target_period_end": "2026-12-31",
+  "unit": "INR_CRORE",
+  "frozen_register_blob": "baaf66ffe9a07933cfc46d51a0918dff535741a8",
+  "scale_cr": 4394.130000000001,
+  "history": {
+    "q1_2026": {
+      "owner_pat": 4394.13,
+      "pretax_exceptional_gain": 405.88
+    },
+    "q2_2026": {
+      "owner_pat": 4168.4,
+      "pbt": 5694.62,
+      "tax": 1465.29,
+      "associate_jv_share": 96.96,
+      "nci": 60.93,
+      "pretax_exceptional_cost": 25.66
+    },
+    "q2_2025": {
+      "owner_pat": 5126.11,
+      "pbt": 6978.68,
+      "tax": 1792.13,
+      "associate_jv_share": 66.36,
+      "pretax_exceptional_gain": 88.08
+    },
+    "q3_2025": {
+      "owner_pat": 4931.19,
+      "pbt": 6754.08,
+      "tax": 1735.63,
+      "associate_jv_share": 102.39,
+      "pretax_exceptional_cost": 354.58
+    }
+  },
+  "sources": [
+    "https://itcportal.com/content/dam/itc-corporate/pdfs/financial-result/quarterly-results-2026-2027/september-2026/ITC-Financial-Result-Q2-FY2027-cfs.pdf",
+    "https://itcportal.com/content/dam/itc-corporate/pdfs/financial-result/quarterly-results-2025-2026/december-2025/ITC-Financial-Result-Q3-FY2026-cfs.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345565&lang=1&reg=48",
+    "https://www.happiestminds.com/investors/Press%20Release/2026-2027-Q3/Happiest%20Minds-PR02122026.pdf"
+  ],
+  "source_status": "Issuer current and prior results pages 1–3 visually inspected, original-byte archive not obtained; not exhaustive event scan. Prior September figures consistent across both documents.",
+  "normalization": "Remove prior September insurance gain 88.08 and add back prior December labour cost 354.58 at respective effective tax excluding equity-accounted earnings; assume full owner attribution, not disclosed item tax/ownership. Also show a separately labeled current-quarter normalized comparator adding back 25.66 acquisition cost at current tax. Forecast reported PAT assumes no new exceptional charge. No remeasurement gain repeated.",
+  "drivers": {
+    "segment_order": [
+      "cigarettes",
+      "FMCG_other",
+      "agri",
+      "paper",
+      "other"
+    ],
+    "current_segment_profit": [
+      4044.49,
+      576.69,
+      518.41,
+      273.32,
+      176.1
+    ],
+    "prior_sep_segment_profit": [
+      5462.1,
+      438.72,
+      453.61,
+      181.39,
+      182.65
+    ],
+    "prior_dec_segment_profit": [
+      5487.29,
+      448.29,
+      495.85,
+      188.77,
+      187.88
+    ],
+    "forecast_segment_profit": [
+      4063.142295472437,
+      589.2696027078775,
+      566.6841526862282,
+      273.32,
+      181.14244730358607
+    ],
+    "net_unallocated_income": 72.58,
+    "finance": 38.27,
+    "pbt_excluding_equity_accounted_profit": 5707.868498170128,
+    "tax_rate": 0.26176831032967346,
+    "associate_jv_after_tax": 96.96,
+    "nci": 60.93
+  },
+  "assumptions": "Apply observed prior Sep-Dec segment profit ratios to current Sep segment profits except paper, held at current profit because CPP acquisition changes perimeter. Cigarettes use prior seasonal profit ratio, not gross revenue ratio distorted by Feb excise change. This assumes stable post-tax regime, not guidance. Hold latest unallocated income, finance, equity-accounted earnings and NCI; tax excludes already-taxed associate/JV earnings. Sproutlife fully owned from Sep28 but no separate attributable profit estimate; no additional ownership uplift. No assumed merger completion with Happiest Minds (CCI clearance is not completion). No guessed historical inputs; forecast is a conditional extrapolation of observed drivers.",
+  "forecasts": {
+    "latest_quarter": 4168.4,
+    "two_quarter_mean": 4281.265,
+    "damped_sequential": 4111.967499999999,
+    "accounting_driver": null,
+    "seasonal_naive": 4931.19,
+    "seasonal_additive": 3973.4800000000005,
+    "adjusted_seasonal_additive": 4300.783044287645,
+    "raw_yoy_trend": 4009.8968605823907,
+    "adjusted_yoy_trend": 4277.437754589059,
+    "fully_normalized_seasonal_additive": 4319.726069444584,
+    "fully_normalized_yoy_trend": 4296.876294794517,
+    "assisted_driver": 4249.759405820162
+  },
+  "sensitivity": {
+    "cigarette_segment_profit_minus_5pct": 4099.782385712283,
+    "cigarette_segment_profit_plus_5pct": 4399.736425928041
+  },
+  "actual_pat_cr": null,
+  "errors": null,
+  "coverage": "18/100 assisted on successor branch across 3+12+1+1+1 packets, 82 without assisted; one new matched row, deterministic accounting driver absent per frozen rule. All common-subset scores null until first-release actuals. Separate four-name pilot; do not pool denominators."
+}

@@ -1,5 +1,7 @@
 # CC001 P004: operational research pilot
 
+**13 December 2026 persistence update:** [Persistence v2](company-change-persistence-v2.md) supersedes the combined expanded-state limit described below. The operational state now separates bounded metadata from immutable original-source objects, retains v1 restore support and produces an integrated intelligence projection. The schedule, evidence-acceptance rules and investment authority are unchanged. The remainder records the original P004 design.
+
 This completes broad issuer discovery, original XBRL intake, a usable local
 review desk, and bounded restartable daily processing around the existing CC001
 runtime. It does not claim a live LLM provider, commercial data licence, stock

@@ -23,9 +23,14 @@ jobs:
       - run: python -m pip install -e '.[dev]'
       - name: Restore copy of existing research state
         run: |
+          set -euo pipefail
           git fetch --depth=1 origin cc001-state
+          mkdir -p /tmp/cc001-decision-context-state
+          if git cat-file -e FETCH_HEAD:source-objects 2>/dev/null; then
+            git archive FETCH_HEAD source-objects | tar -x -C /tmp/cc001-decision-context-state
+          fi
           git show FETCH_HEAD:workspace.zip > /tmp/cc001-decision-input.zip
-          python -m marketlab.company_change_checkpoint restore --workspace /tmp/cc001-decision --archive /tmp/cc001-decision-input.zip
+          python -m marketlab.company_change_checkpoint restore --workspace /tmp/cc001-decision --archive /tmp/cc001-decision-input.zip --objects /tmp/cc001-decision-context-state/source-objects
       - name: Replay historical identity recovery and accounting gates
         run: python -m marketlab.company_change_context --workspace /tmp/cc001-decision --symbols CONCOR KRSNAA UPL AEROPLANE 'ARE&M' --limit 5
       - name: Export combined decision context
