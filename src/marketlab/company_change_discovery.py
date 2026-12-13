@@ -29,7 +29,7 @@ from marketlab.company_change_tables import PERIOD
 
 VERSION = "CC001-DISCOVERY-v1"
 IST = ZoneInfo("Asia/Kolkata")
-ARCHIVE_HOSTS = {"nsearchives.nseindia.com", "archives.nseindia.com"}
+ARCHIVE_HOSTS = {"nsearchives.nseindia.com", "archives.nseindia.com", "nsearchives.nseindia.in"}
 
 
 def setup_queue(store: EvidenceStore) -> None:

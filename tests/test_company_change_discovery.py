@@ -102,6 +102,42 @@ def test_revised_clock_not_original_clock():
     assert publication_clock(row).isoformat() == '2026-11-07T04:30:00+00:00'
 
 
+@pytest.mark.parametrize('host', [
+    'nsearchives.nseindia.com', 'archives.nseindia.com', 'nsearchives.nseindia.in',
+])
+def test_exact_archive_hosts_preserve_discovery_url_and_identity(tmp_path, host):
+    financial = {**filing(), 'xbrl': f'https://{host}/corporate/xbrl/source.xml'}
+    announcement = {'symbol': 'KRBL', 'an_dt': '06-Nov-2026 17:30:00', 'desc': 'Order award',
+                    'attchmntFile': f'https://{host}/corporate/order.pdf'}
+    with EvidenceStore(tmp_path, clock=lambda: CLOCK) as store:
+        report = discover(store, Client(financial=[financial], announcements=[announcement]),
+                          start=START, end=END)
+        assert report['accepted_distinct_rows'] == 2
+        assert report['exclusions'] == []
+        queued = [json.loads(row[0]) for row in store.db.execute(
+            'SELECT payload FROM cc_discovery_queue ORDER BY id')]
+        assert {row['url'] for row in queued} == {
+            financial['xbrl'], announcement['attchmntFile']}
+        assert all(row['symbol'] == 'KRBL' and row['isin'] == 'INE001B01026' for row in queued)
+        assert coverage(store)['counts'] == {'NEEDS_SEMANTIC_MAPPING': 1, 'PENDING': 1}
+
+
+@pytest.mark.parametrize('url', [
+    'https://nsearchives.nseindia.in.evil.test/source.xml',
+    'https://nsearchives.nseindia-in.test/source.xml',
+    'https://archives.nseindia.in/source.xml',
+    'http://nsearchives.nseindia.in/source.xml',
+    'https://user:pass@nsearchives.nseindia.in/source.xml',
+    'https://nsearchives.nseindia.in/source.xml?token=secret',
+    'https://nsearchives.nseindia.in/source.xml#fragment',
+])
+@pytest.mark.parametrize('lane', ['financials', 'announcements'])
+def test_new_archive_host_does_not_broaden_candidate_guards(url, lane):
+    row = {**filing(), 'xbrl': url, 'attchmntFile': url}
+    with pytest.raises(ChangeError, match='UNSUPPORTED_ORIGINAL_URL'):
+        candidate(row, security_master(MASTER), START, END, CLOCK, lane)
+
+
 @pytest.mark.parametrize('changes,reason', [
     ({'broadcast_Date': '01-Oct-2026 17:30:00'}, 'OUTSIDE'),
     ({'broadcast_Date': '07-Nov-2026 23:30:00'}, 'FUTURE'),
