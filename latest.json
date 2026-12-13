@@ -1,53 +1,73 @@
 {
   "coverage": {
     "counts": {
-      "EXTRACTED": 430,
-      "FAILED": 3,
-      "NEEDS_SEMANTIC_MAPPING": 6448,
-      "PENDING": 1162
+      "EXTRACTED": 469,
+      "FAILED": 4,
+      "NEEDS_SEMANTIC_MAPPING": 8032,
+      "PENDING": 1219
     },
-    "total_discovered": 8043,
-    "last_discovery_at": "2026-12-13T05:44:41.443979+00:00",
+    "total_discovered": 9724,
+    "last_discovery_at": "2026-12-13T20:32:45.242500+00:00",
     "unsupported_in_denominator": true,
     "live_capital_allowed": false
   },
-  "active_period_records": 831,
-  "extraction_versions": 841,
-  "unreviewed": 831,
-  "recorded_at": "2026-12-13T05:45:19.056436+00:00",
-  "source_commit": "0aa836fe73124d664d5a40cea58f5c82c0654171",
-  "run_url": "https://github.com/roylkng/market-research/actions/runs/49073085070",
+  "active_period_records": 903,
+  "extraction_versions": 915,
+  "recorded_at": "2026-12-13T20:33:28.139409+00:00",
+  "capture_count": 1031,
+  "last_capture_at": "2026-12-13T20:33:23.201760+00:00",
+  "last_financial_source_capture_at": "2026-12-13T20:33:01.445571+00:00",
+  "last_financial_extraction_at": "2026-12-13T20:33:01.446194+00:00",
+  "intake_step_outcome": "failure",
+  "unreviewed": 903,
+  "business_change_status": "SUCCESS",
+  "business_change_counts": {
+    "issuers": 257,
+    "scope_cards": 460,
+    "attention": {
+      "REPORTED_DETERIORATION_REVIEW": 125,
+      "REPORTED_IMPROVEMENT_REVIEW": 148,
+      "NO_THRESHOLD_CROSSED": 75,
+      "MIXED_REPORTED_CHANGE": 48,
+      "ACCOUNTING_REVIEW_REQUIRED": 40,
+      "INSUFFICIENT_COMPARISON": 24
+    },
+    "derived_quarters": 435
+  },
+  "business_change_sha256": "39f5fb2061ec7f1f20eb3e58dff807b24c1467ce92bf73ad2a05bda05a3cbdad",
+  "cash_underwriting_status": "SUCCESS",
+  "cash_underwriting_counts": {
+    "issuers": 257,
+    "scope_cards": 460,
+    "analyzed": 460,
+    "failed": 0,
+    "dispositions": {
+      "REINVESTMENT_FUNDING_REVIEW": 59,
+      "RECONCILE_SOURCE_FIRST": 129,
+      "CASH_COVERED_SPECIFIED_CAPEX": 177,
+      "CASH_CONSUMPTION_REVIEW": 88,
+      "CASH_EVIDENCE_INCOMPLETE": 7
+    }
+  },
+  "cash_underwriting_sha256": "24919ee957a46b092e5b16bf9fab5b5c2b4d08746e4c457eb30468877250d710",
+  "news_reader_status": "FAILED",
+  "news_reader_coverage": null,
+  "news_reader_sha256": null,
+  "decision_context_status": "SUCCESS",
+  "decision_context_counts": {
+    "context_cards": 24,
+    "issuers": 24,
+    "categories": {
+      "EVIDENCE_BLOCKED": 24
+    }
+  },
+  "decision_context_sha256": "15395f75dae884262fe4d8e94e82ee642fce0ba3c3b1a190a2f18516dc033608",
+  "price_context_status": "SUCCESS",
+  "price_context_issuers": 3,
+  "price_context_sha256": "5c09803a3b580ecdfd81c18a6ae49abbbf7daf942ac7a6a8de347d2c746e36f8",
+  "run_url": "https://github.com/roylkng/market-research/actions/runs/49160187783",
+  "source_commit": "6973c831fc80d168ed55470ddeea528819330f82",
   "live_capital_allowed": false,
   "model_endpoint_configured": false,
-  "validated_predictive_edge": false,
-  "recovery": {
-    "classification": "RETROSPECTIVE_RETAINED_WORKSPACE_RECOVERY",
-    "recovered_at_utc": "2026-12-13T12:12:33.583144+00:00",
-    "source_snapshot_date_ist": "2026-12-13",
-    "original_artifact": {
-      "artifact_id": 16659126374,
-      "run_id": 49073085070,
-      "sha256": "082a40859055b9fc129ba5fde84805047fb16e084ab6c704aef8b63f4b9bf031",
-      "archive_bytes": 16945375,
-      "created_at_utc": "2026-12-13T05:45:25Z",
-      "created_at_ist": "2026-12-13T11:15:25+05:30",
-      "expires_at_utc": "2026-12-27T05:45:23Z",
-      "expires_at_ist": "2026-12-27T11:15:23+05:30",
-      "workflow_source_commit": "0aa836fe73124d664d5a40cea58f5c82c0654171"
-    },
-    "new_acquisition_during_recovery": false,
-    "source_clocks_rewritten": false,
-    "historical_row_variants_retained_as_separate_commits": true
-  },
-  "business_change_status": "HISTORICAL_EXPORT_NOT_REVALIDATED_AFTER_RECOVERY",
-  "business_change_counts": null,
-  "cash_underwriting_status": "HISTORICAL_EXPORT_NOT_REVALIDATED_AFTER_RECOVERY",
-  "cash_underwriting_counts": null,
-  "price_context_status": "HISTORICAL_EXPORT_NOT_REVALIDATED_AFTER_RECOVERY",
-  "price_context_issuers": null,
-  "decision_context_status": "HISTORICAL_EXPORT_NOT_REVALIDATED_AFTER_RECOVERY",
-  "decision_context_counts": null,
-  "news_reader_status": "HISTORICAL_EXPORT_NOT_REVALIDATED_AFTER_RECOVERY",
-  "news_reader_coverage": null,
-  "historical_export_note": "Existing top-level derived files are retained historical exports. Their SUCCESS status is not transferred to this recovered database. A current daily export must regenerate them."
+  "validated_predictive_edge": false
 }

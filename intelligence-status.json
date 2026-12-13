@@ -1,86 +1,122 @@
 {
   "schema": "intelligence-status-readonly-v1",
-  "as_of_date_ist": "2026-12-13",
+  "as_of_date_ist": "2026-12-14",
   "point_in_time_reconstruction": false,
   "live_capital_allowed": false,
   "validated_predictive_edge": false,
   "source_check": "Bytes hashed, not original-source authentication or independent fact review.",
   "cc001": {
     "freshness": {
-      "source_clock": "2026-12-13T05:45:19.056436+00:00",
-      "source_date_ist": "2026-12-13",
+      "source_clock": "2026-12-13T20:33:28.139409+00:00",
+      "source_date_ist": "2026-12-14",
       "age_calendar_days": 0,
       "status": "WITHIN_ONE_CALENDAR_DAY",
-      "policy": "One calendar day is a display flag, not an exchange-session SLA."
+      "policy": "One calendar day is a display flag, not an exchange-session SLA.",
+      "basis": "STATE_EXPORT_CLOCK_ONLY",
+      "establishes_fresh_acquisition": false
     },
+    "evidence_freshness": {
+      "last_capture": {
+        "source_clock": "2026-12-13T20:33:23.201760+00:00",
+        "source_date_ist": "2026-12-14",
+        "age_calendar_days": 0,
+        "status": "WITHIN_ONE_CALENDAR_DAY",
+        "policy": "One calendar day is a display flag, not an exchange-session SLA."
+      },
+      "last_financial_source_capture": {
+        "source_clock": "2026-12-13T20:33:01.445571+00:00",
+        "source_date_ist": "2026-12-14",
+        "age_calendar_days": 0,
+        "status": "WITHIN_ONE_CALENDAR_DAY",
+        "policy": "One calendar day is a display flag, not an exchange-session SLA."
+      },
+      "last_financial_extraction": {
+        "source_clock": "2026-12-13T20:33:01.446194+00:00",
+        "source_date_ist": "2026-12-14",
+        "age_calendar_days": 0,
+        "status": "WITHIN_ONE_CALENDAR_DAY",
+        "policy": "One calendar day is a display flag, not an exchange-session SLA."
+      },
+      "limits": "Capture clocks can include price or other context responses. Extraction clocks can reflect reprocessing. Neither proves complete market coverage or accepted facts."
+    },
+    "capture_count": 1031,
+    "intake_step_outcome": "failure",
     "coverage": {
       "counts": {
-        "EXTRACTED": 430,
-        "FAILED": 3,
-        "NEEDS_SEMANTIC_MAPPING": 6448,
-        "PENDING": 1162
+        "EXTRACTED": 469,
+        "FAILED": 4,
+        "NEEDS_SEMANTIC_MAPPING": 8032,
+        "PENDING": 1219
       },
-      "total_discovered": 8043,
-      "last_discovery_at": "2026-12-13T05:44:41.443979+00:00",
+      "total_discovered": 9724,
+      "last_discovery_at": "2026-12-13T20:32:45.242500+00:00",
       "unsupported_in_denominator": true,
       "live_capital_allowed": false
     },
-    "unreviewed_period_records": 831,
-    "active_period_records": 831,
-    "decision_context_counts": null,
-    "news_status": "HISTORICAL_EXPORT_NOT_REVALIDATED_AFTER_RECOVERY",
-    "price_context_status": "HISTORICAL_EXPORT_NOT_REVALIDATED_AFTER_RECOVERY",
+    "unreviewed_period_records": 903,
+    "active_period_records": 903,
+    "decision_context_counts": {
+      "context_cards": 24,
+      "issuers": 24,
+      "categories": {
+        "EVIDENCE_BLOCKED": 24
+      }
+    },
+    "news_status": "FAILED",
+    "price_context_status": "SUCCESS",
     "news_coverage": {
-      "announcements_in_received_queue": 6448,
-      "original_attachments_read": 4,
-      "distinct_document_hashes": 4,
-      "identity_or_evidence_blocked": 1285,
-      "readings_remaining": 6444,
+      "announcements_in_received_queue": 8032,
+      "original_attachments_read": 0,
+      "distinct_document_hashes": 0,
+      "identity_or_evidence_blocked": 1641,
+      "readings_remaining": 8032,
       "verified_economic_events": 0,
       "coverage_class": "RECEIVED_QUEUE_NOT_MARKET_CENSUS"
     },
     "news_deferred": [
       {
-        "candidate_id": "a52f233f7220c92b401089334f648c2fdb62799835bb70966a35886ec728bac0",
-        "reason": "ACTIVE_STORAGE_HEADROOM_REQUIRED"
+        "candidate_id": "4df2a796fe60078b253c70e3d3989fb58c2f47bd14cb402a094f32756e1430cc",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
       },
       {
-        "candidate_id": "31f9e46b6737f7d2b4fddfecb98ee1f45a9908b6802c843bcae402f57925f8aa",
-        "reason": "ACTIVE_STORAGE_HEADROOM_REQUIRED"
+        "candidate_id": "1be4f9faf621d858e6f36fc18871d102e1e74d5b9f549f4cd9ec442c19f4125c",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
       },
       {
-        "candidate_id": "19fc1e0411091957c1a4a30356e3f6e93d6b375f44454c063dcda14a68039a27",
-        "reason": "ACTIVE_STORAGE_HEADROOM_REQUIRED"
+        "candidate_id": "2138d6b5c5d38cca714b6645a178bbb163cd695224fa20372379b4ea98afd4bd",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
       },
       {
-        "candidate_id": "1cdf94c7e304687a04edc292be72cac0a7a2782693e1b9ee9ab28e5626b48805",
-        "reason": "ACTIVE_STORAGE_HEADROOM_REQUIRED"
+        "candidate_id": "6d8e2ce61a1691fc48e82a16fbfd13f68c574a0848a2cd6e6f59d373b08ae312",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
       }
     ],
-    "expanded_bytes": 144828495,
+    "news_failures": [],
+    "news_bytes_acquired": 0,
+    "expanded_bytes": 165482682,
     "storage_format": "CC001-PILOT-STATE-v2",
     "headroom_bytes": null,
-    "active_headroom_bytes": 116162560,
-    "compressed_headroom_bytes": 58140153,
-    "active_expanded_bytes": 18055168,
+    "active_headroom_bytes": 113750016,
+    "compressed_headroom_bytes": 56497409,
+    "active_expanded_bytes": 20467712,
     "active_limit_bytes": 134217728,
-    "source_expanded_bytes": 126773327,
-    "source_object_count": 599,
-    "source_compressed_bytes": 22582444,
-    "metadata_compressed_bytes": 3163483,
-    "storage_compressed_bytes": 25745927,
+    "source_expanded_bytes": 145014970,
+    "source_object_count": 644,
+    "source_compressed_bytes": 23763758,
+    "metadata_compressed_bytes": 3624913,
+    "storage_compressed_bytes": 27388671,
     "compressed_limit_bytes": 83886080,
     "source_object_max_bytes": 16777216,
     "headroom_basis": "V2 active metadata and compressed storage budgets are separate. Total restored expanded bytes are not the active budget.",
     "admission_status": "NOT_EVALUATED_PENDING_SOURCE_METADATA_RESERVES_AND_FREE_DISK_REQUIRED",
-    "source_commit": "0aa836fe73124d664d5a40cea58f5c82c0654171",
-    "run_url": "https://github.com/roylkng/market-research/actions/runs/49073085070"
+    "source_commit": "6973c831fc80d168ed55470ddeea528819330f82",
+    "run_url": "https://github.com/roylkng/market-research/actions/runs/49160187783"
   },
   "prospective_health": {
     "freshness": {
       "source_clock": "2026-12-13",
       "source_date_ist": "2026-12-13",
-      "age_calendar_days": 0,
+      "age_calendar_days": 1,
       "status": "WITHIN_ONE_CALENDAR_DAY",
       "policy": "One calendar day is a display flag, not an exchange-session SLA."
     },
@@ -2879,7 +2915,7 @@
         "source_cutoff": "2026-12-06T19:22:16+05:30",
         "source_cutoff_precision": "OFFSET_TIMESTAMP",
         "source_provenance": {
-          "manifest_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
+          "manifest_path": "research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
           "manifest_entry": {
             "symbol": "MARICO",
             "isin": "INE196A01026",
@@ -2939,7 +2975,7 @@
         "source_cutoff": "2026-12-07T19:37:14+05:30",
         "source_cutoff_precision": "OFFSET_TIMESTAMP",
         "source_provenance": {
-          "manifest_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
+          "manifest_path": "research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
           "manifest_entry": {
             "symbol": "AIAENG",
             "isin": "INE212H01026",
@@ -2999,7 +3035,7 @@
         "source_cutoff": "2026-12-09T19:48:24+05:30",
         "source_cutoff_precision": "OFFSET_TIMESTAMP",
         "source_provenance": {
-          "manifest_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
+          "manifest_path": "research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
           "manifest_entry": {
             "symbol": "ITC",
             "isin": "INE154A01025",
@@ -3059,7 +3095,7 @@
         "source_cutoff": "2026-12-10",
         "source_cutoff_precision": "DATE_ONLY",
         "source_provenance": {
-          "manifest_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
+          "manifest_path": "research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
           "manifest_entry": {
             "symbol": "PFIZER",
             "isin": "INE182A01018",
@@ -3119,7 +3155,7 @@
         "source_cutoff": "2026-12-11 after market close, date precision; no later information admitted",
         "source_cutoff_precision": "DATE_WITH_AFTER_CLOSE_DESCRIPTION",
         "source_provenance": {
-          "manifest_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
+          "manifest_path": "research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
           "manifest_entry": {
             "symbol": "FINEORG",
             "isin": "INE686Y01026",
@@ -3203,7 +3239,7 @@
     "limits": "Arms overlap. Do not sum them as independent issuers or stock-return trials.",
     "dated_supplement_manifest": {
       "status": "LOADED",
-      "manifest_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
+      "manifest_path": "research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
       "entry_count": 5,
       "loaded_entry_count": 5,
       "errors": [],
@@ -4327,7 +4363,7 @@
     ],
     "entry_recovery": {
       "verification_status": "VERIFIED",
-      "manifest_path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/seven_name_entry_recovery.json",
+      "manifest_path": "research/integrated/intelligence-implementation-2026-12-13/recovery/seven_name_entry_recovery.json",
       "source_document": {
         "schema_version": "seven-name-entry-evidence-recovery-v1",
         "classification": "RETROSPECTIVE_SOURCE_JOIN_FOR_FROZEN_SELECTED_COMPARISON",
@@ -20684,277 +20720,277 @@
   "external_followthrough": null,
   "sources": [
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/prospective/health/latest.json",
+      "path": "research/prospective/health/latest.json",
       "plane": "REPOSITORY_SNAPSHOT",
-      "sha256": "6ef3180675f90a53a5190c90a8c5980b4500b2b3b47e91d3de94a6465f700947",
+      "sha256": "e0547b025471bc318a88bc23707dce13e887999a43688f7e4a99c215afab34cf",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/paper-funds/PF001/prospective-validation-state.json",
+      "path": "research/paper-funds/PF001/prospective-validation-state.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "bc8811187b2d7366429dbe1b4b3ff7fa2ea7f0033548c623b198e427f26cb3cb",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/paper-funds/PF001/prospective-validation-attribution.json",
+      "path": "research/paper-funds/PF001/prospective-validation-attribution.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "bd6daf338bff414a12f8856251e25bcc4e1c8efebfe1086998b809d330486efb",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/forecast-scale-2026-11-27/forecast_register.json",
+      "path": "research/integrated/forecast-scale-2026-11-27/forecast_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "be7769872a5260c3878e6bdabc4225bf59beca7aae61647c8dca4c852c6e600a",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/forecast-pilot-2026-11-27/forecast_register.json",
+      "path": "research/integrated/forecast-pilot-2026-11-27/forecast_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "10af4ccc91a608ac4de1f5e099fc6084a3af2a47466b9c920719b1eae6869403",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/forecast-supplement-2026-11-28/forecast_register.json",
+      "path": "research/integrated/forecast-supplement-2026-11-28/forecast_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "9756803dc73a6f8153aad715db7ac494329cc6f92ec3712238f2398eae9da010",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/forecast-supplement-2026-11-28/scorecard.json",
+      "path": "research/integrated/forecast-supplement-2026-11-28/scorecard.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "29f081a13ba7bd7ab4bf84a9d5a8df89b2669ac93c340e747b7ccda57ef021c8",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/convergence-audit-2026-11-27.json",
+      "path": "research/integrated/convergence-audit-2026-11-27.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "c30ab8587962b5756e6605f21367d4632f8828d7af192b6bd2f475675ea693ea",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/approach_implementation_20261213/deployment-cc001-recovery-chain/latest.json",
+      "path": "/home/runner/work/_temp/cc001-state/latest.json",
       "plane": "EXTERNAL_CC001_STATE_EXPORT",
-      "sha256": "046a7bbfe3ecf416f17d7b21f119aee78983c8879f10274fa2f3e5c7a588ebdc",
+      "sha256": "37f94f00f7b8c7f8361b494f56421cb19163d88ebda30759924f1676b6afdf90",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/approach_implementation_20261213/deployment-cc001-recovery-chain/checkpoint.json",
+      "path": "/home/runner/work/_temp/cc001-state/checkpoint.json",
       "plane": "EXTERNAL_CC001_STATE_EXPORT",
-      "sha256": "f2fe4c37aa0aaf760209cf71f6920887f0ab28c5c00ba6dd84b5738484bd1cb6",
+      "sha256": "a22baa5b82829625512e4523ee680830dffd494059887474ffe9303389e6b59c",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/approach_implementation_20261213/deployment-cc001-recovery-chain/news-inbox.json",
+      "path": "/home/runner/work/_temp/cc001-state/news-inbox.json",
       "plane": "EXTERNAL_CC001_STATE_EXPORT",
-      "sha256": "1bf725aa7490ab73dea6609265d1b67d0ab8496de85c850fc006bb15bd78224a",
+      "sha256": "114f2451354e0f0bdc75360a1752dec204a4b1f66236320d69588b089ab80752",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
+      "path": "research/integrated/intelligence-implementation-2026-12-13/recovery/forecast_supplement_manifest.json",
       "plane": "FORECAST_RECOVERY_MANIFEST",
       "sha256": "4f6d56923aecfe87e09afe39cd466d5e123859c8b401a5b62336c9db14d38237",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-06-marico.json",
+      "path": "/home/runner/work/market-research/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-06-marico.json",
       "plane": "RETAINED_RECOVERY_SOURCE",
       "sha256": "b7cfb5eb8afb5c32570199293b92458c2be5c583805516a539bcc115c6f8af8d",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-07-aiaeng.json",
+      "path": "/home/runner/work/market-research/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-07-aiaeng.json",
       "plane": "RETAINED_RECOVERY_SOURCE",
       "sha256": "f0aa7a392f9d41fc070a5b8e45a272491cf9ec1fc9a8568ff2a09451677eac71",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-09-itc.json",
+      "path": "/home/runner/work/market-research/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-09-itc.json",
       "plane": "RETAINED_RECOVERY_SOURCE",
       "sha256": "bf9772a8a76b5a46bc1a2de495dc31cfdee82a1ccff9e61458cafb0234fc1d62",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-10-pfizer.json",
+      "path": "/home/runner/work/market-research/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-10-pfizer.json",
       "plane": "RETAINED_RECOVERY_SOURCE",
       "sha256": "4565ec562a878ba8fdc2bef2fe21bec4393109118d701e3ba5de8633f17f3ed1",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-11-fineorg.json",
+      "path": "/home/runner/work/market-research/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/pr624/supplement-2026-12-11-fineorg.json",
       "plane": "RETAINED_RECOVERY_SOURCE",
       "sha256": "76e1694e392bfe73e122d7fc96f925f071089a13fd917947517b88245f032daa",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/seven_name_entry_recovery.json",
+      "path": "research/integrated/intelligence-implementation-2026-12-13/recovery/seven_name_entry_recovery.json",
       "plane": "ENTRY_EVIDENCE_RECOVERY_MANIFEST",
       "sha256": "c69d5085b376aceeca8dd617ff473375c4bda1cd63fde9178633659804703e5c",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/market/2026-11-30-stock-5f841ea34bd352e8d0f3f8efd58f6c62552de193740e2593cd8cd6a909f07e2c.zip",
+      "path": "/home/runner/work/market-research/market-research/research/integrated/intelligence-implementation-2026-12-13/recovery/originals/market/2026-11-30-stock-5f841ea34bd352e8d0f3f8efd58f6c62552de193740e2593cd8cd6a909f07e2c.zip",
       "plane": "RETAINED_RECOVERY_SOURCE",
       "sha256": "5f841ea34bd352e8d0f3f8efd58f6c62552de193740e2593cd8cd6a909f07e2c",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/cohort-and-franchise-underwriting-2026-11-30/decision_register.json",
+      "path": "research/integrated/cohort-and-franchise-underwriting-2026-11-30/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "96f9f6442e917b29ae3d83cf8b36f94310c6a558f0affe94d71ee23a68dd69fc",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/decision-deepening-2026-11-28/decision_register.json",
+      "path": "research/integrated/decision-deepening-2026-11-28/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "1976c5a63f7ab4e7185d823395e4e456fbe8d2556793902b90b5005218b80b18",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/delivery-and-convergence-2026-12-08/bluestar/decision.json",
+      "path": "research/integrated/delivery-and-convergence-2026-12-08/bluestar/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "36a951d8b0632d4544bb920409160cc2cf910f9eac39c88aebff7f8de396e26f",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/delivery-and-convergence-2026-12-08/convergence/decision.json",
+      "path": "research/integrated/delivery-and-convergence-2026-12-08/convergence/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "f0946934b9256fdd3b0f9835320255d5cbb8a3d5530a815c152a744fee58bd13",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/delivery-and-convergence-2026-12-08/daikin/decision.json",
+      "path": "research/integrated/delivery-and-convergence-2026-12-08/daikin/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "9539fa8d8e2cf34bc587ff5a50a2eea085471eaf42b098d416ea58636757018c",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/delivery-economics-2026-12-04/geberit/decision.json",
+      "path": "research/integrated/delivery-economics-2026-12-04/geberit/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "0a8e3ceb15ec6334a018e584566da012e17d1e344783ff52afe96d8fb5b28331",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/delivery-economics-2026-12-04/novonesis/decision.json",
+      "path": "research/integrated/delivery-economics-2026-12-04/novonesis/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "f19bcc67a35fea685c311ccc13fade8703c0e1cae784117b936fe3d75d0c5b54",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/discovery-continuation-2026-11-19/decision_register.json",
+      "path": "research/integrated/discovery-continuation-2026-11-19/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "00ffb3983b17aecb2d8a62cb6a930cf811f1a1c3bfc5a1914eb8eb55c8ceedcc",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/discovery-continuation-2026-11-20/decision_register.json",
+      "path": "research/integrated/discovery-continuation-2026-11-20/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "de05372eee4f530b5e51ef772e8f326aa8ffe0ca775c136dc6dcb440b6587712",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/discovery-continuation-2026-11-29/decision_register.json",
+      "path": "research/integrated/discovery-continuation-2026-11-29/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "62bd4fd436e57baaaca5724b565529d4d12ba8fa1a8e67f4ea0cd105f0ca433c",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/discovery-expansion-2026-11-21/decision_register.json",
+      "path": "research/integrated/discovery-expansion-2026-11-21/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "a6a69460dce02e540aa5628d31823d6c14cd283ee6acced46312f815fdc43ca7",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/discovery-upgrade-2026-11-18/decision_register.json",
+      "path": "research/integrated/discovery-upgrade-2026-11-18/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "e18f7b41276c34de3d7e32b2f948abc5a75ee01719e8455fba202d16d08fd5a1",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/franchise-options-underwriting-2026-11-30/control_print/decision.json",
+      "path": "research/integrated/franchise-options-underwriting-2026-11-30/control_print/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "4cd7e5dcd3a796dfedc14b842cde1eb8dbecd483e84a7871c8b163ff9641f989",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/franchise-options-underwriting-2026-11-30/decision_register.json",
+      "path": "research/integrated/franchise-options-underwriting-2026-11-30/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "a7725197872cb467ce20d645ea674b90c3e46b8f2b588c5741d39ddf3946f8aa",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/decision.json",
+      "path": "research/integrated/franchise-options-underwriting-2026-11-30/discovery/vimta/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "b732892d2f1e944281c661c8379d17ec257ebd0c04bc86006c168bb190d59d8d",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/funded-needs-and-exploration-2026-12-03/rational/decision.json",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/rational/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "d042282a5efcba5349a147fbe85a1dd87b847f2ed21eb23a80c6b0fcce8c9cee",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/funded-needs-and-exploration-2026-12-03/veralto/decision.json",
+      "path": "research/integrated/funded-needs-and-exploration-2026-12-03/veralto/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "8431e0f7a8f6813c06308fd6d0792cd0296411fa672b9e6172b2c4aca264fd49",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/future-thesis-discovery-2026-11-30/decision_register.json",
+      "path": "research/integrated/future-thesis-discovery-2026-11-30/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "03fcb6089625cb2a34341b82cc09dd8b78a73837e3482b588e705d825f4510ff",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/future-thesis-underwriting-2026-11-30/decision_register.json",
+      "path": "research/integrated/future-thesis-underwriting-2026-11-30/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "f5c8660d2a52ee9a336532e8d572ae854a6f97a0a11bd2656fbda2c3934c4a81",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/global-outlook-and-discovery-2026-12-02/pricol/decision.json",
+      "path": "research/integrated/global-outlook-and-discovery-2026-12-02/pricol/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "e10ec892422f52eb14bd7f36211e49738badadd21f21f7aedceab9f937781b1a",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/cms/decision.json",
+      "path": "research/integrated/india-capacity-and-value-2026-12-10/cms/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "6a6f71d2bc0cb11fb2fd298be6873a2c30467aab665f5518ef4da9598b8c3654",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-capacity-and-value-2026-12-10/pricol/decision.json",
+      "path": "research/integrated/india-capacity-and-value-2026-12-10/pricol/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "d3d0912b55616164196f686afd06866a3c43568b1d2f1e79e9083259ee780828",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/cms/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "ba105349bba2a2dd417a426d628b18093ecca0e8b74a58a8f01937db078fd047",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/discovery/decisions.json",
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/discovery/decisions.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "a025d0a3cfa0e5232f85b0afde00e1ca834d6d837d4a3742e3613849b49318ed",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/pricol/decision.json",
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/pricol/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "d4465073956307847bb6737e6d4430a5c0b3f4e1a6db0ce62051ff0dcf5a0d86",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/india-funding-and-discovery-2026-12-10/vintage/decision.json",
+      "path": "research/integrated/india-funding-and-discovery-2026-12-10/vintage/decision.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "e6e855dabe43a4fb8f345e2919f928785b81bab109392c636f5294935eb10485",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
-      "path": "/workspace/scratch/4d4aa62f3af6/work/market-research/research/integrated/long-term-opportunities-2026-11-21/decision_register.json",
+      "path": "research/integrated/long-term-opportunities-2026-11-21/decision_register.json",
       "plane": "REPOSITORY_SNAPSHOT",
       "sha256": "d2241328793f156d4982c96dd9a9099e7e3157bfcbee3ca3a54f0c1d68102ccc",
       "status": "READ_AND_BYTE_HASHED"
