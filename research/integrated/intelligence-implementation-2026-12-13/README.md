@@ -14,6 +14,16 @@
 
 The daily workflow now writes an integrated status projection after its durable checkpoint. The two recovery manifests are passed explicitly. The [current state projection](https://github.com/roylkng/market-research/blob/cc001-state/intelligence-status.json) is the operational output. Code publication and a successful current-code state run are separate events and must be verified separately.
 
+## Completed local recovery and publication status
+
+The [local recovery chain](persistence/chain-receipt.json) contains 13 retrospectively created commits, rooted at the exact original state head. It preserves each failed-run snapshot's complete database values and actual source clocks. The latest snapshot is at local head `dc5fc4fdab621c72b72bf31fb0001acce152c73c`. Recovery commits are dated 13 December, without pretending they were published on the historical source dates.
+
+The [independent chain review](persistence/chain-independent-review.json) checks every snapshot against its original artifact and the actual Git objects. The cumulative store retains 638 original payloads, including 39 absent from the newest snapshot. All 991 capture IDs and their 1,973 exact historical row variants remain accessible, as do 841 extraction IDs and 1,789 variants. The 40 capture IDs absent from the newest snapshot are session-close and corporate-action context responses, not 40 missing company decisions. All 35 generated report-history files and their dated provenance are retained.
+
+The current metadata ZIP plus cumulative original-source objects occupy 25,745,927 bytes under the existing 83,886,080-byte active compressed bound. Historical metadata versions remain in Git history. Final restore and news storage preflight pass locally. No new network acquisition was run. Existing news and price reports retain historical, unvalidated-after-recovery flags until a current-code daily run exports them again.
+
+**Publication blocked:** Automatic approval review rejected the implementation-branch push because publishing recovered research and source artifacts to the public `roylkng/market-research` repository requires explicit destination-and-payload approval. No alternate publication route was used. The remote main and source-state heads were checked unchanged, and no PR or remote CI result exists for this change. The complete code and source-history branches are prepared locally for review and later approved publication.
+
 ## Source preservation
 
 The [12 December migration verification](persistence/verification-2026-12-12.json) records the exact failed-run archive, old checkpoint, metadata ZIP, source objects, database row hashes and source hashes. That dated snapshot contains 947 captures and 841 extraction versions, versus 865 and 762 in the last saved v1 state. It preserves all old core records and every original blob. It contains zero recorded reviews and zero decisions in the automated CC001 ledger. Those zeroes do not describe all assisted company research in the repository.

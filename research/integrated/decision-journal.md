@@ -680,3 +680,12 @@ The five-page visual brief and original-source archive were saved, with exact lo
 **Verification:** A full local test run passed 3,879 tests and 18 subtests. Subsequent reader corrections pass their 13 focused tests. Full-repository lint, offline recovery verification and the real-input CI smoke pass. The exact final remote CI and runtime state are reported only after observation. An independently reviewed source format and a working projection are operating improvements, not evidence of investment alpha.
 
 [Implementation, preserved evidence, measurement limits and repeatable commands](intelligence-implementation-2026-12-13/README.md).
+
+
+### 13 December implementation completion and external-publication block
+
+All 13 available failed-run snapshots are now preserved in a local chronological recovery chain rooted at `e39eb657820693887257664f8573b32c8671a4d2`, ending at `dc5fc4fdab621c72b72bf31fb0001acce152c73c`. Independent checks compare every original source payload and complete logical database against actual Git commit contents. The chain retains 638 distinct original payloads and 35 generated report-history files. All original source clocks remain unchanged. Recovery commit timestamps reflect the actual 13 December recovery. No SQL union was used to erase conflicting historical observation times.
+
+The complete current source store plus metadata uses 25,745,927 compressed bytes under the existing 83,886,080-byte active bound. Final restore and bounded news storage admission succeed locally. This does not demonstrate a fresh acquisition run or acceptance of the 831 unreviewed CC001 period records.
+
+Automatic approval review rejected the GitHub push because explicit permission to disclose the recovered research and source artifacts to the public `roylkng/market-research` destination was not established to its satisfaction. The code branch and recovery chain remain local. No workaround, PR, merge or remote CI run was attempted after that rejection. Remote main and cc001-state were checked unchanged. The exact approval needed is publication of these prepared code, company-research and source-history changes to that named public repository, followed by review and successful CI before merge and runtime verification.
