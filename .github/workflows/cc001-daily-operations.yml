@@ -109,6 +109,12 @@ jobs:
             decision_ok=false
           fi
           export CC_DECISION_OK="$decision_ok"
+          # Admit news against the durable layout, after retaining derived reports
+          # and verifying newly acquired originals in the unchanged object budget.
+          # The final archive and checkpoint below still include the news result.
+          python -m marketlab.company_change_report_archive archive --workspace "$CC_WORKSPACE" --history "$CC_STATE/report-history"
+          python -m marketlab.company_change_checkpoint save --workspace "$CC_WORKSPACE" --archive "$CC_STATE/workspace.zip" --objects "$CC_STATE/source-objects" > "$CC_STATE/checkpoint.json.tmp"
+          mv "$CC_STATE/checkpoint.json.tmp" "$CC_STATE/checkpoint.json"
           news_ok=true
           if ! python -m marketlab.company_change_news --workspace "$CC_WORKSPACE" --objects "$CC_STATE/source-objects" --limit 4 --output-prefix "$CC_STATE/news-inbox"; then
             news_ok=false

@@ -1,0 +1,106 @@
+{
+  "audit": "OFFLINE_RETAINED_RUN_INPUT_NEWS_HEADROOM_REPLAY",
+  "run_id": 49160187783,
+  "source_commit": "6973c831fc80d168ed55470ddeea528819330f82",
+  "state_before": "fa66970396fb06bcade1444a05eaed8d62047c24",
+  "state_after": "a624b15a7eb681dcdc975dc3f7d15cef895f0ee0",
+  "basis": "Retained working SQLite database and all 644 original source byte files, the exact four generated reports restored from verified report history, and the exact 638 object files present before intake in the pinned recovery tree. Of those 638 retained objects, 599 were referenced by the baseline workspace manifest.",
+  "limit": "The pre-news replay uses the closed retained working database and excludes transient SQLite WAL allocation. It is a conservative lower-bound reconstruction, not a claim to have captured the original in-process filesystem.",
+  "network_called": false,
+  "budgets_changed": false,
+  "document_budget_bytes": 4194304,
+  "reserve_bytes": 8388608,
+  "before_news": {
+    "format": "CC001-PILOT-STATE-v2",
+    "allowed": false,
+    "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED",
+    "active_expanded_bytes": 36814346,
+    "source_compressed_bytes": 22582444,
+    "pending_source_bytes": 18241643,
+    "admission_compressed_bytes": 90221345,
+    "active_limit_bytes": 134217728,
+    "compressed_limit_bytes": 83886080
+  },
+  "after_existing_lossless_report_archive": {
+    "format": "CC001-PILOT-STATE-v2",
+    "allowed": true,
+    "reason": null,
+    "active_expanded_bytes": 20467712,
+    "source_compressed_bytes": 22582444,
+    "pending_source_bytes": 18241643,
+    "admission_compressed_bytes": 73874711,
+    "active_limit_bytes": 134217728,
+    "compressed_limit_bytes": 83886080
+  },
+  "after_existing_checkpoint_persist": {
+    "format": "CC001-PILOT-STATE-v2",
+    "allowed": true,
+    "reason": null,
+    "active_expanded_bytes": 20467712,
+    "source_compressed_bytes": 23763758,
+    "pending_source_bytes": 0,
+    "admission_compressed_bytes": 56814382,
+    "active_limit_bytes": 134217728,
+    "compressed_limit_bytes": 83886080
+  },
+  "report_restore_receipt": {
+    "restored_reports": 4,
+    "format": "CC001-GENERATED-REPORT-HISTORY-v1"
+  },
+  "report_archive_receipt": {
+    "format": "CC001-GENERATED-REPORT-HISTORY-v1",
+    "archived_reports": 4,
+    "expanded_bytes": 16346634,
+    "parts": [
+      {
+        "filename": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip",
+        "sha256": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6",
+        "expanded_bytes": 16346634,
+        "file_count": 4
+      }
+    ],
+    "files": {
+      "reports/bc9407c7570dc7922efb708f09e23ebe19b35278ee2fdc23574adb318af94131.html": {
+        "sha256": "0687b6292cb47613cc3a3867e101ee398e1be5e64251718e31b67c2b76d92cb7",
+        "size": 1623055,
+        "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"
+      },
+      "reports/bc9407c7570dc7922efb708f09e23ebe19b35278ee2fdc23574adb318af94131.json": {
+        "sha256": "41d0be178ae39c01ecb2983907b16a9531f81c7a102b821eed5cbd94e6f52237",
+        "size": 14636776,
+        "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"
+      },
+      "reports/context/5c09803a3b580ecdfd81c18a6ae49abbbf7daf942ac7a6a8de347d2c746e36f8.html": {
+        "sha256": "73e4c97c166de4867bf8e927dd0c3183851481262e34648412b73529b6e49b08",
+        "size": 6380,
+        "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"
+      },
+      "reports/context/5c09803a3b580ecdfd81c18a6ae49abbbf7daf942ac7a6a8de347d2c746e36f8.json": {
+        "sha256": "4ebfbbac985530b13b1837e8a8666a5d5ea7b0a7f8411d3223c99a9bdce33d9f",
+        "size": 80423,
+        "part": "9658bfa83ce6bfdcabb5ecaefd4658942489b0853e4769fd3029acf85483cbf6.zip"
+      }
+    },
+    "source_blobs_moved": 0,
+    "database_modified": false,
+    "receipt_sha256": "92043f8c7ae771e8f05dd0e50b8f82b23c3f7161e2dd8782962575b5618bae1b"
+  },
+  "checkpoint_receipt": {
+    "format": "CC001-PILOT-STATE-v2",
+    "file_count": 645,
+    "expanded_bytes": 165482682,
+    "sha256": "b2a070e5df5e7248d138538bb564dea7f4584159a802faae2214706c49f4407a",
+    "active_expanded_bytes": 20467712,
+    "source_expanded_bytes": 145014970,
+    "source_object_count": 644,
+    "source_compressed_bytes": 23763758,
+    "metadata_compressed_bytes": 3624916,
+    "storage_compressed_bytes": 27388674,
+    "active_limit_bytes": 134217728,
+    "compressed_limit_bytes": 83886080,
+    "source_object_max_bytes": 16777216
+  },
+  "source_bytes_preserved": true,
+  "database_logical_values_preserved": true,
+  "news_fetch_or_extraction_attempted": false
+}
