@@ -1,0 +1,129 @@
+{
+  "schema": "shared-parent-event-tracker-v1",
+  "event_id": "RHI-VESUVIUS-SHARED-EVENT",
+  "recorded_at_utc": "2026-12-14T13:31:06.065903+00:00",
+  "assessment_date_ist": "2026-12-14",
+  "affected_watched_securities": [
+    {
+      "symbol": "VESUVIUS",
+      "isin": "INE386A01023",
+      "exchange": "NSE",
+      "series": "EQ",
+      "issuer_name_as_reported": "VESUVIUS INDIA LTD",
+      "trad_date": "2026-12-14",
+      "business_date": "2026-12-14",
+      "source_csv_line_including_header": 3596,
+      "source_path": "../performance/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv",
+      "source_sha256": "65d6c89a2e3aa46ceceb06c9bfb05ad956104793fe5575c4f2642fbbce63190e"
+    },
+    {
+      "symbol": "FOSECOIND",
+      "isin": "INE519A01011",
+      "exchange": "NSE",
+      "series": "EQ",
+      "issuer_name_as_reported": "FOSECO INDIA LTD",
+      "trad_date": "2026-12-14",
+      "business_date": "2026-12-14",
+      "source_csv_line_including_header": 1100,
+      "source_path": "../performance/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv",
+      "source_sha256": "65d6c89a2e3aa46ceceb06c9bfb05ad956104793fe5575c4f2642fbbce63190e"
+    }
+  ],
+  "additional_security": {
+    "exchange": "BSE",
+    "code": "523160",
+    "name": "Foseco Crucible India Limited, formerly Morganite Crucible",
+    "status": "Imported related instrument. Outside the nine-name NSE match scan."
+  },
+  "source": {
+    "url": "https://ir.rhimagnesita.com/wp-content/uploads/2026/12/rhi-magnesita-nv-analyst-and-investor-presentation-1-december-2026.pdf",
+    "path": "rhi-investor-presentation-2026-12-01.pdf",
+    "sha256": "b4b3567ae7a18f5b740b35025892a3b71662ff7b5313e6936632703ee682518e",
+    "bytes": 1372111,
+    "document_date": "2026-12-01",
+    "acquired_at_utc": "2026-12-14T13:20:08.585950+00:00",
+    "review_method": "Relevant pages 4 and 14 extracted and read. Timeline on page 14 also visually verified."
+  },
+  "milestones": [
+    {
+      "id": "SCHEME_AND_CIRCULAR",
+      "observable": "Vesuvius scheme document and RHIM shareholder circular published",
+      "issuer_expected_timing": "Within 28 days of Rule 2.7 announcement, unless Takeover Panel consents otherwise",
+      "trigger_type": "DATED_DOCUMENT_EXPECTATION_WITH_EXCEPTION",
+      "status_in_this_review": "NOT_VERIFIED_COMPLETE",
+      "source_pages": [
+        4,
+        14
+      ],
+      "source_date": "2026-12-01",
+      "due_date": null
+    },
+    {
+      "id": "SHAREHOLDER_VOTES",
+      "observable": "Vesuvius scheme and RHIM shareholder voting results",
+      "issuer_expected_timing": "Q1 2027",
+      "trigger_type": "EXPECTED_WINDOW",
+      "status_in_this_review": "NOT_VERIFIED_COMPLETE",
+      "source_pages": [
+        4,
+        14
+      ],
+      "source_date": "2026-12-01",
+      "due_date": null
+    },
+    {
+      "id": "REGULATORY_CLEARANCES",
+      "observable": "Regulatory and competition clearances",
+      "issuer_expected_timing": "H1 2028",
+      "trigger_type": "EXPECTED_WINDOW",
+      "status_in_this_review": "NOT_VERIFIED_COMPLETE",
+      "source_pages": [
+        4,
+        14
+      ],
+      "source_date": "2026-12-01",
+      "due_date": null
+    },
+    {
+      "id": "GLOBAL_COMPLETION",
+      "observable": "Global transaction completion",
+      "issuer_expected_timing": "H1 2028",
+      "trigger_type": "EXPECTED_WINDOW_CONDITIONAL_ON_APPROVALS",
+      "status_in_this_review": "NOT_VERIFIED_COMPLETE",
+      "source_pages": [
+        4,
+        14
+      ],
+      "source_date": "2026-12-01",
+      "due_date": null
+    },
+    {
+      "id": "INDIAN_MANDATORY_OFFERS",
+      "observable": "Launch and then instrument-specific acceptance and settlement disclosures",
+      "issuer_expected_timing": "Launch post-completion",
+      "trigger_type": "DEPENDENT_EVENT",
+      "status_in_this_review": "NOT_VERIFIED_COMPLETE",
+      "source_pages": [
+        4,
+        14
+      ],
+      "source_date": "2026-12-01",
+      "due_date": null
+    }
+  ],
+  "increment": "Historical issuer schedule is now attached to one shared watch, with observable document, vote, approval, completion and offer stages. H1 2028 expected completion was already in prior research.",
+  "new_14_december_milestone_established": false,
+  "economic_judgment": "Retain correlated event watches with separate security terms. No offer-completion, acceptance or settlement gate is cleared by this review.",
+  "limits": [
+    "These dates are issuer expectations, not guaranteed legal deadlines, completed approvals or estimated probabilities.",
+    "No absolute 28-day deadline is synthesized without independently recapturing the applicable Rule 2.7 announcement and any Panel extension.",
+    "Parent funding estimates are not attributed as guarantees or debt obligations of any Indian listed subsidiary.",
+    "The initial offer price is not a floor for retained shares.",
+    "The three instruments share global completion risk and are not three independent transactions."
+  ],
+  "next_review": "Actual scheme/circular publication or another material primary milestone. Routine re-reading of the same expected timetable does not change the state.",
+  "prior_route": "RHI-VESUVIUS-SHARED-EVENT in prior-question-queue.json",
+  "forecast_link": null,
+  "new_recommendation": false,
+  "valuation_refreshed": false
+}

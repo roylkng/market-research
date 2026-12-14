@@ -1,0 +1,66 @@
+{
+  "source_repository_path": null,
+  "source_repository_path_limit": "Exact repository locator not independently retained by this agent. Local source and exact file hash identify the copied routing record.",
+  "local_source_path": "../tega/prior-event-routing.json",
+  "source_repository_commit": "39dce8f7aca568a7c86d36427e7eabcc45a66666",
+  "source_file_sha256": "ca147ce0bff7fb5148f0be8a6b9d7c9240afc78f8898fb7f629619bf93461509",
+  "preserved_event": {
+    "event_id": "E06",
+    "label": "unreviewed discovery cue",
+    "identity": {
+      "symbol": "RATEGAIN",
+      "isin": "INE0CLI01024",
+      "issuer_name": "Rategain Travel Technologies Limited",
+      "series": "EQ",
+      "master_csv_line": 1893
+    },
+    "identity_match": "EXACT_SYMBOL_ISIN_AND_RETAINED_CURRENT_EQ_MASTER",
+    "candidate_id": "132482bde26b26e8aa93fef00a0139f56af6321d26b21ad32ead7285fcfe69de",
+    "published_at_utc": "2026-12-11T10:33:22+00:00",
+    "published_at_ist": "2026-12-11T16:03:22+05:30",
+    "first_seen_at_utc": "2026-12-13T20:32:45.242500+00:00",
+    "first_seen_at_ist": "2026-12-14T02:02:45.242500+05:30",
+    "candidate_state": "NEEDS_SEMANTIC_MAPPING",
+    "attempts": 0,
+    "lane": "announcements",
+    "scope": null,
+    "period_end": null,
+    "subject": "General Updates",
+    "existing_subject_family": "OTHER_DISCLOSURE",
+    "source_url": "https://nsearchives.nseindia.in/corporate/RATEGAIN_11122026160255_RG_SE_Intimation-Reg_31_111226.pdf",
+    "raw_row_sha256": "dd7483a3a684bfb9dde8aac41b2aa06c87964da1d6b0aaa2f6b59c488fe0f0be",
+    "source_response_sha256": "49cbb883ca03b0d3091ffbe70108385bf2fed7ad376dd0b38fc0e7af81e76906",
+    "source_response_observed_at": "2026-12-13T20:32:45.137958+00:00",
+    "source_row_index_zero_based": 399,
+    "source_row_cue_fields": {
+      "desc": "General Updates",
+      "attchmntText": "Rategain Travel Technologies Limited has informed the Exchange about General Updates"
+    },
+    "question": {
+      "id": "RATEGAIN-COMPARABLE-CASH-DELIVERY",
+      "question": "Whether comparable-perimeter growth and customer retention become cash after media, commercial spending, development, financing and employee claims, with enough margin to support the retained conditional thesis.",
+      "isin": "INE0CLI01024",
+      "mechanisms": [
+        "WORKING_CAPITAL_TO_OWNER_CASH",
+        "CUSTOMER_PROGRAM_TO_CASH",
+        "PER_SHARE_CLAIMS"
+      ],
+      "locator": "/rows/4"
+    },
+    "routing": {
+      "relevance": "LOW_RELEVANCE_UNRESOLVED_SUBJECT",
+      "cue_family": "UNSPECIFIED_UPDATE",
+      "explicit_cues": [
+        "subject=General Updates",
+        "source filename contains Reg_31"
+      ],
+      "next_bounded_review": "A bounded original review may identify the filing type. The broad subject and filename do not establish cash delivery or shareholder-claims progress.",
+      "question_resolved": false
+    },
+    "original_attachment_reviewed_in_join": false,
+    "issuer_fact_accepted": false,
+    "decision_promoted": false,
+    "forecast_link_created": false
+  },
+  "source_not_modified": true
+}

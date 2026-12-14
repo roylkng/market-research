@@ -1,0 +1,105 @@
+{
+  "schema": "BOUNDED-ELGI-MATERIAL-REVIEW-v1",
+  "audited_at_utc": "2026-12-14T13:44:34.149027+00:00",
+  "material_factual_error_count": 0,
+  "investment_disposition_supported": "PRIORITY_ASSET_REALIZATION_DILIGENCE",
+  "buy_supported": false,
+  "gross_consideration_added_to_enterprise_value": false,
+  "minor_corrections": [
+    {
+      "id": "DEBT_METRIC_LABEL",
+      "severity": "LOW",
+      "artifact": "elgi/README.md",
+      "finding": "README uses the cash-flow net borrowing outflow amount when describing the balance-sheet borrowing decline.",
+      "balance_sheet_decline_crore": "55.4616",
+      "cash_flow_net_borrowing_outflow_crore": "55.4620",
+      "difference_rupees": "4000",
+      "correction": "Use balance-sheet debt fell ₹55.4616 crore, or round to about ₹55.46 crore. Label net cash repayments separately. No economic conclusion changes.",
+      "source_pages": [
+        13,
+        14
+      ]
+    }
+  ],
+  "confirmed_facts": {
+    "shareholder_approval_date": "2023-05-05",
+    "approval_source_scope": "Consistent references in February, June and December issuer originals. Original 2023 resolution not acquired.",
+    "gross_sale_consideration_crore": "172.25",
+    "sale_completed_date": "2026-12-14",
+    "group_borrowings_september_crore": "257.0556",
+    "parent_borrowings_september_crore": "189.3236",
+    "issued_listed_shares": 50050000,
+    "share_count_as_of": "2026-09-30",
+    "capital_audit_signed": "2026-10-09",
+    "reference_price": "49.86",
+    "price_field": "ClsPric",
+    "price_session": "2026-12-14",
+    "price_physical_csv_row": 987,
+    "isin": "INE819L01012",
+    "series": "EQ",
+    "equity_reference_crore": "249.5493",
+    "announcement_at_ist": "2026-12-14T17:03:27+05:30",
+    "disseminated_at_ist": "2026-12-14T17:03:28+05:30",
+    "post_disclosure_price_response_observed": false,
+    "diagnostic_pbt_after_two_gains_crore": "-8.5417",
+    "selected_cash_residual_crore": "3.4715"
+  },
+  "unresolved_reconciliation_targets": [
+    {
+      "id": "SUBSIDIARY_LOAN_CASH",
+      "observation": "Negative parent investing line captioned loans repayment from subsidiaries equals the ₹53.595 crore impairment addback.",
+      "treatment": "No proved fresh-advance or receipt classification without loan and cash roll-forward."
+    },
+    {
+      "id": "CAPEX_SCOPE",
+      "parent_reported_crore": "13.2508",
+      "group_reported_crore": "2.2136",
+      "difference_crore": "11.0372",
+      "treatment": "Reconcile consolidation, capital advances and classification. Do not treat group amount as certified maintenance spending."
+    },
+    {
+      "id": "DEPOSIT_SIGN",
+      "reported_group_cash_outflow_crore": "5.0690",
+      "other_bank_balance_decline_crore": "5.0690",
+      "treatment": "Keep reported sign and reconcile restrictions, reclassifications and translation. No automatic sign reversal."
+    },
+    {
+      "id": "TAX_SIGN",
+      "reported_positive_group_line_crore": "0.5848",
+      "cfo_before_line_crore": "19.6218",
+      "reported_cfo_crore": "20.2066",
+      "treatment": "Positive reported sign is preserved. Do not describe it as a second deducted cash tax payment."
+    },
+    {
+      "id": "NET_SALE_RECEIPT",
+      "net_receipt_crore": null,
+      "actual_debt_repayment_crore": null,
+      "treatment": "Require advances, settlement, tax, costs, charge releases and lender-specific application before a pro-forma equity case."
+    }
+  ],
+  "ocr_trap_resolved": {
+    "source_page": 8,
+    "field": "Standalone short-term borrowing net inflow",
+    "actual_visual_lakh": "1157.97",
+    "extracted_text_lakh": "1187.97",
+    "current_bridge_uses_erroneous_value": false
+  },
+  "sources_visually_checked": [
+    "elgi/results-p8.png",
+    "elgi/results-p14.png",
+    "elgi/share-count-verification.png"
+  ],
+  "audited_artifact_sha256": {
+    "elgi/README.md": "8680b11ae6d1d920ee0811c9a099e15deea588e4c4cfe2495288494c4e498307",
+    "elgi/financial-bridge.json": "80e61cec04f6ac917bdb186c17b29d776314b3b3083a8b35f8296781fed31c7c",
+    "elgi/opportunity.json": "5975ccf7291f384b3eff28ccd008e6fe5eb8343b1309c2956204ea13355a1d4e",
+    "elgi/reference-price.json": "633f4430f72ead2c561f53f487a1c1192aa83a1a4f82b2e2b29b50f564681bd0",
+    "elgi/source-manifest.json": "a580085d6433cebea228813b9ba5fd36a5a672012138c1b631ed2c838b2cd900",
+    "broad_market/ELGIRUBCO-receipt.json": "a002352b9c6c864c099bb40f63a1aa11bb264fb319734ce80397015c5c09b6d3"
+  },
+  "new_network_requests": 0,
+  "source_output_mutations": false,
+  "repository_mutations": false,
+  "report": "elgi-review.md",
+  "report_sha256": "35eb01245e44fc06ab674c0c6e41454473462a567dbdf8172a340a45b1ca097d"
+}

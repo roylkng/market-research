@@ -11,6 +11,22 @@
 
 ## Work in progress
 
+### Market transitions and company decisions, 14 December 2026 evening IST
+
+**Current research handoff:** the [market-transitions packet](market-transitions-2026-12-14/README.md) reviews seven selected new originals from a received NSE response containing 276 announcements and 243 issuers. Approved capacity, commissioned production, contracted demand, operating disruption, completed disposal and actual buyback are separately classified. The other 269 rows remain unreviewed in that board. Six selected disclosures arrived after the close, with no same-session price reaction established.
+
+**Elgi Rubber is a new priority asset-realization diligence lead.** It reports a completed ₹172.25 crore land sale, equivalent to 67.01% of September group borrowings. The program was already public. Execution, named buyer and exact tranche consideration are the new evidence in the inspected documents. H1 reported profit is dominated by property gains, and subsidiary funding, security releases and cash-flow classifications remain material. Next: net receipts, tax and prior advances, lender releases, actual repayment and surviving-business cash. This is not a BUY recommendation or an addition of gross sale value to equity.
+
+**Tega retains its acquisition and deleveraging watch.** The 8 December subsidiary event concerns TMML tax proceedings, not Molycop operating debt repayment. The issuer reports set-aside proceedings and no quantified financial impact. Claims reconciliation now distinguishes the ₹710.138 crore Apollo put liability from corresponding derecognized NCI, other NCI and conditional share-swap settlement. The H1 selected group cash residual of ₹170.971 crore contains ₹228.603 crore working-capital inflow. Exact claims, cash availability and operating-funded debt reduction remain decisive.
+
+**RateGain retains its conditional research disposition.** The 11 December original corroborates control and ownership terms already known on 10 December. This corrects the generic-title relevance classification, not the investment thesis. The nine-watch scan and shared RHI timetable produce no further promotion or newly completed transaction milestone. Existing company valuations remain dated. GESHIP’s final buyback totals now close an aggregate completion question from the selected November price-sensitive pass. That dated pass is retained without a valuation refresh or double deduction of earlier buyback cash.
+
+**Earlier suggestions:** official 14 December closes extend the unchanged seven-name comparison to ten completed sessions after 30 November. The original four-candidate raw-price mean is +4.13%, versus −0.68% for the Nifty 500 price index. R Systems +17.30% dominates. Excluding it gives −0.26% as a concentration diagnostic. Eleven broader first-positive quote observations and ten watch quotes are updated separately, preserving passes, withdrawals and missing historical outcomes.
+
+**Explicit correction:** the earlier activation report and journal used 20/60/120-session wording. The unchanged original seven-name plan specifies **63/126/252/756 trading sessions, with 252 primary**. All are immature. See the [dated correction](market-transitions-2026-12-14/performance/horizon-label-correction-2026-12-14.md). The new renderer reads the original plan rather than fixed unrelated labels.
+
+Four new common decision records are readable by the existing projection, with explicit source cutoffs and no invented forecast link. The read-only source summary pinned at `bd40e3f4` reports 1,039 unreviewed periods and zero automatically verified economic events. Manual research does not rewrite that ledger. The next work is the concrete company evidence above, while consistent broader coverage and mature decision-linked outcomes remain the system gaps.
+
 ### Source and method audit, 14 December 2026 IST
 
 **Status: `PERSISTENCE_AND_NEWS_VERIFIED_WITH_PARTIAL_INTAKE`.** PR647 and PR648 are merged with applicable CI passed. Thirteen recovered source snapshots are activated. First run 49160187783 retained 39 financial originals but deferred all news. Second run 49161868021 persisted `f01a0cc3` and acquired four recent news PDFs, 2,249,055 bytes, without news failures or deferrals. Three readings have quoted passages. EMIL requires manual review. All remain unreviewed, with zero verified economic events. UTKARSHBNK's unsupported context still makes the overall workflow fail.

@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "symbol": "HDFCBANK",
+      "close": 875.0,
+      "raw_price_change_pct": 0.08006405124099279
+    },
+    {
+      "symbol": "ICICIBANK",
+      "close": 1678.4,
+      "raw_price_change_pct": -0.3976025161711471
+    },
+    {
+      "symbol": "CMSINFO",
+      "close": 207.17,
+      "raw_price_change_pct": -0.451684205468262
+    },
+    {
+      "symbol": "RSYSTEMS",
+      "close": 280.93,
+      "raw_price_change_pct": 17.298538622129435
+    },
+    {
+      "symbol": "INFY",
+      "close": 1189.2,
+      "raw_price_change_pct": 0.40526849037487334
+    },
+    {
+      "symbol": "TCS",
+      "close": 2614.5,
+      "raw_price_change_pct": 0.5499576955618799
+    },
+    {
+      "symbol": "POWERGRID",
+      "close": 268.25,
+      "raw_price_change_pct": -4.110813226094727
+    }
+  ],
+  "groups": [
+    {
+      "group": "candidate",
+      "members": [
+        "HDFCBANK",
+        "ICICIBANK",
+        "CMSINFO",
+        "RSYSTEMS"
+      ],
+      "denominator": 4,
+      "observed": 4,
+      "equal_notional_mean_price_change_pct": 4.1323289879327545,
+      "difference_vs_nifty500_price_pp": 4.815811427313151
+    },
+    {
+      "group": "other_reviewed",
+      "members": [
+        "INFY",
+        "TCS",
+        "POWERGRID"
+      ],
+      "denominator": 3,
+      "observed": 3,
+      "equal_notional_mean_price_change_pct": -1.0518623467193247,
+      "difference_vs_nifty500_price_pp": -0.3683799073389279
+    },
+    {
+      "group": "all_seven",
+      "members": [
+        "HDFCBANK",
+        "ICICIBANK",
+        "CMSINFO",
+        "RSYSTEMS",
+        "INFY",
+        "TCS",
+        "POWERGRID"
+      ],
+      "denominator": 7,
+      "observed": 7,
+      "equal_notional_mean_price_change_pct": 1.910532701653292,
+      "difference_vs_nifty500_price_pp": 2.594015141033689
+    }
+  ],
+  "concentration": {
+    "candidate_mean_without_rsystems_pct": -0.2564075567994721,
+    "r_s_research_weight_in_original_candidate_group": 0.25,
+    "r_s_contribution_to_candidate_group_price_change_pp": 4.324634655532359,
+    "other_three_combined_contribution_pp": -0.19230566759960407,
+    "interpretation": "One name dominates the original four-name group mean. This is descriptive arithmetic, not an independent validation trial or portfolio result."
+  },
+  "nifty500_price_change_pct": -0.6834824393803968,
+  "session_count": 10,
+  "horizons": [
+    63,
+    126,
+    252,
+    756
+  ]
+}

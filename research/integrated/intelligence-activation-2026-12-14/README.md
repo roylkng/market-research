@@ -2,6 +2,8 @@
 
 **Assessment date: 14 December 2026, India time.**
 
+> **Dated correction, 14 December evening IST:** the seven-name 20/60/120-session wording retained below is incorrect. The unchanged original plan specifies **63, 126, 252 and 756 trading sessions, with 252 primary**. The [explicit correction and new observation](../market-transitions-2026-12-14/performance/horizon-label-correction-2026-12-14.md) preserve this earlier report as historical evidence. Its nine-session immaturity conclusion remains valid. Do not reuse its horizon labels.
+
 **Goal:** connect changing market evidence to dated judgments, decisions and observable outcomes. Identify what changed, why it matters and whether our earlier judgment held up.
 
 **Status: `PERSISTENCE_AND_NEWS_VERIFIED_WITH_PARTIAL_INTAKE`.** Recovery is published and recent news acquisition works. Reviewed evidence, complete decision links and mature outcomes remain insufficient to establish stock-selection skill. Prior company dispositions are unchanged.
