@@ -118,6 +118,89 @@ def _review(repo: Path, proposal: dict, row: dict, feed_time: datetime,
             "classification": "ASSISTED_REVIEW_CUSTODY_CHECKED_NOT_INDEPENDENT_TRUTH"}
 
 
+def _latest_snapshot_lineage(snapshots: list[dict]) -> dict:
+    """Match validated reviews to an unchanged row in the latest response.
+
+    Original snapshot counts and attestation clocks remain unchanged. A match is
+    evidence lineage, not a new reading or an intraday knowledge reconstruction.
+    Full row equality intentionally rejects even a metadata-only source revision.
+    """
+    result = {"schema": "assisted-review-latest-response-lineage-v1",
+              "status": "NO_RETAINED_RESPONSE", "rows": [],
+              "snapshot_counts_rewritten": False, "review_clocks_rewritten": False,
+              "point_in_time_reconstruction": False,
+              "semantic_accuracy_independently_verified": False}
+    if not snapshots:
+        return result
+    captures = {s["feed_sha256"]: max(timestamp(c["captured_at_utc"])
+                for c in s["capture_occurrences"]) for s in snapshots}
+    latest_time = max(captures.values())
+    candidates = [s for s in snapshots if captures[s["feed_sha256"]] == latest_time]
+    if len(candidates) != 1:
+        result.update(status="AMBIGUOUS_LATEST_CAPTURE",
+                      candidate_feed_sha256s=sorted(s["feed_sha256"] for s in candidates))
+        return result
+    latest = candidates[0]
+    prior_rows = {}
+    for snapshot in snapshots:
+        if snapshot["feed_sha256"] == latest["feed_sha256"]:
+            continue
+        # Only an earlier retained response can supply review lineage.
+        if timestamp(snapshot["feed_captured_at_utc"]) >= latest_time:
+            continue
+        for row in snapshot["rows"]:
+            if row["reviews"]:
+                prior_rows.setdefault(row["row_sha256"], []).append((snapshot, row))
+    hashes = Counter(row["row_sha256"] for row in latest["rows"])
+    sequences = Counter(row["event_id"] for row in latest["rows"])
+    for row in latest["rows"]:
+        links = []
+        unique = (row["event_id"] is not None and hashes[row["row_sha256"]] == 1
+                  and sequences[row["event_id"]] == 1)
+        if unique:
+            for snapshot, prior in prior_rows.get(row["row_sha256"], []):
+                for review in prior["reviews"]:
+                    links.append({"source_feed_sha256": snapshot["feed_sha256"],
+                        "source_feed_path": snapshot["feed_path"],
+                        "review_path": review["review_path"],
+                        "review_sha256": review["review_sha256"],
+                        "reviewer": review["reviewer"],
+                        "original_sha256": review["original_sha256"],
+                        "review_recorded_at_utc": review["review_recorded_at_utc"],
+                        "source_acquired_at_utc": review["source_acquired_at_utc"],
+                        "review_predates_latest_capture":
+                            timestamp(review["review_recorded_at_utc"]) <= latest_time})
+        direct = bool(row["reviews"])
+        covered = unique and (direct or bool(links))
+        result["rows"].append({"event_id": row["event_id"], "symbol": row["symbol"],
+            "row_sha256": row["row_sha256"], "source_url": row["source_url"],
+            "unique_row_and_sequence": unique,
+            "direct_review_in_latest_response": direct,
+            "matched_earlier_response_review_links": links,
+            "has_source_bound_review": covered,
+            "state": ("DIRECT_ASSISTED_REVIEW" if covered and direct else
+                      "EXACT_ROW_MATCH_TO_REVIEWED_EARLIER_RESPONSE" if covered else
+                      "AMBIGUOUS_LATEST_ROW" if not unique else row["state"])})
+    rows = result["rows"]
+    covered = sum(row["has_source_bound_review"] for row in rows)
+    result.update(status="LOADED", feed_sha256=latest["feed_sha256"],
+        feed_path=latest["feed_path"], latest_capture_at_utc=latest_time.isoformat(),
+        counts={"received_rows": len(rows),
+            "directly_reviewed_rows": sum(row["direct_review_in_latest_response"]
+                                          and row["unique_row_and_sequence"] for row in rows),
+            "additional_rows_matched_to_earlier_response_reviews": sum(
+                row["has_source_bound_review"] and not row["direct_review_in_latest_response"]
+                for row in rows),
+            "rows_with_source_bound_review": covered,
+            "unreviewed_rows": len(rows) - covered,
+            "unreviewed_original_url_present": sum(not row["has_source_bound_review"]
+                and row["source_url"] is not None for row in rows),
+            "original_url_missing": sum(row["source_url"] is None for row in rows),
+            "ambiguous_rows": sum(not row["unique_row_and_sequence"] for row in rows)},
+        limits="Exact full-row matches reuse existing review lineage without a new review attestation. Changed rows and ambiguous identities receive no carried review. Attachment URLs are not re-fetched by lineage matching. This is date-bounded research coverage, not information known at the latest feed capture, economic-event deduplication or investment validation.")
+    return result
+
+
 def build_review_coverage(repo: Path, as_of: date) -> dict:
     """Project explicit manifests. Bad reviews stay visible and do not erase rows.
 
@@ -257,6 +340,7 @@ def build_review_coverage(repo: Path, as_of: date) -> dict:
     return {"schema": "assisted-review-coverage-v1", "as_of_date_ist": str(as_of),
             "manifest_count": len(manifests), "snapshot_count": len(output),
             "manifests": manifests, "snapshots": output,
+            "latest_response_lineage": _latest_snapshot_lineage(output),
             "cross_snapshot_counts_are_not_additive": True,
             "source_bytes_and_declared_clocks_checked": True,
             "semantic_accuracy_independently_verified": False,

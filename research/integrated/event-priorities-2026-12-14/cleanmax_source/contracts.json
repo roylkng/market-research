@@ -1,0 +1,45 @@
+{
+  "schema": "source-contract-review-v1",
+  "files": [
+    {
+      "path": "src/marketlab/company_change_discovery.py",
+      "commit": "78ec44e20abe31fd1d00bbdfa9fa65f691df9fe8",
+      "sha256": "98d3d9b8c3c28f8b289adc63b2837d374820a697fa575b3fc694755946e9ff4a",
+      "read_contracts": [
+        "candidate copies exact xbrl field after trim, does not synthesize a path",
+        "identity includes symbol, ISIN, URL, scope, period end, publication clock, lane",
+        "drain fetches exact queued URL, treats HTTP failure as FAILED, retains bounded attempts",
+        "Existing candidate does not select ixbrl as fallback"
+      ]
+    },
+    {
+      "path": "src/marketlab/company_change_pipeline.py",
+      "commit": "78ec44e20abe31fd1d00bbdfa9fa65f691df9fe8",
+      "sha256": "0c10410b108b5c4bdd48ae413085cf22dd0a6ad0d8e543c1fccae8f58729c8f4",
+      "read_contracts": [
+        "fetch_original checks HTTPS host allowlist and every redirect",
+        "HTTPError404 is raised as ChangeError with sanitized status",
+        "No content404-success exception"
+      ]
+    },
+    {
+      "path": "src/marketlab/company_change_xbrl.py",
+      "commit": "78ec44e20abe31fd1d00bbdfa9fa65f691df9fe8",
+      "sha256": "8bc26b3fa4a5bb7247a32d43b000599999076bb68094a1d9a8d248ea6a0d82e5",
+      "read_contracts": [
+        "extract_xbrl requires XBRL bytes, symbol and ISIN exact match, matching scope and current period",
+        "persist_xbrl creates historical reconstruction requiring semantic and accounting review"
+      ]
+    },
+    {
+      "path": "src/marketlab/intelligence_http.py",
+      "commit": "78ec44e20abe31fd1d00bbdfa9fa65f691df9fe8",
+      "sha256": "4f2c552f4d33c71cf90847f426af8616fd4980548a1122f15ee9d71fd1858358",
+      "read_contracts": [
+        "Separate public transport robots404/410 policy exception does not apply to content404",
+        "This is not the fetch_original function used by this failed discovery drain"
+      ]
+    }
+  ],
+  "no_patch_proposed": "No download URL mutation, parser failure, or HTTP status suppression defect demonstrated. Same-row alternate support would be an explicit extension, not a correction justifying relabeling this failure."
+}

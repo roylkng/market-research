@@ -242,3 +242,94 @@ def test_repeated_capture_and_mirrored_files_preserve_one_row_denominator(tmp_pa
     assert snapshot["counts"]["review_records"] == 1
     assert len(snapshot["capture_occurrences"]) == 2
     assert snapshot["duplicate_review_attestations"] == 1
+
+
+def later_response(repo, rows, *, captured="2026-12-14T11:10:00Z",
+                   recorded="2026-12-14T11:11:00Z", name="later"):
+    feed = put(repo, f"sources/{name}.json", rows)
+    feed["receipt"] = put(repo, f"sources/{name}-acquisition.json", {
+        "status": 200, "sha256": feed["sha256"],
+        "bytes": (repo / feed["path"]).stat().st_size,
+        "captured_at_utc": captured})
+    manifest = {"schema": SCHEMA, "recorded_at_utc": recorded,
+                "feed": feed, "reviews": []}
+    path = f"research/integrated/{name}/event_review_manifest.json"
+    put(repo, path, manifest)
+    return path, manifest
+
+
+def test_latest_response_matches_existing_review_without_rewriting_history(tmp_path):
+    _, manifest, rows = fixture(tmp_path)
+    later_response(tmp_path, rows + [{**rows[2], "seq_id": "4", "symbol": "DELTA"}])
+    result = build_review_coverage(tmp_path, DAY)
+    assert sorted(s["counts"]["assisted_reviewed_rows"] for s in result["snapshots"]) == [0, 1]
+    latest = result["latest_response_lineage"]
+    assert latest["counts"] == {
+        "received_rows": 4, "directly_reviewed_rows": 0,
+        "additional_rows_matched_to_earlier_response_reviews": 1,
+        "rows_with_source_bound_review": 1, "unreviewed_rows": 3,
+        "unreviewed_original_url_present": 2, "original_url_missing": 1,
+        "ambiguous_rows": 0}
+    link = latest["rows"][0]["matched_earlier_response_review_links"][0]
+    assert link["review_recorded_at_utc"] == "2026-12-14T11:02:00+00:00"
+    assert link["review_sha256"] == manifest["reviews"][0]["review"]["sha256"]
+    assert link["review_predates_latest_capture"] is True
+    assert latest["review_clocks_rewritten"] is False
+
+
+@pytest.mark.parametrize("change", ["url", "metadata", "identity", "duplicate_sequence"])
+def test_latest_response_revision_or_ambiguity_cannot_inherit_review(tmp_path, change):
+    _, _, rows = fixture(tmp_path)
+    later = copy.deepcopy(rows)
+    if change == "url":
+        later[0]["attchmntFile"] = "https://example.org/replacement.pdf"
+    elif change == "metadata":
+        later[0]["voiceSummary"] = "new exchange-generated summary"
+    elif change == "identity":
+        later[0]["sm_isin"] = "INE000000099"
+    else:
+        later.append({**later[0], "desc": "Another description with the same sequence"})
+    later_response(tmp_path, later)
+    latest = build_review_coverage(tmp_path, DAY)["latest_response_lineage"]
+    assert latest["counts"]["rows_with_source_bound_review"] == 0
+    assert latest["counts"]["unreviewed_rows"] == len(later)
+    assert latest["rows"][0]["matched_earlier_response_review_links"] == []
+
+
+def test_rejected_source_review_and_future_response_cannot_create_lineage(tmp_path):
+    _, manifest, rows = fixture(tmp_path)
+    (tmp_path / manifest["reviews"][0]["original"]["path"]).write_bytes(b"tampered")
+    later_response(tmp_path, rows + [{**rows[2], "seq_id": "4"}])
+    later_response(tmp_path, rows + [{**rows[2], "seq_id": "5"}], name="future",
+                   captured="2026-12-15T11:10:00Z", recorded="2026-12-15T11:11:00Z")
+    result = build_review_coverage(tmp_path, DAY)
+    assert result["snapshot_count"] == 2
+    assert result["latest_response_lineage"]["counts"]["rows_with_source_bound_review"] == 0
+    assert result["latest_response_lineage"]["counts"]["received_rows"] == 4
+
+
+def test_identical_latest_capture_times_do_not_silently_choose_a_response(tmp_path):
+    _, _, rows = fixture(tmp_path)
+    later_response(tmp_path, rows + [{**rows[2], "seq_id": "4"}])
+    later_response(tmp_path, rows + [{**rows[2], "seq_id": "5"}], name="tied")
+    latest = build_review_coverage(tmp_path, DAY)["latest_response_lineage"]
+    assert latest["status"] == "AMBIGUOUS_LATEST_CAPTURE"
+    assert len(latest["candidate_feed_sha256s"]) == 2
+    assert latest["rows"] == []
+
+
+def test_direct_and_matched_review_cover_one_latest_row(tmp_path):
+    _, original, rows = fixture(tmp_path)
+    path, latest = later_response(tmp_path, rows + [{**rows[2], "seq_id": "4"}],
+                                  recorded="2026-12-14T11:13:00Z")
+    item = copy.deepcopy(original["reviews"][0])
+    item["review"].update(put(tmp_path, "research/integrated/later/recheck.json",
+                              {"finding": "Re-read original and retained the earlier interpretation"}))
+    item["review"]["recorded_at_utc"] = "2026-12-14T11:12:00Z"
+    latest["reviews"] = [item]
+    put(tmp_path, path, latest)
+    result = build_review_coverage(tmp_path, DAY)["latest_response_lineage"]
+    assert result["counts"]["directly_reviewed_rows"] == 1
+    assert result["counts"]["additional_rows_matched_to_earlier_response_reviews"] == 0
+    assert result["counts"]["rows_with_source_bound_review"] == 1
+    assert len(result["rows"][0]["matched_earlier_response_review_links"]) == 1

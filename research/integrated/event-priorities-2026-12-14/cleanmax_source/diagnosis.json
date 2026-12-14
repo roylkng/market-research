@@ -1,0 +1,45 @@
+{
+  "schema": "cc001-source-recovery-diagnosis-v1",
+  "generated_at_utc": "2026-12-14T16:58:25.023814+00:00",
+  "source_id": "3cca63e9ced47672c947da2301cfee285b27552efe1c2dc4480b890f271ae48c",
+  "symbol": "CLEANMAX",
+  "isin": "INE647U01026",
+  "issuer": "Clean Max Enviro Energy Solutions Limited",
+  "scope": "STANDALONE",
+  "period_end": "2026-09-30",
+  "classification": "UPSTREAM_XML_UNAVAILABLE_ASSISTED_ALTERNATIVE_RECOVERED",
+  "classification_limit": "Observed HTTP404 for exact advertised URL. Zero-byte feed metadata supports an unavailable XML but does not establish the server-side reason or permanence.",
+  "failed_source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752365_04112026120302_WEB.xml",
+  "historical_state": "FAILED",
+  "historical_attempts": 2,
+  "pinned_runtime_commit": "18b7214c19d549c157df7a980c24aa882124baac",
+  "current_read_only_status_receipt": "receipts/current-runtime-status.json",
+  "same_feed_row_sha256": "30f730a38faf23014bdc5adbfacc9e8126cc338515bdee3402b281b72bbabc81",
+  "discovery_original_sha256": "3fce443684fa9f8be52da714666e04ea58626c2c5217dcb1c818278f9eb3a8a7",
+  "alternate_url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_209202_04112026000311_iXBRL_WEB.html",
+  "alternate_sha256": "2726989f7966711011c7395cd29842b2a541303bbdc969f3c62da6cf03913f63",
+  "alternate_scope_identity_verified": true,
+  "alternate_classification": "ASSISTED_REVIEW_ORIGINAL_NOT_AUTO_ADMITTED",
+  "source_available_as_observed_at_utc": "2026-12-14T16:56:11.840472+00:00",
+  "failed_source_rechecked_at_utc": "2026-12-14T16:54:36.668793+00:00",
+  "code_defect_demonstrated": false,
+  "patch_proposed": false,
+  "ledger_mutated": false,
+  "automatic_acceptance_changed": false,
+  "workflow_run_reclassified": false,
+  "economic_claim_or_recommendation_added": false,
+  "resolution_boundaries": {
+    "resolved": [
+      "Exact failed URL and issuer/scope/period established from pinned original queue and feed",
+      "Same-row alternate official original acquired with exact entity, scope and period proof",
+      "Fresh404 and runtime failure preserved"
+    ],
+    "still_open": [
+      "The exact XML remains unavailable at recheck",
+      "No automated admission of the alternate has occurred",
+      "No claim that consolidated data closes the standalone gap",
+      "Any future alternate-source ingestion needs its own provenance and unchanged semantic review requirements"
+    ]
+  },
+  "next_action": "Retain this as a linked assisted source-recovery packet. Leave the original failed queue entry and run intact. The next implementation task is explicit same-row alternate lineage and identity/scope validation with independent capture clocks and unchanged semantic review requirements. This packet completes the assisted source recovery only. Do not silently replace the URL."
+}
