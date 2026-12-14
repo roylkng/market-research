@@ -1,0 +1,91 @@
+{
+  "schema": "bounded-disclosure-coverage-v1",
+  "assessment_date_ist": "2026-12-14",
+  "recorded_at_utc": "2026-12-14T13:31:06.065903+00:00",
+  "comparison_snapshot_ist": "2026-12-14T02:19:00+05:30",
+  "comparison_snapshot_precision": "Minute-level cutoff inherited from prior published snapshot",
+  "requested_window": {
+    "from_date_ist": "2026-12-14",
+    "to_date_ist": "2026-12-14"
+  },
+  "watched_symbols": [
+    "SHARDAMOTR",
+    "CMSINFO",
+    "PRICOLLTD",
+    "VINCOFE",
+    "RATEGAIN",
+    "GULFOILLUB",
+    "SWARAJENG",
+    "VESUVIUS",
+    "FOSECOIND"
+  ],
+  "identity_source": "Official completed 14 December NSE EQ bhavcopy shared by performance agent",
+  "announcements": {
+    "raw_path": "announcements-2026-12-14.json",
+    "raw_bytes": 393917,
+    "raw_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+    "request_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=14-12-2026&to_date=14-12-2026",
+    "final_url": "https://www.nseindia.in/api/corporate-announcements?index=equities&from_date=14-12-2026&to_date=14-12-2026",
+    "captured_at_utc": "2026-12-14T13:19:42.080102+00:00",
+    "captured_at_ist": "2026-12-14T18:49:42.080102+05:30",
+    "received_rows": 276,
+    "distinct_sequence_ids": 276,
+    "distinct_symbols": 243,
+    "earliest_publication_ist": "2026-12-14T02:56:10+05:30",
+    "latest_publication_ist": "2026-12-14T18:48:29+05:30",
+    "rows_after_prior_snapshot": 276,
+    "rows_missing_symbol": 0,
+    "rows_missing_isin": 0,
+    "rows_missing_publication_clock": 0,
+    "match_rule": "Exact symbol OR exact ISIN against all nine EQ identities",
+    "watch_matches": 0,
+    "matching_sequence_ids": [],
+    "server_reported_total_or_pagination": null,
+    "coverage_statement": "276 rows in the response actually received. The API array has no separate total or completeness proof."
+  },
+  "integrated_financials": {
+    "raw_path": "integrated-financials-explicit-page1-2026-12-14.json",
+    "raw_bytes": 3421,
+    "raw_sha256": "58a02ab71f00a0d918bf280f42a738a494b10e1a9d545f44f1994ea840239a5f",
+    "request_url": "https://www.nseindia.in/api/integrated-filing-results?type=Integrated+Filing-+Financials&page=1&size=200&from_date=14-12-2026&to_date=14-12-2026",
+    "final_url": "https://www.nseindia.in/api/integrated-filing-results?type=Integrated+Filing-+Financials&page=1&size=200&from_date=14-12-2026&to_date=14-12-2026",
+    "captured_at_utc": "2026-12-14T13:22:09.532667+00:00",
+    "captured_at_ist": "2026-12-14T18:52:09.532667+05:30",
+    "received_rows": 4,
+    "returned_page": 0,
+    "returned_size": 200,
+    "returned_total_count": 4,
+    "all_server_reported_rows_received": true,
+    "pagination_note": "Explicit request page=1,size=200 returned page=0,size=200,totalCount=4. Initial default request returned the same four data rows. Both raw responses are retained.",
+    "symbols_received": [
+      "GABRIEL",
+      "IL&FSENGG",
+      "IL&FSENGG",
+      "VENKEYS"
+    ],
+    "match_rule": "Exact symbol. This financial endpoint does not return ISIN.",
+    "watch_matches": 0
+  },
+  "other_primary_coverage": [
+    {
+      "source": "Foseco India 2026 announcement index",
+      "url": "https://www.fosecoindia.com/en/investors/announcements/2026.html",
+      "raw_path": "foseco-announcements-2026.html",
+      "latest_listed_date_observed": "2026-12-08",
+      "interpretation": "No later transaction-completion milestone was listed on this inspected index. Website latency and other channels remain outside this statement."
+    }
+  ],
+  "excluded_from_evidence": [
+    "NSE voiceSummary fields",
+    "Secondary labels of a pledge or negative lien without original-source reconciliation",
+    "Price moves as proof of business delivery"
+  ],
+  "limits": [
+    "This is one captured NSE announcement array and one financial-results response, not an exchange-wide certified final daily record.",
+    "No general BSE feed was acquired in this increment. BSE-only announcements can be absent from this NSE subset.",
+    "Issuer websites were not exhaustively inspected for all nine companies. Search results and an issuer index do not prove absence.",
+    "Filings after acquisition and filings absent from these received responses are outside coverage.",
+    "No current operating gate is cleared from a zero-match result. Existing conditions remain unresolved.",
+    "Two older source groups are separately reviewed below. Their acquisition today does not make their publication a new 14 December event."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "TEGA-SCOPED-CASH-BRIDGE-v1",
+  "currency": "INR",
+  "presentation_unit": "crore",
+  "source_unit": "million",
+  "conversion": "INR million / 10 = INR crore",
+  "period_start": "2026-04-01",
+  "period_end": "2026-09-30",
+  "perimeter": "Tega consolidated. Molycop included from 1 June 2026 only. Six months and four months of acquired-business results are mixed.",
+  "source_id": "results-2026-11-05",
+  "source_pdf_page": 14,
+  "cash_items_crore": {
+    "cfo": 712.633,
+    "cash_capex": 232.327,
+    "finance_paid": 267.788,
+    "lease_interest_paid": 5.953,
+    "lease_principal_paid": 35.594,
+    "net_working_capital_cash": 228.603,
+    "nonlease_long_term_principal_paid": 738.566,
+    "cash_tax": 85.575,
+    "equity_dividends_paid": 15.018
+  },
+  "selected_residual_crore": 170.971,
+  "selected_residual_formula": "CFO - gross cash capital expenditure - finance cost paid - lease interest paid - lease principal paid",
+  "net_working_capital_contribution_crore": 228.603,
+  "selected_residual_without_net_working_capital_cash_crore": -57.632,
+  "normalization_status": "DIAGNOSTIC_ONLY_NOT_NORMALIZED_FCF",
+  "limitations": [
+    "Selected residual is before nonlease debt principal, acquisition consideration and unreconciled contractual preference/minority cash claims.",
+    "Gross capex is used because maintenance capex is not separately established.",
+    "Working capital inflow can reverse. Removing it does not predict sustainable cash because acquisition cost and timing effects remain.",
+    "Finance costs of INR408.607 crore exceed finance and lease-interest cash paid by INR134.866 crore. No inspected source allocates that gap fully to preference dividends.",
+    "Cash retained in subsidiaries is not proved immediately upstreamable to the listed parent."
+  ],
+  "parent_standalone": {
+    "source_pdf_page": 6,
+    "cfo_crore": 22.056,
+    "cash_capex_crore": 17.577,
+    "finance_paid_crore": 47.151,
+    "lease_interest_crore": 0.072,
+    "lease_principal_crore": 0.394,
+    "selected_residual_crore": -43.138,
+    "dividends_from_subsidiary_and_joint_venture_crore": 9.503,
+    "end_cash_crore": 1.926,
+    "scope_note": "Standalone parent only. Dividends received appear in investing cash flow. This is not all parent liquidity or the economic value of the group."
+  },
+  "balance_sheet": {
+    "source_pdf_page": 13,
+    "period_end": "2026-09-30",
+    "borrowings_crore": 11492.342,
+    "cash_crore": 716.014,
+    "other_bank_balances_crore": 201.988,
+    "current_investments_crore": 113.116,
+    "net_borrowings_less_three_liquidity_categories_crore": 10461.224,
+    "lease_liabilities_crore": 208.086,
+    "reported_remaining_nci_book_value_crore": 185.333,
+    "cash_fungibility_confirmed": false
+  }
+}

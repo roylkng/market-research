@@ -1,0 +1,137 @@
+{
+  "schema": "bounded-economic-event-review-v1",
+  "review_id": "GESHIP-POST-BUYBACK-2026-12-14",
+  "reviewed_at_utc": "2026-12-14T13:35:33.186790+00:00",
+  "identity": {
+    "symbol": "GESHIP",
+    "isin": "INE017A01032",
+    "issuer_name": "The Great Eastern Shipping Company Limited",
+    "exchange": "NSE",
+    "series": "EQ",
+    "bse_code": "500620"
+  },
+  "event_family": "CAPITAL_RETURN_BUYBACK_COMPLETION",
+  "source_status": "ORIGINAL_BYTES_AND_VISUAL_ADVERTISEMENT_REVIEWED",
+  "economic_status": "ISSUER_REPORTED_COMPLETED_OPEN_MARKET_BUYBACK",
+  "source": {
+    "url": "https://nsearchives.nseindia.in/corporate/GESHIP_14122026122848_seletterpostpa.pdf",
+    "path": "GESHIP-2026-12-14.pdf",
+    "sha256": "e8b84b62d8bc5022a8d87fa702a4a9dadb645a38b7bac92bb786b5d0f940a397",
+    "bytes": 7924780,
+    "source_response_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+    "source_row_index_zero_based": 216,
+    "sequence_id": "106886145",
+    "tls_verified": true
+  },
+  "clocks": {
+    "board_approval_date": "2026-08-27",
+    "buyback_open_date": "2026-09-04",
+    "buyback_close_date": "2026-12-11",
+    "advertisement_date": "2026-12-11",
+    "newspaper_publication_date": "2026-12-14",
+    "exchange_filing_at_ist": "2026-12-14T12:29:01+05:30",
+    "exchange_dissemination_at_ist": "2026-12-14T12:29:02+05:30",
+    "acquired_at_utc": "2026-12-14T13:23:56.044088+00:00",
+    "acquired_at_ist": "2026-12-14T18:53:56.044088+05:30",
+    "payment_and_extinguishment_clock_limit": "Reported completed by the dated advertisement. Individual settlement and cancellation timestamps are not supplied."
+  },
+  "page_review": [
+    {
+      "pdf_page": 1,
+      "role": "Issuer cover letter identifying post-buyback newspaper advertisements",
+      "method": "Text read"
+    },
+    {
+      "pdf_page": 2,
+      "role": "Business Standard English newspaper page 10, actual Great Eastern Shipping advertisement in lower-left region",
+      "method": "Full page and enlarged advertisement details visually read",
+      "quantitative_source": true
+    },
+    {
+      "pdf_page": 3,
+      "role": "Business Standard Hindi newspaper page 3, repeated English-language company advertisement",
+      "method": "Visual inspection located repeated advertisement",
+      "quantitative_source": false
+    },
+    {
+      "pdf_page": 4,
+      "role": "Navshakti Marathi newspaper page 15, repeated English-language company advertisement",
+      "method": "Visual inspection located repeated advertisement",
+      "quantitative_source": false
+    }
+  ],
+  "extraction_limit": "Ordinary PDF text extraction mainly captures surrounding newspaper text and omits the material advertisement. Quantitative evidence is manually transcribed from visual page 2. Unrelated content is not accepted as company evidence.",
+  "buyback_method": "OPEN_MARKET_THROUGH_STOCK_EXCHANGES",
+  "authorized_ceiling": {
+    "amount_inr": "9000000000",
+    "amount_crore": "900",
+    "maximum_price_inr": "1530",
+    "transaction_costs_included": false,
+    "locator": "PDF page 2 section 1.1"
+  },
+  "actual_completed": {
+    "shares_bought": 5005958,
+    "shares_extinguished": 5005958,
+    "consideration_inr": "7356092876.87",
+    "consideration_crore": "735.609287687",
+    "transaction_costs_included": false,
+    "utilization_percent_reported": "81.73",
+    "average_price_inr_reported": "1469.47",
+    "lowest_price_inr_reported": "1341.00",
+    "highest_price_inr_reported": "1530.00",
+    "payment_status": "Issuer states pay-out formalities have been completed per stock-exchange settlement mechanism",
+    "locator": "PDF page 2 sections 1.2, 1.3, 2.1 and 2.2"
+  },
+  "tender_acceptance": {
+    "applicable": false,
+    "reason": "Open-market stock-exchange purchases. Actual bought count is not a tender acceptance result."
+  },
+  "capital_counts": {
+    "issued_before": 143153522,
+    "issued_after": 138147564,
+    "subscribed_fully_paid_up_before": 142767161,
+    "subscribed_fully_paid_up_after": 137761203,
+    "promoter_group_shares_before": 42936248,
+    "promoter_group_shares_after": 42936248,
+    "promoter_percent_before_reported": "30.07",
+    "promoter_percent_after_reported": "31.17",
+    "locator": "PDF page 2 sections 3.1 and 3.2",
+    "table_limits": [
+      "Issued and fully paid-up equity are separate denominators. Their 386361-share difference is unexplained in this bounded source.",
+      "Post-buyback public shareholding count 94824955 and 68.83% occupy a merged cell spanning categories. Do not attribute the whole post-buyback percentage to foreign investors."
+    ]
+  },
+  "derived_arithmetic": {
+    "actual_utilization_percent": "81.73436529855555555555555556",
+    "average_purchase_price_inr_before_rounding": "1469.467557832087284791442517",
+    "fully_paid_up_share_reduction_percent": "3.506379173569193548648067604",
+    "unutilized_authorized_ceiling_crore": "164.390712313",
+    "not_source_reported": "Calculated arithmetic from source-reported quantities. Unused ceiling is not verified retained cash."
+  },
+  "economic_consequence": "Completed issuer-reported cash return and equity-count reduction. Promoter percentage rises with unchanged absolute shares. No new authorization, operating result or value-accretion conclusion is established.",
+  "unresolved": [
+    "Total cash cost including transaction expenses.",
+    "Cash and debt remaining after the buyback and source of financing.",
+    "Current fleet investment requirements and distributable surplus.",
+    "Whether the purchase price was below intrinsic value.",
+    "Exact individual settlement and extinguishment dates.",
+    "Reconciliation of the issued-versus-fully-paid-up share gap."
+  ],
+  "decision": {
+    "new_recommendation": false,
+    "valuation_refreshed": false,
+    "portfolio_action": null,
+    "lead_status": "REVIEWED_COMPLETED_CAPITAL_RETURN_EVENT",
+    "next_evidence_if_promoted_to_full_research": "A post-buyback cash/debt and fleet-capital bridge, combined with business valuation at a separately verified price."
+  },
+  "verification": {
+    "source_bytes_match_receipt": true,
+    "source_sha256_matches_receipt": true,
+    "issued_share_reduction_matches_purchases": true,
+    "fully_paid_up_share_reduction_matches_purchases": true,
+    "average_purchase_price_rounds_to_reported": true,
+    "utilization_rounds_to_reported": true,
+    "advertisement_only_no_unrelated_personal_details": true,
+    "voice_summary_used": false
+  }
+}
