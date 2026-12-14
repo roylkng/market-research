@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "accounting_id": "RTA001-v1",
-  "as_of_date": "2026-12-10",
+  "as_of_date": "2026-12-14",
   "live_capital_allowed": false,
   "fdr_families": {
     "ALPHA_FEATURE_DISCOVERY_V1": {
@@ -5003,6 +5003,34 @@
       "result_git_blob_sha": "2684a039e5baa8f487aee5a068677911b1d8968c",
       "result_sha256": "92fc46758be6ebddd7779d7c9ab3a5e1599da7a6b972097110efeb98493cd45f",
       "notes": "Four author executions and four independent attempts are preserved. Seven successful numeric outputs plus one failed strict-source-identity review. The failure concerns a printed 0.0001-crore comparative CFO rounding difference, not a changed economic assumption. Discovery v001 is retained after v002 adds payout sensitivity. Pricol is dated balance arithmetic, and CMS has no new valuation run. Verification replays create no independent market trial, investment validation, realized-return outcome, calibrated probability or FDR membership. Original artifact bytes and failed attempt are retained."
+    },
+    {
+      "trial_id": "INTEGRATED-SEVEN-NAME-PRICE-DIAGNOSTIC-20261214",
+      "category": "ALPHA_COMBINATION_DIAGNOSTIC",
+      "registration_mode": "RETROSPECTIVE_ACCOUNTING_BACKFILL",
+      "accounted_on": "2026-12-14",
+      "reported_primary_supported": null,
+      "nominal_primary_p_value": null,
+      "fdr_accounting_p_value": null,
+      "fdr_family": null,
+      "scientifically_preregistered_before_outcomes": false,
+      "independent_market_trial_increment": 0,
+      "independent_validation_evidence_increment": 0,
+      "source_commit": "ec1322760f12409c3eac2f2fe3f974d0de1f69a7",
+      "result_path": "research/integrated/market-transitions-2026-12-14/performance/build-result.json",
+      "result_state": "COMPLETE_SOURCE_PRICE_DIAGNOSTIC_ONLY",
+      "primary_endpoint": "DESCRIPTIVE_INTERIM_RAW_PRICE_OBSERVATION_OF_EXISTING_SEVEN_NAME_COMPARISON",
+      "p_value_status": "NO_SCALAR_P_VALUE_DESCRIPTIVE_IMMATURE_PRICE_OBSERVATION",
+      "return_outcomes_opened": true,
+      "accounting_unit": "OUTCOME_BEARING_DESCRIPTIVE_DIAGNOSTIC",
+      "parent_accounting_group": "SEVEN-NAME-COMPARISON-20261127",
+      "artifact_relation": "APPENDED_INTERIM_OBSERVATION_OF_EXISTING_FIXED_COHORT_NOT_NEW_TRIAL",
+      "result_git_blob_sha": "dc18f2077b4e4e7e53f8823b952a7edad16725ee",
+      "source": "research/integrated/market-transitions-2026-12-14/performance/price-followthrough-2026-12-14.md",
+      "note": "Observed 30 November to 14 December raw stock/index price changes and concentration arithmetic were opened for the unchanged four-plus-three cohort. This is a dependent descriptive observation, not a new preregistration, independent market trial, portfolio result or investment validation. Entry prices were recovered retrospectively on 13 December. Only ten sessions have elapsed and all original 63/126/252/756-session outcomes remain immature. Historical null outcomes, selection and protocols are preserved. Corporate actions, dividends, costs and fills are not fully certified. The artifact status PASS denotes its build checks, not primary investment support. No p-value or FDR membership is created.",
+      "result_sha256": "e216d23bf560d6f3c03994d43bb81b8a607bbfb959684565d1236f7df11a0249",
+      "original_protocol_source": "research/integrated/convergence-audit-2026-11-27.json",
+      "original_protocol_unchanged": true
     }
   ],
   "source_feasibility_results": [
@@ -5082,7 +5110,9 @@
     "research/ss002-d002-result-v1.json",
     "research/ss002-d003-result-v1.json",
     "research/ss002-p002-result-v1.json",
-    "research/ss002-p003-result-v1.json"
+    "research/ss002-p003-result-v1.json",
+    "research/integrated/market-transitions-2026-12-14/elgi/results-2026-11-12.acquisition.json",
+    "research/integrated/market-transitions-2026-12-14/tega/results-2026-11-05.acquisition.json"
   ],
   "accounting_backfill_notes": [
     {
@@ -5103,6 +5133,36 @@
       "pending_forecast_protocol_record_count": 3,
       "pending_forecast_lineage_group_count": 2,
       "coverage_scope": "The unchanged validator inventories *result*.json filenames. The three pending forecast_register.json protocols require explicit semantic review beyond that filename gate. They remain source references with null result_path because no realized forecast result exists."
+    },
+    {
+      "date": "2026-12-14",
+      "reason": "PR650 coverage review found one descriptive raw-price build output and two HTTP acquisition receipts omitted from explicit accounting. Their filenames match the unchanged global *result*.json inventory.",
+      "registration_mode": "RETROSPECTIVE_ACCOUNTING_BACKFILL",
+      "new_trial_accounting_record_count": 1,
+      "new_source_receipt_artifact_count": 2,
+      "additional_independent_market_trials": 0,
+      "additional_independent_validation_evidence": 0,
+      "classification_contract": "research/RTA001_GLOBAL_RESEARCH_TRIAL_ACCOUNTING_V1.md",
+      "category_rationale": "The existing ALPHA_COMBINATION_DIAGNOSTIC precedent INTEGRATED-HG009-H20-20261118-AUDIT accounts for observed raw-price diagnostics without new independent evidence or FDR membership. The build output has opened price outcomes and is not outcome-blind source feasibility. The two acquisition receipts concern source transport, timing and custody only and are appended to source_feasibility_results.",
+      "source_receipt_artifacts": [
+        {
+          "path": "research/integrated/market-transitions-2026-12-14/elgi/results-2026-11-12.acquisition.json",
+          "bytes": 1571,
+          "sha256": "c2744eb2403b54b5d5f6ee904c3a5431a52d4e0d77a47bb4e6419f13cf86f0d5",
+          "git_blob_sha": "54570f402752110304dee02f00bd6a6660d5a725"
+        },
+        {
+          "path": "research/integrated/market-transitions-2026-12-14/tega/results-2026-11-05.acquisition.json",
+          "bytes": 1571,
+          "sha256": "b88b89088d4acf64aaa89b4f595e16b915802741b0151da04bd6cd5c189e9284",
+          "git_blob_sha": "9565c51487e3708315c4724cab124c4c92d06712"
+        }
+      ],
+      "existing_trial_records_unchanged": true,
+      "existing_source_feasibility_prefix_unchanged": true,
+      "existing_fdr_families_unchanged": true,
+      "frozen_results_or_protocols_changed": false,
+      "coverage_scope": "One explicit dependent diagnostic record and two source-receipt artifact paths are added. These do not add independent market trials, forecast validation or significance. No covered file is renamed, removed or excluded, and no validator or frozen rule is changed."
     }
   ]
 }
