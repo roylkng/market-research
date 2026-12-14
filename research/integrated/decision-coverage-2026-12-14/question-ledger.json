@@ -1,0 +1,241 @@
+{
+  "schema": "decision-question-ledger-v1",
+  "recorded_at_utc": "2026-12-14T15:25:34.874221+00:00",
+  "assessment_date_ist": "2026-12-14",
+  "questions": [
+    {
+      "question_id": "ELGI-GROSS-SETTLEMENT",
+      "company": "Elgi Rubber",
+      "state": "CLOSED_FACT",
+      "question": "Was the December gross consideration fully paid?",
+      "latest_answer": "Apollo corroborates the 3.25-acre transaction and states full and final cash payment of ₹172.25 crore, with no further consideration payable.",
+      "next_evidence": "Reopen only if contradictory settlement evidence appears.",
+      "decision_effect": "Gross contractual payment uncertainty reduced. Net available cash and actual debt repayment remain separate.",
+      "evidence": [
+        "elgi/cash-claim-bridge.json",
+        "breadth/APOLLOHOSP-106886525-review.md"
+      ]
+    },
+    {
+      "question_id": "ELGI-DEBT-PERIMETER",
+      "company": "Elgi Rubber",
+      "state": "CLOSED_FACT",
+      "question": "Where did H1 reported borrowing reduction occur?",
+      "latest_answer": "March to September parent borrowings declined ₹0.8514 crore and group borrowings ₹55.4616 crore. The group-minus-parent residual is not a lender allocation.",
+      "next_evidence": "Use these dated starting balances for the next comparable disclosure.",
+      "decision_effect": "Do not represent all group deleveraging as parent debt retirement.",
+      "evidence": [
+        "elgi/cash-claim-bridge.json"
+      ]
+    },
+    {
+      "question_id": "ELGI-LOAN-LINE",
+      "company": "Elgi Rubber",
+      "state": "RECONCILE_EXISTING_EVIDENCE",
+      "question": "What explains the negative subsidiary-loan receipt line?",
+      "latest_answer": "The integrated filing repeats the negative ₹53.595 crore receipt line, zero reported cash advances and a matching noncash provision. The inspected RPT table does not resolve the loan movement.",
+      "next_evidence": "A signed loan roll-forward or a filing clarification that reconciles cash and noncash movements.",
+      "decision_effect": "No verified fresh-loan or no-loan claim.",
+      "evidence": [
+        "elgi/cash-claim-bridge.json"
+      ]
+    },
+    {
+      "question_id": "ELGI-NET-CASH",
+      "company": "Elgi Rubber",
+      "state": "AWAIT_NEW_DISCLOSURE",
+      "question": "How much December cash becomes unrestricted cash or debt reduction?",
+      "latest_answer": "Buyer payment is confirmed. Seller tax, costs, prior advances, security releases and debt application remain unestablished.",
+      "next_evidence": "Seller net-proceeds reconciliation, security release and actual lender repayment disclosure.",
+      "decision_effect": "Priority diligence remains. Do not subtract gross proceeds from September debt.",
+      "evidence": [
+        "elgi/decision.json"
+      ]
+    },
+    {
+      "question_id": "ELGI-SURVIVING-BUSINESS",
+      "company": "Elgi Rubber",
+      "state": "AWAIT_OPERATING_OUTCOME",
+      "question": "Will the surviving business preserve the disposal benefit?",
+      "latest_answer": "Two disclosed SBLC balances declined, while USA and Brazil trade receivables increased. This does not establish the end of subsidiary support.",
+      "next_evidence": "Subsequent operating cash, subsidiary collections and continuing support commitments.",
+      "decision_effect": "A balance-sheet event alone does not establish durable earnings or distributable value.",
+      "evidence": [
+        "elgi/cash-claim-bridge.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-RPS-FUNDING",
+      "company": "Tega",
+      "state": "CLOSED_FACT",
+      "question": "Was Apollo preference funding actually completed?",
+      "latest_answer": "The June closing filing confirms USD270 million into Tega MC SG Investments I. Management later included approximately ₹2,600 crore of preferences in its approximately ₹11,200 crore June group debt description.",
+      "next_evidence": "Reconcile later statutory carrying values without adding the same instrument twice.",
+      "decision_effect": "Funding is completed. Economic cost and debt classification are separate questions.",
+      "evidence": [
+        "tega/claims-delta.json",
+        "tega/debt-service-observations.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-RPS-TERMS",
+      "company": "Tega",
+      "state": "MISSING_CONTRACT_TERMS",
+      "question": "What are the preference cash and accrued claims?",
+      "latest_answer": "ICRA describes no mandatory dividend for the initial 7½ years. CRISIL describes cumulative terms. These pre-closing descriptions do not establish the full executed contract.",
+      "next_evidence": "Executed coupon, accrual, redemption, exit and parent-undertaking terms, or a later authoritative disclosure of them.",
+      "decision_effect": "Deferred cash service does not make the instrument free capital.",
+      "evidence": [
+        "tega/claims-delta.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-OCTOBER-SHARES",
+      "company": "Tega",
+      "state": "CLOSED_FACT",
+      "question": "Does the October cash-allotment filing establish settlement of the Molycop put?",
+      "latest_answer": "The filing documents ₹95.399939 crore cash for 478,435 listed shares to AP Jupiter Holdings II. It does not document surrender of the distinct interest held by AP Jupiter Holdco (SG).",
+      "next_evidence": "Any later explicit put settlement or share exchange with instrument-level reconciliation.",
+      "decision_effect": "Exclude the October cash allotment as evidence of extinguishing the separate put.",
+      "evidence": [
+        "tega/claims-delta.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-ORDINARY-EXIT",
+      "company": "Tega",
+      "state": "AWAIT_NEW_DISCLOSURE",
+      "question": "Has the separate Molycop ordinary-interest put or exchange claim been settled?",
+      "latest_answer": "Actual settlement, exit price and any extinguishment after30September remain unestablished. The separate October listed cash issue does not answer this question.",
+      "next_evidence": "Explicit put or exchange exercise, legal counterparty, cash/share consideration and reconciliation to the recognized claim and corresponding interest.",
+      "decision_effect": "Retain the separate ordinary-interest claim and alternative cash or dilution treatment until resolved.",
+      "evidence": [
+        "tega/claims-delta.json",
+        "tega/question-state-transitions.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-SELLER-CONTINGENCY",
+      "company": "Tega",
+      "state": "MISSING_CONTRACT_TERMS",
+      "question": "What remains payable to the seller after closing?",
+      "latest_answer": "The closing filing states a distinct performance-dependent cap of USD120 million, with a maximum 45-month window.",
+      "next_evidence": "Final thresholds, performance attainment and current accounting recognition.",
+      "decision_effect": "Keep this conditional seller claim separate from Apollo exit rights and current debt.",
+      "evidence": [
+        "tega/claims-delta.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-SECURITY-APPROVAL",
+      "company": "Tega",
+      "state": "CLOSED_FACT",
+      "question": "Were the Mexico guarantee and parent-security enabling resolutions approved?",
+      "latest_answer": "Resolutions18 and20 passed on18September.",
+      "next_evidence": "Track any later invocation, default or enforcement separately.",
+      "decision_effect": "Approval uncertainty closed. No cash payment or enforcement is established.",
+      "evidence": [
+        "tega/question-state-transitions.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-UPSTREAM-CASH",
+      "company": "Tega",
+      "state": "AWAIT_NEW_DISCLOSURE",
+      "question": "How much post-acquisition cash is usable by the parent?",
+      "latest_answer": "March cash and subsidiary accounts predate the Molycop closing. They cannot establish September upstreamable cash.",
+      "next_evidence": "Current entity cash balances, restrictions, covenants and legal remittance capacity.",
+      "decision_effect": "Reported group cash is not automatically cash available to service parent claims.",
+      "evidence": [
+        "tega/debt-service-observations.json"
+      ]
+    },
+    {
+      "question_id": "TEGA-OPERATING-DELEVERAGING",
+      "company": "Tega",
+      "state": "AWAIT_OPERATING_OUTCOME",
+      "question": "Does operating cash fund debt reduction after all cash needs?",
+      "latest_answer": "October repayment linked to equity funding is not operating-funded deleveraging. Existing debt observations differ in dates and perimeter.",
+      "next_evidence": "Comparable operating cash after reinvestment, working capital and all claim service, followed by actual principal reduction.",
+      "decision_effect": "Retain acquisition and deleveraging watch.",
+      "evidence": [
+        "tega/decision.json"
+      ]
+    },
+    {
+      "question_id": "PETRONET-2027-SCHEDULE",
+      "company": "Petronet LNG",
+      "state": "CLOSED_FACT",
+      "question": "Has the existing supply interruption gained a dated forward quantity effect?",
+      "latest_answer": "The issuer reports a one-third reduction to annual contract quantity in the 2027 delivery program.",
+      "next_evidence": "Reopen if the delivery program changes.",
+      "decision_effect": "Add a dated supply normalization condition to the existing capital-allocation watch.",
+      "evidence": [
+        "breadth/PETRONET-106886297-review.md"
+      ]
+    },
+    {
+      "question_id": "PETRONET-CASH-EFFECT",
+      "company": "Petronet LNG",
+      "state": "AWAIT_OPERATING_OUTCOME",
+      "question": "What is the actual effect on throughput, margins and cash?",
+      "latest_answer": "The issuer cannot estimate financial impact. Contract quantity is not total company throughput or revenue.",
+      "next_evidence": "Actual deliveries, replacement cargo economics, regasification volumes, offtaker collections and separate vessel-claim outcomes.",
+      "decision_effect": "No mechanical one-third earnings reduction or refreshed fair value.",
+      "evidence": [
+        "breadth/PETRONET-106886297-review.md"
+      ]
+    },
+    {
+      "question_id": "BBOX-INCREMENTAL-ORDER",
+      "company": "Black Box",
+      "state": "AWAIT_OPERATING_OUTCOME",
+      "question": "How much of the order is incremental and converts to cash?",
+      "latest_answer": "The more-than-USD500m award includes about USD200m already in the backlog. The incremental component exceeds USD300m.",
+      "next_evidence": "Execution timing, recognized margins, working-capital needs and cash collections.",
+      "decision_effect": "Expand discovery follow-through without equating backlog to profit.",
+      "evidence": [
+        "breadth/BBOX-106885816-review.md"
+      ]
+    },
+    {
+      "question_id": "SECURITY-IDENTITIES",
+      "company": "Selected feed rows",
+      "state": "RECONCILE_IDENTITY",
+      "question": "Can the selected feed identities join to current prices?",
+      "latest_answer": "Apollo Hospitals, Lancer, Capri Global and Black Box have feed/current ISIN differences. Nureca is observed in BE series. No current price join was performed.",
+      "next_evidence": "Dated corporate-action and security-master chains with effective dates.",
+      "decision_effect": "Keep event interpretations while withholding unsupported price or valuation joins.",
+      "evidence": [
+        "breadth/selected-identity-cross-check.json"
+      ]
+    },
+    {
+      "question_id": "MISSING-ATTACHMENTS",
+      "company": "Received market response",
+      "state": "RESOLVE_SOURCE",
+      "question": "What do the 57 rows without usable attachment URLs actually disclose?",
+      "latest_answer": "52 are financial-results clarification requests. The retained metadata does not establish their grounds.",
+      "next_evidence": "Original exchange questions and issuer responses, each tied to the exact event and chronology.",
+      "decision_effect": "Neither adverse findings nor clean conclusions can be inferred from generic clarification metadata.",
+      "evidence": [
+        "coverage_snapshot.json"
+      ]
+    }
+  ],
+  "counts_are_not_investment_skill": true,
+  "no_new_forecast_or_return_outcome": true,
+  "rules": [
+    "A closed question retains its conclusion and source. Reopen on contradictory evidence, not each run.",
+    "An unresolved historical reconciliation is distinct from future disclosure and future operating delivery.",
+    "Decision dispositions change only on material evidence, with prior state preserved."
+  ],
+  "updated_at_utc": "2026-12-14T15:33:52.538530+00:00",
+  "review_corrections": [
+    {
+      "question_id": "TEGA-OCTOBER-SHARES",
+      "change": "Narrowed the closed question to whether the October filing establishes put settlement. Actual ordinary-interest exit settlement remains a separate open question.",
+      "new_open_question": "TEGA-ORDINARY-EXIT"
+    }
+  ]
+}

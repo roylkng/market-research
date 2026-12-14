@@ -1,0 +1,140 @@
+{
+  "schema": "elgirubco-cash-claim-delta-v1",
+  "currency": "INR",
+  "unit": "crore",
+  "financial_period": "2026-04-01 to 2026-09-30",
+  "as_of": "2026-09-30",
+  "debt": {
+    "parent_open": 190.175,
+    "parent_close": 189.3236,
+    "parent_decrease": 0.8514,
+    "group_open": 312.5172,
+    "group_close": 257.0556,
+    "group_decrease": 55.4616,
+    "group_less_parent_open": 122.3422,
+    "group_less_parent_close": 67.732,
+    "residual_decrease": 54.6102,
+    "parent_cash_debt_repayment_net": 0.8515,
+    "group_cash_debt_repayment_net": 55.462,
+    "sources": [
+      {
+        "id": "results-2026-11-12",
+        "pdf_pages": [
+          7,
+          8,
+          13,
+          14
+        ]
+      },
+      {
+        "id": "integrated-filing-2026-09-30",
+        "pdf_pages": [
+          7,
+          8,
+          14,
+          23,
+          24,
+          32
+        ]
+      }
+    ],
+    "interpretation": "Most reported H1 group borrowing decline sits outside parent borrowing. Group-minus-parent is a residual, not a lender/entity allocation or proof that specific disposal cash reached a named lender."
+  },
+  "sblc_guarantees": {
+    "usa_open": 25.7554,
+    "usa_close": 26.572,
+    "usa_change": 0.8166,
+    "netherlands_holdings_open": 89.4207,
+    "netherlands_holdings_close": 38.3525,
+    "netherlands_holdings_change": -51.0682,
+    "combined_open": 115.1761,
+    "combined_close": 64.9245,
+    "combined_change": -50.2516,
+    "source": "related-parties-2026-09-30",
+    "pdf_page": 1,
+    "table_rows": [
+      31,
+      32
+    ],
+    "crosscheck_source": "integrated-filing-2026-09-30",
+    "crosscheck_pdf_page": 16,
+    "interpretation": "Reported INR guarantee balances, not proven cash payments, cancellations or new independent debt. Do not add to underlying consolidated borrowings without instrument matching. RPT transaction-value column227.16lakh is not the guarantee balance movement."
+  },
+  "overseas_trade_receivables": {
+    "usa_open": 1.529,
+    "usa_close": 4.343,
+    "brazil_open": 4.293,
+    "brazil_close": 8.426,
+    "combined_open": 5.822,
+    "combined_close": 12.769,
+    "combined_increase": 6.947,
+    "source": "related-parties-2026-09-30",
+    "pdf_page": 1,
+    "table_rows": [
+      25,
+      26
+    ],
+    "interpretation": "Continuing parent working-capital exposure. Balance increase is not itself proof of new cash loans, overdue debt or a specific collection shortfall because FX and other movements are not bridged."
+  },
+  "interest_reversal": {
+    "usa": 0.423,
+    "brazil": 2.94,
+    "total_h1": 3.363,
+    "source": "related-parties-2026-09-30",
+    "pdf_page": 1,
+    "table_rows": [
+      33,
+      34
+    ],
+    "interpretation": "Waived/reversed income, not a new cash disbursement."
+  },
+  "prior_sales": {
+    "trichy_completed_2026_06_25_gross": 43.5,
+    "trichy_advance_received_2026_05_29": 10.06,
+    "hyderabad_completed_2026_09_09_gross": 12.0,
+    "hyderabad_advance_disclosed_2026_07_20": 4.0,
+    "hyderabad_advance_received_by_date": "2026-07-20",
+    "hyderabad_advance_actual_receipt_date": null,
+    "all_14_06cr_advances_h1_receipt_established": false,
+    "combined_gross": 55.5,
+    "parent_ppe_disposal_cash_h1": 55.3287,
+    "group_ppe_disposal_cash_h1": 55.5883,
+    "parent_cash_less_named_gross": -0.1713,
+    "group_cash_less_named_gross": 0.0883,
+    "interpretation": "The10.06cr advance was received on29May. The4cr advance had been received by20July, with its exact receipt date undisclosed. Both advances are included in their respective total considerations and must not be added to gross sale amounts. This does not establish that all14.06cr entered H1 cash. Cash-flow totals cover aggregate PPE transactions, so residuals are not assigned to taxes or fees."
+  },
+  "subsidiary_loan_classification": {
+    "signed_negative_repayment_line": -53.595,
+    "integrated_cash_advances_to_other_parties": 0.0,
+    "integrated_cash_receipts_from_repayment_of_advances_and_loans": -53.595,
+    "parent_loan_provision_added_back": 53.595,
+    "parent_noncurrent_loans_open": 99.6679,
+    "parent_noncurrent_loans_close": 101.0672,
+    "source": "integrated-filing-2026-09-30",
+    "pdf_pages": [
+      5,
+      13,
+      14,
+      16
+    ],
+    "status": "UNRESOLVED_PRIMARY_CLASSIFICATION_CONFLICT",
+    "interpretation": "Structured issuer filing repeats negative receipt and zero advances. No separate subsidiary-loan movement appears in reviewed RPT rows. This neither proves no support nor warrants relabelling53.595cr as a verified fresh cash advance. Need gross loan / impairment / FX / writeoff / cash movement by entity."
+  },
+  "december_gross_settlement": {
+    "amount": 172.25,
+    "buyer_reports_full_cash_paid": true,
+    "buyer_reports_further_consideration_payable": false,
+    "seller_net_cash": null,
+    "fresh_cash_on_2026_12_14": null,
+    "prior_advances": null,
+    "capital_gains_tax": null,
+    "parcel_security_release": null,
+    "actual_debt_application": null,
+    "source": "apollo-counterparty-2026-12-14",
+    "pdf_pages": [
+      1,
+      2
+    ],
+    "interpretation": "Buyer statement corroborates contractual gross cash settlement. Does not establish unencumbered net funds or timing of earlier advances. No synthetic post-sale debt balance is calculated."
+  }
+}

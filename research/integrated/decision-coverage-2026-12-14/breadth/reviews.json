@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "finalized_at_utc": "2026-12-14T15:07:06.677981+00:00",
+  "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+  "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+  "review_count": 12,
+  "current_price_or_valuation_added": false,
+  "automatic_recommendation_promotions": 0,
+  "records": [
+    {
+      "review_id": "breadth-2026-12-14-106886297",
+      "seq_id": "106886297",
+      "row_index_zero_based": 138,
+      "symbol": "PETRONET",
+      "issuer_name": "Petronet LNG Limited",
+      "feed_isin": "INE347G01014",
+      "observed_current_isin": "INE347G01014",
+      "observed_series": "EQ",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_EQ",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "5dd2fbfa09f7a242ef2fa8adade9fc8e9ab8fa79e920639f80449d239fdf5240",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 16:06:56",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 16:06:57",
+      "original_url": "https://nsearchives.nseindia.in/corporate/PETRONET_14122026160639_Dec2026forcemajeuresi.pdf",
+      "original_sha256": "c0daeddff66e324895013c6767e4e501f358f6d858b7dafc691efd2c8dd3355b",
+      "original_bytes": 257431,
+      "captured_at_utc": "2026-12-14T14:52:23.804808+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "PETRONET-106886297.pdf",
+      "original_receipt_path": "PETRONET-106886297-receipt.json",
+      "report_path": "PETRONET-106886297-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Has the existing LNG supply interruption gained a specific forward volume consequence?",
+      "mechanism": "supplier_to_terminal_to_offtaker",
+      "direction": "adverse",
+      "stage": "FORWARD_SUPPLY_SCHEDULE_REDUCED",
+      "disposition": "RETAIN_PRIOR_WATCH_CAPITAL_ALLOCATION_ADD_SUPPLY_NORMALIZATION_GATE",
+      "selection_reason": "Generic General Updates title contains a specific adverse 2027 supply change and a cross-company mechanism.",
+      "facts": [
+        {
+          "page": 1,
+          "text": "QatarEnergy's annual delivery program for contract year 2027 applies a one-third cut to annual contract quantity. The issuer attributes this to damage to supplier production facilities.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 1,
+          "text": "Existing force majeure continues. Petronet seeks restored contracted volumes and offers additional regasification slots to offtakers. It cannot estimate the financial impact.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Add a dated 2027 contracted-supply reduction to the existing capital-allocation watch. Do not treat continuing force majeure or old vessel claims as newly discovered risk.",
+      "do_not_infer": "A one-third contract-quantity cut is not a one-third decline in total throughput, revenue, earnings or stock value.",
+      "prior_state": "The exact 19 November project note already classified Petronet WATCH_CAPITAL_ALLOCATION with no fair value or expected return. It already knew the vessel arbitration, low reported lease cash and resilient regasification throughput.",
+      "prior_refs": [
+        {
+          "path": "prior-petronet-review-2026-11-19.md",
+          "role": "dated project decision, Git blob 6745c701c0721344f9c9b1888311f313e0665328",
+          "sha256": "54b3a201e7b74a003ae8671ae1caa3f6afd819f0c036e7a4bfc9378d2b5a08f7"
+        },
+        {
+          "path": "prior-decision-register-2026-11-19.json",
+          "role": "frozen prior disposition, Git blob 37e5110ac53acf896bea95f03b624826f0c5718d",
+          "sha256": "00ffb3983b17aecb2d8a62cb6a930cf811f1a1c3bfc5a1914eb8eb55c8ceedcc"
+        },
+        {
+          "path": "PETRONET-2026-03-03-force-majeure.pdf",
+          "pages": [
+            1
+          ],
+          "role": "prior primary force-majeure and war-insurance exclusion",
+          "sha256": "8d3f71a9ebe64e086f88f524f35677bc8388d6a818e71623ffa1ad269cdc066f",
+          "source_url": "https://www.petronetlng.in/documents/d/pertonetlng/cdfmqatargas33-pdf",
+          "captured_at_utc": "2026-12-14T14:58:48.251225+00:00"
+        },
+        {
+          "path": "PETRONET-2026-09-30-results.pdf",
+          "pages": [
+            6
+          ],
+          "role": "prior primary vessel claim and contract context, visually reviewed",
+          "sha256": "b75b9b22ec3b2ebdd04e15de65611088996ee7c88660f63cc7c5a7b533768597",
+          "source_url": "https://www.petronetlng.in/documents/d/pertonetlng/ufr30092026-pdf",
+          "captured_at_utc": "2026-12-14T14:58:48.608605+00:00"
+        }
+      ],
+      "prior_primary_findings": [
+        "March notice names GAIL, IOC and BPCL as affected offtakers and states that acts of war are excluded from business-interruption insurance.",
+        "September results page 6 note 4 describes a 7.50 MMTPA Qatar supply agreement, three largely suspended chartered vessels and ₹625.42 crore plus applicable tax of shipowner claims at 30 September. Claims are contested in arbitration and unprovided on the company's legal assessment. This was already known in the November review."
+      ],
+      "next_observables": [
+        "2027 revised annual delivery program, cargoes actually delivered and replacement LNG contracted.",
+        "Total regasification throughput, replacement cargo economics and cash collections from offtakers.",
+        "Vessel arbitration, charter payments and any provision or settlement, considered separately from volume loss."
+      ],
+      "gate": "Reopen when normalized core cash, replacement supply economics and funded project returns can be evaluated together. No automatic buy or sell.",
+      "unresolved": [
+        "Actual full-year 2027 volume and mitigation.",
+        "Incremental margin, cash and contract-liability impact.",
+        "No new stock fair value or expected return."
+      ],
+      "reviewed_pages": [
+        1
+      ],
+      "visual_verification_pages": [
+        1
+      ]
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886189",
+      "seq_id": "106886189",
+      "row_index_zero_based": 196,
+      "symbol": "INDIGO",
+      "issuer_name": "InterGlobe Aviation Limited",
+      "feed_isin": "INE646L01027",
+      "observed_current_isin": "INE646L01027",
+      "observed_series": "EQ",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_EQ",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "d1d8af1ccb902f1b2855b7735c8019bd85e89aa16ca109ace7ff8e9c507a9ab6",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 13:36:36",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 13:36:37",
+      "original_url": "https://nsearchives.nseindia.in/corporate/Indigo1_14122026133605_Press_Statement_14122026.pdf",
+      "original_sha256": "1577f940a31ec2dd1c613612cdbf56370b24de43c51c1b1e75c1abbb7da698ed",
+      "original_bytes": 966818,
+      "captured_at_utc": "2026-12-14T14:52:23.809117+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "INDIGO-106886189.pdf",
+      "original_receipt_path": "INDIGO-106886189-receipt.json",
+      "report_path": "INDIGO-106886189-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Did recovery of IT systems close the airline's operational and cash impact?",
+      "mechanism": "technology_dependency_to_customer_service",
+      "direction": "adverse_with_partial_recovery",
+      "stage": "SYSTEMS_RESTORED_OPERATIONS_STABILIZING",
+      "disposition": "MONITOR_OPERATIONAL_RECOVERY_AND_CUSTOMER_COST",
+      "selection_reason": "Generic press statement contains a network service interruption, cancellations and refund obligations.",
+      "facts": [
+        {
+          "page": 2,
+          "text": "IndiGo reports restored systems after an outage affecting Microsoft services. Reservations and check-in were disrupted and some flights were cancelled.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 2,
+          "text": "Operations are progressively stabilizing. Affected passengers may reschedule without charge or cancel for a full refund. The issuer is investigating with its service provider.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Record both the adverse incident and partial recovery. Restored systems do not establish fully recovered operations or zero financial effect.",
+      "do_not_infer": "The issuer's vendor attribution is not independent root-cause verification. No flight count or cash loss is disclosed.",
+      "prior_state": "No prior project decision was established in the bounded local search. This review adds an event watch, not a new priced investment thesis.",
+      "next_observables": [
+        "Confirmed cancellations, delay duration and restoration of normal schedules.",
+        "Refund and service-recovery cash outflow, insurance or vendor recovery if disclosed.",
+        "Incident findings and tested preventive measures."
+      ],
+      "gate": "Close the operational incident only on actual schedule recovery. Reopen economics if material customer costs or recurring reliability failures emerge.",
+      "unresolved": [
+        "Cancelled-flight count.",
+        "Net incremental cash cost.",
+        "Independent vendor root-cause findings."
+      ],
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886172",
+      "seq_id": "106886172",
+      "row_index_zero_based": 205,
+      "symbol": "COALINDIA",
+      "issuer_name": "Coal India Limited",
+      "feed_isin": "INE522F01014",
+      "observed_current_isin": "INE522F01014",
+      "observed_series": "EQ",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_EQ",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "b1a31f54dfb50863988b4c64a498c35c9d7737e8b699ffa43b66fc46069c177a",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 13:03:20",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 13:03:21",
+      "original_url": "https://nsearchives.nseindia.in/corporate/COALINDIA_14122026130306_Press_releasef.pdf",
+      "original_sha256": "804471b5d05e4628a05daa81adc3eb4611c29c5124ea6d7aa36ba393bf6b0dcb",
+      "original_bytes": 329667,
+      "captured_at_utc": "2026-12-14T14:52:24.028968+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "COALINDIA-106886172.pdf",
+      "original_receipt_path": "COALINDIA-106886172-receipt.json",
+      "report_path": "COALINDIA-106886172-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "What can be attributed to the listed company after the Chinakuri mine explosion?",
+      "mechanism": "safety_incident_with_entity_attribution_gap",
+      "direction": "adverse",
+      "stage": "RESCUE_IN_PROGRESS_ATTRIBUTION_UNRESOLVED",
+      "disposition": "MONITOR_SAFETY_OUTCOME_AND_OPERATOR_ATTRIBUTION",
+      "selection_reason": "Generic Press Release title contains a serious safety event whose listed-entity attribution is incomplete.",
+      "facts": [
+        {
+          "page": 2,
+          "text": "The issuer reports an explosion on 13 December at Chinakuri No. 3, described as an auctioned mine within the ECL area, with rescue and ventilation work continuing.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 2,
+          "text": "Approximately 50 workers were believed underground in a preliminary expert assessment. CIL and subsidiary teams were supporting rescue efforts.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Open a safety-event record with separate operator and financial-liability attribution. Rescue participation and geographic location do not establish ownership or liability.",
+      "do_not_infer": "The preliminary count is not a confirmed fatality count. Do not assign mine losses or legal liability to CIL without operator evidence.",
+      "prior_state": "No prior project decision was established in the bounded local search.",
+      "next_observables": [
+        "Verified rescue and casualty outcome from the authority or issuer.",
+        "Mine operator and leaseholder identity, safety findings and any operating prohibition.",
+        "Attributable compensation, output interruption and financial liabilities if established."
+      ],
+      "gate": "Escalate financial review only after entity exposure is evidenced. Human and safety outcomes remain important independently of the stock case.",
+      "unresolved": [
+        "Confirmed final worker outcome.",
+        "Mine operator, ownership and financial attribution.",
+        "Shutdown duration and economic effect."
+      ],
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886288",
+      "seq_id": "106886288",
+      "row_index_zero_based": 142,
+      "symbol": "GPPL",
+      "issuer_name": "Gujarat Pipavav Port Limited",
+      "feed_isin": "INE517F01014",
+      "observed_current_isin": "INE517F01014",
+      "observed_series": "EQ",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_EQ",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "54066fc135271ba0698ecc5580eecea88cec93e6657fd7557a44fb122d5f7519",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 15:55:11",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 15:55:11",
+      "original_url": "https://nsearchives.nseindia.in/corporate/GPPL_14122026155459_Intimation.pdf",
+      "original_sha256": "bc027cfb9f028ca6c5c78e589afdf3e1823cd03dedbfb30959a608fd33a82495",
+      "original_bytes": 204947,
+      "captured_at_utc": "2026-12-14T14:52:24.005342+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "GPPL-106886288.pdf",
+      "original_receipt_path": "GPPL-106886288-receipt.json",
+      "report_path": "GPPL-106886288-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Has the contractor dispute become an established cash obligation?",
+      "mechanism": "counterparty_claim_to_possible_cash_outflow",
+      "direction": "adverse_contingent",
+      "stage": "CLAIM_RECEIVED_AND_DISPUTED",
+      "disposition": "WATCH_QUANTIFIED_LEGAL_CLAIM",
+      "selection_reason": "Quantified legal exposure warrants an original review rather than a generic negative label.",
+      "facts": [
+        {
+          "page": 1,
+          "text": "GPPL received an email on 12 December from the Micro and Small Enterprises Facilitation Council concerning an MSME contractor's ₹298.25 million claim. The company disputes the amount and intends to respond.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Retain the ₹29.825 crore claim as a contingent legal exposure. No adjudicated liability or paid cash is shown.",
+      "do_not_infer": "A claim is not an award, provision or settlement. Investment materiality relative to company scale is not established in this bounded review.",
+      "prior_state": "No prior project decision was established in the bounded local search.",
+      "next_observables": [
+        "Response and legal grounds.",
+        "Council or court determination, settlement and any appeal.",
+        "Provision, cash payment and disclosure of recoveries."
+      ],
+      "gate": "Update the cash scenario only when the amount and likelihood are supportable. No automatic valuation subtraction.",
+      "unresolved": [
+        "Underlying contract merits.",
+        "Adjudicated amount and timing.",
+        "Materiality denominator."
+      ],
+      "reviewed_pages": [
+        1
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886216",
+      "seq_id": "106886216",
+      "row_index_zero_based": 183,
+      "symbol": "LANCER",
+      "issuer_name": "Lancer Container Lines Limited",
+      "feed_isin": "INE359U01010",
+      "observed_current_isin": "INE359U01028",
+      "observed_series": "EQ",
+      "identity_linkage_status": "FEED_CURRENT_ISIN_MISMATCH_UNRESOLVED",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "d11468db601d1084aeaf3c6affa7b237dfacd5bc6ec761f1582673e57e7f9966",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 14:36:54",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 14:36:55",
+      "original_url": "https://nsearchives.nseindia.in/corporate/LANCER_14122026143611_DebtFree.pdf",
+      "original_sha256": "e621674ec0893e55d9e9933286a6bfd1a0580c265cc9dfd895a9686e7e5819a7",
+      "original_bytes": 319169,
+      "captured_at_utc": "2026-12-14T14:52:23.976614+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "LANCER-106886216.pdf",
+      "original_receipt_path": "LANCER-106886216-receipt.json",
+      "report_path": "LANCER-106886216-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Does the announced debt repayment establish a fully unlevered company or only a narrower borrowing closure?",
+      "mechanism": "debt_repayment_to_financing_flexibility",
+      "direction": "positive_scoped",
+      "stage": "BANK_FI_TERM_LOANS_REPORTED_REPAID",
+      "disposition": "VERIFY_REMAINING_CLAIMS_AND_CASH_AFTER_TERM_LOAN_CLOSURE",
+      "selection_reason": "The debt-free headline needs a precise obligation boundary and a prior cash comparison.",
+      "facts": [
+        {
+          "page": 1,
+          "text": "Lancer reports repayment of all outstanding fund-based term loans from banks and financial institutions on a consolidated basis, with no such term loans outstanding on 14 December.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Record closure of the stated bank/FI term-loan category. The filing does not remove all financial obligations or establish the source of final repayment.",
+      "do_not_infer": "Do not extend the statement to leases, working-capital facilities, trade dues or every subsidiary obligation.",
+      "prior_state": "No prior project recommendation was established. The 6 November signed consolidated results provide a bounded September baseline.",
+      "prior_refs": [
+        {
+          "path": "LANCER-2026-11-06-results.pdf",
+          "pages": [
+            8,
+            10
+          ],
+          "role": "consolidated balance sheet and cash flow, visually reviewed",
+          "sha256": "c507ba537447dd84ead090399ff971eae6afb39752160d45445f908ee51343a1",
+          "source_url": "https://lancerline.com/uploads/investor/2f45b10a68691415cd50f8ff4c66fc5c.pdf",
+          "captured_at_utc": "2026-12-14T14:59:02.168275+00:00"
+        }
+      ],
+      "prior_primary_findings": [
+        "At 30 September, consolidated borrowings total ₹6.8615 crore, lease liabilities ₹0.9426 crore and cash equivalents ₹23.5963 crore. These are September balances, not a December roll-forward.",
+        "H1 CFO is ₹21.9183 crore and net cash reductions in current and non-current borrowings sum to ₹21.4317 crore. This supports historical repayment capacity but does not identify the final December payment or establish recurring cash. The comparison column is the March full year, not year-ago H1."
+      ],
+      "next_observables": [
+        "December consolidated borrowing and lease balances by category.",
+        "Amount and funding source of final term-loan repayments.",
+        "Cash retained after repayment, working-capital use and future interest savings."
+      ],
+      "gate": "Treat leverage reduction as stronger evidence only when the complete debt and cash bridge reconciles. No investment upgrade from the label alone.",
+      "unresolved": [
+        "Final repayment amount and source.",
+        "Current residual obligations and cash.",
+        "Current-security identifier reconciliation for any price join."
+      ],
+      "reviewed_pages": [
+        1
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886206",
+      "seq_id": "106886206",
+      "row_index_zero_based": 186,
+      "symbol": "ATL",
+      "issuer_name": "Allcargo Terminals Limited",
+      "feed_isin": "INE0NN701020",
+      "observed_current_isin": "INE0NN701020",
+      "observed_series": "EQ",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_EQ",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "aa59c2c4e5d7ac69b82e4ea5e5110b837a6447b48c2dee2d6486a4ad03d78fbf",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 14:27:06",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 14:27:07",
+      "original_url": "https://nsearchives.nseindia.in/corporate/ALLCARGOTERMINALS_14122026142621_Outcome_SE_upload_final.pdf",
+      "original_sha256": "29110e44756879f1d21a02a49d0aaf533d3e6a95d2a26c4160183ed918550c95",
+      "original_bytes": 301331,
+      "captured_at_utc": "2026-12-14T14:52:23.883237+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "ATL-106886206.pdf",
+      "original_receipt_path": "ATL-106886206-receipt.json",
+      "report_path": "ATL-106886206-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "How much fresh cash arrived on warrant conversion, and what equity claim was issued for it?",
+      "mechanism": "equity_financing_to_cash_and_dilution",
+      "direction": "mixed",
+      "stage": "CASH_RECEIVED_SHARES_ALLOTTED",
+      "disposition": "RECORD_FUNDING_RECEIPT_AND_DILUTION_MONITOR_USE",
+      "selection_reason": "Allotment contains a cash event that must be separated from the original whole-warrant issue amount.",
+      "facts": [
+        {
+          "page": 3,
+          "text": "Conversion of 13.2 million warrants allots 13.2 million shares. The table reports ₹28.71 crore received, representing the remaining 75% of issue price.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 5,
+          "text": "The full issue value is ₹38.28 crore at ₹29 per warrant. No warrants remain in this block. Total shares rise from 291,859,323 to 305,059,323, including unchanged 39,798,999 partly paid shares.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "The funding-receipt stage is supported, alongside dilution. Fresh cash is ₹28.71 crore, not the whole ₹38.28 crore issue value.",
+      "do_not_infer": "Cash from financing is not operating cash generation. Paid-up rupee capital cannot be divided by face value to infer total share count when partly paid shares exist.",
+      "prior_state": "The current original refers to warrants allotted on 5 September 2025. That earlier original was not independently acquired in this pass.",
+      "next_observables": [
+        "Use and retained balance of the received cash.",
+        "Subsequent full and partly paid share reconciliation.",
+        "Operating returns and cash earned on deployed proceeds."
+      ],
+      "gate": "Evaluate per-share benefits after cash deployment. Allotment completion alone does not prove economic value creation.",
+      "unresolved": [
+        "Deployment and return on new funds.",
+        "Whether all stated proceeds remain available.",
+        "No new valuation or return forecast."
+      ],
+      "reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "visual_verification_pages": [
+        3,
+        5
+      ]
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886522",
+      "seq_id": "106886522",
+      "row_index_zero_based": 25,
+      "symbol": "CGCL",
+      "issuer_name": "Capri Global Capital Limited",
+      "feed_isin": "INE180C01018",
+      "observed_current_isin": "INE180C01042",
+      "observed_series": "EQ",
+      "identity_linkage_status": "FEED_CURRENT_ISIN_MISMATCH_UNRESOLVED",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "4a508f23ce6100ae20361eb710ef2dd3f3974216867cfd22ac04fd83bfcd40a5",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 18:18:42",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 18:18:43",
+      "original_url": "https://nsearchives.nseindia.in/corporate/CGCL_14122026180630_CGCL_QIP_Issueopen_PPD_floorprice.pdf",
+      "original_sha256": "505ee83d69fa13572b7ea6d16af0eff2cc81ccc9450fd542ff8fd018168092a2",
+      "original_bytes": 100256,
+      "captured_at_utc": "2026-12-14T14:52:28.782903+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "CGCL-106886522.pdf",
+      "original_receipt_path": "CGCL-106886522-receipt.json",
+      "report_path": "CGCL-106886522-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Has the QIP moved from approval to cash actually raised?",
+      "mechanism": "equity_financing_process",
+      "direction": "mixed_unpriced",
+      "stage": "ISSUE_OPEN_FLOOR_PRICE_SET",
+      "disposition": "WAIT_FOR_FINAL_PRICE_ALLOTMENT_AND_RECEIPT",
+      "selection_reason": "Financing announcement needs a process stage, especially because related rows can duplicate the same event.",
+      "facts": [
+        {
+          "page": 1,
+          "text": "CGCL opens its QIP on 14 December and adopts a preliminary placement document. Floor price is ₹225.59 per share with a permitted discount of up to 5%.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 1,
+          "text": "Final issue price will be determined with the book-running lead manager. This original does not establish final share count, allottees or received proceeds.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Advance the financing process to issue opening, with final economics and cash unresolved.",
+      "do_not_infer": "Opening, a floor price and regulatory permission do not establish completion or proceeds received.",
+      "prior_state": "The filing refers to 14 October board and 15 November shareholder approvals. Those originals were not separately reviewed. Related feed rows 24 and 27 remain independently unreviewed.",
+      "next_observables": [
+        "Final price, discount and allocation.",
+        "Shares allotted and cash proceeds received net of fees.",
+        "Capital ratios, deployment and returns relative to dilution."
+      ],
+      "gate": "Reassess only after final funding economics and use are disclosed. No current price comparison while the identifier join remains unresolved.",
+      "unresolved": [
+        "Final issue price and size.",
+        "Actual receipt and costs.",
+        "Current-security identifier reconciliation."
+      ],
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886525",
+      "seq_id": "106886525",
+      "row_index_zero_based": 23,
+      "symbol": "APOLLOHOSP",
+      "issuer_name": "Apollo Hospitals Enterprise Limited",
+      "feed_isin": "INE437A01016",
+      "observed_current_isin": "INE437A01024",
+      "observed_series": "EQ",
+      "identity_linkage_status": "FEED_CURRENT_ISIN_MISMATCH_UNRESOLVED",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "0f56318963d65239d623622f304e52463740ed2da241d2ff83030ac4945ebdaa",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 18:19:22",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 18:19:22",
+      "original_url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_14122026181840_SE_let_14122026.pdf",
+      "original_sha256": "b6f8f065448acb69448ad25d8419b62a558680aeac1f4f2f11e55e3ed97855e7",
+      "original_bytes": 531859,
+      "captured_at_utc": "2026-12-14T14:52:28.533390+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "APOLLOHOSP-106886525.pdf",
+      "original_receipt_path": "APOLLOHOSP-106886525-receipt.json",
+      "report_path": "APOLLOHOSP-106886525-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Does the buyer independently corroborate the Elgi land sale's settlement, and what remains to earn returns?",
+      "mechanism": "cross_issuer_asset_transfer_and_future_capacity",
+      "direction": "mixed",
+      "stage": "LAND_PURCHASE_CASH_SETTLED_HOSPITAL_PLANNED",
+      "disposition": "CORROBORATE_ELGI_GROSS_SETTLEMENT_WATCH_BUYER_CAPEX",
+      "selection_reason": "Counterparty original can close a real settlement evidence gap and reveal the buyer's remaining capital task.",
+      "facts": [
+        {
+          "page": 1,
+          "text": "Apollo executed a 14 December sale deed for approximately 3.25 acres of freehold land on Tiruchy Road, Coimbatore from Elgi Rubber, for ₹172.25 crore excluding duties and incidental charges. It plans a 500-bed hospital.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 2,
+          "text": "Annex A states full and final cash settlement was paid and no further consideration remains payable. Seller is not a related party.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Corroborate the seller's gross transaction settlement with a distinct buyer disclosure. For Apollo, land acquisition is complete while hospital commissioning remains prospective.",
+      "do_not_infer": "Full gross settlement does not quantify Elgi's newly received cash net of prior advances, tax or debt repayment. Planned beds are not commissioned capacity.",
+      "prior_state": "Linked to the previous pass's Elgi 14 December sale disclosure by date, property, acreage, buyer, seller and consideration. The Elgi agent owns seller net-cash and debt follow-through.",
+      "linked_event": {
+        "symbol": "ELGIRUBCO",
+        "feed_row_index": 103,
+        "link_status": "PROPERTY_DATE_COUNTERPARTY_CONSIDERATION_MATCH",
+        "economic_role": "seller",
+        "net_cash_or_debt_use_closed": false
+      },
+      "next_observables": [
+        "Elgi's net incremental sale cash, prior advance reconciliation and actual debt settlement.",
+        "Apollo's total hospital capex, funding, approvals and commissioning timeline.",
+        "Occupancy, unit economics and cash returns after commissioning."
+      ],
+      "gate": "Close the gross consideration-payment question only. Keep seller cash-use and buyer hospital-return gates open.",
+      "unresolved": [
+        "Seller net cash and actual debt use.",
+        "Hospital completion cost and timing.",
+        "Feed-to-current-security identity mapping."
+      ],
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "visual_verification_pages": [
+        2
+      ],
+      "pdf_printed_isin": "INE437A01024"
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886458",
+      "seq_id": "106886458",
+      "row_index_zero_based": 63,
+      "symbol": "DELHIVERY",
+      "issuer_name": "Delhivery Limited",
+      "feed_isin": "INE148O01028",
+      "observed_current_isin": "INE148O01028",
+      "observed_series": "EQ",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_EQ",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "9a80a0910debdb0110c58985e7f17abbd8d12ff640c4c784bd1410ca541c5b94",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 17:45:45",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 17:45:46",
+      "original_url": "https://nsearchives.nseindia.in/corporate/DELHIVERYLTD_14122026174537_OutcomeOfBM14122026_sd.pdf",
+      "original_sha256": "8822bfb79d2d2582547bf04f171e06df76b8d3238542c7abd69bea13eac2cf92",
+      "original_bytes": 390375,
+      "captured_at_utc": "2026-12-14T14:52:28.622671+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "DELHIVERY-106886458.pdf",
+      "original_receipt_path": "DELHIVERY-106886458-receipt.json",
+      "report_path": "DELHIVERY-106886458-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Does the last-mile business transfer create external cash or change group ownership?",
+      "mechanism": "intragroup_business_reorganization",
+      "direction": "unresolved_economics",
+      "stage": "BOARD_APPROVAL_TO_EXECUTE_TRANSFER",
+      "disposition": "CLASSIFY_INTERNAL_REORGANIZATION_WAIT_FOR_EFFECT",
+      "selection_reason": "Sale/transfer language can be mistaken for external asset monetization without reading the buyer and control.",
+      "facts": [
+        {
+          "page": 1,
+          "text": "The board approves execution of a business transfer agreement for the Last Mile Delivery Business to wholly owned Delhivery InCity Services as a going concern on a slump-sale basis.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 2,
+          "text": "Consideration is to be based on independent valuation. Group ultimate beneficial ownership and economic control do not change. This original does not state the price or cash settlement.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Track board approval and subsequent execution as an internal organizational change.",
+      "do_not_infer": "A transfer to a wholly owned subsidiary is not third-party asset monetization or new consolidated cash.",
+      "prior_state": "No prior project decision was established in the bounded local search. The body describes the agreement as to be executed, so the cover's execution wording is not treated as settlement proof.",
+      "next_observables": [
+        "Executed agreement and effective date.",
+        "Business, employee, customer, debt and cash allocation between entities.",
+        "Tax, compliance cost and operational efficiency actually achieved."
+      ],
+      "gate": "Upgrade economic significance only when an observable group-level cost, cash or customer outcome emerges.",
+      "unresolved": [
+        "Final consideration and completion.",
+        "Tax and operating benefit.",
+        "Consolidated cash-flow effect."
+      ],
+      "reviewed_pages": [
+        1,
+        2,
+        3
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106885816",
+      "seq_id": "106885816",
+      "row_index_zero_based": 275,
+      "symbol": "BBOX",
+      "issuer_name": "Black Box Limited",
+      "feed_isin": "INE676A01019",
+      "observed_current_isin": "INE676A01027",
+      "observed_series": "EQ",
+      "identity_linkage_status": "FEED_CURRENT_ISIN_MISMATCH_UNRESOLVED",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "d65d44fc60b8fb50e34d793aa601465be6dc1abafdac00923dbd9bf2fd0ecba3",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 02:56:10",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 02:56:11",
+      "original_url": "https://nsearchives.nseindia.in/corporate/BBOX_14122026025559_PR_Disclosure.pdf",
+      "original_sha256": "387c9f97b6cafa21594fc6c7995951b6bb9910fd305518bc9284b5c843cfc8d1",
+      "original_bytes": 451114,
+      "captured_at_utc": "2026-12-14T14:52:28.731170+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "BBOX-106885816.pdf",
+      "original_receipt_path": "BBOX-106885816-receipt.json",
+      "report_path": "BBOX-106885816-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "How much of the large order is incremental, and what must convert into owner cash?",
+      "mechanism": "customer_order_to_backlog_to_cash",
+      "direction": "positive_conditional",
+      "stage": "DEFINITIVE_ORDER_PARTLY_PREEXISTING",
+      "disposition": "WATCH_INCREMENTAL_ORDER_EXECUTION_AND_CASH",
+      "selection_reason": "Large customer order with an explicit pre-existing component provides a useful new-versus-old backlog test.",
+      "facts": [
+        {
+          "page": 2,
+          "text": "Black Box reports an order exceeding US$500 million for a US hyperscaler program. About US$200 million had already been included in backlog under interim authorizations, while over US$300 million is additional business.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        },
+        {
+          "page": 2,
+          "text": "Execution is planned over 24 to 36 months. Customer is not named. The filing references H1 FY27 backlog of US$1.04 billion.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Record the incremental component separately from conversion of pre-existing interim orders into definitive business.",
+      "do_not_infer": "Do not add the whole US$500 million to prior backlog or book it as immediate revenue. Net current backlog needs intervening burn, cancellations and other orders.",
+      "prior_state": "The current original establishes its own prior-backlog component. A full prior investment thesis or independent customer confirmation was not established in this pass.",
+      "next_observables": [
+        "Milestone acceptance, billing, revenue recognized and cash collected.",
+        "Margins, project working capital, guarantees and capital spending.",
+        "Backlog roll-forward and customer concentration."
+      ],
+      "gate": "Promote economic confidence only after profitable cash conversion. No revenue or valuation uplift is assigned from the headline.",
+      "unresolved": [
+        "Customer identity and contract terms.",
+        "Margins, cash schedule and working-capital funding.",
+        "Current-security identifier reconciliation."
+      ],
+      "reviewed_pages": [
+        1,
+        2,
+        3
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106885960",
+      "seq_id": "106885960",
+      "row_index_zero_based": 252,
+      "symbol": "VEEFIN",
+      "issuer_name": "Veefin Solutions Limited",
+      "feed_isin": "INE0Q0M01015",
+      "observed_current_isin": "INE0Q0M01015",
+      "observed_series": "EQ",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_EQ",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "c105cc580a03f6e56b3b0c6dcf3b7c8f61a4197e52f7870d18822bf1083c1b6a",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 10:01:06",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 10:01:08",
+      "original_url": "https://nsearchives.nseindia.in/corporate/VEEFIN_14122026095729_Final_Upload.pdf",
+      "original_sha256": "a30325e9aea4cbb5504c8a826f484ec577b67c9ae2704bf4d15dc01d159b588c",
+      "original_bytes": 430696,
+      "captured_at_utc": "2026-12-14T14:52:28.664879+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "VEEFIN-106885960.pdf",
+      "original_receipt_path": "VEEFIN-106885960-receipt.json",
+      "report_path": "VEEFIN-106885960-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Does a named-bank agreement establish a measurable customer or earnings outcome?",
+      "mechanism": "software_customer_contract_to_adoption",
+      "direction": "positive_unquantified",
+      "stage": "SUPPLIER_REPORTS_AGREEMENT_IMPLEMENTATION_PENDING",
+      "disposition": "WATCH_CUSTOMER_IMPLEMENTATION_AND_ECONOMICS",
+      "selection_reason": "Named customer is useful evidence, but a platform claim without commercial terms needs an outcome gate.",
+      "facts": [
+        {
+          "page": 2,
+          "text": "Veefin reports an agreement with Lloyds Bank plc to implement an asset-distribution platform supporting the bank's originate-to-distribute strategy. The platform is intended to allocate eligible trade-finance assets across participating institutions.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Record a supplier-reported named-customer agreement and define implementation and use as the next evidence.",
+      "do_not_infer": "No disclosed contract value, fees, margin, go-live date or collections supports an earnings uplift. Software provision does not establish that Veefin assumes the bank's credit exposure.",
+      "prior_state": "No prior project decision was established. The bounded search returned no retained customer-origin original. Requested customer-domain restrictions were not respected by all returned results, so no comprehensive customer-site coverage is claimed.",
+      "corroboration_search_path": "lloyds-customer-confirmation-search.json",
+      "next_observables": [
+        "Bank confirmation or implementation acceptance.",
+        "Go-live and measurable active distribution usage.",
+        "Contract revenue, renewals, collection and delivery cost."
+      ],
+      "gate": "Keep an unquantified customer watch until implementation and commercial outcomes are measurable.",
+      "unresolved": [
+        "Customer-side corroboration.",
+        "Commercial terms and timing.",
+        "Measured adoption and economic value."
+      ],
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "visual_verification_pages": []
+    },
+    {
+      "review_id": "breadth-2026-12-14-106886273",
+      "seq_id": "106886273",
+      "row_index_zero_based": 148,
+      "symbol": "NURECA",
+      "issuer_name": "Nureca Limited",
+      "feed_isin": "INE0DSF01015",
+      "observed_current_isin": "INE0DSF01015",
+      "observed_series": "BE",
+      "identity_linkage_status": "MATCHED_ISIN_CURRENT_SERIES_BE",
+      "identity_source": "selected-identity-cross-check.json",
+      "current_price_join_performed": false,
+      "identity_note": "Current identity is an observation from the exact 14 Dec final bhavcopy, not a corporate-action reconciliation or a symbol-only price join. No current valuation is attached.",
+      "feed_sha256": "111f122cab761b6237f4e25fca9898aced5baf42e237ce7c7a23838882b68ff6",
+      "raw_row_sha256": "626094cd490a079983eb20fe90a2192614fcc8389117aafc6822d6d1d032fd5d",
+      "raw_row_hash_recipe": "sha256(UTF-8(json.dumps(full_row, sort_keys=True, separators=(',', ':'), ensure_ascii=False))), without a trailing newline",
+      "publication_time_as_reported": "14-Dec-2026 15:46:50",
+      "publication_timezone": "Asia/Kolkata",
+      "exchange_dissemination_as_reported": "14-Dec-2026 15:46:51",
+      "original_url": "https://nsearchives.nseindia.in/corporate/NURECA_14122026154629_Disclosure_under_Reg30.pdf",
+      "original_sha256": "c4e5215b3593e655a0cb364d59bb062aa2554ed2de31dd5c75b556d9ff98224e",
+      "original_bytes": 487457,
+      "captured_at_utc": "2026-12-14T14:52:28.877218+00:00",
+      "reviewed_at_utc": "2026-12-14T15:07:06.677981+00:00",
+      "original_path": "NURECA-106886273.pdf",
+      "original_receipt_path": "NURECA-106886273-receipt.json",
+      "report_path": "NURECA-106886273-review.md",
+      "source_status": "ORIGINAL_REVIEWED",
+      "review_scope": "Specified event in issuer original. Does not verify all issuer assertions, entire company, financial legality or trade readiness.",
+      "voice_summary_used": false,
+      "current_price": null,
+      "current_valuation": null,
+      "expected_return": null,
+      "recommendation_promotion": false,
+      "question": "Did tax proceedings end, and does the disclosure establish cash or profit?",
+      "mechanism": "legal_risk_relief",
+      "direction": "positive_scoped",
+      "stage": "ISSUER_REPORTS_DEMAND_DROPPED",
+      "disposition": "RECORD_REPORTED_RELIEF_NO_CASH_UPLIFT",
+      "selection_reason": "Generic General Updates title contains favorable legal relief, balancing the scan's negative findings.",
+      "facts": [
+        {
+          "page": 1,
+          "text": "Nureca reports receipt of an order concerning the FY2022-23 tax notice. The issuer says its reply was accepted, the entire proposed demand dropped and the section 73 proceedings concluded favorably with no adverse financial implication.",
+          "claim_status": "issuer_reported_in_retained_primary_original"
+        }
+      ],
+      "change": "Record reported resolution of the specified proceedings. Relief from a proposed demand is not new operating cash.",
+      "do_not_infer": "No demand amount, refund, provision reversal, underlying order or appeal status is established by this one-page issuer letter.",
+      "prior_state": "No prior project decision or original demand was established in the bounded local search.",
+      "next_observables": [
+        "Underlying order and quantified demand if disclosed.",
+        "Any provision reversal, refund cash or appeal.",
+        "Subsequent audited treatment of the resolved matter."
+      ],
+      "gate": "Close the issuer-reported proceeding status only, retaining the distinction from independent legal finality or realized cash.",
+      "unresolved": [
+        "Demand amount and underlying order.",
+        "Appeal status and accounting effect.",
+        "Current observed trading series is BE, not EQ."
+      ],
+      "reviewed_pages": [
+        1
+      ],
+      "visual_verification_pages": []
+    }
+  ]
+}

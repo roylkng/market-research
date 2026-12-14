@@ -1,0 +1,41 @@
+{
+  "schema": "independent-economic-review-v1",
+  "review_date_ist": "2026-12-14",
+  "packet": "continuation2_20261214/elgi",
+  "material_disposition_errors": 0,
+  "new_source_hash_checks_passed": 7,
+  "source_files_edited": false,
+  "repository_edited": true,
+  "issues": [
+    {
+      "id": "HYDERABAD_ADVANCE_RECEIPT_DATE",
+      "severity": "BOUNDED_FACTUAL_QUALIFICATION",
+      "file": "cash-claim-bridge.json",
+      "field": "prior_sales.interpretation",
+      "finding": "The July agreement filing establishes that4crore had been received by20July but does not explicitly date actual receipt. Calling both advances H1 receipts overstates the source.",
+      "source": "sale-agreement-2026-07.pdf",
+      "physical_pdf_page": 2,
+      "correction": "State10.06crore received29May and4crore received by20July with exact receipt date undisclosed. Both amounts are included in their gross sale considerations.",
+      "changes_disposition": false,
+      "status": "CORRECTED_AND_RESOLVED",
+      "generator_corrected": true
+    }
+  ],
+  "supported_checks": [
+    "Buyer gross cash settlement is matched to exact transaction and bounded",
+    "Parent and group debt movement and residual arithmetic",
+    "Lakhs to crore guarantee and receivable mapping",
+    "Interest reversal is not cash support",
+    "Negative loan receipt remains unclassified pending bridge",
+    "No automatic subtraction of December gross proceeds from September debt",
+    "No asset-proceeds addition to equity value or recurring earnings",
+    "Historical information clocks distinct from December event",
+    "No forecast, trade or return attribution"
+  ],
+  "status": "CORRECTION_RESOLVED_NO_MATERIAL_BLOCKER",
+  "resolved_at_utc": "2026-12-14T15:23:17.589667+00:00",
+  "analysis_files_corrected_after_initial_review": true,
+  "repository_edit_scope": "Only owned Elgi analysis/helper files and audit receipts in decision-coverage-2026-12-14",
+  "resolution_receipt": "elgi-advance-timing-correction.json",
+  "resolution_receipt_sha256": "89c2071899301c57a0bbd3dc424a587f5ef6711f8cf89bf7da89c8d855367be0"
+}

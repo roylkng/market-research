@@ -1,0 +1,94 @@
+{
+  "audited_at_utc": "2026-12-14T15:29:26.281032+00:00",
+  "status": "PASS",
+  "original_copy_verification": {
+    "files": 96,
+    "all_identical": true
+  },
+  "current_copy_verification": {
+    "files": 96,
+    "all_identical": true,
+    "only_changes_from_finalized_packet": [
+      "LANCER-2026-11-06-results-pages.json",
+      "PETRONET-2026-09-30-results-pages.json",
+      "acquire_prior_sources.py",
+      "build_review_packet.py",
+      "source-manifest.json"
+    ],
+    "all_raw_pdfs_receipts_and_economic_records_unchanged": true
+  },
+  "helper_portability": {
+    "scratch_assumption_removed": true,
+    "explicit_repository_root_supported": true,
+    "repository_ancestor_discovery_supported": true,
+    "economic_review_clock_frozen": true,
+    "fixed_source_response_hash_enforced": true,
+    "reproduction_in_separate_scratch_copy_byte_exact_files": 96,
+    "acquisition_helpers_reexecuted": false
+  },
+  "derived_pages": [
+    {
+      "path": "PETRONET-2026-09-30-results-pages.json",
+      "before_bytes": 514,
+      "before_sha256": "90994a10f91161c740839303e123e84c6cf3653d19e599d5f0ad1d5c854bf91f",
+      "after_bytes": 1367,
+      "after_sha256": "386a1821404bb018e6d7b7d2570d1143ed19afe89633279b54d9916bfe3d85d5",
+      "pages": 13,
+      "restored_original_array_byte_exact": true,
+      "source_pdf_sha256": "b75b9b22ec3b2ebdd04e15de65611088996ee7c88660f63cc7c5a7b533768597"
+    },
+    {
+      "path": "LANCER-2026-11-06-results-pages.json",
+      "before_bytes": 56503,
+      "before_sha256": "1131c72e99f84ee47a98c70df5b1ab9b2214045b4ab2ac378486453e3b40611b",
+      "after_bytes": 57380,
+      "after_sha256": "b2a65cfbe6b7ca39dbc8c93008fc9046c9a71bb430eabbbce372a44177504b18",
+      "pages": 16,
+      "restored_original_array_byte_exact": true,
+      "source_pdf_sha256": "c507ba537447dd84ead090399ff971eae6afb39752160d45445f908ee51343a1"
+    }
+  ],
+  "petronet_record": {
+    "path": "work/market-research/research/integrated/decision-coverage-2026-12-14/petronet/decision.json",
+    "sha256": "9f1691d71bfdd8c7771621a5adc5665d21a67c9f54dbb89306f586f0af852570",
+    "disposition": "WATCH_CAPITAL_ALLOCATION",
+    "source_cutoff_ist": "2026-12-14T20:30:46.071000+05:30",
+    "latest_primary_source_capture_ist": "2026-12-14T20:28:48.608605+05:30",
+    "decision_date_ist": "2026-12-14T20:37:06.677981+05:30",
+    "prior_note_blob_sha": "6745c701c0721344f9c9b1888311f313e0665328",
+    "prior_register_blob_sha": "37e5110ac53acf896bea95f03b624826f0c5718d",
+    "all_evidence_links_resolve": true,
+    "source_and_prior_blob_hashes_verified": true,
+    "null_current_price_and_forecast": true
+  },
+  "common_adapter": {
+    "adapter": "flat_symbol_decision_v1",
+    "records": 1,
+    "errors": [],
+    "extracted": {
+      "symbol": "PETRONET",
+      "isin": "INE347G01014",
+      "decision_date": "2026-12-14T20:37:06.677981+05:30",
+      "disposition": "WATCH_CAPITAL_ALLOCATION",
+      "source_cutoff": "2026-12-14T20:30:46.071000+05:30",
+      "price_date": null,
+      "forecast_link": null
+    }
+  },
+  "manifest_sha256": "4605f0ef7179caf768a9e133421b5b5f82ac81d37982f77fcccfe5ae1c213418",
+  "reviews_json_sha256": "218347a82a2b3ddd230a038b66d8f1d7d61d1a01f03801a4659e18cadf49e8de",
+  "final_helper_sha256": {
+    "acquire_prior_sources.py": "e0c70b5aa56e0f29ac570d3af354ce8cb1f40eca9ac31216decf9acefe67c8cf",
+    "build_review_packet.py": "8dca118d3c2937887e330bc6082f438997c6f47f1f678517e8024b4ac001f565"
+  },
+  "economic_conclusion": "One-third cut to 2027 contracted annual quantity adds replacement-supply and normalized-cash condition to the existing watch. No company revenue, profit or valuation extrapolation. Prior vessel claims remain prior knowledge.",
+  "repo_write_scope": [
+    "research/integrated/decision-coverage-2026-12-14/petronet/decision.json",
+    "research/integrated/decision-coverage-2026-12-14/breadth/LANCER-2026-11-06-results-pages.json",
+    "research/integrated/decision-coverage-2026-12-14/breadth/PETRONET-2026-09-30-results-pages.json",
+    "research/integrated/decision-coverage-2026-12-14/breadth/acquire_prior_sources.py",
+    "research/integrated/decision-coverage-2026-12-14/breadth/build_review_packet.py",
+    "research/integrated/decision-coverage-2026-12-14/breadth/source-manifest.json"
+  ],
+  "other_code_docs_registry_or_frozen_protocol_edits": false
+}

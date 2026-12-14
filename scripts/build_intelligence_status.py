@@ -19,6 +19,8 @@ from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+from marketlab.intelligence_review_coverage import build_review_coverage
+
 IST = timezone(timedelta(hours=5, minutes=30))
 INTEGRATED = "research/integrated/"
 PATHS = {
@@ -644,6 +646,7 @@ def build(repo: Path, cc001_dir: Path, as_of: date, followthrough: Path | None =
             "live_capital_allowed": False, "validated_predictive_edge": False,
             "source_check": "Bytes hashed, not original-source authentication or independent fact review.",
             "cc001": cc_status,
+            "assisted_announcement_review": build_review_coverage(repo, as_of),
             "prospective_health": {"freshness": freshness(health.get("as_of_date"), as_of),
                                    "blockers": health.get("blockers"), "components": health.get("components")},
             "pf001_validation": {"last_session_date": fund.get("last_session_date"),
