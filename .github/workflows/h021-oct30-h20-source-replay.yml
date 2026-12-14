@@ -1,0 +1,38 @@
+name: H021 Oct30 H20 source replay
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/evaluate_h021_oct30_h20_price_only.py'
+      - 'research/prospective/h021/outcomes/2026-10-30-h20-source-only-diagnostic-v1.json'
+      - '.github/workflows/h021-oct30-h20-source-replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.head_ref == 'research/h021-oct30-h20-source-only-20261204'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e '.[dev]'
+      - run: ruff check scripts/evaluate_h021_oct30_h20_price_only.py
+      - name: Replay pinned NSE archives, verify sealed evidence if present
+        run: |
+          set -euo pipefail
+          p=research/prospective/h021/outcomes/2026-10-30-h20-source-only-diagnostic-v1.json
+          if test -f "$p"; then
+            python scripts/evaluate_h021_oct30_h20_price_only.py --verify
+          else
+            python scripts/evaluate_h021_oct30_h20_price_only.py --write
+          fi
+          python -c 'import json,sys; print("H021_REPORT_JSON="+json.dumps(json.load(open(sys.argv[1])),separators=(",",":")))' "$p"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h021-oct30-h20-replayed
+          path: research/prospective/h021/outcomes/2026-10-30-h20-source-only-diagnostic-v1.json
+          if-no-files-found: error
