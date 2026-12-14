@@ -1,0 +1,59 @@
+{
+  "schema": "pinned-failure-evidence-v1",
+  "runtime_commit": "18b7214c19d549c157df7a980c24aa882124baac",
+  "run_id": 49328211543,
+  "run_url": "https://github.com/roylkng/market-research/actions/runs/49328211543",
+  "source_commit": "78ec44e20abe31fd1d00bbdfa9fa65f691df9fe8",
+  "queue_row": {
+    "id": "3cca63e9ced47672c947da2301cfee285b27552efe1c2dc4480b890f271ae48c",
+    "first_seen": "2026-11-07T09:09:27.756880+00:00",
+    "published_at": "2026-11-03T18:33:13+00:00",
+    "payload": {
+      "discovery_row_sha256": "30f730a38faf23014bdc5adbfacc9e8126cc338515bdee3402b281b72bbabc81",
+      "id": "3cca63e9ced47672c947da2301cfee285b27552efe1c2dc4480b890f271ae48c",
+      "initial_state": "PENDING",
+      "isin": "INE647U01026",
+      "lane": "financials",
+      "period_end": "2026-09-30",
+      "published_at": "2026-11-03T18:33:13+00:00",
+      "scope": "STANDALONE",
+      "subject": "Integrated financials",
+      "symbol": "CLEANMAX",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752365_04112026120302_WEB.xml"
+    },
+    "state": "FAILED",
+    "attempts": 2,
+    "updated_at": "2026-12-14T15:57:37.548797+00:00",
+    "detail": "ChangeError: source HTTP request failed (HTTPError, HTTP 404)",
+    "recipe": "ad753bc4b1009e731f396776d7f4baef76610bf8717d44bb68f32a686ccde5cd"
+  },
+  "consolidated_non_substitute": {
+    "id": "6e770c95e3fa96352e2e2ca1e68f26f087f236ea18863e4f7afaf18f6c69fd5a",
+    "payload": {
+      "discovery_row_sha256": "abe31d0d077a674660c79aa3eac62f7ae89da74f954e9db36730d9f0a36670be",
+      "id": "6e770c95e3fa96352e2e2ca1e68f26f087f236ea18863e4f7afaf18f6c69fd5a",
+      "initial_state": "PENDING",
+      "isin": "INE647U01026",
+      "lane": "financials",
+      "period_end": "2026-09-30",
+      "published_at": "2026-11-03T18:33:57+00:00",
+      "scope": "CONSOLIDATED",
+      "subject": "Integrated financials",
+      "symbol": "CLEANMAX",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752370_04112026120356_WEB.xml"
+    },
+    "state": "EXTRACTED",
+    "attempts": 1,
+    "updated_at": "2026-12-14T05:21:10.301816+00:00"
+  },
+  "archive_provenance": {
+    "state_path": "workspace.zip",
+    "zip_sha256": "df741653bbd3b4a7061bfe56d3f7b29bac7b61814c82221daa373877dca6eede",
+    "sqlite_sha256": "40a222b954a8703c5b5817e0d54d4856777eb7311a1eeaa3e3642d3a5a357d07",
+    "sqlite_access": "mode=ro"
+  },
+  "historical_failed_response_body_retained": false,
+  "historical_failed_response_body_note": "The transport contract retained status detail in the queue, not the failed HTTP body. The new 404 body is a separate present-time recheck.",
+  "queue_updated_at_note": "The drain uses its pre-fetch row clock for queue updated_at. This is not an asserted HTTP completion time.",
+  "ledger_mutated": false
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "independent-coverage-lineage-edge-probes-v1",
+  "checked_at_utc": "2026-12-14T17:02:35.619079+00:00",
+  "module_sha256": "f07abf0b4e06dca8411bc4071b33dbe49b6c7f7ded6ff1f8c35006c9a6bb66ed",
+  "tests_sha256": "53cc1c17e996c175e4a1c775108a1d6209226f02d9d4814e68dfe8bcca884063",
+  "cases": [
+    {
+      "case": "recaptured_old_bytes_are_latest_response_without_count_inflation",
+      "passed": true,
+      "counts": {
+        "received_rows": 3,
+        "directly_reviewed_rows": 1,
+        "additional_rows_matched_to_earlier_response_reviews": 0,
+        "rows_with_source_bound_review": 1,
+        "unreviewed_rows": 2,
+        "unreviewed_original_url_present": 1,
+        "original_url_missing": 1,
+        "ambiguous_rows": 0
+      }
+    },
+    {
+      "case": "ambiguous_source_sequence_cannot_carry",
+      "passed": true
+    },
+    {
+      "case": "later_review_is_retained_with_false_predates_flag_no_intraday_claim",
+      "passed": true
+    },
+    {
+      "case": "malformed_source_review_clock_cannot_carry",
+      "passed": true
+    },
+    {
+      "case": "future_source_manifest_cannot_carry",
+      "passed": true
+    },
+    {
+      "case": "duplicate_identical_latest_row_cannot_carry",
+      "passed": true
+    }
+  ],
+  "repository_mutated": false
+}
