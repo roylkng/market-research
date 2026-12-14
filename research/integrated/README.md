@@ -11,9 +11,21 @@
 
 ## Work in progress
 
-### Market transitions and company decisions, 14 December 2026 evening IST
+### Decision coverage and next evidence, 14 December 2026 later evening IST
 
-**Current research handoff:** the [market-transitions packet](market-transitions-2026-12-14/README.md) reviews seven selected new originals from a received NSE response containing 276 announcements and 243 issuers. Approved capacity, commissioned production, contracted demand, operating disruption, completed disposal and actual buyback are separately classified. The other 269 rows remain unreviewed in that board. Six selected disclosures arrived after the close, with no same-session price reaction established.
+**Current research handoff:** the [decision-coverage packet](decision-coverage-2026-12-14/README.md) extends the same retained announcement response from seven to **19 original reviews out of 276 rows**. The remaining work is explicit: **200 usable original URLs await reading and 57 rows need source resolution**. Twelve additional reviews include Petronet, Apollo Hospitals, Black Box, Indigo and capital-structure or operating events. The full queue is searchable in the [interactive board](decision-coverage-2026-12-14/Market_Intelligence_2026-12-14_Decision_Coverage.html). This is not a later live-feed refresh or complete market coverage.
+
+**Elgi:** buyer confirmation closes the gross contractual-payment question for the ₹172.25 crore sale. Parent versus group borrowing movements, subsidiary receivables and two disclosed SBLC balances are now distinguished. Net seller cash, security release and actual debt application remain open. The ₹4 crore historical Hyderabad advance was received by 20 July, with the exact receipt date undisclosed. Priority asset-realization diligence remains.
+
+**Tega:** the June closing confirms USD 270 million of preferences and a separate conditional seller-performance cap of USD 120 million. Pre-closing dividend descriptions do not establish final executed terms. The October listed cash issue involves a distinct Apollo entity and does not establish put extinguishment. Actual ordinary-interest settlement remains an open question. Acquisition and deleveraging watch remains.
+
+**Petronet:** the issuer reports a one-third reduction to 2027 annual contract quantity. The existing 19 November capital-allocation watch gains a dated supply normalization and replacement-economics condition. Existing vessel claims are previously known context. No mechanical company-revenue or earnings reduction is inferred.
+
+**System change:** the existing status reader now exposes source-bound assisted review coverage separately from unchanged CC001 automated acceptance counts. It retains every received row, custody failures, conflicting reviews, missing sources and identity limits. The [18-question ledger](decision-coverage-2026-12-14/question-ledger.json) distinguishes closed facts from historical reconciliation, missing terms and future operating evidence. No new valuation, forecast, return observation, schedule or frozen protocol changed. All earlier performance observations still use the same 14 December close and unchanged original horizons.
+
+### Earlier same-day packet: market transitions and company decisions, 14 December 2026 evening IST
+
+**Earlier same-day handoff, retained for history:** the [market-transitions packet](market-transitions-2026-12-14/README.md) reviews seven selected new originals from a received NSE response containing 276 announcements and 243 issuers. Approved capacity, commissioned production, contracted demand, operating disruption, completed disposal and actual buyback are separately classified. The other 269 rows remain unreviewed in that board. Six selected disclosures arrived after the close, with no same-session price reaction established.
 
 **Elgi Rubber is a new priority asset-realization diligence lead.** It reports a completed ₹172.25 crore land sale, equivalent to 67.01% of September group borrowings. The program was already public. Execution, named buyer and exact tranche consideration are the new evidence in the inspected documents. H1 reported profit is dominated by property gains, and subsidiary funding, security releases and cash-flow classifications remain material. Next: net receipts, tax and prior advances, lender releases, actual repayment and surviving-business cash. This is not a BUY recommendation or an addition of gross sale value to equity.
 

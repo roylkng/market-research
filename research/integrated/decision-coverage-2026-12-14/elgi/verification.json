@@ -1,0 +1,54 @@
+{
+  "schema": "verification-v1",
+  "verified_at_utc": "2026-12-14T15:22:34.837776+00:00",
+  "raw_new_sources_hash_checked": 7,
+  "new_pdfs_count": 6,
+  "visual_checks": [
+    {
+      "file": "apollo-counterparty-2026-12-14.pdf",
+      "pdf_page": 2,
+      "image": "apollo-settlement-verification.png",
+      "checked": "seller,3.25acres,TiruchyRoad,172.25cr,full cash and no further consideration"
+    },
+    {
+      "file": "related-parties-2026-09-30.pdf",
+      "pdf_page": 1,
+      "image": "rpt-guarantees-verification.png",
+      "checked": "lakh unit, opening/closing columns, rows25,26,31,32,33,34"
+    }
+  ],
+  "independent_primary_crosscheck": "Same RPT included in issuer integrated filing PDFp16. Negative loan receipt repeated onp14.",
+  "arithmetic_checks": {
+    "parent_debt_decline": "0.8514",
+    "group_debt_decline": "55.4616",
+    "residual_debt_decline": "54.6102",
+    "guarantee_open": "115.1761",
+    "guarantee_close": "64.9245",
+    "guarantee_decline": "50.2516",
+    "receivable_increase": "6.947"
+  },
+  "limitations": [
+    "No direct title/charge register, bank statement or tax return was obtained.",
+    "No assumption that absence of a separately reported RPT loan row proves no loan activity.",
+    "Apollo receipt retains exchange-row ISIN different from PDF. Used only as transaction counterparty evidence.",
+    "Unresolved0.0001cr rounding difference between parent debt balance movement and cash borrowing lines.",
+    "No new quote, share-count refresh, price reaction, valuation, forecast or return validation."
+  ],
+  "advance_receipt_timing_check": {
+    "issue_id": "HYDERABAD_ADVANCE_RECEIPT_DATE",
+    "status": "CORRECTED_AND_RESOLVED",
+    "trichy_receipt_date": "2026-05-29",
+    "hyderabad_received_by_date": "2026-07-20",
+    "hyderabad_actual_receipt_date": null,
+    "all_advances_certified_as_h1_cash": false,
+    "gross_consideration_not_increased_by_advances": true,
+    "source_capture_clocks_preserved": true
+  },
+  "generation_helper": {
+    "path": "build_delta.py",
+    "sha256": "feb58a06278baaa722a27249160894f00153651af38d20da84b6ca3a3e88d009",
+    "prior_packet_lookup": "Derived from __file__ and repository-relative prior_record path",
+    "private_workspace_path_embedded": false
+  },
+  "helper_portability_checked_at_utc": "2026-12-14T15:27:42.416819+00:00"
+}

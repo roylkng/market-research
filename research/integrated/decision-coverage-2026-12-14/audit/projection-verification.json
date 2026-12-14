@@ -1,0 +1,57 @@
+{
+  "schema": "decision-coverage-projection-check-v1",
+  "scope": "Local reader replay against the retained first-run CC001 inputs, not a fresh CC001 acquisition or a complete decision inventory.",
+  "source_input_directory": "research/integrated/intelligence-activation-2026-12-14/runtime/first-run",
+  "new_company_records": [
+    {
+      "symbol": "ELGIRUBCO",
+      "disposition": "PRIORITY_ASSET_REALIZATION_DILIGENCE",
+      "adapter": "flat_symbol_decision_v1",
+      "source_sha256": "d5322d39f4940d508b854f5b5e6de1f4e7251c3fa8addd6ac8ddf71bb7063dad",
+      "source_cutoff": "2026-12-14T20:23:17.840578+05:30",
+      "price_date": null,
+      "forecast_link": null
+    },
+    {
+      "symbol": "PETRONET",
+      "disposition": "WATCH_CAPITAL_ALLOCATION",
+      "adapter": "flat_symbol_decision_v1",
+      "source_sha256": "9f1691d71bfdd8c7771621a5adc5665d21a67c9f54dbb89306f586f0af852570",
+      "source_cutoff": "2026-12-14T20:30:46.071000+05:30",
+      "price_date": null,
+      "forecast_link": null
+    },
+    {
+      "symbol": "TEGA",
+      "disposition": "ACQUISITION_AND_DELEVERAGING_WATCH",
+      "adapter": "flat_symbol_decision_v1",
+      "source_sha256": "a737114c7317bf0b6f717045021d3bdf909169b882f8f487029923e38859f591",
+      "source_cutoff": "2026-12-14T20:31:37.888012+05:30",
+      "price_date": null,
+      "forecast_link": null
+    }
+  ],
+  "assisted_coverage": {
+    "received_rows": 276,
+    "distinct_symbols": 243,
+    "assisted_reviewed_rows": 19,
+    "unreviewed_rows": 257,
+    "unreviewed_original_url_present": 200,
+    "original_url_missing": 57,
+    "generic_subject_rows": 56,
+    "reviewed_generic_subject_rows": 4,
+    "review_records": 19
+  },
+  "manifest_errors": [],
+  "selected_test_command": "python -m pytest tests/test_intelligence_review_coverage.py tests/test_intelligence_status.py tests/test_rta001.py tests/test_rta001_coverage.py -q",
+  "selected_tests_passed": 51,
+  "ruff_passed": true,
+  "rta_result_path_count": 283,
+  "rta_trial_accounting_records": 219,
+  "rta_source_artifacts": 83,
+  "rta_total_accounted_objects": 302,
+  "rta_summary_sha256": "e31101d72834f5f045b74ceb9e92a1883652eb89401652392d6409d16161849c",
+  "new_realized_return_observation": false,
+  "upstream_source_ledger_mutated": false,
+  "frozen_protocol_changed": false
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "decision-board-audit-v1",
+  "reviewed_at_utc": "2026-12-14T15:36:37.470598+00:00",
+  "status": "NO_OUTSTANDING_MATERIAL_BLOCKER_IN_BOUNDED_REVIEW",
+  "source_hashes": {
+    "question-ledger.json": "9672036df6519fd03c31b5321794f7bcc5a53b53177ab758010dda08bf731c72",
+    "render_board.py": "6ff2ca53ae39dda14a76fd23fdc4b25708b43caa737717c01030d3e5bc28bc37",
+    "Market_Intelligence_2026-12-14_Decision_Coverage.html": "cc8810cf0543483234a83b9ce12cd92aaef9f893d7450b2737d8e1aebf878ef4",
+    "coverage_snapshot.json": "a05b5d382d7c50392e8e847e6b3634ad78f3d2cfd1281ac761a5a2b2c43138fc"
+  },
+  "question_count": 18,
+  "question_state_counts": {
+    "CLOSED_FACT": 6,
+    "RECONCILE_EXISTING_EVIDENCE": 1,
+    "AWAIT_NEW_DISCLOSURE": 3,
+    "AWAIT_OPERATING_OUTCOME": 4,
+    "MISSING_CONTRACT_TERMS": 2,
+    "RECONCILE_IDENTITY": 1,
+    "RESOLVE_SOURCE": 1
+  },
+  "question_evidence_reference_count": 21,
+  "unique_question_evidence_files": 11,
+  "all_question_evidence_exists": true,
+  "repository_source_links_checked": 25,
+  "missing_repository_source_links": [],
+  "link_scope": "Local repository-target resolution verified. Remote main links are expected to become usable after publication and were not independently HTTP-probed in this audit.",
+  "coverage_counts": {
+    "received_rows": 276,
+    "distinct_symbols": 243,
+    "assisted_reviewed_rows": 19,
+    "unreviewed_rows": 257,
+    "unreviewed_original_url_present": 200,
+    "original_url_missing": 57,
+    "generic_subject_rows": 56,
+    "reviewed_generic_subject_rows": 4,
+    "review_records": 19
+  },
+  "embedded_data_matches_source": true,
+  "in_memory_regeneration_matches_file": true,
+  "guard_checks": [
+    {
+      "input_state": "UNREVIEWED_ORIGINAL_AVAILABLE",
+      "reviews_present": true,
+      "unreviewed_fallback_used": true,
+      "passed": true
+    },
+    {
+      "input_state": "ASSISTED_ORIGINAL_REVIEW",
+      "reviews_present": false,
+      "unreviewed_fallback_used": true,
+      "passed": true
+    },
+    {
+      "input_state": "ASSISTED_ORIGINAL_REVIEW",
+      "reviews_present": true,
+      "unreviewed_fallback_used": false,
+      "passed": true
+    }
+  ],
+  "javascript_smoke": {
+    "method": "Node VM with minimal DOM model. Not a real-browser render.",
+    "parse_and_execution": "PASS",
+    "initial_events": 276,
+    "initial_questions": 18,
+    "reviewed_filter": 19,
+    "missing_filter": 57,
+    "available_filter": 200,
+    "petronet_search": 1,
+    "open_questions": 12,
+    "closed_questions": 6,
+    "csv_export_data_lines": 19,
+    "unfilled_link_placeholders": 0
+  },
+  "browser_render": {
+    "performed": false,
+    "attempted": "Installed Playwright with fresh local context and /usr/bin/chromium. No user-session browser used.",
+    "limitation": "The chromium wrapper points to a missing /usr/lib/chromium/chromium executable. Playwright Chromium, Firefox and WebKit cached executables are also absent. No installation attempted."
+  },
+  "factual_temporal_checks": {
+    "elgi_hyderabad_advance": "Received by20July. Exact receipt date remains unspecified. December advances and net cash remain unestablished.",
+    "tega": "Funding, ordinary exit, cash allotment, seller contingency and approval versus enforcement remain distinct. Actual ordinary exit stays open.",
+    "petronet": "2027 delivery quantity cut distinguished from known interruption and vessel claims. No mechanical revenue/earnings haircut.",
+    "prior_performance": "Same14December close explicitly retained. No later observation, realized portfolio return or new skill claim.",
+    "scope_clocks": "18:49:42IST retained response, primary acquisition cutoff20:31:37IST, breadth review20:37:06IST are explicitly separate."
+  },
+  "resolved_findings": [
+    "Closed October question narrowed to what the cash-allotment filing establishes. Actual ordinary exit is a separate open question.",
+    "Narrative notes applied only when coverage state is accepted and at least one review is present. Rejected/unreviewed rows use fallback."
+  ],
+  "repository_files_edited_by_auditor": false
+}

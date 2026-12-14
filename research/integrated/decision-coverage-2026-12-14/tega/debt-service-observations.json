@@ -1,0 +1,189 @@
+{
+  "schema": "TEGA-DATED-DEBT-SERVICE-OBSERVATIONS-v1",
+  "observations": [
+    {
+      "id": "CLOSING_DEBT",
+      "observation_date": "2026-06-01",
+      "statement_date": "2026-06-02",
+      "scope": "Debt acquired on Molycop consolidation as described by management",
+      "currency": "USD",
+      "unit": "million",
+      "value_approx": 838,
+      "type": "MANAGEMENT_REPORTED_CLOSING_AMOUNT",
+      "related_statement": "Initial debt above1050m had been reduced by about220m through closing. Parent INR1500cr financing had already been taken for acquisition financing and expenses.",
+      "evidence": {
+        "source_id": "earnings-transcript-2026-06-01",
+        "pdf_pages": [
+          6
+        ],
+        "prior_packet": false
+      },
+      "limitation": "Do not attribute transaction-funded debt reduction to operating cash. Exact scope and gross-versus-net comparability require reconciliation."
+    },
+    {
+      "id": "JUNE_GROUP_DEBT_RPS",
+      "observation_date": "2026-06-30",
+      "statement_date": "2026-08-13",
+      "scope": "Tega group debt",
+      "currency": "INR",
+      "unit": "crore",
+      "value_approx": 11200,
+      "rps_included_approx": 2600,
+      "type": "MANAGEMENT_REPORTED_APPROXIMATE",
+      "evidence": {
+        "source_id": "earnings-transcript-2026-08-13",
+        "pdf_pages": [
+          9
+        ],
+        "prior_packet": false
+      },
+      "limitation": "This confirms broad inclusion at June. It is not a precise September instrument carrying-value bridge."
+    },
+    {
+      "id": "JUNE_MOLYCOP_NET_DEBT",
+      "observation_date": "2026-06-30",
+      "statement_date": "2026-08-13",
+      "scope": "Molycop management net-debt measure",
+      "currency": "USD",
+      "unit": "million",
+      "value": 672,
+      "type": "MANAGEMENT_REPORTED",
+      "evidence": {
+        "source_id": "earnings-transcript-2026-08-13",
+        "pdf_pages": [
+          9
+        ],
+        "prior_packet": false
+      },
+      "limitation": "RPS inclusion and exact measurement perimeter not established."
+    },
+    {
+      "id": "SEPTEMBER_MOLYCOP_NET_DEBT",
+      "observation_date": "2026-09-30",
+      "statement_date": "2026-11-05",
+      "scope": "Molycop management net-debt measure",
+      "currency": "USD",
+      "unit": "million",
+      "value": 965.3,
+      "type": "MANAGEMENT_REPORTED_PRIOR_PACKET",
+      "new_finding": false,
+      "evidence": {
+        "source_id": "earnings-transcript-2026-11-05",
+        "pdf_pages": [
+          7
+        ],
+        "prior_packet": true
+      },
+      "limitation": "Do not turn the numerical difference from June into cash burn or new borrowing without RPS, FX and perimeter reconciliation."
+    },
+    {
+      "id": "MOLYCOP_TEN_MONTH_SERVICE_GUIDANCE",
+      "statement_date": "2026-08-13",
+      "scope": "Molycop10month period",
+      "currency": "USD",
+      "unit": "million",
+      "value_approx": 70,
+      "measure": "interest AND principal",
+      "type": "MANAGEMENT_GUIDANCE",
+      "actual_cash_paid": null,
+      "evidence": {
+        "source_id": "earnings-transcript-2026-08-13",
+        "pdf_pages": [
+          11
+        ],
+        "prior_packet": false
+      },
+      "limitation": "Not interest expense alone, not actual repayment and not a group all-in financing bill."
+    },
+    {
+      "id": "SEPARATE_TEGA_FINANCE_COST_GUIDANCE",
+      "statement_date": "2026-08-13",
+      "scope": "Separate Tega finance-cost response following Molycop response",
+      "currency": "INR",
+      "unit": "crore",
+      "range": [
+        110,
+        120
+      ],
+      "type": "MANAGEMENT_GUIDANCE_WITH_SCOPE_CAVEAT",
+      "evidence": {
+        "source_id": "earnings-transcript-2026-08-13",
+        "pdf_pages": [
+          11
+        ],
+        "prior_packet": false
+      },
+      "limitation": "The sentence does not independently restate the perimeter. It must not be read as consolidated group all-in finance cost."
+    },
+    {
+      "id": "STATUTORY_FINANCE_COST",
+      "observation_date": "2026-09-30",
+      "scope": "Consolidated accrual finance cost",
+      "currency": "INR",
+      "unit": "crore",
+      "june_quarter": 116.708,
+      "september_quarter": 291.899,
+      "half_year": 408.607,
+      "type": "SIGNED_RESULTS_PRIOR_SOURCE",
+      "evidence": {
+        "source_id": "results-2026-11-05",
+        "pdf_pages": [
+          15
+        ],
+        "prior_packet": true
+      },
+      "limitation": "June quarter includes one Molycop month, September three. Quarter growth is not a clean financing deterioration test and is not cash paid."
+    },
+    {
+      "id": "OCTOBER_REPAYMENT",
+      "observation_date": "2026-10",
+      "statement_date": "2026-11-05",
+      "scope": "Listed Tega term-loan prepayment",
+      "currency": "INR",
+      "unit": "crore",
+      "value": 100,
+      "type": "MANAGEMENT_REPORTED_PRIOR_PACKET",
+      "new_finding": false,
+      "reported_funding": "proceeds of preferential issue",
+      "evidence": {
+        "source_id": "earnings-transcript-2026-11-05",
+        "pdf_pages": [
+          6
+        ],
+        "prior_packet": true
+      },
+      "limitation": "Do not count as operating-funded. Do not force-reconcile to the separate exact95.399939cr allotment amount."
+    }
+  ],
+  "cash_availability": {
+    "current_post_acquisition_map_complete": false,
+    "historical_observation": "FY2026 consolidated note13 calls bank balances in cash equivalents unrestricted for withdrawal and usage. Note14 identifies INR69.46m bank-guarantee security within other bank balances.",
+    "financial_period_end": "2026-03-31",
+    "security_inr_million": 69.46,
+    "security_inr_crore": 6.946,
+    "evidence": {
+      "source_id": "annual-report-fy2026",
+      "pdf_pages": [
+        234
+      ],
+      "prior_packet": false
+    },
+    "limitation": "Pre-Molycop data. Withdrawal access is not a certification of remittance to the listed parent. No March restriction amount subtracted from September cash.",
+    "needed": [
+      "September entity and currency cash schedule",
+      "Lender restrictions and cash sweeps",
+      "Dividend and intercompany remittance capacity",
+      "Country or minority consent restrictions",
+      "Cash claims senior to parent distribution"
+    ]
+  },
+  "unchanged_prior_cash_bridge": {
+    "selected_h1_group_residual_inr_crore": 170.971,
+    "ex_working_capital_residual_inr_crore": -57.632,
+    "parent_residual_inr_crore": -43.138,
+    "new_finding": false,
+    "basis": "Prior cash-bridge.json preserved, not recalculated as a new discovery."
+  },
+  "future_test": "Demonstrated recurring operating cash after tax, maintenance capex and financing, reconciled to debt movement excluding new equity, refinancing, FX, acquisition accounting and working-capital timing.",
+  "operating_funded_deleveraging_established": false
+}

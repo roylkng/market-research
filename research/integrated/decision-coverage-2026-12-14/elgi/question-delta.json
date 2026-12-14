@@ -1,0 +1,69 @@
+{
+  "schema": "research-question-delta-v1",
+  "prior_record": "research/integrated/market-transitions-2026-12-14/elgi/decision.json",
+  "prior_commit": "a1d48fb38e9321cdada21a97b752bed684543bb4",
+  "updates": [
+    {
+      "question_id": "GROSS_CONSIDERATION_PAID",
+      "prior_state": "Seller completion filing reports total consideration in received field. No independent buyer settlement confirmation in prior packet.",
+      "new_state": "Buyer original corroborates same seller, property, acreage, deed date and price and says full cash settled with no further consideration.",
+      "status": "CLOSED_WITHIN_CONTRACTUAL_GROSS_SCOPE",
+      "source": "apollo-counterparty-2026-12-14.pdf",
+      "pdf_page": 2,
+      "does_not_close": [
+        "fresh cash versus earlier advances",
+        "seller tax/costs/escrow",
+        "unrestricted funds",
+        "debt repayment"
+      ]
+    },
+    {
+      "question_id": "HISTORICAL_CASH_AND_DEBT_ALLOCATION",
+      "prior_state": "Group H1 borrowings fell55.4616cr, disposal cash55.5883cr. Parent versus subsidiary allocation unbridged.",
+      "new_state": "Parent debt fell0.8514cr. Residual group-minus-parent fall54.6102cr. Named prior sales total55.5cr. Their disclosed advances total14.06cr within those amounts:10.06cr received29May and4cr received by20July, with the latter exact receipt date undisclosed. All14.06cr is not certified as H1 cash.",
+      "status": "PARTIAL_FACTUAL_BRIDGE_CLOSED",
+      "source": [
+        "results-2026-11-12.pdf",
+        "sale-agreement-2026-05.pdf",
+        "sale-agreement-2026-07.pdf",
+        "hyderabad-completion-2026-09-09.pdf"
+      ],
+      "remaining": "No attribution of specific sale proceeds to particular lender or subsidiary. Exact Hyderabad advance receipt date remains undisclosed."
+    },
+    {
+      "question_id": "OVERSEAS_SUPPORT_SCOPE",
+      "prior_state": "March guarantees and Q2 interest reversals retained. September guarantee and trade-receivable scope not reconciled.",
+      "new_state": "Two disclosed SBLC guarantee balances total64.9245cr at September versus115.1761cr opening. USA/Brazil trade receivables rise6.947cr to12.769cr. H1 interest reversed3.363cr.",
+      "status": "HISTORICAL_SCOPE_UPDATED_SUPPORT_CESSATION_NOT_ESTABLISHED",
+      "source": "related-parties-2026-09-30.pdf",
+      "pdf_page": 1,
+      "table_rows": [
+        25,
+        26,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "question_id": "SUBSIDIARY_LOAN_CASH_CLASSIFICATION",
+      "prior_state": "Signed cash flow has negative53.595cr loan-repayment line equal to impairment.",
+      "new_state": "Additional issuer integrated filing repeats the negative receipt and reports zero advances. Reviewed RPT does not provide an entity loan roll-forward.",
+      "status": "UNRESOLVED_AFTER_ADDITIONAL_PRIMARY_EVIDENCE",
+      "source": "integrated-filing-2026-09-30.pdf",
+      "pdf_pages": [
+        13,
+        14,
+        16
+      ]
+    },
+    {
+      "question_id": "DECEMBER_NET_CASH_AND_DEBT_APPLICATION",
+      "prior_state": "Unresolved at original evening disclosure.",
+      "new_state": "Gross contractual settlement corroborated. Seller net cash, tax/security releases and actual debt application remain undisclosed in reviewed originals. The transaction is only hours old.",
+      "status": "NOT_YET_RESOLVED_BY_AVAILABLE_CONTEMPORANEOUS_EVIDENCE",
+      "remaining": "Next issuer use-of-proceeds or lender/charge release disclosure, rating update with debt bridge, then next signed results and parent/subsidiary cash-flow reconciliation. No schedule asserted."
+    }
+  ]
+}
