@@ -1,6 +1,6 @@
 {
   "engine": "CC001-DECISION-CONTEXT-v1",
-  "as_of": "2026-12-14T17:29:59.510762+00:00",
+  "as_of": "2026-12-15T11:44:26.785752+00:00",
   "policy": {
     "years": 5,
     "price_return_hurdle": 0.15,
@@ -19,12 +19,144 @@
   "cards": [
     {
       "identity": {
+        "symbol": "63MOONS",
+        "isin": "INE111B01023",
+        "scope": "CONSOLIDATED"
+      },
+      "context_observed_at": "2026-12-15T11:44:21.564509+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
+      "input_context_sha256": "fbaec50cc536a3de9fcdd0cdb76fb24c30180142675df9a774930fe00eb6cb36",
+      "source_review_status": "UNREVIEWED",
+      "category": "EVIDENCE_BLOCKED",
+      "next_decisive_check": "Resolve the listed source/accounting/basis blockers before interpreting the earnings multiple.",
+      "comparison_period": {
+        "period_start": "2026-04-01",
+        "period_end": "2026-09-30",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752830_04112026060447_WEB.xml",
+        "raw_sha256": "649b4030b072ead061d27b8a5a284c75e0d4b8d93ade77011e3e4b5b87c30bd0",
+        "known_at": "2026-12-15T11:44:18.007251+00:00"
+      },
+      "reported_revenue_growth_yoy": null,
+      "reported_owner_profit_growth_yoy": null,
+      "quote": {
+        "price": 921.3,
+        "currency": "INR",
+        "quoted_at": null,
+        "session_date": "2026-12-15",
+        "timestamp_precision": "SESSION_DATE_ONLY_NO_INVENTED_INTRADAY_TIME",
+        "observed_at": "2026-12-15T11:44:20.551270+00:00",
+        "identity": {
+          "symbol": "63MOONS",
+          "isin": "INE111B01023",
+          "scope": "CONSOLIDATED"
+        },
+        "price_type": "OFFICIAL_SESSION_CLOSE_NOT_EXECUTABLE_QUOTE",
+        "stale": false,
+        "raw_sha256": "6e81fc78cb52d325279e9b60a94e73b168f5961066afadba5b2be2b98e407bed",
+        "csv_sha256": "7b43f6710d583236a6a2b1031408c39795c7aac0688f380126f267490b029329",
+        "source_line": 50,
+        "source_row": {
+          "TradDt": "2026-12-15",
+          "BizDt": "2026-12-15",
+          "Sgmt": "CM",
+          "Src": "NSE",
+          "FinInstrmTp": "STK",
+          "FinInstrmId": "11868",
+          "ISIN": "INE111B01023",
+          "TckrSymb": "63MOONS",
+          "SctySrs": "EQ",
+          "XpryDt": "",
+          "FininstrmActlXpryDt": "",
+          "StrkPric": "",
+          "OptnTp": "",
+          "FinInstrmNm": "63 MOONS TECHNOLOGIES LTD",
+          "OpnPric": "954.70",
+          "HghPric": "974.90",
+          "LwPric": "917.00",
+          "ClsPric": "921.30",
+          "LastPric": "920.00",
+          "PrvsClsgPric": "952.00",
+          "UndrlygPric": "",
+          "SttlmPric": "921.30",
+          "OpnIntrst": "",
+          "ChngInOpnIntrst": "",
+          "TtlTradgVol": "364106",
+          "TtlTrfVal": "342602983.25",
+          "TtlNbOfTxsExctd": "13268",
+          "SsnId": "F1",
+          "NewBrdLotQty": "1",
+          "Rmks": "",
+          "Rsvd1": "",
+          "Rsvd2": "",
+          "Rsvd3": "",
+          "Rsvd4": ""
+        },
+        "live_capital_allowed": false,
+        "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
+        "archive_probes": [],
+        "coverage": "MOST_RECENT_RETRIEVED_FILE_WITHIN_7_DAYS_NOT_VERIFIED_TRADING_CALENDAR",
+        "primary_quote_endpoint_error": "NSE quote_equity failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/quote-equity?symbol=63MOONS"
+      },
+      "reported_annual_diluted_eps": null,
+      "reported_reference_pe": null,
+      "reported_trailing_cash": {
+        "status": "MISSING_INPUT",
+        "cfo_crore": null,
+        "specified_capex_crore": null,
+        "cfo_less_specified_capex_crore": null,
+        "limits": "Reported cross-document cash diagnostic, not normalized parent-distributable free cash flow."
+      },
+      "sensitivity": null,
+      "accounting_checks": [
+        {
+          "period_start": "2026-04-01",
+          "period_end": "2026-09-30",
+          "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752830_04112026060447_WEB.xml",
+          "raw_sha256": "649b4030b072ead061d27b8a5a284c75e0d4b8d93ade77011e3e4b5b87c30bd0",
+          "name": "owner_plus_minority_equals_group_pat",
+          "status": "EXACT",
+          "residual_crore": 0.0,
+          "tolerance_crore": 0.00015,
+          "withheld_fields": []
+        },
+        {
+          "period_start": "2026-07-01",
+          "period_end": "2026-09-30",
+          "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752830_04112026060447_WEB.xml",
+          "raw_sha256": "649b4030b072ead061d27b8a5a284c75e0d4b8d93ade77011e3e4b5b87c30bd0",
+          "name": "owner_plus_minority_equals_group_pat",
+          "status": "EXACT",
+          "residual_crore": 0.0,
+          "tolerance_crore": 0.00015,
+          "withheld_fields": []
+        }
+      ],
+      "blockers": [
+        "No supported full-year financial period. Interim earnings were not annualized.",
+        "Positive reported annual diluted EPS is missing."
+      ],
+      "observations": [],
+      "annual_evidence": null,
+      "live_capital_allowed": false,
+      "buy_approved": false,
+      "limits": [
+        "Reported earnings are not normalized owner earnings.",
+        "An empty exchange action response is not proof of no issuance, dilution or restatement.",
+        "Share-basis adjustments, fully diluted shares and cash restrictions still require review.",
+        "Reverse-hurdle scenarios omit dividends, taxes and transaction costs and assume unchanged EPS comparability.",
+        "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
+        "Research triage under explicit assumptions, not an investment ranking or a forecast."
+      ],
+      "decision_context_sha256": "6c66e1778f4d95030a66ed84f2f7740d2233335cd8c17e79cccdf5161d357d34"
+    },
+    {
+      "identity": {
         "symbol": "AAKASH",
         "isin": "INE087Z01024",
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-11-07T18:52:19.674713+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "ad0efc8bbf5d66fb45b2ee00c05547cf4a555b6cb6a551c6cb6ccfd380702070",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -240,7 +372,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "b364a2ea91e22b7df1bcca38f9d37956042b63fc723fdba1b43d60689fcab944"
+      "decision_context_sha256": "809ff9b7ec80979c3de43caa949d498f2ca68d40b9eb07f655a0eb0b5d36de42"
     },
     {
       "identity": {
@@ -249,7 +381,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-13T20:48:59.197019+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "31a27b3deb9a57de911040f13a5c34e2fabfb2c3cbb6b37d83db86eddac9ae8a",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -385,7 +517,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "9146feba806c44a7a8e9917331573b7586f4efb491db741ead486ac809aadec7"
+      "decision_context_sha256": "d3eaebd197d35a95b75fc5fb5afa729f8dd33ac119b3218ddb7c8afb8ba04b4e"
     },
     {
       "identity": {
@@ -394,7 +526,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T20:07:48.988920+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "0ff760d3545374e26a3bf08fa188b82480e4e6f8c5ee6bc72876651ab7f31e0e",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -614,7 +746,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "b91a7f39d75aebadf5c676f52b0ddae9e03d54ecf5aac51c24a7b848aff86e21"
+      "decision_context_sha256": "6c69a0626a95efdf8b719d03612326d14ed7d6832455de76a766997e9f506df4"
     },
     {
       "identity": {
@@ -623,7 +755,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-13T05:45:12.577427+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "c3c6106115af3c13111d1c0bd48173596b08471f50938719887ac364c3b91ac1",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -755,7 +887,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "7c70d18a06efc5c5935f6b252c02c858874eaa864a76b7c76629caf1085be08c"
+      "decision_context_sha256": "ad524a215d0cec7cd40ece7f5a962e54c4810e06069731f5dd48cbcca0c91522"
     },
     {
       "identity": {
@@ -764,7 +896,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-13T05:45:16.121911+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "0c1de627522787c009f30442b48f78561dd77d97ca4dccab4569d863ebbe0760",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -896,7 +1028,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "17525343c5c7d292157c0def43156d60280108e6e297c61c2cfb71287bbfa447"
+      "decision_context_sha256": "89c6facc67709503326afcfe9ed165ec892cc7e35a197670409cba0adec78492"
     },
     {
       "identity": {
@@ -905,7 +1037,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T19:05:25.158722+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "a006a323cb9a6b95ad32b87442eed38552db238149317110eb82dbfd44a0c8ca",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -1050,7 +1182,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "67ed1b65c0fd62108434ef31213d5d403439983ac73562bdf9f3b2ed85e61ef3"
+      "decision_context_sha256": "501a7957a294272e15a02e1adb7ce50eb551d7c231cdfbd5504640e7c01c40c3"
     },
     {
       "identity": {
@@ -1059,7 +1191,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-11-07T20:07:54.765150+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "cfaf1e62aa838b66fe20d6a37dba524939c76159e72c4a59a9bf255e1f88df1e",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -1273,7 +1405,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "93f53045f6be82ae9f8d52db8fc3bbacf131792f903e76d93ad218c6421a2ca9"
+      "decision_context_sha256": "d3fc12047019e48c93a5aa4b8a182113c1f57814463828dee23929f89ff95057"
     },
     {
       "identity": {
@@ -1282,7 +1414,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-13T20:49:02.662830+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "875207e78165ce2a00c20ffec02d93334fe5b4b19e0d128021499f34399deb19",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -1426,7 +1558,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "77f7dfc05af092379bd16bc7caa1f43d5d20d5bc314946006462ed9c98c57106"
+      "decision_context_sha256": "19607af4387edb51c9d4983dedfae7949b888328cab788666410785bb53eb167"
     },
     {
       "identity": {
@@ -1435,7 +1567,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T20:07:59.013022+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "a5b118eeaa9db925616c44dac89b41d6577e7dabfe2d5907c9fb97ba3530ce3c",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -1621,7 +1753,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "75799cb33eec7c1368dc00bc15d81353cb4c22992c2eb0faaf775e3436775876"
+      "decision_context_sha256": "b181e9c933ad504b7c7922c7a660a8e1cb240de42637484870a826bc940db0f5"
     },
     {
       "identity": {
@@ -1630,7 +1762,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T18:52:23.895587+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "ebd1f688dc6b6dc45f5b367a2c50ebb5f99bcfd05b04599fb333286a1726b822",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -1844,7 +1976,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "124f99f295bb0a4585ba0be236c11e1b322a659764d6805157d24529a7c07e7f"
+      "decision_context_sha256": "375710d8e0768b7318397a92013e45bdac5222f533be9bc6791684d6ccd43ca8"
     },
     {
       "identity": {
@@ -1853,7 +1985,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T18:52:28.161474+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "5fcefd45df940b95eee06e2ae2eb548046601b365cd747cd26a767bd2d589854",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -2072,7 +2204,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "259aadb2d87b50d918b5da65338c884de5217c2fc477b8be20f61ff7828909c0"
+      "decision_context_sha256": "cf6ecd77293efcd3130da61e3c07be29c119edd8fc7eec200a70436531799735"
     },
     {
       "identity": {
@@ -2081,7 +2213,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-11-26T23:21:58.928581+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "e6942eea890ffd994b54341a2944cfdc1547493d361607f0f1b615d351215f17",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -2210,7 +2342,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "8a13ca951a51dfe51c878eda2a540e368c4176f323caf294041d5c4a730f8820"
+      "decision_context_sha256": "82dadcec2fefd8463db589d27573bee0cb76a90b495521f30a99bb7ef95fd2af"
     },
     {
       "identity": {
@@ -2219,7 +2351,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T05:21:33.670060+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "2ac66ac170e1cc3a52a715ddfc765e9194504a52c3970cca0ce9dd3c436ea3c5",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -2363,7 +2495,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "c953bfe8ce88ce2b7f382da7c8f210ae20f2e43f19c591100503d5ff29378e63"
+      "decision_context_sha256": "232a0d8fe56f67ee49a18dd4a9b2cadf2ca3c3057113a5e3afca4597eefda902"
     },
     {
       "identity": {
@@ -2372,7 +2504,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-11-07T20:59:21.671604+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "0610a94a8c070ed03ad65fe617176642e975a06ccc3d65efc3442f32d7d0eab6",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -2588,7 +2720,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "3bb8b2d56cd86fcff2809b21a97f3951ec5581902fe5e2978230436af520dd7a"
+      "decision_context_sha256": "20f579e5ef76ebddeb47c13945690f9c5961aef2d32d02797d21fbe69b311ec6"
     },
     {
       "identity": {
@@ -2597,7 +2729,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-12-13T05:45:19.057949+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "159bdfa7c981611e4fd270662ab400a9d8e6082a1940c25d327b496816960afe",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -2729,7 +2861,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "c2afa26beda9f72f0306f26480b625fb27eed293e0754803774771b2a8c3fbbd"
+      "decision_context_sha256": "5811399ff900a62ece6278e295234f3363ed4ea96342f5220859691e5f39ca06"
     },
     {
       "identity": {
@@ -2738,7 +2870,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-11-07T20:59:26.702593+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "7d81157dedc176d26eed33890b230d945f5516496688eb8d495401d382980d61",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -2954,7 +3086,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "e92ca8d989510d91a6dd42fdd093b59a84044ce5dcb1ab06bf2b44ddd229e527"
+      "decision_context_sha256": "1df3d8c3c37f9a79bb5acbe0e93c9494d9289a1af72cecd16e6bb3b8a4f85130"
     },
     {
       "identity": {
@@ -2963,7 +3095,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-13T20:49:05.986402+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "96f0f6c5fe75ad3d332eb9a9eac456a0398a8808b862833adaf93ece7788fcb0",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -3107,7 +3239,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "be5adfba68f8fcf1b699a03c1a143b5e2e2eb6963e1f54e42fbd59d6a9217989"
+      "decision_context_sha256": "5011ac1b4693a6b6ee2aeef1737c8aa11b9cb571ab4f215929162fb225b7c04e"
     },
     {
       "identity": {
@@ -3116,7 +3248,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T15:58:09.311468+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "ac16ee7b8cdef2ccdc541931fcc882898201046e8ec04ba8cc39e7bce06391de",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -3239,7 +3371,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "8df17aa9afd1059184452855f1bb740ef7121db3efd91a495f43258b5bf73d47"
+      "decision_context_sha256": "9a29225447b8a10528d8a988e4040eefa46c4aa77d82c7cea9a3c29275c07189"
     },
     {
       "identity": {
@@ -3248,7 +3380,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T17:29:51.370479+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "a89713354ee775df68f64689a25b41b6e0b610de266f0de90a7a6c7cd909b5bb",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -3371,7 +3503,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "9b9e6655b69ce31f576698476aafc4da89223292a97ecf8ec6303a0e1a5c98d3"
+      "decision_context_sha256": "ce56a58b53b9b8f074ff03c75566e061dc035e7b00c2f27ac7139038853f3843"
     },
     {
       "identity": {
@@ -3380,7 +3512,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-08T19:12:37.572638+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "5757628f424ebb9745e8f8f17c0518ebbdb28c8135f388914e2af3f5270ce1c0",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -3590,7 +3722,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "154a54574d269fdd938b95aff5bed296ce2334e39f2879f5021a0b342ec3a43b"
+      "decision_context_sha256": "dbc3ced7c94d91d318717ed57930f5246c791cdbe69da56e250ce96e3f7cc98e"
     },
     {
       "identity": {
@@ -3599,7 +3731,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T19:05:30.207789+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "85bc2be95f46d75b306f00326557205e63e6f701cee6e1ba0d86724a6dc70993",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -3833,7 +3965,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "1c9c3185aaaaaceda8e1403e1b79d04071e4998dcd0aeefc09bd83e239721b62"
+      "decision_context_sha256": "9f0f1388d996a5db6a7e0f61f7396bd12fe0aa075710aacdf7f1db54ea73731a"
     },
     {
       "identity": {
@@ -3842,7 +3974,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T19:05:34.664676+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "d41f0656f4bbb1f278e74bbd17397e4411d3515fe6d60a665e3b0a6647561fa2",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -4086,7 +4218,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "9a5563a1dded12dd1090bbe3b15ad14558d0ebb1e15472a533861d3ec3beb95c"
+      "decision_context_sha256": "07ddac7166a62915a6d5ef6f361ab5a5bd4939865e3c9cd4149d8a2bc0064f10"
     },
     {
       "identity": {
@@ -4095,7 +4227,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-07T20:59:32.087596+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "d489ff7acdd8c706ea128f531ee0ac9333cfd320518575329dc21acac25d04af",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -4336,7 +4468,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "b6b2a9cbcf3d5bc8fc839ea02cf0fae60a121c92f90754644777abaf9503416a"
+      "decision_context_sha256": "10d586ed93d411d642c537a00a594e3ee8a8e3707ff3ca5f581570b4be790560"
     },
     {
       "identity": {
@@ -4345,7 +4477,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T05:21:37.362747+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "0cb0d5f7d042dfdcbb2be2d6b8473b4a7ec39e5af3d6a476f1ead3f6c7ae4ee9",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -4481,7 +4613,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "a022f5bcd0367e85819f57bd388c96c565aedc0ce9edcafecc1067f8c5241425"
+      "decision_context_sha256": "841997bf0c581527edbd9c31ee1bec2e8c755a877bc51b62e3e14ad9c405f4f7"
     },
     {
       "identity": {
@@ -4490,7 +4622,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-11-26T23:22:02.369296+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "71db86d864ccab5085887e07a95d090367cf8ad5f97e54588c8fa212da8f858e",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -4557,7 +4689,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "12ca29c79a65c7b4ff1afdb7ee40d7263d8653f1cc1c76f30a969679811746f7"
+      "decision_context_sha256": "51acf720b3558fc335bcf66be5678fc46b0998de75f43e84545cf83a0d17f21e"
     },
     {
       "identity": {
@@ -4566,7 +4698,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-08T19:12:40.711495+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "d9034780c5ee51db674a4c108052e38a194ffcf37bb5563c7928552caa2b7d20",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -4776,7 +4908,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "ed8252a127b6d54c6d0288fd36a9b32488d9f5e0b28b67509ba634e725e6de60"
+      "decision_context_sha256": "3a0ec05c1a0c961fc2c32f3dc79a0f19e1e1071a2c16678143725b972bb9978e"
     },
     {
       "identity": {
@@ -4785,7 +4917,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T05:21:41.107890+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "0f703790d0c10f817825b20a004cbc644df9689656c2cffcebd8dfcf5417b4a8",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -4921,7 +5053,147 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "c267f6a65c10759174a5a7926ad6099fbee23c7c73e947ccd769cfb4c8db1fe1"
+      "decision_context_sha256": "e08011539ba638c171e790f8b1a93ddf9b53550b01f0d8c0554d7840463a3461"
+    },
+    {
+      "identity": {
+        "symbol": "ASHIANA",
+        "isin": "INE365D01021",
+        "scope": "CONSOLIDATED"
+      },
+      "context_observed_at": "2026-12-15T11:44:23.932845+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
+      "input_context_sha256": "a15d30556b0854b1a22e34342a843944f1f8b69affd0c13e906e04801524454b",
+      "source_review_status": "UNREVIEWED",
+      "category": "EVIDENCE_BLOCKED",
+      "next_decisive_check": "Resolve the listed source/accounting/basis blockers before interpreting the earnings multiple.",
+      "comparison_period": {
+        "period_start": "2026-04-01",
+        "period_end": "2026-09-30",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752877_04112026061910_WEB.xml",
+        "raw_sha256": "90631c8709a4e58bbc25a964afcf53cea760125b2baee1932b989be1f29ab4bf",
+        "known_at": "2026-12-15T11:44:21.566151+00:00"
+      },
+      "reported_revenue_growth_yoy": null,
+      "reported_owner_profit_growth_yoy": null,
+      "quote": {
+        "price": 357.75,
+        "currency": "INR",
+        "quoted_at": null,
+        "session_date": "2026-12-15",
+        "timestamp_precision": "SESSION_DATE_ONLY_NO_INVENTED_INTRADAY_TIME",
+        "observed_at": "2026-12-15T11:44:20.551270+00:00",
+        "identity": {
+          "symbol": "ASHIANA",
+          "isin": "INE365D01021",
+          "scope": "CONSOLIDATED"
+        },
+        "price_type": "OFFICIAL_SESSION_CLOSE_NOT_EXECUTABLE_QUOTE",
+        "stale": false,
+        "raw_sha256": "6e81fc78cb52d325279e9b60a94e73b168f5961066afadba5b2be2b98e407bed",
+        "csv_sha256": "7b43f6710d583236a6a2b1031408c39795c7aac0688f380126f267490b029329",
+        "source_line": 336,
+        "source_row": {
+          "TradDt": "2026-12-15",
+          "BizDt": "2026-12-15",
+          "Sgmt": "CM",
+          "Src": "NSE",
+          "FinInstrmTp": "STK",
+          "FinInstrmId": "24403",
+          "ISIN": "INE365D01021",
+          "TckrSymb": "ASHIANA",
+          "SctySrs": "EQ",
+          "XpryDt": "",
+          "FininstrmActlXpryDt": "",
+          "StrkPric": "",
+          "OptnTp": "",
+          "FinInstrmNm": "ASHIANA HOUSING LTD",
+          "OpnPric": "363.05",
+          "HghPric": "363.05",
+          "LwPric": "356.00",
+          "ClsPric": "357.75",
+          "LastPric": "357.65",
+          "PrvsClsgPric": "363.05",
+          "UndrlygPric": "",
+          "SttlmPric": "357.74",
+          "OpnIntrst": "",
+          "ChngInOpnIntrst": "",
+          "TtlTradgVol": "13852",
+          "TtlTrfVal": "4962588.70",
+          "TtlNbOfTxsExctd": "785",
+          "SsnId": "F1",
+          "NewBrdLotQty": "1",
+          "Rmks": "",
+          "Rsvd1": "",
+          "Rsvd2": "",
+          "Rsvd3": "",
+          "Rsvd4": ""
+        },
+        "live_capital_allowed": false,
+        "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
+        "archive_probes": [],
+        "coverage": "MOST_RECENT_RETRIEVED_FILE_WITHIN_7_DAYS_NOT_VERIFIED_TRADING_CALENDAR",
+        "primary_quote_endpoint_error": "NSE quote_equity failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/quote-equity?symbol=ASHIANA"
+      },
+      "reported_annual_diluted_eps": null,
+      "reported_reference_pe": null,
+      "reported_trailing_cash": {
+        "status": "MISSING_INPUT",
+        "cfo_crore": null,
+        "specified_capex_crore": null,
+        "cfo_less_specified_capex_crore": null,
+        "limits": "Reported cross-document cash diagnostic, not normalized parent-distributable free cash flow."
+      },
+      "sensitivity": null,
+      "accounting_checks": [
+        {
+          "period_start": "2026-04-01",
+          "period_end": "2026-09-30",
+          "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752877_04112026061910_WEB.xml",
+          "raw_sha256": "90631c8709a4e58bbc25a964afcf53cea760125b2baee1932b989be1f29ab4bf",
+          "name": "owner_plus_minority_equals_group_pat",
+          "status": "FAIL",
+          "residual_crore": -64.14,
+          "tolerance_crore": 0.015,
+          "withheld_fields": [
+            "owner_pat",
+            "minority_pat"
+          ]
+        },
+        {
+          "period_start": "2026-07-01",
+          "period_end": "2026-09-30",
+          "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1752877_04112026061910_WEB.xml",
+          "raw_sha256": "90631c8709a4e58bbc25a964afcf53cea760125b2baee1932b989be1f29ab4bf",
+          "name": "owner_plus_minority_equals_group_pat",
+          "status": "FAIL",
+          "residual_crore": -51.03,
+          "tolerance_crore": 0.015,
+          "withheld_fields": [
+            "owner_pat",
+            "minority_pat"
+          ]
+        }
+      ],
+      "blockers": [
+        "No supported full-year financial period. Interim earnings were not annualized.",
+        "Positive reported annual diluted EPS is missing."
+      ],
+      "observations": [
+        "At least one source period has inconsistent or rounding-unverified profit attribution. Affected owner-growth and trailing-profit calculations are withheld."
+      ],
+      "annual_evidence": null,
+      "live_capital_allowed": false,
+      "buy_approved": false,
+      "limits": [
+        "Reported earnings are not normalized owner earnings.",
+        "An empty exchange action response is not proof of no issuance, dilution or restatement.",
+        "Share-basis adjustments, fully diluted shares and cash restrictions still require review.",
+        "Reverse-hurdle scenarios omit dividends, taxes and transaction costs and assume unchanged EPS comparability.",
+        "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
+        "Research triage under explicit assumptions, not an investment ranking or a forecast."
+      ],
+      "decision_context_sha256": "d0bbe0f8110294deba89984f9f25dfc574a510b844dec3dcb152e5b56ad1ae01"
     },
     {
       "identity": {
@@ -4930,7 +5202,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T15:58:11.861754+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "9ab61a852ff34c7c22ff2b412aa5c40589ef11eb2358c6a72d1c8578002b110c",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -5053,7 +5325,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "dccdc4aa16e3d673027cbfe4ee0b6cbfd9ad04b1f50dabc3567966d213e55a04"
+      "decision_context_sha256": "19ba9fa426eca2d9db4707fa04451a66e424e8df730c4dfba75cc15aa585a542"
     },
     {
       "identity": {
@@ -5062,7 +5334,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-08T19:12:45.217425+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "e2c8e1d14718be134bc1dba21cf32023f3c88c0087fdf5d3549c8b3f59148620",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -5275,7 +5547,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "7af76d8bf068a333ca527a2424a9becf438c23a79c4095b18ae144799fb357d7"
+      "decision_context_sha256": "775e3e498da5e2c729f47afc2a153dae5bd3ca39be319062a1785310655d9f11"
     },
     {
       "identity": {
@@ -5284,7 +5556,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-11-26T23:22:05.666219+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "fc15c79a4bb88de62bf062e06e7f19e855f58dd4795bb6452138239de2e6ce99",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -5413,7 +5685,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "509a4a875784efb9dd5c33190fc40288ce7c53924cccfe8d254bb86bc7cd60d8"
+      "decision_context_sha256": "bb2077bd93ddc5ba010d440bd956c0ac12f2a15940dd8ef8cddb4e448b31e616"
     },
     {
       "identity": {
@@ -5422,7 +5694,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T17:29:56.406947+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "9b00ef0491e726021a666ca6293b920327ba42fce58ecc674945ecac74d83aff",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -5534,7 +5806,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "c815e0a5d6565f28d522b6e0224239db0b25acc81d5b575a749e2381617bc473"
+      "decision_context_sha256": "2970fec32b5fc0bfa08e3a3df31ca5f28479433417c4b8acc42205d74f132618"
     },
     {
       "identity": {
@@ -5543,7 +5815,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-14T15:58:14.297488+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "20bce6a78f7f9ee54c580176d70ee046825bb9c37825ad7429521a0d296e3d3a",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -5666,7 +5938,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "c024564d9134eb76006ba87acbe743881b0d258080718e969f6296f08837d926"
+      "decision_context_sha256": "22d407994dcb56b11936246b543b7d4bb3977b82097ec46f075aa6a450b48d09"
     },
     {
       "identity": {
@@ -5675,7 +5947,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-12-13T20:33:12.959651+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "32aac698d8d910c74734b3ef036a1e1bec07c5bec5558559fc689faa2e4ef3c5",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -5811,7 +6083,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "c88ba2b70c44b334c14702f96fdb2f9cf5c045bc7e77afcc63934b5627da21dc"
+      "decision_context_sha256": "1441abd7f570e04ec5483678f20a5fd9084c77bcfdfb61619eec4f39221547a4"
     },
     {
       "identity": {
@@ -5820,7 +6092,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-13T20:33:18.579203+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "cbe3d3394cf8ee7b67fb4be09bc41d722997af7487ccd2e8efab532ab99eb06c",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -5956,7 +6228,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "2c711e03c77d0f46f0ca581cf496cd09551b6ca5a4415496565ac32a9699d04d"
+      "decision_context_sha256": "731a4e6d5e39de724b0096ef9409bc5af81a86d0e6df7559d173a5780b9ce59f"
     },
     {
       "identity": {
@@ -5965,7 +6237,7 @@
         "scope": "CONSOLIDATED"
       },
       "context_observed_at": "2026-12-13T20:33:23.202477+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "2187b03a8c0a75026ddf68cbcf7ee1cb86ee26ef59d171e53c39d82d863de90b",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -6109,7 +6381,7 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "5fe573c3eebc8138812f82dda11860f91fad8a82f76a20aa5a154f390e1d0b57"
+      "decision_context_sha256": "9c8f0987aaa2efdc69e4bbb86e88e5e4700ba938f8eadb86491de3d6b4dc9ca7"
     },
     {
       "identity": {
@@ -6118,7 +6390,7 @@
         "scope": "STANDALONE"
       },
       "context_observed_at": "2026-12-14T17:29:59.359157+00:00",
-      "evaluated_at": "2026-12-14T17:29:59.510762+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
       "input_context_sha256": "6fa465c39e800fafd34348c9ddd7e99a4b4693fb30d9439e07b830dad418320c",
       "source_review_status": "UNREVIEWED",
       "category": "EVIDENCE_BLOCKED",
@@ -6230,17 +6502,149 @@
         "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
         "Research triage under explicit assumptions, not an investment ranking or a forecast."
       ],
-      "decision_context_sha256": "4f5c32ed9528b94eff08b026df6c85939089ff867300d65a1feafcbd0d18b0db"
+      "decision_context_sha256": "746527fe688f66194d66779fbad51125a445cd6af24618a8d2441405f3a94a77"
+    },
+    {
+      "identity": {
+        "symbol": "BAIDFIN",
+        "isin": "INE020D01022",
+        "scope": "STANDALONE"
+      },
+      "context_observed_at": "2026-12-15T11:44:26.603588+00:00",
+      "evaluated_at": "2026-12-15T11:44:26.785752+00:00",
+      "input_context_sha256": "5af31f3c6679eb47eeff95dac7484e278cda126f6ee64be532358fb580d88123",
+      "source_review_status": "UNREVIEWED",
+      "category": "EVIDENCE_BLOCKED",
+      "next_decisive_check": "Resolve the listed source/accounting/basis blockers before interpreting the earnings multiple.",
+      "comparison_period": {
+        "period_start": "2026-04-01",
+        "period_end": "2026-09-30",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1752004_03112026061332_WEB.xml",
+        "raw_sha256": "0a8d63a58e2e543083c2f14bc62cd08cf91892a2fc907a68d272275c9b7e202d",
+        "known_at": "2026-12-15T11:44:23.934441+00:00"
+      },
+      "reported_revenue_growth_yoy": null,
+      "reported_owner_profit_growth_yoy": null,
+      "quote": {
+        "price": 9.47,
+        "currency": "INR",
+        "quoted_at": null,
+        "session_date": "2026-12-15",
+        "timestamp_precision": "SESSION_DATE_ONLY_NO_INVENTED_INTRADAY_TIME",
+        "observed_at": "2026-12-15T11:44:20.551270+00:00",
+        "identity": {
+          "symbol": "BAIDFIN",
+          "isin": "INE020D01022",
+          "scope": "STANDALONE"
+        },
+        "price_type": "OFFICIAL_SESSION_CLOSE_NOT_EXECUTABLE_QUOTE",
+        "stale": false,
+        "raw_sha256": "6e81fc78cb52d325279e9b60a94e73b168f5961066afadba5b2be2b98e407bed",
+        "csv_sha256": "7b43f6710d583236a6a2b1031408c39795c7aac0688f380126f267490b029329",
+        "source_line": 434,
+        "source_row": {
+          "TradDt": "2026-12-15",
+          "BizDt": "2026-12-15",
+          "Sgmt": "CM",
+          "Src": "NSE",
+          "FinInstrmTp": "STK",
+          "FinInstrmId": "13794",
+          "ISIN": "INE020D01022",
+          "TckrSymb": "BAIDFIN",
+          "SctySrs": "EQ",
+          "XpryDt": "",
+          "FininstrmActlXpryDt": "",
+          "StrkPric": "",
+          "OptnTp": "",
+          "FinInstrmNm": "BAID FINSERV LIMITED",
+          "OpnPric": "9.77",
+          "HghPric": "9.88",
+          "LwPric": "9.45",
+          "ClsPric": "9.47",
+          "LastPric": "9.47",
+          "PrvsClsgPric": "9.63",
+          "UndrlygPric": "",
+          "SttlmPric": "9.47",
+          "OpnIntrst": "",
+          "ChngInOpnIntrst": "",
+          "TtlTradgVol": "23288",
+          "TtlTrfVal": "221848.80",
+          "TtlNbOfTxsExctd": "112",
+          "SsnId": "F1",
+          "NewBrdLotQty": "1",
+          "Rmks": "",
+          "Rsvd1": "",
+          "Rsvd2": "",
+          "Rsvd3": "",
+          "Rsvd4": ""
+        },
+        "live_capital_allowed": false,
+        "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
+        "archive_probes": [],
+        "coverage": "MOST_RECENT_RETRIEVED_FILE_WITHIN_7_DAYS_NOT_VERIFIED_TRADING_CALENDAR",
+        "primary_quote_endpoint_error": "NSE quote_equity failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/quote-equity?symbol=BAIDFIN"
+      },
+      "reported_annual_diluted_eps": null,
+      "reported_reference_pe": null,
+      "reported_trailing_cash": {
+        "status": "MISSING_INPUT",
+        "cfo_crore": null,
+        "specified_capex_crore": null,
+        "cfo_less_specified_capex_crore": null,
+        "limits": "Reported cross-document cash diagnostic, not normalized parent-distributable free cash flow."
+      },
+      "sensitivity": null,
+      "accounting_checks": [
+        {
+          "period_start": "2026-04-01",
+          "period_end": "2026-09-30",
+          "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1752004_03112026061332_WEB.xml",
+          "raw_sha256": "0a8d63a58e2e543083c2f14bc62cd08cf91892a2fc907a68d272275c9b7e202d",
+          "name": "owner_plus_minority_equals_group_pat",
+          "status": "MISSING_INPUT",
+          "residual_crore": null,
+          "tolerance_crore": null,
+          "withheld_fields": []
+        },
+        {
+          "period_start": "2026-07-01",
+          "period_end": "2026-09-30",
+          "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1752004_03112026061332_WEB.xml",
+          "raw_sha256": "0a8d63a58e2e543083c2f14bc62cd08cf91892a2fc907a68d272275c9b7e202d",
+          "name": "owner_plus_minority_equals_group_pat",
+          "status": "MISSING_INPUT",
+          "residual_crore": null,
+          "tolerance_crore": null,
+          "withheld_fields": []
+        }
+      ],
+      "blockers": [
+        "No supported full-year financial period. Interim earnings were not annualized.",
+        "Positive reported annual diluted EPS is missing."
+      ],
+      "observations": [],
+      "annual_evidence": null,
+      "live_capital_allowed": false,
+      "buy_approved": false,
+      "limits": [
+        "Reported earnings are not normalized owner earnings.",
+        "An empty exchange action response is not proof of no issuance, dilution or restatement.",
+        "Share-basis adjustments, fully diluted shares and cash restrictions still require review.",
+        "Reverse-hurdle scenarios omit dividends, taxes and transaction costs and assume unchanged EPS comparability.",
+        "A single year-ago comparison does not establish multi-year seasonality or sustainable growth.",
+        "Research triage under explicit assumptions, not an investment ranking or a forecast."
+      ],
+      "decision_context_sha256": "f8df94afc3dfaed722cb76a57fefa9030a9088d14c2df057d4f05d85a7c87edc"
     }
   ],
   "counts": {
-    "context_cards": 36,
-    "issuers": 36,
+    "context_cards": 39,
+    "issuers": 39,
     "categories": {
-      "EVIDENCE_BLOCKED": 36
+      "EVIDENCE_BLOCKED": 39
     }
   },
   "live_capital_allowed": false,
   "validated_predictive_edge": false,
-  "report_sha256": "7c44afe17a49444049364902c6f14991394091b8c700bfa5bead4ad70b9dea13"
+  "report_sha256": "2635dea00afa9cdba7563f364f9bf772f738a1468067b722063694b8ef2895c3"
 }
