@@ -1,14 +1,14 @@
 {
   "schema": "intelligence-status-readonly-v1",
-  "as_of_date_ist": "2026-12-16",
+  "as_of_date_ist": "2026-12-17",
   "point_in_time_reconstruction": false,
   "live_capital_allowed": false,
   "validated_predictive_edge": false,
   "source_check": "Bytes hashed, not original-source authentication or independent fact review.",
   "cc001": {
     "freshness": {
-      "source_clock": "2026-12-16T07:14:07.824780+00:00",
-      "source_date_ist": "2026-12-16",
+      "source_clock": "2026-12-16T22:24:42.987851+00:00",
+      "source_date_ist": "2026-12-17",
       "age_calendar_days": 0,
       "status": "WITHIN_ONE_CALENDAR_DAY",
       "policy": "One calendar day is a display flag, not an exchange-session SLA.",
@@ -17,63 +17,68 @@
     },
     "evidence_freshness": {
       "last_capture": {
-        "source_clock": "2026-12-16T07:14:06.198352+00:00",
-        "source_date_ist": "2026-12-16",
+        "source_clock": "2026-12-16T22:24:40.560963+00:00",
+        "source_date_ist": "2026-12-17",
         "age_calendar_days": 0,
         "status": "WITHIN_ONE_CALENDAR_DAY",
         "policy": "One calendar day is a display flag, not an exchange-session SLA."
       },
       "last_financial_source_capture": {
-        "source_clock": "2026-12-16T07:13:37.114327+00:00",
-        "source_date_ist": "2026-12-16",
+        "source_clock": "2026-12-16T22:24:15.982606+00:00",
+        "source_date_ist": "2026-12-17",
         "age_calendar_days": 0,
         "status": "WITHIN_ONE_CALENDAR_DAY",
         "policy": "One calendar day is a display flag, not an exchange-session SLA."
       },
       "last_financial_extraction": {
-        "source_clock": "2026-12-16T07:13:37.114555+00:00",
-        "source_date_ist": "2026-12-16",
+        "source_clock": "2026-12-16T22:24:15.982832+00:00",
+        "source_date_ist": "2026-12-17",
         "age_calendar_days": 0,
         "status": "WITHIN_ONE_CALENDAR_DAY",
         "policy": "One calendar day is a display flag, not an exchange-session SLA."
       },
       "limits": "Capture clocks can include price or other context responses. Extraction clocks can reflect reprocessing. Neither proves complete market coverage or accepted facts."
     },
-    "capture_count": 1551,
+    "capture_count": 1638,
     "intake_step_outcome": "failure",
     "coverage": {
       "counts": {
-        "EXTRACTED": 702,
+        "EXTRACTED": 741,
         "FAILED": 6,
-        "NEEDS_SEMANTIC_MAPPING": 8756,
-        "PENDING": 995
+        "NEEDS_SEMANTIC_MAPPING": 9079,
+        "PENDING": 959
       },
-      "total_discovered": 10459,
-      "last_discovery_at": "2026-12-16T07:13:22.119310+00:00",
+      "total_discovered": 10785,
+      "last_discovery_at": "2026-12-16T22:23:52.624019+00:00",
       "unsupported_in_denominator": true,
       "live_capital_allowed": false
     },
-    "unreviewed_period_records": 1341,
-    "active_period_records": 1341,
+    "unreviewed_period_records": 1415,
+    "active_period_records": 1415,
     "decision_context_counts": {
-      "context_cards": 42,
-      "issuers": 42,
+      "context_cards": 45,
+      "issuers": 45,
       "categories": {
-        "EVIDENCE_BLOCKED": 42
+        "EVIDENCE_BLOCKED": 45
       }
     },
     "news_status": "FAILED",
     "price_context_status": "SUCCESS",
     "news_coverage": {
-      "announcements_in_received_queue": 8756,
-      "original_attachments_read": 22,
-      "distinct_document_hashes": 22,
-      "identity_or_evidence_blocked": 1781,
-      "readings_remaining": 8734,
+      "announcements_in_received_queue": 9079,
+      "original_attachments_read": 24,
+      "distinct_document_hashes": 24,
+      "identity_or_evidence_blocked": 1857,
+      "readings_remaining": 9055,
       "verified_economic_events": 0,
       "coverage_class": "RECEIVED_QUEUE_NOT_MARKET_CENSUS"
     },
-    "news_deferred": [],
+    "news_deferred": [
+      {
+        "candidate_id": "8f6618e9445a5f1c2a8e2514f54096a3559e2ef180178fecbd1bdf0589f7e331",
+        "reason": "DURABLE_STORAGE_HEADROOM_REQUIRED"
+      }
+    ],
     "news_failures": [
       {
         "candidate_id": "889c6c41caddf85809e29fe2f15399955021676cdd2ebf4768f15ac7e19cfad0",
@@ -82,29 +87,29 @@
         "reason": "ChangeError: announcement attachment exceeds four-MiB pilot limit"
       }
     ],
-    "news_bytes_acquired": 3233134,
-    "expanded_bytes": 244674359,
+    "news_bytes_acquired": 630523,
+    "expanded_bytes": 261901895,
     "storage_format": "CC001-PILOT-STATE-v2",
     "headroom_bytes": null,
-    "active_headroom_bytes": 107966464,
-    "compressed_headroom_bytes": 37435413,
-    "active_expanded_bytes": 26251264,
+    "active_headroom_bytes": 106782720,
+    "compressed_headroom_bytes": 35330184,
+    "active_expanded_bytes": 27435008,
     "active_limit_bytes": 134217728,
-    "source_expanded_bytes": 218423095,
-    "source_object_count": 923,
-    "source_compressed_bytes": 41934296,
-    "metadata_compressed_bytes": 4516371,
-    "storage_compressed_bytes": 46450667,
+    "source_expanded_bytes": 234466887,
+    "source_object_count": 970,
+    "source_compressed_bytes": 43848823,
+    "metadata_compressed_bytes": 4707073,
+    "storage_compressed_bytes": 48555896,
     "compressed_limit_bytes": 83886080,
     "source_object_max_bytes": 16777216,
     "headroom_basis": "V2 active metadata and compressed storage budgets are separate. Total restored expanded bytes are not the active budget.",
     "admission_status": "NOT_EVALUATED_PENDING_SOURCE_METADATA_RESERVES_AND_FREE_DISK_REQUIRED",
-    "source_commit": "0dc77237dacd48ae20b7b609948486858cc6b1f2",
-    "run_url": "https://github.com/roylkng/market-research/actions/runs/49741613442"
+    "source_commit": "7cf54c385e3c01d120981076c283e251d4a85a69",
+    "run_url": "https://github.com/roylkng/market-research/actions/runs/49920021716"
   },
   "assisted_announcement_review": {
     "schema": "assisted-review-coverage-v1",
-    "as_of_date_ist": "2026-12-16",
+    "as_of_date_ist": "2026-12-17",
     "manifest_count": 3,
     "snapshot_count": 2,
     "manifests": [
@@ -17069,8 +17074,8 @@
   },
   "prospective_health": {
     "freshness": {
-      "source_clock": "2026-12-16",
-      "source_date_ist": "2026-12-16",
+      "source_clock": "2026-12-17",
+      "source_date_ist": "2026-12-17",
       "age_calendar_days": 0,
       "status": "WITHIN_ONE_CALENDAR_DAY",
       "policy": "One calendar day is a display flag, not an exchange-session SLA."
@@ -17114,7 +17119,7 @@
         "additional_ready_sessions_needed": 3,
         "historical_backfill_allowed": false,
         "industry_factor_enabled": false,
-        "ledger_sha256": "a40604c6efb12f734acd100cdff4b469c1a655a0b6ba64f437867073e86bac1c",
+        "ledger_sha256": "cde9d2c297f6549c5240aa68d54fc713831843a462cd74c11bc660c5494f8eb5",
         "minimum_ready_sessions": 3,
         "prospective_industry_source_ready": false,
         "ready_before_cutoff_session_count": 0,
@@ -17123,17 +17128,17 @@
       },
       "SC001": {
         "eligible_session_count": 31,
-        "expected_latest_session": "2026-12-15",
+        "expected_latest_session": "2026-12-16",
         "latest_eligible_session": "2026-12-09",
         "ledger_sha256": "b51a1d81fef009eb106682e15887c419de6f539de3e9dadadbb4f439df2d1953",
         "state": "STALE"
       },
       "SC002": {
-        "attempt_count": 578,
+        "attempt_count": 589,
         "eligible_before_1830_session_count": 0,
         "late_ready_session_count": 25,
         "latest_ready_session": "2026-12-15",
-        "ledger_sha256": "b615d85cc0cbb0fb0178da4a91567262b2793bd5edd4ccaf37773bfea08101be",
+        "ledger_sha256": "d8674eba84073990c62c3b17411248e8b4a6981635038898969035da6d2e2cc1",
         "ready_session_count": 25,
         "state": "BLOCKED_SAME_DAY_FUTURES_TIMING"
       },
@@ -17279,7 +17284,7 @@
               "session_date": "2026-10-07"
             }
           ],
-          "source_ledger_sha256": "b615d85cc0cbb0fb0178da4a91567262b2793bd5edd4ccaf37773bfea08101be",
+          "source_ledger_sha256": "d8674eba84073990c62c3b17411248e8b4a6981635038898969035da6d2e2cc1",
           "start_session": "2026-09-30",
           "state": "ACCUMULATING_EVIDENCE"
         },
@@ -17312,28 +17317,28 @@
     }
   },
   "pf001_validation": {
-    "last_session_date": "2026-12-14",
+    "last_session_date": "2026-12-15",
     "open_position_count": 0,
     "closed_position_count": 0,
     "latest_nav": {
-      "benchmark_close": 24223.1,
-      "benchmark_nav": 1053249.2407097,
-      "benchmark_return": 0.05324924070969983,
+      "benchmark_close": 24200.5,
+      "benchmark_nav": 1052266.5657903033,
+      "benchmark_return": 0.0522665657903032,
       "cash_weight": 1.0,
       "cost_drag_pp": 0.0,
-      "daily_benchmark_return": -0.00017129471978871713,
+      "daily_benchmark_return": -0.0009329937126131282,
       "daily_gross_return": 0.0,
-      "daily_net_active_return": 0.00017129471978871713,
+      "daily_net_active_return": 0.0009329937126131282,
       "daily_net_return": 0.0,
-      "gross_active_pp": -5.324924070969983,
+      "gross_active_pp": -5.22665657903032,
       "gross_drawdown_pct": 0.0,
       "gross_nav": 1000000.0,
       "gross_portfolio_return": 0.0,
-      "net_active_pp": -5.324924070969983,
+      "net_active_pp": -5.22665657903032,
       "net_drawdown_pct": 0.0,
       "net_nav": 1000000.0,
       "net_portfolio_return": 0.0,
-      "session_date": "2026-12-14"
+      "session_date": "2026-12-15"
     },
     "benchmark": {
       "basis": "PRICE",
@@ -40743,19 +40748,19 @@
     {
       "path": "research/prospective/health/latest.json",
       "plane": "REPOSITORY_SNAPSHOT",
-      "sha256": "70a70d703c7a237ea4cab9e5cdb1672bc4ab1dadac339bf4b6526c513f90a5a6",
+      "sha256": "9d42638949608d80eb9a56720e91fa2a7870be1eb5447fb1f4e137001bf1e0d1",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
       "path": "research/paper-funds/PF001/prospective-validation-state.json",
       "plane": "REPOSITORY_SNAPSHOT",
-      "sha256": "b6bfbb65453b7a188dd2687ddaac86025159a205501cd7a543dc5a3a5293b2c8",
+      "sha256": "716e8300c53fbf483cb71801bbddd022b636b5335fc9041bdd42dc8972361ac6",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
       "path": "research/paper-funds/PF001/prospective-validation-attribution.json",
       "plane": "REPOSITORY_SNAPSHOT",
-      "sha256": "73a2d64db69ee0acdf3e46b5f6e676c8c88c64db68aba0f3ea90fad85fb8807d",
+      "sha256": "d66e093d96b0fa45fda3193e06187bf06f0b294aa882ea587574d57b5be7e6bb",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
@@ -40791,19 +40796,19 @@
     {
       "path": "/home/runner/work/_temp/cc001-state/latest.json",
       "plane": "EXTERNAL_CC001_STATE_EXPORT",
-      "sha256": "b9ff3a952aafe74f491f566d6563026cd012dbda4b42729eb6f6538c19931db9",
+      "sha256": "3c687d7eb76a2d0215fe714b2df949f9046db3c4ceb645b67080eae396b1b109",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
       "path": "/home/runner/work/_temp/cc001-state/checkpoint.json",
       "plane": "EXTERNAL_CC001_STATE_EXPORT",
-      "sha256": "6f374142fd8a5973d8295952ef0964b0fb54bfb86416455cb257d092f0fae453",
+      "sha256": "3303a6c92bbe89f2b0ab469f6427be8b39b4192add74ad7706c45c4f675b8f27",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
       "path": "/home/runner/work/_temp/cc001-state/news-inbox.json",
       "plane": "EXTERNAL_CC001_STATE_EXPORT",
-      "sha256": "87b35296b8cb885079132c9fb9b8062d7acb0034e15644b214cad049ac5b6c1d",
+      "sha256": "90d209a538e704afff35f34ac6d75e3d2d61af728ace2e9e1bb76d68a2f64d83",
       "status": "READ_AND_BYTE_HASHED"
     },
     {
