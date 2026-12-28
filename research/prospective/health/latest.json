@@ -1,9 +1,8 @@
 {
   "after_market_close": true,
   "as_of_date": "2026-12-28",
-  "blocker_count": 4,
+  "blocker_count": 3,
   "blockers": [
-    "SC001_STALE",
     "SC002_SAME_DAY_FUTURES_TIMING",
     "T006_SOURCE_TIMING",
     "T012_FUTURE_CALENDAR_EXTENSION_REQUIRED"
@@ -51,11 +50,11 @@
       "state": "WAITING_FOR_INDUSTRY_TIMING_EVIDENCE"
     },
     "SC001": {
-      "eligible_session_count": 31,
+      "eligible_session_count": 32,
       "expected_latest_session": "2026-12-24",
-      "latest_eligible_session": "2026-12-09",
-      "ledger_sha256": "1737976abf27cf12e8c681134acf2e9d43987cc46b07b665fccc266d80b673e2",
-      "state": "STALE"
+      "latest_eligible_session": "2026-12-28",
+      "ledger_sha256": "6d1bb44034d406816d08dc3a4b7f6839e5774d8f4c3896f2e92487ebdb83cda9",
+      "state": "AHEAD_OF_EXPECTED_CALENDAR"
     },
     "SC002": {
       "attempt_count": 664,
@@ -75,15 +74,15 @@
       "state": "READY_FOR_SUCCESSOR_DESIGN"
     },
     "T004": {
-      "decision_count": 26,
-      "decision_ledger_sha256": "b6e8b90f171e740e42ddca8a54db8dc0a77bbf3433d4ddb0dec3e85ec0bf6800",
+      "decision_count": 27,
+      "decision_ledger_sha256": "815d41a73fe6f9243712a22805b014a322c22e4613f8c667f71bbc4d48262e38",
       "decisions_with_outcomes": 26,
-      "latest_readiness_session": "2026-12-09",
-      "mature_outcome_fraction": 1.0,
+      "latest_readiness_session": "2026-12-28",
+      "mature_outcome_fraction": 0.9629629629629629,
       "mature_outcome_fraction_basis": "decisions_with_any_recorded_horizon / decision_count",
       "mature_outcome_fraction_by_horizon": {
-        "20": 0.8076923076923077,
-        "5": 1.0
+        "20": 0.7777777777777778,
+        "5": 0.9629629629629629
       },
       "outcome_count": 47,
       "outcome_count_by_horizon": {
@@ -92,7 +91,7 @@
       },
       "outcome_count_unit": "decision_session_horizon_pairs",
       "outcome_ledger_sha256": "6153a3f6b5040ad05dfec2602f5f029f289c4e9cd4b70fb81a54dfbc128a8d79",
-      "readiness_sha256": "f8d1f50a98773258d8ce2757f0daac627870678cef3ab7ad988a880323e386b9",
+      "readiness_sha256": "6743c08fc052e64067def48bc42086227f1b13ef6e8e6083140cc44b5bc48a5e",
       "readiness_state": "SEALED",
       "state": "ACTIVE"
     },
@@ -244,5 +243,5 @@
   "live_capital_allowed": false,
   "sc001_source_cutoff_passed": false,
   "schema_version": 1,
-  "summary_sha256": "bf330e2d8bf790250cd8522194b1232f2c8dd1e4fe099501e2b5705efdd1f933"
+  "summary_sha256": "b93423cfe8d7960b7dd75147504b4ff410d984e72361e90300427b1d3ad14b32"
 }
