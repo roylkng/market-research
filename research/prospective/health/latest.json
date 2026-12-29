@@ -1,8 +1,9 @@
 {
-  "after_market_close": true,
-  "as_of_date": "2026-12-29",
-  "blocker_count": 3,
+  "after_market_close": false,
+  "as_of_date": "2026-12-30",
+  "blocker_count": 4,
   "blockers": [
+    "SC001_STALE",
     "SC002_SAME_DAY_FUTURES_TIMING",
     "T006_SOURCE_TIMING",
     "T012_FUTURE_CALENDAR_EXTENSION_REQUIRED"
@@ -51,17 +52,17 @@
     },
     "SC001": {
       "eligible_session_count": 32,
-      "expected_latest_session": "2026-12-28",
+      "expected_latest_session": "2026-12-29",
       "latest_eligible_session": "2026-12-28",
       "ledger_sha256": "302c3c9974a82b1d7205fc77edca40af17fcb768ce0760b4989007eac93ad999",
-      "state": "HEALTHY"
+      "state": "STALE"
     },
     "SC002": {
-      "attempt_count": 674,
+      "attempt_count": 675,
       "eligible_before_1830_session_count": 0,
       "late_ready_session_count": 30,
       "latest_ready_session": "2026-12-24",
-      "ledger_sha256": "5a0d836649f7b6b53332c231fdd8030e46069cb5fc2764d1e96dc57ef1e208ec",
+      "ledger_sha256": "c5ff0cb30030760318f05c536a1cd4aa53762fb7057ead1e7962a8923bdf6733",
       "ready_session_count": 30,
       "state": "BLOCKED_SAME_DAY_FUTURES_TIMING"
     },
@@ -208,7 +209,7 @@
             "session_date": "2026-10-07"
           }
         ],
-        "source_ledger_sha256": "5a0d836649f7b6b53332c231fdd8030e46069cb5fc2764d1e96dc57ef1e208ec",
+        "source_ledger_sha256": "c5ff0cb30030760318f05c536a1cd4aa53762fb7057ead1e7962a8923bdf6733",
         "start_session": "2026-09-30",
         "state": "ACCUMULATING_EVIDENCE"
       },
@@ -240,9 +241,9 @@
     }
   },
   "health_id": "MARKETLAB-PROSPECTIVE-HEALTH-v1",
-  "latest_expected_market_session": "2026-12-28",
+  "latest_expected_market_session": "2026-12-29",
   "live_capital_allowed": false,
   "sc001_source_cutoff_passed": false,
   "schema_version": 1,
-  "summary_sha256": "7c765eebbbcb295510c5dc9ab05c5037d26c08a148c116ed670ec03b02ead68e"
+  "summary_sha256": "b1d093e4620cf32b42290013c525e961a0889cedba4a7805dd1b5611fe6a3ff7"
 }
