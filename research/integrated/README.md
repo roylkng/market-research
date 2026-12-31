@@ -1,6 +1,6 @@
 # Investment research: persistent handoff
 
-**Company underwriting through 10 December 2026, system activation and retrospective accountability updated 14 December.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
+**Company underwriting through 10 December 2026, selection audit and contract sensitivities updated 15 December.** This page is the current research queue. Each linked case retains its original price date, source limits and supersession history.
 
 ## Resume here
 
@@ -11,9 +11,15 @@
 
 ## Work in progress
 
+### Selection audit and contract economics, 15 December 2026 IST
+
+**Current handoff.** [Compare promotions with other reviewed opportunities](selection-review-2026-12-15/README.md). Five conditional policy names led their matched Nifty 500 price windows by 0.10 points but trailed other reviews sharing the same proxy dates by 2.56 points through 14 December. The nine broader labels were essentially tied with alternatives. These are overlapping short price windows. Keep the seven-name protocol separate. Record comparable alternatives and measurable operating expectations at the next promotion.
+
+**Company follow-up.** The old R Systems base now implies 7.32% at the higher close. Garware still needs repeat expansion to support the stronger ten-year case. [Tender evidence and funding sensitivities](selection-review-2026-12-15/contracts.md) put Pace first for accepted payment terms, supplier credit and replacement risk. Dynacons moves to a financing watch until the enquiry link, recourse and escrow terms are confirmed. No new purchase clearance.
+
 ### Wider event coverage and funded growth, 14 December 2026 late evening IST
 
-**Current research handoff:** the [event-priorities packet](event-priorities-2026-12-14/README.md) adds 33 original reviews and a later NSE response captured at 22:21 IST. The earlier immutable 276-row response now has 46 reviews. The later response has **348 rows, including 72 new sequences and one changed earlier row**. Six direct reviews plus 46 exact full-row matches give **52 source-bound reviewed rows across 47 issuers**, with **237 usable original URLs unread and 59 missing URLs**. These response denominators are not additive. Open the [searchable board](event-priorities-2026-12-14/Market_Intelligence_2026-12-14_Event_Priorities.html).
+**Previous event coverage:** the [event-priorities packet](event-priorities-2026-12-14/README.md) adds 33 original reviews and a later NSE response captured at 22:21 IST. The earlier immutable 276-row response now has 46 reviews. The later response has **348 rows, including 72 new sequences and one changed earlier row**. Six direct reviews plus 46 exact full-row matches give **52 source-bound reviewed rows across 47 issuers**, with **237 usable original URLs unread and 59 missing URLs**. These response denominators are not additive. Open the [searchable board](event-priorities-2026-12-14/Market_Intelligence_2026-12-14_Event_Priorities.html).
 
 **Research allocation:** Pace's Coal India EPC/O&M award and Dynacons' BHEL device-service LOI merit funded-contract diligence. Historical finance-lease funding and supplier credit keep order value separate from shareholder cash. Time Technoplast adds an indirect energy-policy beneficiary hypothesis, with the original ministry circular and OMC awards still missing. Powerica progresses from the prior LOI to the same project's PPA. LTN Compute has completed NVIDIA and Vyoma subscriptions, with customer demand, total capital needs and parent-level materiality unresolved. No current-price investment valuation or forecast is introduced.
 
