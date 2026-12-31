@@ -50,11 +50,11 @@
       "state": "WAITING_FOR_INDUSTRY_TIMING_EVIDENCE"
     },
     "SC001": {
-      "eligible_session_count": 33,
+      "eligible_session_count": 34,
       "expected_latest_session": "2026-12-30",
-      "latest_eligible_session": "2026-12-30",
-      "ledger_sha256": "24dda53ba3c5bdb3e94dc7d4bb31bda1e9b805b0140901aae1e746a0e3a2bc5e",
-      "state": "HEALTHY"
+      "latest_eligible_session": "2026-12-31",
+      "ledger_sha256": "11b1638a78b58c65cc10a17333028e59bde7ca2ce465b6b2ef11f6bf9f6aa00b",
+      "state": "AHEAD_OF_EXPECTED_CALENDAR"
     },
     "SC002": {
       "attempt_count": 698,
@@ -74,15 +74,15 @@
       "state": "READY_FOR_SUCCESSOR_DESIGN"
     },
     "T004": {
-      "decision_count": 28,
-      "decision_ledger_sha256": "783da08e8ba904c7306cefd3eb87c9092715fb378d4c8d44cf9540caeefd9f42",
+      "decision_count": 29,
+      "decision_ledger_sha256": "03b086df790f2fc0c1d38e0e41d70e01a7a832fb3e98b6178001971f469e0103",
       "decisions_with_outcomes": 26,
-      "latest_readiness_session": "2026-12-30",
-      "mature_outcome_fraction": 0.9285714285714286,
+      "latest_readiness_session": "2026-12-31",
+      "mature_outcome_fraction": 0.896551724137931,
       "mature_outcome_fraction_basis": "decisions_with_any_recorded_horizon / decision_count",
       "mature_outcome_fraction_by_horizon": {
-        "20": 0.8214285714285714,
-        "5": 0.9285714285714286
+        "20": 0.7931034482758621,
+        "5": 0.896551724137931
       },
       "outcome_count": 49,
       "outcome_count_by_horizon": {
@@ -91,7 +91,7 @@
       },
       "outcome_count_unit": "decision_session_horizon_pairs",
       "outcome_ledger_sha256": "2fce52aa25480b39a4335675df1b2620752aa8cf8a09592768d834131e9ab8e7",
-      "readiness_sha256": "9541bae2a3c3874e58e3cf7b1e6a019d74128d10625836aaf71deb7c84d974fb",
+      "readiness_sha256": "ac7f5aa5d736bf608803c0226791946097023e22c08fb2cbe6807045ae304d3f",
       "readiness_state": "SEALED",
       "state": "ACTIVE"
     },
@@ -245,5 +245,5 @@
   "live_capital_allowed": false,
   "sc001_source_cutoff_passed": false,
   "schema_version": 1,
-  "summary_sha256": "bda603c7ec08e7bc31f92f028bd3d86893da70fa5e36adeeb334d78fbbbf7b81"
+  "summary_sha256": "38aa9f7610c1c7cfdd7703dcefd807d8f06831a1368f68cd0ea76335255c94e9"
 }
