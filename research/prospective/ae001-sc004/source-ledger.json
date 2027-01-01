@@ -1,5 +1,5 @@
 {
-  "attempt_count": 660,
+  "attempt_count": 661,
   "attempts": [
     {
       "attempt_sha256": "c1966d316b52aae74aee7fe4eb92d4cdfe5ca2b3707f34dbc819d54c7b3403e3",
@@ -34783,10 +34783,63 @@
         "source_url": "https://nsearchives.nseindia.com/archives/slbs/open_pos/slb_openpos_02012027.csv",
         "status": "PARSER_REJECTED"
       }
+    },
+    {
+      "attempt_sha256": "6bd62864fa8bc017b99a02401288fea10894befbcd3ca668bf7e7412118bb782",
+      "captured_at_utc": "2027-01-01T22:52:36.237377+00:00",
+      "captured_before_or_at_cutoff": true,
+      "current_market": {
+        "eq_row_count": null,
+        "error": "invalid UDiFF archive: File is not a zip file",
+        "raw_repo_path": "research/prospective/ae001-sc004/raw/2027-01-02/current-market-2027-01-02-0f05ce4fab93074df34160d8e94eba05e77bba76a9576c9172166fac279b446a.zip",
+        "raw_sha256": "0f05ce4fab93074df34160d8e94eba05e77bba76a9576c9172166fac279b446a",
+        "role": "PUBLICATION_SESSION",
+        "session_date": "2027-01-02",
+        "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270102_F_0000.csv.zip",
+        "status": "PARSER_REJECTED"
+      },
+      "decision_cutoff_utc": "2027-01-02T13:00:00+00:00",
+      "eligible_before_cutoff": false,
+      "live_capital_allowed": false,
+      "model_fit_performed": false,
+      "previous_completed_session": "2027-01-01",
+      "previous_market": {
+        "eq_row_count": 2834,
+        "raw_repo_path": "research/prospective/ae001-sc004/raw/2027-01-02/previous-market-2027-01-01-0eaa9d6d54ab5c0f7d3a3ae3871969440f1d0ff7226e913ba41efb8751097ebc.zip",
+        "raw_sha256": "0eaa9d6d54ab5c0f7d3a3ae3871969440f1d0ff7226e913ba41efb8751097ebc",
+        "role": "PREVIOUS_COMPLETED_SESSION",
+        "session_date": "2027-01-01",
+        "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+        "status": "READY"
+      },
+      "publication_session": "2027-01-02",
+      "return_labels_opened": false,
+      "seq": 661,
+      "short_selling": {
+        "error": "CM Short Selling schema changed: ()",
+        "identity_gate_pass": false,
+        "identity_mapping_fraction": null,
+        "publication_isin_continuity_fraction": null,
+        "raw_repo_path": "research/prospective/ae001-sc004/raw/2027-01-02/short-0f05ce4fab93074df34160d8e94eba05e77bba76a9576c9172166fac279b446a.csv.gz",
+        "raw_sha256": "0f05ce4fab93074df34160d8e94eba05e77bba76a9576c9172166fac279b446a",
+        "source_row_count": null,
+        "source_url": "https://nsearchives.nseindia.com/archives/equities/shortSelling/shortselling_02012027.csv",
+        "status": "PARSER_REJECTED"
+      },
+      "slb_open_positions": {
+        "error": "SLB Daily Open Positions schema changed: ()",
+        "identity_gate_pass": false,
+        "identity_mapping_fraction": null,
+        "raw_repo_path": "research/prospective/ae001-sc004/raw/2027-01-02/slb-0f05ce4fab93074df34160d8e94eba05e77bba76a9576c9172166fac279b446a.csv.gz",
+        "raw_sha256": "0f05ce4fab93074df34160d8e94eba05e77bba76a9576c9172166fac279b446a",
+        "source_row_count": null,
+        "source_url": "https://nsearchives.nseindia.com/archives/slbs/open_pos/slb_openpos_02012027.csv",
+        "status": "PARSER_REJECTED"
+      }
     }
   ],
   "ledger_id": "AE001-SC004-SOURCE-LEDGER-v1",
-  "ledger_sha256": "8f85d1143a48f410be3666c25b17b1b7e624433a26e9c5005926421ced0d63c4",
+  "ledger_sha256": "cb4629d967d092b5eb69614d23aae38e2c4905a45fdb93009695fba1df5f857f",
   "live_capital_allowed": false,
   "schema_version": 1
 }
